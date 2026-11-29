@@ -1,77 +1,68 @@
 {
- "ts": "2026-11-28T18:55:10+01:00",
+ "ts": "2026-11-29T22:50:13+01:00",
  "fichas": [
-  "now",
-  "amazon",
-  "sell-off"
+  "inflacion",
+  "zambia"
  ],
- "medios": 12,
- "normal": 3.0,
- "titular": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
- "medio": "The Motley Fool",
- "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3c0V1FCYnR6dlNScGVEQS14eWZPTHFJQ0t2RGwwTVVBTHZSYW1uM04zbU9EbnFfODl5ZGNEbTU0bnR1N2g1QkJ1Z1djajVIaDcxRk0xX2VBNzJta2t1U0xUTG1NMHZVQXJYU25SN1RFekRGMm0zUkNUNDFINUYxLVc0SWgzMFJ6SktrQUpuZVZwTnVZ?oc=5",
+ "medios": 6,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Zambia mantiene los tipos de interés en el 10,75% con la inflación controlada",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/economic-indicators/zambia-mantiene-los-tipos-de-interes-en-el-1075-con-la-inflacion-controlada-93CH-3945130",
  "titulares": [
   {
-   "o": "The Bureau | Sam Cooper | Substack",
-   "t": "Trump Restored Jensen Huang. Now He Must Secure Accountability",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yNDFrVExFVnJBc2hRWXhPemhPd1ZfcHoyVjg3RDlWUk5WLVpPblg4akxKVGVFLXFuRTMtbTAteGYzWTBZeEUzNXZ1dDhIejFreERockEwdkc0dExLM19iaFNYSFRVcFYzYllaLUFKaGY?oc=5"
+   "o": "Investing.com España",
+   "t": "Zambia mantiene los tipos de interés en el 10,75% con la inflación controlada",
+   "link": "https://es.investing.com/news/economic-indicators/zambia-mantiene-los-tipos-de-interes-en-el-1075-con-la-inflacion-controlada-93CH-3945130"
   },
   {
-   "o": "Kotaku",
-   "t": "Marshall Goes Into Clearance Mode With 43% Off Its Acton III Bluetooth Home Speaker, Now Priced Like a No-Name Audio System",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTE9waktLRXZmQm5lZXdWNXJPTG9nU0tsNE9pLWRTVEFDbHpnblg1cUwxY1Z5QTlJVGNoNDZlWFJJaW1MTXZSMTFjTFFTbFZGZlJXWl95OWNPM3hSbzlhN05VR3NFZ294dk00eVVVbURZb3BJQ1Z5RS1seHZMWTJ1ZEtVNndjMTNCMHhiREhFYlNMdng2VjRzN3cyeGhVRi10ZXhWNGtnTDN2c3VQb2xWbkF4dHhXWFpsaXBzcklhRzdkUnNpTjhrTHJEMy1PWGlacURBbktBaEt3SWRQR1hGQVFZZlJ5dw?oc=5"
+   "o": "Investing.com España",
+   "t": "Encuesta del BCE muestra aumento de expectativas de inflación en octubre de 2026",
+   "link": "https://es.investing.com/news/economic-indicators/encuesta-del-bce-muestra-aumento-de-expectativas-de-inflacion-en-octubre-de-2026-93CH-3945132"
   },
   {
-   "o": "Talk Android",
-   "t": "Telegram iOS Warning: Update Your iPhone Now",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFNGQ05wNnJMaVZtWEYzVVBiTFB3eUtOWGFhdXRYNjZYNTY3ZktmU0ZNazRmS3VodDZVMmlaVmZ3Vy1GVjlNREplLXJjbV85S3VJZm5mZE9BckQ1SzBWQWRIZG9SRWxaY3haWDNKMm16Q2d4bUJfYW5fM2FIVFA4Sw?oc=5"
+   "o": "شبكة تواصل الإخبارية",
+   "t": "Trump Economic Adviser Insists Inflation Is 'Way Down' As Nancy Cordes Presses Him On Tariffs",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tajRrUDRMQzhCdGltSndmd3JTOFNiZnB5V2p2OUF4bW9BU1lxM1dTR09CQnVuVHRrQW84S29qNklvc0EwRDczQXpoRURhWjRJb1Jr?oc=5"
   },
   {
-   "o": "the deep dive",
-   "t": "Gold is Crashing! What Now?!",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8tOUFyNTZYSXNIMVliQzFDOXFQeElSdFVVci1tMWxOVlZNeG45bzBmd0MtOGQ1S3ZDajZNa3ZhMERwdFdMQlMwRjN3Q3ltbVliVXcyMlpSS0tJT04xVUE?oc=5"
+   "o": "Investing.com España",
+   "t": "La inflación en España cae al 4,1% en noviembre, impulsada por los combustibles",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-espana-cae-al-41-en-noviembre-impulsada-por-los-combustibles-93CH-3945089"
   },
   {
-   "o": "The Motley Fool",
-   "t": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc3c0V1FCYnR6dlNScGVEQS14eWZPTHFJQ0t2RGwwTVVBTHZSYW1uM04zbU9EbnFfODl5ZGNEbTU0bnR1N2g1QkJ1Z1djajVIaDcxRk0xX2VBNzJta2t1U0xUTG1NMHZVQXJYU25SN1RFekRGMm0zUkNUNDFINUYxLVc0SWgzMFJ6SktrQUpuZVZwTnVZ?oc=5"
+   "o": "WUSA9",
+   "t": "Inflation has eased, but tariffs continue to impact everyday goods, expert weighs in",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOWlCU0FnLW9nWGVlMkJTcnUwUFRadnR0N3Zwbl9ZbnZGbkRsRDR0Z2szRFgtcEVUWTBhRFl6Y2g3c1Y5Nk1vdEd3TDhuZWFWb0JacEtPbEdfaDhQWVd0SmxjQWtveEJ2SEcxQ3JzeFhoeWl0M3pfUVlJWnM0dHRad1BnX2dyYkxjWFg2MWFEQnRPZWxoTzc1QTNyN2VrYjN0NjhBUWstT3JXaUpsd05maGxTejBuelZjd1h3MjBuMmRuWFlaeWZMR0JrdTRJR2taTk10TGhnWEdlLXkxaWk3WGNNTVotY2F0V1hjdw?oc=5"
   },
   {
-   "o": "Better Homes & Gardens",
-   "t": "I’m a Pet Owner, and This Cordless Vacuum Is My Black Friday Deal to Beat—Now $130 at Amazon",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeF9xdXpZRFlTcHhqdm5lMHppV1QySURiTGtRZ0xEUzlPb0xfektORHBUenhPR2luYmoyei1pQ2UzaVA5bFlHY1hPUkFfd1d6d21qYjdESzdlXzZTT1ZfYm1QbU96YnVJLUtyb0ZhUDBtaFJzcGJ6dUhJMzBSbXFiai1ZR1hsTGVnczJpYkNfZw?oc=5"
+   "o": "Europa Press",
+   "t": "El IPC se modera ocho décimas en noviembre, hasta el 4,1%, por el abaratamiento de las gasolinas",
+   "link": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-ocho-decimas-noviembre-41-abaratamiento-gasolinas-20261127090034.html"
   },
   {
-   "o": "AOL.com",
-   "t": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YelpYeTF2SU5JaEZ5Uk8yZGJpYnBULTJtM3F1QUxaSGFXMkxONnh2ZWVYVFZ0dUQwWWpGTTJYamNoWEZMYXlGY1piOGhIU253aEpUOEhHd1BHQ2l5RS1PR1c0bEZfQllyYng1am5XSElfMTF2bzBZ?oc=5"
+   "o": "The Daily Caller",
+   "t": "CBS News Host Presses Trump’s Top Economic Adviser Over Claims Inflation Is ‘Way Down’",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcXU2YWVhYV9tX09YU3lJMTRta1ktNFNHRExLRmphaXVwb3VSVE1tZVFraEUyeGk1aThMcHpmU016UmpxRVBDb01IakZvYk5WQXVhaGE4elRaV1poUGxseGVQUU5SSUFnXzRmeG9ZV2YxU2w3Z1E3YTVYRlpwdGZfd2JKX0wtX2hTX2VFSHZ2c0ZLSUctQy11ODlQOWpEN3JoaDhFeVVxRjVVcWVJTktDbld3bjNRd1YtTWJRMllOSjBPYnZ4cHhsQzJfSQ?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbnY4Nm80QlJiN2dpZU5JLWQweTAxTTFsYWFDMlZCNlR6MjVYbkJaa1RPbkxTX0o4U3BRS1BfRVV5QUV4TlViLVhDcFM0MklVWE1XQ0ZLZmQ2VHdsMmxPZlBmdnVYWlh3dEFDRjJmYnphS0NFb3JpSjdhMDhSQnE0RDBLOWYybUJJMTM4ZVNDZ0lnSWs?oc=5"
-  },
-  {
-   "o": "The Globe and Mail",
-   "t": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWnY1RUhtN0dzYWlWZ2pNRXJKcDQ1ZlB2M3MzQXBRNkRtbGZFVG1iSFBzYUZZSERtTGxhOUt1RUpBZlhIY3pacTRhSFhkYmhTa2FGYW9sRl9fMHBCei1VZGlIVE5JQjBWV3IzMFRZRm9RNzl3MVNnX1BCSXR0VE9RYWdmOWVWeEY5WHRWc0VCY0NRQnVxZ2kwSi1nNnB1WFd3UnNNNG5TcFVHa082QnNNdjMzaGxLM044QTJ1WTloS09UU0xzbVBUSTRMWTJaRE0?oc=5"
-  },
-  {
-   "o": "The Globe and Mail",
-   "t": "Tech Stock Sell-Off: Down 13%, Is Amazon a Buy Now?",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORkdGclRVclJDWXNvanAxNnVzeU5BVVVlQ2dXMWY0YnFmM3FIbHN2eG1PNUZNWVR4Ymk5bDBaR2FmX0hRc3BGTWo4WFZqUlJHV0NZb0RKeXJaMHc1REJkSFJVMVRBZDNDY3hNelBaaUhZTkZvdFMxSy1uVG51RE1xMVFUSTczTk9ZcEZONVVQTG44cHZsRG5ZUEpvYkhZNmYycUxNYTliQ3VGaFV5aGtEWFMwdExaNElhY2FwTEVnWkZNeUJYX0ZZMGNJVFk?oc=5"
-  },
-  {
-   "o": "24/7 Wall St.",
-   "t": "Walmart Is Now a $1 Trillion Stock at 51 Times Earnings. Time to Take Profits?",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVTlMQ0pUcHlMN0JjTVMwWnd6cDRZLTA2RW9qRGJHalFUbWs2Vl9jME9KXzludGk2djB4ME85SWxtNUpTVWZScXlYbWJuakthalE1V0gtVmg4elNnWEZxTnFacUVib2NpTWRLMGVzMVJTUjVtMWVBbmlWTVltQlRDSzhQZmNRRGRoejVQTjZoOTY0N04yeU5iZUw1YzAyQjF5ZjMzUTZsaklWcFpEZ29yOUl0YkxPV2Nrek9r?oc=5"
-  },
-  {
-   "o": "Parade Magazine",
-   "t": "Amazon’s Lifelike Lily Crystal Lamp Is a Dreamy Find for Flower Lovers, Now Just $22",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3dqTUR0dGthSG1TSVUwbjl4azN6YjVuVGZyQzZXdG56enpyQzRMTC1PNC1HdXdxVm5Vd2xPNWpJU2lNdURhYmRwNzhNN0RKNFc1V0lpTF8wYVFlX1hsSkpRQTNzZ3Q5WU45RGtJNnZWNDZuWnRuTE8zdVV2bUgyNEpyRkNlZWY1aFRKVUNfSQ?oc=5"
+   "o": "Merca2.es",
+   "t": "El Inditex, Mango y las cadenas de moda moderan sus previsiones: la inflación frena el precio de la ropa",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0NpUUUwV2l2YTR3V01oeTB1Q1pXRUJNZ1JvWGJITU0zRHJrSlpqaXlEQUlTcEl3N0Z5TkM4UXJ4RjlCdkwtLW5QdVJ1Wk1SRTBwOWdNcmtTYUFJckZZa3k3Q1V1WHBUaDZWMXc3NHFoT1h3ZG1Na09mLUFOTklOWXhNMA?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Zambia mantiene los tipos de interés en el 10,75% con la inflación controlada",
+  "Encuesta del BCE muestra aumento de expectativas de inflación en octubre de 2026",
+  "La inflación en España cae al 4,1% en noviembre, impulsada por los combustibles",
+  "El IPC se modera ocho décimas en noviembre, hasta el 4,1%, por el abaratamiento de las gasolinas",
+  "El Inditex, Mango y las cadenas de moda moderan sus previsiones: la inflación frena el precio de la ropa"
+ ],
+ "investing": [
+  {
+   "t": "Zambia mantiene los tipos de interés en el 10,75% con la inflación controlada",
+   "link": "https://es.investing.com/news/economic-indicators/zambia-mantiene-los-tipos-de-interes-en-el-1075-con-la-inflacion-controlada-93CH-3945130"
+  }
+ ]
 }
