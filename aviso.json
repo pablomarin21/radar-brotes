@@ -1,68 +1,58 @@
 {
- "ts": "2026-11-29T22:50:13+01:00",
+ "ts": "2026-11-29T23:35:25+01:00",
  "fichas": [
-  "inflacion",
-  "zambia"
+  "pib",
+  "francia"
  ],
  "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "Zambia mantiene los tipos de interés en el 10,75% con la inflación controlada",
+ "titular": "El PIB de Francia cae un 0,2% en el tercer trimestre por el desplome de las exportaciones",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/zambia-mantiene-los-tipos-de-interes-en-el-1075-con-la-inflacion-controlada-93CH-3945130",
+ "link": "https://es.investing.com/news/economic-indicators/el-pib-de-francia-cae-un-02-en-el-tercer-trimestre-por-el-desplome-de-las-exportaciones-93CH-3945152",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Zambia mantiene los tipos de interés en el 10,75% con la inflación controlada",
-   "link": "https://es.investing.com/news/economic-indicators/zambia-mantiene-los-tipos-de-interes-en-el-1075-con-la-inflacion-controlada-93CH-3945130"
+   "t": "El PIB de Francia cae un 0,2% en el tercer trimestre por el desplome de las exportaciones",
+   "link": "https://es.investing.com/news/economic-indicators/el-pib-de-francia-cae-un-02-en-el-tercer-trimestre-por-el-desplome-de-las-exportaciones-93CH-3945152"
   },
   {
-   "o": "Investing.com España",
-   "t": "Encuesta del BCE muestra aumento de expectativas de inflación en octubre de 2026",
-   "link": "https://es.investing.com/news/economic-indicators/encuesta-del-bce-muestra-aumento-de-expectativas-de-inflacion-en-octubre-de-2026-93CH-3945132"
+   "o": "Sistema de Noticias Tlaxcala",
+   "t": "Programa de Vivienda para el Bienestar aporta cerca del 1% del PIB: Presidenta Claudia Sheinbaum",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSU8tZGxRWjVkN2xlMHJNLUhwenBxTkRPeGl2Zl9YRENEMENTeDNWanlhUG95VE96QUNXR3RDcEI5NkROQ3J1cnpIQW9qd3FvMHZyOS1xZU1sdzB6c2ZLWERjenZZWUpQclFSdGVxaUhSRlUySGVjTlgtMzZhSEtmNHVvV0Q3MFd3X01way15ZTBBazJ2RGgwbVN2YkxEVU4yek4xOWVXTHliVFFWQm1SbThTajNrLTBvTm1peHBLX1ZvcEhYd1c4U0VULTNnTHZKYTgtXw?oc=5"
   },
   {
-   "o": "شبكة تواصل الإخبارية",
-   "t": "Trump Economic Adviser Insists Inflation Is 'Way Down' As Nancy Cordes Presses Him On Tariffs",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tajRrUDRMQzhCdGltSndmd3JTOFNiZnB5V2p2OUF4bW9BU1lxM1dTR09CQnVuVHRrQW84S29qNklvc0EwRDczQXpoRURhWjRJb1Jr?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "La inflación en España cae al 4,1% en noviembre, impulsada por los combustibles",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-espana-cae-al-41-en-noviembre-impulsada-por-los-combustibles-93CH-3945089"
-  },
-  {
-   "o": "WUSA9",
-   "t": "Inflation has eased, but tariffs continue to impact everyday goods, expert weighs in",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNOWlCU0FnLW9nWGVlMkJTcnUwUFRadnR0N3Zwbl9ZbnZGbkRsRDR0Z2szRFgtcEVUWTBhRFl6Y2g3c1Y5Nk1vdEd3TDhuZWFWb0JacEtPbEdfaDhQWVd0SmxjQWtveEJ2SEcxQ3JzeFhoeWl0M3pfUVlJWnM0dHRad1BnX2dyYkxjWFg2MWFEQnRPZWxoTzc1QTNyN2VrYjN0NjhBUWstT3JXaUpsd05maGxTejBuelZjd1h3MjBuMmRuWFlaeWZMR0JrdTRJR2taTk10TGhnWEdlLXkxaWk3WGNNTVotY2F0V1hjdw?oc=5"
-  },
-  {
-   "o": "Europa Press",
-   "t": "El IPC se modera ocho décimas en noviembre, hasta el 4,1%, por el abaratamiento de las gasolinas",
-   "link": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-ocho-decimas-noviembre-41-abaratamiento-gasolinas-20261127090034.html"
-  },
-  {
-   "o": "The Daily Caller",
-   "t": "CBS News Host Presses Trump’s Top Economic Adviser Over Claims Inflation Is ‘Way Down’",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcXU2YWVhYV9tX09YU3lJMTRta1ktNFNHRExLRmphaXVwb3VSVE1tZVFraEUyeGk1aThMcHpmU016UmpxRVBDb01IakZvYk5WQXVhaGE4elRaV1poUGxseGVQUU5SSUFnXzRmeG9ZV2YxU2w3Z1E3YTVYRlpwdGZfd2JKX0wtX2hTX2VFSHZ2c0ZLSUctQy11ODlQOWpEN3JoaDhFeVVxRjVVcWVJTktDbld3bjNRd1YtTWJRMllOSjBPYnZ4cHhsQzJfSQ?oc=5"
+   "o": "Periódico El Orbe.",
+   "t": "PROGRAMA DE VIVIENDA PARA EL BIENESTAR IMPULSA LA ECONOMÍA, REPRESENTA CERCA DE 1% DEL PIB: PRESIDENTA CLAUDIA SHEINBAUM",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQjZoQ2FaemNycnJKbGVkWm9TN3BOMDNpOThPelZENHFWV194XzU4MHVTNERKQzRxMUR0N2R6cmdBWkFVN1RYRnp5Yk1DU25fTThCWUg4dGRsQng0bUJ1ZkJFOVZUcnJqRDNlczJEb2g1WWJMSjdkWnVYcDhjXzhGNEJYSzlocnBEZ0x0NUdpSVlLeUw2dmY3cEZfRjc3NFZud0NzakFOcE81Z3lwZHhHYi15dUQ3MGlQQUdFRXpwNFRYYWJMSXhYdW1EeWEwNUQzRlRFbEdiZHFOaTV6a1g2RmYtRTVLeHVpVjRMWUM5R1h4LVJMTGpR?oc=5"
   },
   {
    "o": "Merca2.es",
-   "t": "El Inditex, Mango y las cadenas de moda moderan sus previsiones: la inflación frena el precio de la ropa",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0NpUUUwV2l2YTR3V01oeTB1Q1pXRUJNZ1JvWGJITU0zRHJrSlpqaXlEQUlTcEl3N0Z5TkM4UXJ4RjlCdkwtLW5QdVJ1Wk1SRTBwOWdNcmtTYUFJckZZa3k3Q1V1WHBUaDZWMXc3NHFoT1h3ZG1Na09mLUFOTklOWXhNMA?oc=5"
+   "t": "La recesión en Chile se agrava: el cobre cae, los carburantes suben y el coste de la vida hunde a Kast",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6UW1jQkVFdzZNdjV6LXh2NTVVTGVJN19HdEJpNm9ZOXpMR1NlaG5fQmZJMFotcEpmYXQ0Rlc1OEdLSm53dlZBX0RPNC1KUVVlNzdqdzNJQ2hRbmx2QW56eXJwT2F2dkJWalVfbXFXOXlEaUhwZ1NN?oc=5"
+  },
+  {
+   "o": "El Mañana de Nuevo Laredo",
+   "t": "Programa de Vivienda para el Bienestar impulsa la economía, representa cerca del 1% del PIB: presidenta Sheinbaum",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNelNaR0YxaUtiYjJuZHBIR01WeHFCUjlObXE2TVRjVFpnSGhYN0tTMjVjZXZUYlFjcXd3R2I0ZkhxOHF1c24tYTREZ0JrRVVNNTdrRkNqaVN4UElPWFptR1BWcFRybEhJX2Y5MXhMNkhNa2RDT29oRXU3eHVackhnUGJCWjJ6SU0wODBLZkFGX1ZkV2FaTmZxazVmM0w1Z1kyd0hOcGVLSUFMOFNOTzRkR3RyR3J6QjA4TVM0?oc=5"
+  },
+  {
+   "o": "El Universal Hidalgo",
+   "t": "Vivienda para el Bienestar aporta cerca de 1% al PIB, afirma Sheinbaum",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeXhfOXJFcGVJOC1kcmxyMGxpekgyZUxXYUFwUXp5WWlMbWt6S1JRQXViN2xVbEpxcHZrQTY3MjlJaWpZR3k3eXlsSWVVV0liSmNnejV5X2xCX0c4YjlxLXExa3BqWmN6QUtRc2pqVGNzNXhkY3JNR3NiVU02SG9GYXd6Q1Z2ejYwSlpZazV4bndRY2lUTUFUZHJSZ0I5dmxZZXZiYllnWDd1UTNYcFYzVFhkMVNpcU1KeEE?oc=5"
   }
  ],
  "en_espanol": [
-  "Zambia mantiene los tipos de interés en el 10,75% con la inflación controlada",
-  "Encuesta del BCE muestra aumento de expectativas de inflación en octubre de 2026",
-  "La inflación en España cae al 4,1% en noviembre, impulsada por los combustibles",
-  "El IPC se modera ocho décimas en noviembre, hasta el 4,1%, por el abaratamiento de las gasolinas",
-  "El Inditex, Mango y las cadenas de moda moderan sus previsiones: la inflación frena el precio de la ropa"
+  "El PIB de Francia cae un 0,2% en el tercer trimestre por el desplome de las exportaciones",
+  "Programa de Vivienda para el Bienestar aporta cerca del 1% del PIB: Presidenta Claudia Sheinbaum",
+  "La recesión en Chile se agrava: el cobre cae, los carburantes suben y el coste de la vida hunde a Kast",
+  "Programa de Vivienda para el Bienestar impulsa la economía, representa cerca del 1% del PIB: presidenta Sheinbaum",
+  "Vivienda para el Bienestar aporta cerca de 1% al PIB, afirma Sheinbaum"
  ],
  "investing": [
   {
-   "t": "Zambia mantiene los tipos de interés en el 10,75% con la inflación controlada",
-   "link": "https://es.investing.com/news/economic-indicators/zambia-mantiene-los-tipos-de-interes-en-el-1075-con-la-inflacion-controlada-93CH-3945130"
+   "t": "El PIB de Francia cae un 0,2% en el tercer trimestre por el desplome de las exportaciones",
+   "link": "https://es.investing.com/news/economic-indicators/el-pib-de-francia-cae-un-02-en-el-tercer-trimestre-por-el-desplome-de-las-exportaciones-93CH-3945152"
   }
  ]
 }
