@@ -1,75 +1,66 @@
 {
- "ts": "2026-11-30T00:44:25+01:00",
+ "ts": "2026-11-30T02:59:25+01:00",
  "fichas": [
-  "boj",
-  "december",
-  "maeda"
+  "fed",
+  "dollar",
+  "ia",
+  "nvidia"
  ],
- "medios": 12,
- "normal": 0.5,
- "titular": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
- "medio": "marketscreener.com",
- "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkkweHFfaENUejZsQjhhRGhHQlJvNVZFVGZxX2tCWXFNNXZqRVhZYVV3QTNUeVlzejZKcFdCMmJFQUcybnV0cFRWYlRraWthc09qdXNNQzcweWdycXNlU2k3akJ6V2pSVWVLWnFRSTBhYlFlZFJ2NXYydGR5MEhLYWowX1JyRHJCS2RKZGM0UGRyZzBSTmJfVjB5WGt4OXhxdExhT0RMMUJMbmNxRzFsSUs4NDRqQlRVN01fOUFxTmxxTGtM?oc=5",
+ "medios": 10,
+ "normal": 1.3,
+ "titular": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+ "medio": "StreetInsider",
+ "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaHQxOTJ0b3lBWUlRSlo4MWZMejg4Yk5OSzdCUDdlZ1p3cGk1ZVNWbXRqcGxvRzYxcmcwazlXRTlBTERodXV2c3pwQnRqUFhkczZZRmNCa1dNX3Y5QkoyZGJsVWNFY0JnQ1ZLbDlTb01hN0w2YjAxaGk5OU9aNTFrRmZIekZDVUZwamZwQklVUWFCQ01sNWxIaDN5ZlM2YjAtRVBPbFF6ZVFwUFhBZmthUHlkVFZqcjQ?oc=5",
  "titulares": [
   {
    "o": "marketscreener.com",
-   "t": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVkkweHFfaENUejZsQjhhRGhHQlJvNVZFVGZxX2tCWXFNNXZqRVhZYVV3QTNUeVlzejZKcFdCMmJFQUcybnV0cFRWYlRraWthc09qdXNNQzcweWdycXNlU2k3akJ6V2pSVWVLWnFRSTBhYlFlZFJ2NXYydGR5MEhLYWowX1JyRHJCS2RKZGM0UGRyZzBSTmJfVjB5WGt4OXhxdExhT0RMMUJMbmNxRzFsSUs4NDRqQlRVN01fOUFxTmxxTGtM?oc=5"
-  },
-  {
-   "o": "The Lufkin Daily News",
-   "t": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQT1FkcFNHbzZ5UUdPd1F1ZG0wWElBT2RkZ1lKRFdLMmNBemVKUWpTV3czUEI5eGNvQWtfQ0FVdDZUZ2FtMjluYV9fZzhOajI2bnVmbGNwM0xfbVl1cDVBbW1vcXdnaHVKRVRPRWp4eEtBNkNFd1hqNF9kV1BJUmExcFI2NFpmckEwa0pKbDU1ZXNLNy1BSTViLUdsSHVwMnBZTXNERmo5LU40M3VzTGpJbTY0UWItbThJaVdPbjhNRzAwbFI4dFEtM2JJNzdHUEJYeDJwWG1CUFNVeGdsRVRjbWwyeFIyZVBWWkJiWjQxeFJkQmpMWHU3SlVaR0hMdFZoZkNJ?oc=5"
-  },
-  {
-   "o": "Finimize",
-   "t": "Ex-BOJ Official Sees Another Rate Hike In December",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmNhZEN6QnpmSTY1TXRzQUs2RldidktXcDlqSnJSRnlPUjFrNEkySkxzV2RaRXRBUWlOTFBSNWNxX3RxS2xsbE95OVFBdHZVNVh1QXZTajZmLWZUMWp5R3FkU3dXQVktMnN5QVpGLXlsTjFEZFRwMHlRS0s0R1VHWW9iTHN1QQ?oc=5"
+   "t": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeHc0OHotMUhZcHNmT0hyM1dYbjItcW45OWp4aXpXV3ItUW85R3lOUDBSU095Qnc4X0JTOTUxUnkwaDBnRG1jdU9ZU0Ezb2E4U2pYa1JPWGxfQVgzY3NRaC00OUxOZGRPM0tValhlR3lvWmN1YWY1WFU5dzg4NnJybDhkMmdES2JJamgwdEVYTVRIcFV0N3UwVTBXdHRrbnBaV1hwUkRFUXV6MGdsTjA4elVPQlc?oc=5"
   },
   {
    "o": "Reuters",
-   "t": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMU5fM1QtNjJheGFlakk3SkhaRTVmSldNcGJsNWRvSWtkcWgwUEVpbWtFQ0FlNGRvRXRZSDN0cVh6SHl4RkVZQTVqTXJCVUlmUkN0NkJCcE5RMDJYb0lPZ1VIN2lQTmU4Ujc0d1lMTzBwME9FdC1hSTc1Z1B4RmRTSUVrVllub3dNUUVRQmJGa2xTeVRpRld4TnBoNVhFTmNSSlg1Sy0yTnRJTkppeHBRRw?oc=5"
+   "t": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmVVWUZvcy1mZ0ptNVcwSlN4bDR3R19WRm9UeW9rMHhQcERDNXRlYVlCUkZ5V1RDSTVwcDZHX1RuTnF2NVIyMTFGX05kOXZoMTBSenlBMklNYlVLYWtudnVKcXdUNEFPVGZjLW1VWHpUR0xZTmc0dTh0RUFtMk1lcXh6VlRpalZSNmpYZnM4NkFpODJicnFnUmpJUVdwbWh4R190MC01Y3NmSW8?oc=5"
   },
   {
-   "o": "Merced Sun-Star",
-   "t": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says - Merced Sun-Star",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tNFJjcG93aktGNUE2OXJjRjRDMFdMTElVM0FIOWIzU19YS2syd2lUVWlmSVI0eklQTU9ILWxBSWNUdi1zN3QwZmtwdEl0Q3JTblFwUVZBSXNCTGlrcVNTN0VGWHlVbTNIUDQ1V0xKUF8ta2s?oc=5"
+   "o": "cwibc.co.id",
+   "t": "Markets Face Fed Rate Hike Risks as Nvidia Testifies",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hVEZBakNpYy12QnR5bzA4V2k3YVZVUERvMHM0dUI1cDdpUS1jalNXd25XaFlaajFwcEczVjBieFBFVUpzcjJGMGs1Uy1qVDU4RmgybUNHdnVPZnNkMWdHVg?oc=5"
   },
   {
-   "o": "The Mighty 790 KFGO",
-   "t": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMG5rSWVjd2JjUEcteVkzZ09QZ1d6cGxZSWhmYWFzeFV5RF92THRSNzVqLWJTLXctMnVRUjJlU3FxaGRIdU1yYTh2Z1VqeG93czBKQ1poWEVCX2o0dHlBWUxKUzFEcTQzemdZamJaN1M1ajdYTExpRlVTYzNQWVEwLXNzVk1PalNDMFdmaHZPTjZnMFNDTzFuemNreXduZWVlZTYyOA?oc=5"
+   "o": "SuaraGarut.ID",
+   "t": "Markets Face Fed Rate Risks and Nvidia Congressional Hearings",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zckVuT3plWHloeU9PMEdyTnRKcTg4dXB6UVJhT3ZWOG1zeVVfMFJhUkNRQW5PNTJJOERKUzZsazlWZVpJcjR3V3VFT1hPMTFQQ3NoeHZRQWJMMnR2bmlrUXdEaG5VN29xaUFNcHJ3?oc=5"
+  },
+  {
+   "o": "Demokratis.co.id",
+   "t": "Markets Face Fed Rate Risks and Nvidia Congressional Hearings",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiaGhVUF9lSXhNSWg0aXpPYkk5ZFhOY1JBblFheWxrMnB6RUFVNDFsWEViRjJRT3JGWTFzdmYtSFhwNEM4aGVERXRmWUd1d2tvLVpMODZsU09lYldGcUhoM3VnTVg3YVVhMXNpbnh3?oc=5"
+  },
+  {
+   "o": "NDTV Profit",
+   "t": "Bond Traders Look To Jobs Data For Clues On Fed's Rate-Hike Path",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbmRxc3NTaTVKdWhNMmcyZHFGeHZ0aWhyQm9kR3FhUU5yS1JWVDhrNEFFS1dDTC1WZDBtTG9CeHVfMmE0ZDBQY2ZPcFhNVi1IZzdhWTJlekhkRlR6bVRpVzU5VFA4am5aLVhjMS1BVy16dkxxam4zdTZZcllsRDFERmZDSlpfTnpRQ1oyMXBrc2R2X3lkSkZtLU1sSmZrbXZNSXlJb2tPN2wySnPSAbMBQVVfeXFMUEN4WW1NTkRfUWdjcEFKQ0JfY2k1TXc5VmgyZmVlMXlILWZ5RnBCamZ0Rko4QlE5YllKZ080UEZzVGttUUxMYXF1YTloZ1ctR0dJS3F0ZGxsVmwtNHE2cC0yNG0wTHF3VEtYak00bnVPa1hDR3M5ZExKbGtNWkwtZ0Vxby1xZEY0bnRIc3hUQW5EbG5ncFpZak11N1JOUHBZTXRxU2o3TGM3VDVFZlVsNjhIQlE?oc=5"
+  },
+  {
+   "o": "StreetInsider",
+   "t": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaHQxOTJ0b3lBWUlRSlo4MWZMejg4Yk5OSzdCUDdlZ1p3cGk1ZVNWbXRqcGxvRzYxcmcwazlXRTlBTERodXV2c3pwQnRqUFhkczZZRmNCa1dNX3Y5QkoyZGJsVWNFY0JnQ1ZLbDlTb01hN0w2YjAxaGk5OU9aNTFrRmZIekZDVUZwamZwQklVUWFCQ01sNWxIaDN5ZlM2YjAtRVBPbFF6ZVFwUFhBZmthUHlkVFZqcjQ?oc=5"
+  },
+  {
+   "o": "شبكة تواصل الإخبارية",
+   "t": "British Pound holds below 1.3100 as Fed hike bets, BoE hopes clash | FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14OVdpaDAtVzRVT053TXJ3bThuem5TR29hajMwYWRuYkJCSjhWbVZKR1A0NDBRTEVMUnpJLThJRktRZldGLTFueDQ3c0xOYnM4Q0Zj?oc=5"
   },
   {
    "o": "Traders Union",
-   "t": "Bank of Japan rate hikes may reach 2.25% next year, Maeda says",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTWhQM0l2RGlzd0tDZ0xvZjBBTVF3YnZTazdZelZxRFZJNUZNbW90b0hYRUFOU205emhiU0EwYjQ0Zzc3VFA2RGNjNDY0WWZKSmdhbXUzdl9jSHlWTGx2SDdNMmg0cFJjelltclV0VmhUWk1FNFpUZG91Nk1RRUttWGNkc0Y0UjRzS0lF?oc=5"
+   "t": "Dollar nears 20-month high as AI rally and Fed hike bets lift U.S. assets",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNUtlaGZndjRobE02Z3dFNlU5THNsQmpBRUJhd0c0VXNPSk1wRUdkSEdHOENLTGxRM1pYN2VEdW1nREtSVktGYzZ2YkpwQmFUWXNsUWdqbVdNOGpDNThFbjJNbFVZdmRxWVZkMEl1TXVYWGZlTzY2aGxubFhScHoxbGNxU24?oc=5"
   },
   {
-   "o": "UA.NEWS",
-   "t": "Former Bank of Japan director forecasts 2.25% rate in 2027 — Channel NewsAsia",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlJCd0Nmb0JsQmRiZ0FKZ2NvUHJTbXo5d3VYcld5VTdOZUhDVEdKTUJkUTNKZjlNZzIzNGxHcFJHZ21mSTJTOTRFUXBhZnMzc2wzc3owTE8wUEpfeTBmN2tleUNrZ2RldG1WVkZxcUVrZ0RueFMtWHpWWFoxcTNsaXl1SGRneGhlWWlxWFJ0MjdwNmkxNDR1TGJ2am9NQW1rRzRSckhSaWJiQ0FsZlJxdjVn?oc=5"
-  },
-  {
-   "o": "SRN News",
-   "t": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZzJzRUw4UTRNUmZxd2lITmZCS3BOV29QUjV6NjEzNDdFdVFzcTFSMXJZZGpYTXV6clZEOVJ5UkxWMzF5Q3ZBSWZaeXFhNGM0SGJHUldJa0w1RVBtd1N0Qmh4SllXOTFhMmI4QXJhYkNPUVAzd3FZQ0VLXy1QMzBuaTJCZHNOR2RlVHFzcEd0aXozSzJ2RURjVDdB?oc=5"
-  },
-  {
-   "o": "BigGo Finance",
-   "t": "Former BOJ Board Member Sees December Rate Hike as Likely, With Terminal Rate Possibly at 2.25%",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ZOUVMWXBreFVtRXJpelFsZkd4ZkZTXy1Gb2Q3aG5CSndENklCN2NmQUliRUFqVmJuSkhuM2J0cDNhdGxpOTdTVU05VmFmc1lkbkJ4X1d6MmMyYTY1Q01yS1JhWDBZVGRNc2JTdWgwM2ZYTlpkMGc?oc=5"
-  },
-  {
-   "o": "101 WIXX",
-   "t": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaGhiWjdHZmVIZ25TOFNqMHpJeHhMNmlMalhTVW0tZlRzdXFkdXlTUU50d2JIeFZQSlBTd1ZBOVd4eFNhZ19DbDRwRGxYYmlRX1Z1RzVSR1NITVJZVnpnaWRXa3RlYWQ3Q2MzNzVoVUV4eXIxeGZpYkxkMWEyc0FJWTJPOG5UbUZuQnVzS0FjVmNHaFhaZGVxYkhrcW9wWUtQRjV6Ng?oc=5"
-  },
-  {
-   "o": "BigGo Finance",
-   "t": "Is \"Set-and-Forget Investing\" Really Optimal? Former Bank of Japan Strategist Advocates Rebalancing Once Every Two Years",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yN20wVTNCZ25lWUFKbUt2NHJOMEVHLTdhTy1CcmR5bTZKRm4zS2tUZFp4b1g2Z2lPazhSU2lNeGNiR0JLUEdadFN3TnpyNnN4YlE5Q0JuTnlTTHdXZ0MwZTZOeVNQQ3BxcXVLa3pjeHFPT1BoY1E?oc=5"
+   "o": "Pluang",
+   "t": "Inflation keeps Fed hikes likely; NCLO ETF offe...",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1FkQ3NCdWxRNnhRNml1bXdkY3c4MlpIVThWaTlzd2VqVTVXaVI4Z19VQmM0ZkN6VU5ZX0hhZ1ZEck1rZzJpYlQ2bkgxd29rZFRjZHBwdXFRaXpBdFFDMHJIYURIT01MTHdyTzJuTGdsdlVYT1I1SC1Ic01BZXdOQnRLNXNHbmYxZ2xYM1kxWVU1dmk3bm4wOHV1SGpVZjA5bjNiYlhZZlU?oc=5"
   }
  ],
  "en_espanol": [],
