@@ -1,77 +1,90 @@
 {
- "ts": "2026-11-30T10:33:04+01:00",
+ "ts": "2026-12-01T00:00:16+01:00",
  "fichas": [
-  "japan",
-  "boj",
-  "bank"
+  "bloom",
+  "spacex",
+  "energy",
+  "texas"
  ],
  "medios": 12,
- "normal": 1.7,
- "titular": "Bank of Japan chief Ueda says stock slump won't deter rate hikes",
- "medio": "Japan Wire by Kyodo News",
- "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4MW5RNGJnaExyeGoxMGhiUGdicXNpMkRYdmwzR1JsalM2WkJXS3N5QnByUkEyWDZvZkhlVHRYb2VkZHpER0tjeHJqd240UEp6ZklNX1JyTWpTQQ?oc=5",
+ "normal": 2.7,
+ "titular": "Bloom Energy spikes late as SpaceX said to use company's systems at large Texas data center",
+ "medio": "Seeking Alpha",
+ "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMG5mSHdsZUk1UkdWOVVxR1RhU1VuS2VrRUQ0ZGNZM2V1SGlWMmh0OEJ0TmRlU0VtOXJfWEItNERBQzdNTkNJZzhJcVhDX0dhMm5hbzhwV3FTczBLcFp1dDRSb3o0UjRzNGtDSk9EZHRiYXRjdVVPV0RQWWdIUjBDZWRXOTlqNkJkQU9LQjhMY2ZHR3hKM3JkU0h2YXI0bVcxUEMzbm9vNzU4U1NWRWQxVl9KVFlTWjFUdi1LakhheHZncVhYNDdJ?oc=5",
  "titulares": [
   {
-   "o": "Serrari Group",
-   "t": "Bank of Japan Urges Stablecoin Reserve Rules and Central Bank Links",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUw4QUhsY2RTcGRGUU1sb3kxYzdkSDIwM3ZYdm5SN08zMUNILWxmWVAzU3dtVWtMUW5YNUY2NFZwcDZZakhlQTlQZzNzZHZQVzZFUEN0eHN6U1hBZTNDMWJVNlF2OU9jM2V4NFNlMFBNakFickFaVDlnajJaOTh1MHJGM0tLeFQ4V1kxdWlQNDhYVnBPMV9kbg?oc=5"
+   "o": "Investing.com España",
+   "t": "Bloom Energy se dispara un 18% con SpaceX como posible gran cliente",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1hMSEtnTkVpVGVPdjduVllvTEQtQTZFbkc4YjdsLWMzaHBpc2IzUy05NEdUcXhweUxoU2kzM2Q2TVNNWnNSbXlKUlRjcnlfeEtYQkY4NDBlNVBtVnYyNnM3SnpxUzIxbHlsQVJlRjFNOG1USEVCY1dzamdGR3prTlVmSDB1SVZwNnZxTUFGdTVtNGFfVWpRM3FNSE5KREwxSDdidkllaTZHTmNWY1ptRWNQMkJZU0M0X2FhTENObw?oc=5"
   },
   {
-   "o": "Japan Wire by Kyodo News",
-   "t": "Bank of Japan chief Ueda says stock slump won't deter rate hikes",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4MW5RNGJnaExyeGoxMGhiUGdicXNpMkRYdmwzR1JsalM2WkJXS3N5QnByUkEyWDZvZkhlVHRYb2VkZHpER0tjeHJqd240UEp6ZklNX1JyTWpTQQ?oc=5"
+   "o": "Investing.com España",
+   "t": "Bloom Energy se dispara un 18% con SpaceX como posible gran cliente",
+   "link": "https://es.investing.com/news/stock-market-news/bloom-energy-se-dispara-un-18-con-spacex-como-posible-gran-cliente-3947120"
   },
   {
-   "o": "grafa.com",
-   "t": "Bank of Japan calls for stronger stablecoin safeguards",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWkxhNUxLYW8zVkxIenJpMFpwUlhEa1RzNUpMMFdMOUZIZGVsRl9HaC1tRXNMOFVtZzRoaVhscHJJdmRKS1dSR0FGczVYalFDVVBRSHJ5SUFFZzhVZm9hRTZ4UmJlZmFvMm5EOEdfVDJqTmJNYUZBUUYwRGo5eFFqa0U4cjBhSWhqQ1d4X3VZRXZvUUdaS0dUWVRJOWhMU01EY01yNmkyOEFYNzJuUEJNbVYxcEI0TE1BQ3g5SjlzRzVudW9LSkpnSzdTdnpfaV9KT2Ezcw?oc=5"
+   "o": "Investing.com",
+   "t": "Bloom Energy soars 18% as SpaceX emerges as potential major customer",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnZlOXVoNmkzZ2ZyeC02M2c1cnZmT05PenIyb0w4eTZnLTRVdHZiY0FNUmp0MmYzdzFvMGtzWnBjZnNwX0dfMXctZDJQQi1qWVh0YTZOVC1KWGM4WXF5SzBERTdFZ09xRzh1ZXl5bTNwYllvamM4NHFtN0RFTHI0bVRBODNUOEE2SE5iUHlKNFRQbHdHVy1tY0F3aXZOUFBuWHBkWUx2LXlWcDdFbzR2QWdTdGo4YzBkanJGNHJtU2JxQQ?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Central Japan Railway Closes BuyBack With Shares Worth 10 Billion Yen",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMjdMMGlPT1VfcEhieFJEdVJXWWFlZHVMSG1Jb0U0SGl4RGQ0WkNoRmpwRFdKX2w2UG53aDdWUVJiQjhGTmhHaEZrZDRXTXdjOEsxSnJXWlhwVUxRMGtyQVpnTHJLSGVXNEczNXNKOVEwQ1NXclRQdF9OUlhqWlI4UjQwVlFJNUJ4WUd3Y1RSYjJieEpNRDlPRE51QS1jRGFVMXVXcVpCQXkwdUdTLTdscTZPWnpGNHVmUG12V29XMA?oc=5"
+   "o": "Bloomberg.com",
+   "t": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHRnLXRNbC1Qb0hhYUNoekMxbHRabG1vcGdPMFZzSmRqNVVpcWtrdGRpUm5fb0s3MWNEazFXU19seUdmUGlkRWtDSnlUUjB0UU1rVEhJbktiazQyVXpzUF9pQTBmejdDeVRGVHlLWGFhNk9zNk04aDVva1h1RWViODlKZmdndzB6VWhmNXVpdkRhUVZSOE9MWFoyYm04aU5GZmMtNFNZbmoyMnlWUUZ2bVQ1R0I?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Central Japan Railway completa su recompra de acciones por 10.000 millones JPY",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQlU2TDlqWl9qN2hqRGZEVk5SY1VNdjljdXEtSURwMlY0WmRacDl2RTZGbF9yNEtMbVJuMnE2WXo0ZHpGYkhLdWhaU1RXOTlLbUFxSXpEWmRWN2tTTlROLUJ6Z2hDZEhIR1BZV0xUaWdhcUJ3NjlyQ3puVlIwZWMxSUNGN2taMVZFTmRjOVRLaUxLVHpITE9McGxXUlYzY0xLS2JuNUJ3UmQ3N0JGZ1NDb0dhNl9Ob0xNbmNwRVZxV1hmUFZPc2ZHdTY0MVI5d1E?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Bloom Energy sube 18% con SpaceX como posible gran cliente - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3loMEZ1cWdKejJvMUVRUjRpZDNTOEVZVGRJckxhUm5KUDFFcHdVUVRLcUdZXzRtTUIzMl9NVHU4eTJHQ1U1Uk16M0duM0dJNkZfeTBfQ3g0enlrMmo5NjZxNXhVTGhWRHRRZWx2M3I4c3hQdFo4Y3RRS2xndzZsZHVkLXRYeUZvRFczMjczM29GTGJiX0VWM2F5bzdJMTdGWlcwdDN1ZjRZODJKOWY5ZXNNNA?oc=5"
   },
   {
-   "o": "TechCrunch",
-   "t": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkRrN3NWNzFEeGh4eV9qTXBneUxzS0JCN2FJOEY3bnhfN0JIajJDWGszRGlxWEV3UGFTekFmajVLQlFPekZUYkhWWXhQNUVaUG8wNkZZY3lXdDZQTzEwN0wwUzVyWUdKaDBZUTlGWjAzM2hhT1BEV2hJeEtaa213VGpzZk5GQTl5eWtkdGNQZ3hJUHhNZ3NPZHlVQWp3YzNCdC1LX1psUXlNdnYyWFR1Ym9neUt6M2pySnZMcg?oc=5"
+   "o": "Seeking Alpha",
+   "t": "Bloom Energy spikes late as SpaceX said to use company's systems at large Texas data center",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMG5mSHdsZUk1UkdWOVVxR1RhU1VuS2VrRUQ0ZGNZM2V1SGlWMmh0OEJ0TmRlU0VtOXJfWEItNERBQzdNTkNJZzhJcVhDX0dhMm5hbzhwV3FTczBLcFp1dDRSb3o0UjRzNGtDSk9EZHRiYXRjdVVPV0RQWWdIUjBDZWRXOTlqNkJkQU9LQjhMY2ZHR3hKM3JkU0h2YXI0bVcxUEMzbm9vNzU4U1NWRWQxVl9KVFlTWjFUdi1LakhheHZncVhYNDdJ?oc=5"
   },
   {
-   "o": "TronWeekly",
-   "t": "Bank Of Japan Signals December Rate Hike As Bond Yields Rise",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BMGhzVS1LVEV0V0tXNlk5R1R5VW5yQ0laWDVFS1FJaEZCNmRCbDViNmxuVUVveEtvQnNubFUyeEszWVg4Q3FueGh5dUJlU1E4RV8xRFVubmFldlVqaU5jZTB6RHJKdFhNNHRsc1Yyc3YxLWktMGVOZUpqTQ?oc=5"
+   "o": "TradingView",
+   "t": "Bloom Energy spikes late as SpaceX said to use company's systems at large Texas data center",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVZGYjktbVpLWWdzRVpiOXNndUlqNjhrYXNQZDdHb014TTljTm83eUdIRHJublBPellrMjBSa3VBYkVmNU1TTGVLY3FCZXp6Z2lncEZKVFNYNERHOEs1Y1dfdlZmd2gwazRSVnN4OEFHREc3bkt5Vzg2anVNbWtNSlhnT2g5MEx4bjFfYjhTWjlQRUpPeGJaOXBwbGhqQlZtcnBncEVyZVFRQjVJTFI5aW5lSFNvcHhaRzZKcV95WHlvTFhtcjhpVDN5UWdodVZrMUpyUkRVd1p6dnhybDlwNXNVWEdIbmN1Znc?oc=5"
   },
   {
-   "o": "www.tokenpost.com",
-   "t": "Bank of Japan Keeps December Rate Hike in View as Inflation Risks Persist",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrYUpNcElyWVUxYzI5ZTFzTUY0aTlYaURsSHpLZmZCV0FXMExCZFN4cWxyY2I5c1c1TUdfTDlzSlhLd3RWWTR5Ym9KOUFXZTlLQnNOT2xjOWdwT00?oc=5"
+   "o": "Investor's Business Daily",
+   "t": "Bloom Energy Stock Rockets On Huge SpaceX AI Data Center Order",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdjZCbmZab2EwMzE4N1JscktTdEFuTURHa2tIdU9hRzhoTmlTZ1VieV9kWm5fbFFreTZCWjVjSE5LWjBFZm8wa3hqa0NpWDZ0aGlqVy1TUjBseDgwakc1bmZmUmJieWFJLWZJM2lEdl92b2w0MkNZclRQNFVfOTNjX1hYNmpKNURZcThLb3B3R0pqdF9TVkhhYQ?oc=5"
   },
   {
-   "o": "Demócrata",
-   "t": "The Bank of Japan will consider raising interest rates at every meeting, including the next one",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ190aGpCWmR5SlpaZnNCV09KLUdCRlcwWjZta3NXM2RfanVkOWhDaHdPblB6V19HZFR6MWpmS2FkQk5xS3l6ZVV4a2xmNlR4bXJ5a1h0OXEzNERwX3Fqb19uOXp6QTlKOVdldFF6dlVjZzVsRWRwbTdYUDFmcHRZTUllZEN3QmFha0RXbTdZS0swSDZGNzZHUkV5NTZTX01oZk16MmdFNm1LS0hOdVY3ZUo3ekZyanZNcy1SRm9mTDI0LTVwM3hkVmNQSdIB0AFBVV95cUxQQWp6NFlnQzZuNEdqM0JNQjBuX0lseDQwWXRjY1hSaUpQcjlOdzE0TXctcFdudVRDdTRiTmRUMDRvTzI4bHdqUnlOWjE2U3dRTTJNMU5IUGtuaU8wUC1VbVhnb0x3R2tkMW84ME1XQnRkc1E4VmlMbnZnSDhkcXJTakpZTGhGUnplcldLNHJXaDZETTNHeVo1R2wwOGs1aFBraDdJeXA5STJtdTZFaUZWdDZGWEhnbnBsLUMwT3hlMDFmZkMwaF9GZXJOam5lWWxX?oc=5"
+   "o": "Benzinga",
+   "t": "SpaceX Taps Bloom Energy for $24 Billion Texas Data Center, Shares Soar",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeE1jQjI2alBXUVdlTVM1WVhqVXZNZjZHT1NFZ3NjNTlTaFBLWUFLSzJfcDJQRFl5YXJsRklFNnMzb3JERS1iWjdfUjA4V0FwMUF2MGNEelU2VzBtVlRkRTRma08xaWJPUGxWRExMbkZobEFnbTFRcHoxaklENmFtY21PVkc0cm52NTg1OEFWM3hkQVA3UnNxWFIxU0UtZ2pER29GRDlfckI5a2pJckRHWEpMS2R5OV9vUDl0TzlqTGFJRjMtSlVpWUNB?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Bain, GIC-Backed WHI Downsizes Japan’s Biggest IPO of 2026",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026"
+   "o": "Barron's",
+   "t": "Bloom Energy Stock Soars. SpaceX Could Be Its Next Big Customer.",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2JqdGphY3ptOHVNLTdMQVZNbGZ3NGtKcXlGbi1ZSjhTaVBBbGJvWUhSVDF0SzZZOW9pSjE0UTB1VzhtOVd6clZyUnRMRUw3ZDNmU2lkcmowTS1NbnZfb2hIRzM2QlY0WWNSY3V5TWZVcXhITmxIMnhEQlA5S1VIWU05azQySzFuc0E?oc=5"
   },
   {
-   "o": "MENAFN.com",
-   "t": "Bank Of Japan Chief Signals Strong Chance Of December Rate Hike",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWRSTG1jcDNYWFJIa2F1R1c2SEhLdS11STRkYmJhWktra0xMaTUweEp3ZU9QR3hKczRNRG9nVVYxb2VxWEVqeXkwMEF0WllmVGtsamNWX3FIc1pUYXcxY1o5Nm9iWmRrbTcwX2Q0TTB0MWo1T0NiaTZHbUo0SnllVGdNZEcxblgwaFFfQS1aUXlnZFFqVV9WXw?oc=5"
+   "o": "TradingView",
+   "t": "BE Stock Leaps As SpaceX Reportedly Chooses Bloom Systems To Power Starbase AI Campus",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc2JVN2xWaHh4S0lBdC1yRXlIeTZ4MDJ0MFNEMEJvOUhvTkhVa1BrRjFUQ1I0MEhENnJRZW5td0JSYkJGQWpHNkdDTEJJRGQ4cDRsMVFqenV6ajNIOTRKN2xRRDh5b3dtRGhQWFZ5RTc3LTlOWEhkb2VBRDFMaW1TRnVOb3V0UERPLXpFc1VxY1ZLbVZFYURkSEhzcTF3OTR4eXZqWHAtYlpOS3N2aW54OXJYQ1lYOEU5MS1yVng5TWpZcXJqcEF6NkRCQkpxNjRHUHhSZ0lrSGhNR3IyWG1N?oc=5"
   },
   {
-   "o": "Traders Union",
-   "t": "WHI Holdings cuts size of Japan IPO as demand for HR software shares softens",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzd6Q0E1ZEpLUzNodVJBWDZoTy0yREFJZG5fWEFNRUViT0pxS1E1cTZoUkZjQU1WcXlLUU4zWDd6Y3BpMExZb0FWcGtReTlZZk5iYlI0ODI4dlRIcU9zaFdjajVyV1RkZ3RCbDhvbW1FNE9HN1RIRXZvWTNrcndJdDBBdk1WYXhG?oc=5"
+   "o": "BigGo Finance",
+   "t": "New York Stocks Rebound as AI Fears Ease; Anthropic Jumps 16%, Bloom Energy 18%",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UZ29scWx2bi1tNG5XYmpxNmg4bFp3dVRydUxGZFVkUzFjeWp0c3lSY0dPR29PdHNwejJtS0RXa1VudTNKZlFoMWVLU0xVZkFNdjRaS19TVEx5T3BhQWIwelFmZVNZRlJYTXZ2cDFVTjFZNW9vRUE?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Bloom Energy sube 18% con SpaceX como posible gran cliente - Investing.com México",
+  "SpaceX recurrirá a las pilas de combustible de Bloom para un centro de datos de IA en Texas, según Bloomberg News"
+ ],
+ "investing": [
+  {
+   "t": "Bloom Energy se dispara un 18% con SpaceX como posible gran cliente",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1hMSEtnTkVpVGVPdjduVllvTEQtQTZFbkc4YjdsLWMzaHBpc2IzUy05NEdUcXhweUxoU2kzM2Q2TVNNWnNSbXlKUlRjcnlfeEtYQkY4NDBlNVBtVnYyNnM3SnpxUzIxbHlsQVJlRjFNOG1USEVCY1dzamdGR3prTlVmSDB1SVZwNnZxTUFGdTVtNGFfVWpRM3FNSE5KREwxSDdidkllaTZHTmNWY1ptRWNQMkJZU0M0X2FhTENObw?oc=5"
+  },
+  {
+   "t": "Bloom Energy se dispara un 18% con SpaceX como posible gran cliente",
+   "link": "https://es.investing.com/news/stock-market-news/bloom-energy-se-dispara-un-18-con-spacex-como-posible-gran-cliente-3947120"
+  }
+ ]
 }
