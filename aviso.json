@@ -1,87 +1,77 @@
 {
- "ts": "2026-11-30T09:53:50+01:00",
+ "ts": "2026-11-30T10:33:04+01:00",
  "fichas": [
-  "ibex"
+  "japan",
+  "boj",
+  "bank"
  ],
- "medios": 24,
- "normal": 0,
- "red": "investing",
- "titular": "El Ibex 35 sube tras la victoria del PP en las elecciones del 29N: qué esperar",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVpoNVdqaUlGSFFTdUhCeUpIbzNNTmhldU5qUnZ5QkpBeWU5amNGWlllcmUtZVFscXBtcW5kV3ZST0U5aDBwcWZrT1R4eVEzR3Fzc0oyS2tULVdBTUI3MjU0UWRGYTRfcHRFdi1wd0taSS1Zak82cmMtUlAzZ1ZrWFczYzVtVHo0MzJuXzVfcGFacWZ4OXhHeFVkQS1PM1pidFItRmVwdEp2R3VGclZ2VXBWbmpXM1B0VjVKNHk4N2VlTTRSbTJGdlQ3ZHctQQ?oc=5",
+ "medios": 12,
+ "normal": 1.7,
+ "titular": "Bank of Japan chief Ueda says stock slump won't deter rate hikes",
+ "medio": "Japan Wire by Kyodo News",
+ "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4MW5RNGJnaExyeGoxMGhiUGdicXNpMkRYdmwzR1JsalM2WkJXS3N5QnByUkEyWDZvZkhlVHRYb2VkZHpER0tjeHJqd240UEp6ZklNX1JyTWpTQQ?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "El Ibex 35 sube tras la victoria del PP en las elecciones del 29N: qué esperar",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVpoNVdqaUlGSFFTdUhCeUpIbzNNTmhldU5qUnZ5QkpBeWU5amNGWlllcmUtZVFscXBtcW5kV3ZST0U5aDBwcWZrT1R4eVEzR3Fzc0oyS2tULVdBTUI3MjU0UWRGYTRfcHRFdi1wd0taSS1Zak82cmMtUlAzZ1ZrWFczYzVtVHo0MzJuXzVfcGFacWZ4OXhHeFVkQS1PM1pidFItRmVwdEp2R3VGclZ2VXBWbmpXM1B0VjVKNHk4N2VlTTRSbTJGdlQ3ZHctQQ?oc=5"
+   "o": "Serrari Group",
+   "t": "Bank of Japan Urges Stablecoin Reserve Rules and Central Bank Links",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYUw4QUhsY2RTcGRGUU1sb3kxYzdkSDIwM3ZYdm5SN08zMUNILWxmWVAzU3dtVWtMUW5YNUY2NFZwcDZZakhlQTlQZzNzZHZQVzZFUEN0eHN6U1hBZTNDMWJVNlF2OU9jM2V4NFNlMFBNakFickFaVDlnajJaOTh1MHJGM0tLeFQ4V1kxdWlQNDhYVnBPMV9kbg?oc=5"
   },
   {
-   "o": "XTB.com",
-   "t": "El Ibex 35 empieza la sesión con subidas después de la jornada electoral",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFhFOFQtMERrYmpNcjVnYTBjU09GblJiRzJFQXAzLUFmOXBMY3JZaDNXNlNIajJ3aElNbzVUYUNXZzcxNlhQV0szVzhUcS1YMV82ZHJtU2Y1SFFNOHpBWWY1NTZIZTRGY2FTTGwwdDZ2YW5FVVN0M0I5MlRmTzFabTF4cXdMdzEwT056NmsyRngwX20tV2FLX0tBZ1k4MjI0ZmV3ZlZfZE1YOWtUQXZfMkQ0a25lQQ?oc=5"
+   "o": "Japan Wire by Kyodo News",
+   "t": "Bank of Japan chief Ueda says stock slump won't deter rate hikes",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4MW5RNGJnaExyeGoxMGhiUGdicXNpMkRYdmwzR1JsalM2WkJXS3N5QnByUkEyWDZvZkhlVHRYb2VkZHpER0tjeHJqd240UEp6ZklNX1JyTWpTQQ?oc=5"
   },
   {
-   "o": "Idealista",
-   "t": "El Ibex 35 abre con un alza del 1,1% y supera los 19.600 puntos tras la victoria del PP en las elecciones",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbmZxbzJLUXI1WlBqMkRaS2hXbjNYd00xRWpEY1E1YjNreGxXOWhLaGUwS0xUQWJEem9uSjZsVEtwRXM1aDRRQWxHVUpmc2xEYzJYY1RPTWw5MmhOMWdvYndwTkwxZExYb0NWMGtOYXdNRnFvOG1TekdxclhPcTFGRl9oN0l2YjNoSEhXcEFVQ3NUNzk1YTNQQ0M2Yi11RkZVc2hsNWNoekd4NFB3Y1U0VUR1M1E3aHF3d1NvX0JuWTJYNnNKUHlfbFUxcGQxRzBqa1lRaGhnVE9xZjBpLUJaNmlJeVB2YUdB0gHuAUFVX3lxTE5VSGs3TjZBWWhudGgtWVZyd3pjZ3loUUJESTdhZEpJZE9wMWtjdi0tYkcycGtqaVY5NTFpUm9BMjJDTVhQRmc4SFFpYm9oajlzX2pUZHFlWUtvU3l4aU5tT3pRQ00wSGxwTzVEckI1WE9VNXVGMmkwbnlEbzBGSjBSclZKVHBXUjhwUmZ3bHpXQ1lKVXg3OUNmdUtFWTVzWVY2WUpFLVU3amhXZVpvQUVMcjVkYTd3X2VkcUw5RUtFQk12dDBrQjhzbVpyekRLZUFkcXM0WUxvempTOEF1MmZDRUxUa3piMmM2dXJZTFE?oc=5"
+   "o": "grafa.com",
+   "t": "Bank of Japan calls for stronger stablecoin safeguards",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWkxhNUxLYW8zVkxIenJpMFpwUlhEa1RzNUpMMFdMOUZIZGVsRl9HaC1tRXNMOFVtZzRoaVhscHJJdmRKS1dSR0FGczVYalFDVVBRSHJ5SUFFZzhVZm9hRTZ4UmJlZmFvMm5EOEdfVDJqTmJNYUZBUUYwRGo5eFFqa0U4cjBhSWhqQ1d4X3VZRXZvUUdaS0dUWVRJOWhMU01EY01yNmkyOEFYNzJuUEJNbVYxcEI0TE1BQ3g5SjlzRzVudW9LSkpnSzdTdnpfaV9KT2Ezcw?oc=5"
   },
   {
-   "o": "Finect",
-   "t": "Los cinco valores del Ibex 35 y el continuo que podrían beneficiarse de la victoria de PP y Vox",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjIzcXZrRkU5WWwteE1hSFM0Vnd3NmlJQTItWDNZQjBsZmlVc0t3OU80X050ZldaUE1GY0lzdXh6QlJNeFNGdXZoYmhWYXUzczg3R3FHdGh0bTdqdTNGbFFFbWF6NUN3SjFyMU1ONnYxWXJlRGhzajhwdW5rVHEta0wxZW41RzRSbTZMdDNWWHN2eXZ6dks0OWJTWWFZMi10bGJYVVVUamphSVhIZ1FzMVFFemExN2dpei12eUhDVDR2NVRuSFN6bA?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Central Japan Railway Closes BuyBack With Shares Worth 10 Billion Yen",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMjdMMGlPT1VfcEhieFJEdVJXWWFlZHVMSG1Jb0U0SGl4RGQ0WkNoRmpwRFdKX2w2UG53aDdWUVJiQjhGTmhHaEZrZDRXTXdjOEsxSnJXWlhwVUxRMGtyQVpnTHJLSGVXNEczNXNKOVEwQ1NXclRQdF9OUlhqWlI4UjQwVlFJNUJ4WUd3Y1RSYjJieEpNRDlPRE51QS1jRGFVMXVXcVpCQXkwdUdTLTdscTZPWnpGNHVmUG12V29XMA?oc=5"
   },
   {
    "o": "MarketScreener España",
-   "t": "Este valor podría salvar al Ibex de la quema",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRW9jRGdpQlg2d0ZMM0JTWlU1MmxFWFZjTjBzTmxIdXJpLUFOMXdtQ1dNenpxUThJejZUNGFQb2RaN1l6T0Y4V2YtU04xdUN3d2xqaVdsUGFub0FNeW5OdENtSzNnZ0dMa1M2SFFDNEs1aUUyLUx6VjYtNnp2M0FfRGNSTy1vNUFGRHRrMEI5MUEwTGhMejNHaXBwdEpORlo4UFE?oc=5"
+   "t": "Central Japan Railway completa su recompra de acciones por 10.000 millones JPY",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQlU2TDlqWl9qN2hqRGZEVk5SY1VNdjljdXEtSURwMlY0WmRacDl2RTZGbF9yNEtMbVJuMnE2WXo0ZHpGYkhLdWhaU1RXOTlLbUFxSXpEWmRWN2tTTlROLUJ6Z2hDZEhIR1BZV0xUaWdhcUJ3NjlyQ3puVlIwZWMxSUNGN2taMVZFTmRjOVRLaUxLVHpITE9McGxXUlYzY0xLS2JuNUJ3UmQ3N0JGZ1NDb0dhNl9Ob0xNbmNwRVZxV1hmUFZPc2ZHdTY0MVI5d1E?oc=5"
   },
   {
-   "o": "El Periódico de Ceuta",
-   "t": "La Bolsa celebra el resultado electoral: el Ibex sube más del 1% y supera los 19.600 puntos",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdTNuMGR3eTVBLUVxZlVyQkxibzJYUFVjQVFXNmlTN042SUF0ZUpMbjUxOWNTZmFRd0wyRFhXNnpFb1Nsd0dOYzVfakZaYlRkZGZMaTJhTlNqczUzN1ZkSGVTdG1JaWloMDFNUnVLcnQyMDVCeTdxelZob3hnUFBVQ1AxWmFwVXhncTF3YWxPTWRYOVNZZmFpQ2xGN0lzRE9kQXphdnRIOWVqcFNFSmprZkNNQ0ZlcW9zSDdhb0loSldRZw?oc=5"
+   "o": "TechCrunch",
+   "t": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdkRrN3NWNzFEeGh4eV9qTXBneUxzS0JCN2FJOEY3bnhfN0JIajJDWGszRGlxWEV3UGFTekFmajVLQlFPekZUYkhWWXhQNUVaUG8wNkZZY3lXdDZQTzEwN0wwUzVyWUdKaDBZUTlGWjAzM2hhT1BEV2hJeEtaa213VGpzZk5GQTl5eWtkdGNQZ3hJUHhNZ3NPZHlVQWp3YzNCdC1LX1psUXlNdnYyWFR1Ym9neUt6M2pySnZMcg?oc=5"
+  },
+  {
+   "o": "TronWeekly",
+   "t": "Bank Of Japan Signals December Rate Hike As Bond Yields Rise",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BMGhzVS1LVEV0V0tXNlk5R1R5VW5yQ0laWDVFS1FJaEZCNmRCbDViNmxuVUVveEtvQnNubFUyeEszWVg4Q3FueGh5dUJlU1E4RV8xRFVubmFldlVqaU5jZTB6RHJKdFhNNHRsc1Yyc3YxLWktMGVOZUpqTQ?oc=5"
+  },
+  {
+   "o": "www.tokenpost.com",
+   "t": "Bank of Japan Keeps December Rate Hike in View as Inflation Risks Persist",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrYUpNcElyWVUxYzI5ZTFzTUY0aTlYaURsSHpLZmZCV0FXMExCZFN4cWxyY2I5c1c1TUdfTDlzSlhLd3RWWTR5Ym9KOUFXZTlLQnNOT2xjOWdwT00?oc=5"
   },
   {
    "o": "Demócrata",
-   "t": "El Ibex 35 arranca con un avance del 1,1% y rebasa los 19.600 puntos tras la victoria del PP",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTmlZcktzYjkwSXdUcEhQaDNSS3htdUZOMC1ZQVlCTFhOek4wRlJOYnhnVHo4UTdDTURJX2ZnWlFkRzJRM1Rfd0VQdlhPdnJwN0s3WjktWGJwV2FCY0h1dW5lTEFUbXJVU1hLNC1vYlVIcHJybDl6MlBhMnp3RDEyYTR6RVRmR2QzWE5MMnMyY2xhRF9YYkNEZXJIbEl1TmRSMUoxeEswdzFVb0dBVHFGajBOeHBLSlNDUTNOcVRaNGZDNzJm0gHKAUFVX3lxTE9BNWdLUkZISzdQdUdPRUg2RnRQMVdDd09EVjUyTmNaU21vMUFydWZUY05CWmgzdlVGbE04M0FQWFV6Y1NVQ2ZuUXQySnBwUjVNU2dCT2t3THBiNVFIYjJQWVpSZzFwd0tldUVHUmlwWG93bWNuOHNaWUZIQTMtUGZEV2V5eXZVODN1ck95V0ZJZUNzV01ycFRmYlduZjlrS1dUS3RTcWVMX2Z6VGxDb0ZYd25xdHNZZzl0ZHFEZ2VqOUxtUDI0LTgycGc?oc=5"
+   "t": "The Bank of Japan will consider raising interest rates at every meeting, including the next one",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ190aGpCWmR5SlpaZnNCV09KLUdCRlcwWjZta3NXM2RfanVkOWhDaHdPblB6V19HZFR6MWpmS2FkQk5xS3l6ZVV4a2xmNlR4bXJ5a1h0OXEzNERwX3Fqb19uOXp6QTlKOVdldFF6dlVjZzVsRWRwbTdYUDFmcHRZTUllZEN3QmFha0RXbTdZS0swSDZGNzZHUkV5NTZTX01oZk16MmdFNm1LS0hOdVY3ZUo3ekZyanZNcy1SRm9mTDI0LTVwM3hkVmNQSdIB0AFBVV95cUxQQWp6NFlnQzZuNEdqM0JNQjBuX0lseDQwWXRjY1hSaUpQcjlOdzE0TXctcFdudVRDdTRiTmRUMDRvTzI4bHdqUnlOWjE2U3dRTTJNMU5IUGtuaU8wUC1VbVhnb0x3R2tkMW84ME1XQnRkc1E4VmlMbnZnSDhkcXJTakpZTGhGUnplcldLNHJXaDZETTNHeVo1R2wwOGs1aFBraDdJeXA5STJtdTZFaUZWdDZGWEhnbnBsLUMwT3hlMDFmZkMwaF9GZXJOam5lWWxX?oc=5"
   },
   {
-   "o": "OkDiario",
-   "t": "La Bolsa española se dispara tras las elecciones: la victoria del PP impulsa al Ibex 35 a los 20.000 puntos",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYnlXa3BHREVSdXM4Z2hVQ0NYMVF0WWZjZlVWb2d0aUJoTUNxaFFnTjR3QUVNY0otOEtBMGFobGhzMExabkdHUGU5UmNkSC1vOWdyaXY1M1FsUlRqQm5hRDZJNWtwZkd6aEpHUkNOUVJmaHoxamVlRUdEeUxOS2NmdXJiRUtfVkktalB4Q0F0Q1EzRkc0V3U5NWZjT284RVpIaUFUOHN1eVJaeDVxWGNJZklRbUI1VHNadXNfTWlya2kxT0xCNWfSAcsBQVVfeXFMT1pJcm53VGRGclJBYWZybWtzbTBEcmwxR3k5Y3BLUFZ6NDE0NkRvYXE3V3prZlVNMElsVjBrQ3lMS1M5MENibFZaendTWjZjdVl4WlhvajRHQ3p4S042TVd6cEE5WXQ0Q19uQ2IyQWRiNDlZck42SHdJVWdSMWNUalB1bV9NRGtndGx6UlZDRk40eklHMDBMSTZVVk1zTGVCbFMwSkNRZjk5S3hpRXdSdzc1Tkh4OC0zNW5ocFZhYnhJRXkxNDZpZ1BwMDg?oc=5"
+   "o": "Bloomberg",
+   "t": "Bain, GIC-Backed WHI Downsizes Japan’s Biggest IPO of 2026",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026"
   },
   {
-   "o": "BeritaJejaring.co.id",
-   "t": "El Ibex 35 supera los 19.500 puntos tras las elecciones",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GZWVSVW94ODJRYi1yV0hWOUVDYUZ3OXlpRzVqRTFYa3Z3ZzE3c25OM19oZ1R5TU1oQV8zZVRGdlZDbkpEa09xSGl5Mm01NFc0WUtxX1EtS1g0RjBMeVp6a1YxbVZ3NkNEaTlCTE5UN0c?oc=5"
+   "o": "MENAFN.com",
+   "t": "Bank Of Japan Chief Signals Strong Chance Of December Rate Hike",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWRSTG1jcDNYWFJIa2F1R1c2SEhLdS11STRkYmJhWktra0xMaTUweEp3ZU9QR3hKczRNRG9nVVYxb2VxWEVqeXkwMEF0WllmVGtsamNWX3FIc1pUYXcxY1o5Nm9iWmRrbTcwX2Q0TTB0MWo1T0NiaTZHbUo0SnllVGdNZEcxblgwaFFfQS1aUXlnZFFqVV9WXw?oc=5"
   },
   {
-   "o": "Infobae",
-   "t": "El Ibex 35 abre en positivo pero sin euforia tras la victoria de PP y Vox",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmNvbEJ5RHJaY2h1TFkzajQtQ19OUWQ1R2d2amdKYkp2d1lfeExOU2o5ZVF1QlJqNDRGbUdLd3N0b1FNakZOcjZLZW1RSjRjU0RVOVRQU0xRUURwWWxHRDRYUDR2Zy0tTHVIaXBQUDZSS0ZmLS16REhhRUhuTFJNdWVqWWNRbkl3cnIwYTVtQVJoVXB6LWFmZmhoS2xnVm9iNlFJOFlJVzhzQVA4LVdjLUdpSGIyb3pKSVJDSUVaZlhKckxUeGgyVGRn0gHkAUFVX3lxTE5YNkxXMXpjQTN2al92U2VISzE2WWk0bGFfLTBWVjhjd3RKVVI4UEJOalpodllIazBfWFlRVFZQNEE4VWpyd1RQWm16T2hMUk1IdHVQd05wWE1fbzRnTWV1Z0ZxLUpnSGRRYmRXRDVQbFVlT3B2dHd3UmlleUZ1ZG1saDV0bEZvaTdJZENNbXljS3Nxd2lsMWxwWHo1UkZOSHlCX3lPSW45VndvMjhPeFY3Nm1ad2Uza0tzVnVCeDhoV2dqRUNJY2pNalhIRjN4X0VUUWdFR0RBZFo1NEF3ZzVFdFA5ZQ?oc=5"
-  },
-  {
-   "o": "Europa Press",
-   "t": "El Ibex 35 abre con un alza del 1,1% y supera los 19.600 puntos tras la victoria del PP en las elecciones",
-   "link": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-alza-11-supera-19600-puntos-victoria-pp-elecciones-20261130091858.html"
-  },
-  {
-   "o": "TradingView",
-   "t": "El Ibex 35 abre con un alza del 1,1% y supera los 19.600 puntos tras la victoria del PP en las elecciones",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96QUJmYlY0TVNyV0o4YXBpYkxVTUFRaUdxWVNLXzlsOEtCMXVkSFJDaEdMc2RiSGNnLWNjSEtQU0o3c09GY0J5LXpUMHNoMktVWFZOQUxBLU13bmxvS0tteWg2UHhqS0IwdFI0SA?oc=5"
+   "o": "Traders Union",
+   "t": "WHI Holdings cuts size of Japan IPO as demand for HR software shares softens",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzd6Q0E1ZEpLUzNodVJBWDZoTy0yREFJZG5fWEFNRUViT0pxS1E1cTZoUkZjQU1WcXlLUU4zWDd6Y3BpMExZb0FWcGtReTlZZk5iYlI0ODI4dlRIcU9zaFdjajVyV1RkZ3RCbDhvbW1FNE9HN1RIRXZvWTNrcndJdDBBdk1WYXhG?oc=5"
   }
  ],
- "en_espanol": [
-  "El Ibex 35 sube tras la victoria del PP en las elecciones del 29N: qué esperar",
-  "El Ibex 35 empieza la sesión con subidas después de la jornada electoral",
-  "El Ibex 35 abre con un alza del 1,1% y supera los 19.600 puntos tras la victoria del PP en las elecciones",
-  "Los cinco valores del Ibex 35 y el continuo que podrían beneficiarse de la victoria de PP y Vox",
-  "Este valor podría salvar al Ibex de la quema"
- ],
- "investing": [
-  {
-   "t": "El Ibex 35 sube tras la victoria del PP en las elecciones del 29N: qué esperar",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVpoNVdqaUlGSFFTdUhCeUpIbzNNTmhldU5qUnZ5QkpBeWU5amNGWlllcmUtZVFscXBtcW5kV3ZST0U5aDBwcWZrT1R4eVEzR3Fzc0oyS2tULVdBTUI3MjU0UWRGYTRfcHRFdi1wd0taSS1Zak82cmMtUlAzZ1ZrWFczYzVtVHo0MzJuXzVfcGFacWZ4OXhHeFVkQS1PM1pidFItRmVwdEp2R3VGclZ2VXBWbmpXM1B0VjVKNHk4N2VlTTRSbTJGdlQ3ZHctQQ?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
