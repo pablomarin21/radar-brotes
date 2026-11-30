@@ -1,86 +1,69 @@
 {
- "ts": "2026-11-30T05:59:40+01:00",
+ "ts": "2026-11-30T09:14:44+01:00",
  "fichas": [
-  "nvidia",
-  "taiwan",
-  "china",
-  "gigabyte"
+  "bitcoin",
+  "trump",
+  "liberty",
+  "world"
  ],
- "medios": 17,
+ "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "Gigabyte de Taiwán cae por escándalo de chips Nvidia prohibidos en China",
+ "titular": "El token cripto de World Liberty respaldado por Trump cae un 50%",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/gigabyte-de-taiwan-cae-por-escandalo-de-chips-nvidia-prohibidos-en-china-3945869",
+ "link": "https://es.investing.com/news/cryptocurrency-news/el-token-cripto-de-world-liberty-respaldado-por-trump-cae-un-50-3945701",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Gigabyte de Taiwán cae por escándalo de chips Nvidia prohibidos en China",
-   "link": "https://es.investing.com/news/stock-market-news/gigabyte-de-taiwan-cae-por-escandalo-de-chips-nvidia-prohibidos-en-china-3945869"
+   "t": "El token cripto de World Liberty respaldado por Trump cae un 50%",
+   "link": "https://es.investing.com/news/cryptocurrency-news/el-token-cripto-de-world-liberty-respaldado-por-trump-cae-un-50-3945701"
   },
   {
-   "o": "Expansión",
-   "t": "Nvidia rebota desde su suporte de largo plazo",
-   "link": "https://www.expansion.com/mercados/2026/11/26/nvidia-rebota-suporte-plazo.html"
+   "o": "Investing.com España",
+   "t": "Bitcoin se recupera hasta los 60.500 dólares, pero persisten los temores regulatorios",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-recupera-hasta-los-60500-dolares-pero-persisten-los-temores-regulatorios-3944528"
   },
   {
-   "o": "Stocktwits",
-   "t": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPZGczenFycU5OMlNzVERHWDZTT0wtLUhvLU9zX2tFZkpCeWRQZHpBQkkzZUltYllDQmg2Zm12MUNpLVJrbEZLTjVMdl9ybEdGVjNjOF9JRHR0ekhCNnN4OVFKc3o4akFGWlBVTTB5ekltMkRFRlpNVlZhX2lCdW5UVFRlSHkxUEFnbHVLcTh2ZjVQVHlpekFVLTBUODFLWEpPSG95UUl2Z2REUUhVbVljc3VTTlluRTEyZ3Rpb3JLaXkwREJ6cFBpZFppV1MxUkRJaU1jWjVEdld3QngzT2xadmtzSU1HcWtXUnRBTTViZmR3UXBLRm1WQ0Q4SklKR0ljam9OTHdMZVBnYkZOaF9MM05SdW1xYXFBRmZYUk9DV0hlZw?oc=5"
+   "o": "Cinco Días",
+   "t": "Las webs de Ikea, Zoom y HSBC sufren un ciberataque para robar criptomonedas e infectar a los usuarios de iPhone",
+   "link": "https://cincodias.elpais.com/criptoactivos/2026-11-17/las-webs-de-ikea-zoom-o-hsbc-sufren-un-ciberataque-para-robar-criptomonedas-e-infectar-a-los-usuarios-de-iphone.html"
   },
   {
-   "o": "شبكة تواصل الإخبارية",
-   "t": "‘Blackwell Will Be Obsolete’: Trump Teases 2 New Nvidia Chips, Backs Jensen Huang",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XWmVsdWxYWmF4MXMzTlhYcVRjbURxOXZZRkRBZWRNNnV5dkJUUEtJMjdkQ0c4Qkl1YTZadVFvMGVJQV92SXhXdGpNUkU5aHBiSXZJ?oc=5"
+   "o": "CryptoPotato",
+   "t": "Bitcoin Braces for a Big Week: Jobs Data, Nvidia Drama, and the Fed in Focus",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSUpPbmR2cjZzXzZPUl9XNWwwLVQxSUhPYThuUzNKcThmLXRCX0dwVTI5RUVQbjRnYzY2V2JRS3pzLWtpWmhIeTZQNjJNZGtRNFJNWVlNU1lPNWlLbUs1WHF2OTZvQlJUQlhNbDlLQlBUVHIwNDV4RnRxa1ZzZzRCWE1LTVZ1WWEyRUs1Sk1DUjZCVzlBcnpJdS1BMUp2YzUt?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "Lawmakers Question Trump's Role in Nvidia CEO Jensen Huang's Return - NVIDIA (NASDAQ:NVDA)",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcUgzTlFMcVBtUEpMblcwckR3ZFIyR1FIS3lkN0E4WFZFbDRKWXBNN0JvS1FOU0trc2M2RUlHR3g5cTZnNEw1SDRHa1NmN2owSGZZRUlvNlNLNnRRZTRwLUhoRXpxd0xqbUVkOFVNQnRyb3dPQTlZekhwUURydWg2aVBBczlGa3pxdmhXdlAydGZENTNFc2FQZ0pxUGM3aU5OR2U1SDVESENSM3pNUHdvZV8wSHhIOGFJaWRuOVFDMk1jX0Q2OGdWeUdmVm1mUFNqMTA2OEV5ZEN6VnVMMEZvVTdzeFRydllXZHJ6X3lIdkY?oc=5"
+   "o": "The Crypto Times",
+   "t": "Crypto Week Ahead: Fed Hike, MSCI Deletions, Nvidia CEO Huang’s Hearings, Zero Mainnet",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOXktNEJfNkdaTmE5VTlIRy1tMFd6UGljR3ZvWVRIVzRPVTNQeDIxbnFRYjlHdVVXSEZVdVY4dEt6REt2NExuNmczdDJmQ3d6WFFMN1UyVDNXRjh3UkdDNlhMazFxNURMWUJ3dkdqRk5jdVNteE9ZUEJQSXdhSEpHaDdJNm5xYzhfZVJWeGt4am8yQUJCWDdqWjFGZnQtZDBaRmlRbl9Odzg2ajIzb2lmbkFpc3I0Z1BCNWhNYQ?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlA3TFNkdjVlSEdwT0xzS29pLUNsR3p2WW5xRlFmbVpGTC0zdTgzN0JOUVhEZlhEQ19tSG44b1FGMENma1lNMm0yaDBBV1U0VUsyZlZ2bE9sMFExQ2VBQ0RCZDREZ1BRazRjVGRxc2JzaHRvS1pCNW9jbldNeGNpb2pIb2V6cFZCNVdBbHBKemFQU2dsaElXUA?oc=5"
+   "o": "CNBC",
+   "t": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+   "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
   },
   {
-   "o": "Howl.Link",
-   "t": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE40VTRqa3pXVHE4alZtdERvczgxS294dC1xSndKdnlPb0ItcDVzbnZPeFlIaG85UEdsZ3Zz?oc=5"
+   "o": "CoinDesk",
+   "t": "BTC, ETH, SOL price news: Bitcoin climbs back above $60,000",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5"
   },
   {
-   "o": "Anadolu Ajansı",
-   "t": "Trump says Nvidia's new chips could make its Blackwell AI chip obsolete",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWVdYZUFqajZfNzMtdmNhbGVBMlQ3dzdySzAzUVNjcU9KY1doQ1NsQ3ZoYnFXWS1KMkVmeUF5SmljN2JPNFpDNGMxUVVWblRsTkRZRDNLNU52Vy16Qk9YWndhaGVGZEpRelFDSFJleTFiLVRyT25nVWhDbF8ycFhoYXVSYjJtQk1QRU9COE9rZUN0dGk0dk1RSzRQdEZNZG44cXBHdkY1d1Z6RkVf?oc=5"
-  },
-  {
-   "o": "Anadolu Ajansı",
-   "t": "Trump says Nvidia's new chips could make its Blackwell AI chip obsolete",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGp1bWYzd25RQ2tQeUNILVJndHkwRjNzM3BHbnBydUh5Tm40Q3ZHUkt1YnlDWVpSYXoyRm8zcmFhYnVlQ0p3Z1NsQWpjWlpKM3dOUVRnY3E4aWNKdE5PaFpZRmtONDVDWmczdFl5U25lbTlSdEd2NmVVTURsSmU4VWoxNERaajkzYmF2UVdIZHRZUTZUekl0b2dUYl9UVGVHb1VzZFQxUm0zcEdySTAwVzhB?oc=5"
-  },
-  {
-   "o": "BusinessToday Malaysia",
-   "t": "Gigabyte Traces Nvidia AI Servers Found In Shanghai To Malaysian Customer",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcEQxSWdrNDVxd01jYXo1NW9PNVVldTNwSW1ROFlWUEhSU2lONVVKUFJwcmhmUEdwd1o4SDE2UHN3N2FtN29tbXFTbnJmSEQ4ZjhveklLakROQVNqcnJHNHdlajlUQ3NqRXk1N0FYMERzSkpfUmIybDNzd0J3bGxDckozYjVneDFzaG9GVnJ6aXBEYlVPVmplLVB3SHhPMlk4RHQtaWRPU2ViTFROTExScUxCcy00ZHpwUnc?oc=5"
-  },
-  {
-   "o": "Inshorts",
-   "t": "Republicans demand probe into Trump's Nvidia CEO reinstatement",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTdTT3diNmhBeGJHOHVTTl9YbElHWU11dnozS3drcjlBakcxc3VETTJTRTQwa1dSeFFWWk1OeTJqTWVkVW9UX2MzZjZpNHpqcVZQY0l3SDJDYjZmbDhvLWl2YTZIMFE2eFJBQktSZm5hT1JVYnNzU0NsWS1yWFNyWmVGcVJlb0RYd0NTNUhLeFZJdDZjU2NTb21Ua00zOHRtX3o3Y215a3o?oc=5"
-  },
-  {
-   "o": "The Times of India",
-   "t": "Trump Hails Jensen Huang As The Untouchable Kingpin Of NVIDIA's AI Empire",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZjJOV1VHSTZ5RjRGdThvSDVhTlJhenJLZjA0bldWU2UtTlhIZkpyNERBbmtYQlpXcGJzcE1ZV3Y5bkI0azFaajljQU05V3NRQTJSWmFXMnhDWEtOTWhIQ0NYMmpyS2oySVgtXzIybE5JSmNybHFoYllVSFVUWDVvZE1VUEhCVXlPSW9ydlNnOUxjYlJYaHcwRnFjYWJGWFNCTkNxQUhxd1lDUUh6QmkxWnFPTDJmbEhwZndOVVEtUUdTdjc0NHkzVHp4MGU5X0lPVW1faU5mRHktUDFXNmdITGk1aFFHZEtV0gHuAUFVX3lxTE1STmd2OHEzNzFtT05MamFWMjBpV0V6M2lKdzBJWnZybVVXTGNKaHhPQjhFYW42dTBGWl9LZG05UVN6bHA4cTRNMnJxSWptbVlUMFZSU0Fjd3ptOGpOUTFqU3RoaW1GVlNTVm5wLURSeVFGYUc2S25zWWpCZjZnVUFBNk1CMElsSW5ocXk3OHZqQlJuZmNjNFBfS0JZb3hzekUxMk0wNjJSUGxEeTBmXzhnQm5PQmlqV0tRbE9DT0FhSXoycXBDc2JhM3AtSVM0Q3JiX2drOFcwbEduMkZ4Ym52OGxSdHNHcU5HYjg5S1E?oc=5"
+   "o": "Investing.com España",
+   "t": "Bitcoin se estabiliza por encima de los 60.000 dólares pero camino de grandes pérdidas en noviembre",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-estabiliza-por-encima-de-los-60000-dolares-pero-camino-de-grandes-perdidas-en-noviembre-3945924"
   }
  ],
  "en_espanol": [
-  "Gigabyte de Taiwán cae por escándalo de chips Nvidia prohibidos en China"
+  "El token cripto de World Liberty respaldado por Trump cae un 50%",
+  "Bitcoin se recupera hasta los 60.500 dólares, pero persisten los temores regulatorios",
+  "Las webs de Ikea, Zoom y HSBC sufren un ciberataque para robar criptomonedas e infectar a los usuarios de iPhone",
+  "Bitcoin se estabiliza por encima de los 60.000 dólares pero camino de grandes pérdidas en noviembre"
  ],
  "investing": [
   {
-   "t": "Gigabyte de Taiwán cae por escándalo de chips Nvidia prohibidos en China",
-   "link": "https://es.investing.com/news/stock-market-news/gigabyte-de-taiwan-cae-por-escandalo-de-chips-nvidia-prohibidos-en-china-3945869"
+   "t": "El token cripto de World Liberty respaldado por Trump cae un 50%",
+   "link": "https://es.investing.com/news/cryptocurrency-news/el-token-cripto-de-world-liberty-respaldado-por-trump-cae-un-50-3945701"
   }
  ]
 }
