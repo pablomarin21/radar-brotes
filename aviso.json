@@ -1,88 +1,86 @@
 {
- "ts": "2026-11-30T04:17:25+01:00",
+ "ts": "2026-11-30T05:59:40+01:00",
  "fichas": [
-  "spacex",
-  "wsj",
-  "tesla"
+  "nvidia",
+  "taiwan",
+  "china",
+  "gigabyte"
  ],
- "medios": 47,
+ "medios": 17,
  "normal": 0,
  "red": "investing",
- "titular": "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ",
+ "titular": "Gigabyte de Taiwán cae por escándalo de chips Nvidia prohibidos en China",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/spacex-y-tesla-negocian-una-fusion-total-en-acciones-segun-el-wsj-3945853",
+ "link": "https://es.investing.com/news/stock-market-news/gigabyte-de-taiwan-cae-por-escandalo-de-chips-nvidia-prohibidos-en-china-3945869",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ",
-   "link": "https://es.investing.com/news/stock-market-news/spacex-y-tesla-negocian-una-fusion-total-en-acciones-segun-el-wsj-3945853"
+   "t": "Gigabyte de Taiwán cae por escándalo de chips Nvidia prohibidos en China",
+   "link": "https://es.investing.com/news/stock-market-news/gigabyte-de-taiwan-cae-por-escandalo-de-chips-nvidia-prohibidos-en-china-3945869"
   },
   {
-   "o": "Investing.com Nigeria",
-   "t": "SpaceX and Tesla near all-stock merger deal, WSJ reports By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGxjTWdCQUdrMGNwYjJqWEFBSzZ0WWJCNU9kb2dxcXlBcnpFcHRRZUtBTHU0Ni1uc3Rib2RmVTNRSXMzMklXS0ZFckpFX0V0eG9ZeHJuWmk4WDllT0dMd3p1YTA5ZUtVVGVva3c1ZzVuUEpTN0JzTjJ6VlBxOEU2N3Y0LXRpa0VBaGR0RlFEczJXRTI4NmtGcXRtR3ZsQldUa0JWdlNoT0RMLTlhRFhj?oc=5"
+   "o": "Expansión",
+   "t": "Nvidia rebota desde su suporte de largo plazo",
+   "link": "https://www.expansion.com/mercados/2026/11/26/nvidia-rebota-suporte-plazo.html"
   },
   {
-   "o": "Investing.com Canada",
-   "t": "SpaceX and Tesla near all-stock merger deal, WSJ reports By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnUzZl9Na0l1Nk42UFMwREdBR2p4WHBoWGU4bkYyVU5RejdveThyVmxQTTZOc3dSVGFjbldpWkxRWDRpU1NBOG9xMVVfZnB4dVEyc3JOeFBSeWp5RGtTNjN6aWJKTW1BYlhiY3k4SC1CZ25tdGR0TDItc1ZCVGxNLU5XV0FPaUMwR181SFc0ZmFjd3FNVk5lY1NCdW5PelZHdFp1WVI3ejZQcFlsNWk4?oc=5"
+   "o": "Stocktwits",
+   "t": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPZGczenFycU5OMlNzVERHWDZTT0wtLUhvLU9zX2tFZkpCeWRQZHpBQkkzZUltYllDQmg2Zm12MUNpLVJrbEZLTjVMdl9ybEdGVjNjOF9JRHR0ekhCNnN4OVFKc3o4akFGWlBVTTB5ekltMkRFRlpNVlZhX2lCdW5UVFRlSHkxUEFnbHVLcTh2ZjVQVHlpekFVLTBUODFLWEpPSG95UUl2Z2REUUhVbVljc3VTTlluRTEyZ3Rpb3JLaXkwREJ6cFBpZFppV1MxUkRJaU1jWjVEdld3QngzT2xadmtzSU1HcWtXUnRBTTViZmR3UXBLRm1WQ0Q4SklKR0ljam9OTHdMZVBnYkZOaF9MM05SdW1xYXFBRmZYUk9DV0hlZw?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTHRXWVozem9zM2U5YTdkSmwwVHNpSXF4V3c3cGV4YnlyLXVqQkQtVDk3NEZUVE9lbGVYaGlvWVpoNHlUSXgwZ3lVN1pJemxfN3VMU1E4QU1PQl94UWk4aUh4bnQxemNVTTAwX3pyZUh3MFdkZ1Z6NUJ4MFBkazlHWmQtbThBaGpZdGJFcGVPUFRUVWZmT291RHg1ME05a0Rjc0ZDaEhVMTdQcjJjRnc4?oc=5"
+   "o": "شبكة تواصل الإخبارية",
+   "t": "‘Blackwell Will Be Obsolete’: Trump Teases 2 New Nvidia Chips, Backs Jensen Huang",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XWmVsdWxYWmF4MXMzTlhYcVRjbURxOXZZRkRBZWRNNnV5dkJUUEtJMjdkQ0c4Qkl1YTZadVFvMGVJQV92SXhXdGpNUkU5aHBiSXZJ?oc=5"
   },
   {
-   "o": "Grupo Marmor",
-   "t": "VIDEO | Basura espacial de SpaceX llega a playas de Tamaulipas tras explosión de cohete en Texas; Sheinbaum anuncia diálogo con EE. UU.",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSVdWWmYzVUhGVDBySkxMVE1nalJYbHUtREZGU0Z6dnJkank4MlJnUkdkc0ZKUGxnMXZtZ2NsUlRRM0Nkel9TN1ZQb21QcncwRHFsZ29UYURXQUZDblZsR3VrQTI2S01NdERpVjZKOUhJZExtWUFWYlE5WlljS1FacGU2c2xMSHB4anhnd1A1ZjhaaGRLTFZmTjdKUS1WTGY0ZEZTeEtjWGswZmJ1WW1UeFVDRVlweVBOYlpFemN0VVdJRlVDcUJlaUotSEhzYWtVeXczS1VYSkpnc3pzSzR1ME5pR3BIVFhyZl9xcmk2Nkh6MnFOX0h0bU9BeXlWQQ?oc=5"
+   "o": "Benzinga",
+   "t": "Lawmakers Question Trump's Role in Nvidia CEO Jensen Huang's Return - NVIDIA (NASDAQ:NVDA)",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcUgzTlFMcVBtUEpMblcwckR3ZFIyR1FIS3lkN0E4WFZFbDRKWXBNN0JvS1FOU0trc2M2RUlHR3g5cTZnNEw1SDRHa1NmN2owSGZZRUlvNlNLNnRRZTRwLUhoRXpxd0xqbUVkOFVNQnRyb3dPQTlZekhwUURydWg2aVBBczlGa3pxdmhXdlAydGZENTNFc2FQZ0pxUGM3aU5OR2U1SDVESENSM3pNUHdvZV8wSHhIOGFJaWRuOVFDMk1jX0Q2OGdWeUdmVm1mUFNqMTA2OEV5ZEN6VnVMMEZvVTdzeFRydllXZHJ6X3lIdkY?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekl5R2Utc2VVWWVUTHpuc2FMaXhtRWFFa3V6RzU4c2w0SlZmbkJscm5LQXRYV1pPMEJka1NreHQ3YmRIc3F3UkFqTkstRVpfVllSeG1idXFqMy1MWTAxZDVsZ29kZjNZZnZEMEVCYzRmcC1vTEJRYnktX0Z1OHBqVEpJYVJLSXJPaWdGTnQyblpSWVEzTWxFd3lXOTB3b3JQdnhSYnQzVGltaU1UdHQxVA?oc=5"
+   "o": "Yahoo Finance",
+   "t": "Amazon Prepares To Sell Its AI Chips To External Customers – Here’s How Trainium Stacks Up Against Google TPUs And Nvidia Vera Rubins",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlA3TFNkdjVlSEdwT0xzS29pLUNsR3p2WW5xRlFmbVpGTC0zdTgzN0JOUVhEZlhEQ19tSG44b1FGMENma1lNMm0yaDBBV1U0VUsyZlZ2bE9sMFExQ2VBQ0RCZDREZ1BRazRjVGRxc2JzaHRvS1pCNW9jbldNeGNpb2pIb2V6cFZCNVdBbHBKemFQU2dsaElXUA?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "SpaceX y Tesla negocian fusión total en acciones, según WSJ - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWNlLVZnX2IzYk1OVVB1NXVQZnFsaFdlRFdZZ0lJWWkyb2tMV01oT3JRcHFSSVBCcXhQTVlCc3FqeVplM0RSbFFSaXdZNGxQakFld012N2pGLWNHbC0tWV9vd3REajl4QXpKTFBRSWMyd0h3ZGZwNmNaT0s4cFRXOURUZlZmQWdReUlxZTBPTURvcW9wczlvY01LZkNjZ19sVFk4MUV4WFMzanZGVGQ3REt5Vng?oc=5"
+   "o": "Howl.Link",
+   "t": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE40VTRqa3pXVHE4alZtdERvczgxS294dC1xSndKdnlPb0ItcDVzbnZPeFlIaG85UEdsZ3Zz?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "SpaceX and Tesla near all-stock merger deal, WSJ reports By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSU1HdVVqRU53NnJLMkRfVE1sYmhwbmFFWlZmN0U0ZU1PWXRKXzVtUHF1WWQ3YVVmd2JFWmktQjdXZmJRUm5vbE5xMC1FMUFNVzFiWkF3QkRSUnNtZTZOVy1YeWZKUXBfWjVZcmhfV0I2dGFOQlFxRGJ3bEE0WHBmU1VFYTRkaV9FdGZGbWR2Y2ExenY2MDlrbFJvTk5FYV8yNDBFYnJaSDhxWkczMDZj?oc=5"
+   "o": "Anadolu Ajansı",
+   "t": "Trump says Nvidia's new chips could make its Blackwell AI chip obsolete",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWVdYZUFqajZfNzMtdmNhbGVBMlQ3dzdySzAzUVNjcU9KY1doQ1NsQ3ZoYnFXWS1KMkVmeUF5SmljN2JPNFpDNGMxUVVWblRsTkRZRDNLNU52Vy16Qk9YWndhaGVGZEpRelFDSFJleTFiLVRyT25nVWhDbF8ycFhoYXVSYjJtQk1QRU9COE9rZUN0dGk0dk1RSzRQdEZNZG44cXBHdkY1d1Z6RkVf?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkRXMXkxbnhzVDlvRXdtX1Y4VjJFMXBPYThiaVp5X2hrbmZjMVFYRUJ2Z0FpQWdicUN4aXA0YjJXalU1LVdwaDQtWXdNRV9WUnRSbk4yNFk1Z3ZzcERrWGNDMGt5cXl6TE1JOGNuWG95dEd5aTdUaGFWSTJBTk9aejZpZFd5eXg2NTVlTVVYSm1td2RNQlNkcHpCQmtXNjM5MTBxU1ZXcUs1cGlNTk0tYnEzQ1VLb0VTczFWcjl3?oc=5"
+   "o": "Anadolu Ajansı",
+   "t": "Trump says Nvidia's new chips could make its Blackwell AI chip obsolete",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRGp1bWYzd25RQ2tQeUNILVJndHkwRjNzM3BHbnBydUh5Tm40Q3ZHUkt1YnlDWVpSYXoyRm8zcmFhYnVlQ0p3Z1NsQWpjWlpKM3dOUVRnY3E4aWNKdE5PaFpZRmtONDVDWmczdFl5U25lbTlSdEd2NmVVTURsSmU4VWoxNERaajkzYmF2UVdIZHRZUTZUekl0b2dUYl9UVGVHb1VzZFQxUm0zcEdySTAwVzhB?oc=5"
   },
   {
-   "o": "ARN News Centre",
-   "t": "Elon Musk's SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWDZyc2lvbFVpUkxlcG5pS1FfejJtUHFTcS1RdFdYWW9yQVBqaEhtb3EzSDFNM0I1QmEwTVpGOFFxUU9hOGJSLVlXWHI2NGNMdU9ab3NfbmYxUDE2NFJHRWlwTDZzdWoxS2VyaFNJUm9Ma19EUDE1cEh4X0tCVHotNG9RbW9RTHdHQW05VTFKbUJtcmJkYW1WMDlPNUVfZ2h3WWx2aVN4WFlTSUN6Z3otajFwel9XRnNTSUZubHAwd1BXQ1h2MkRmeDNTM1FVOVA4UnkzdQ?oc=5"
+   "o": "BusinessToday Malaysia",
+   "t": "Gigabyte Traces Nvidia AI Servers Found In Shanghai To Malaysian Customer",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcEQxSWdrNDVxd01jYXo1NW9PNVVldTNwSW1ROFlWUEhSU2lONVVKUFJwcmhmUEdwd1o4SDE2UHN3N2FtN29tbXFTbnJmSEQ4ZjhveklLakROQVNqcnJHNHdlajlUQ3NqRXk1N0FYMERzSkpfUmIybDNzd0J3bGxDckozYjVneDFzaG9GVnJ6aXBEYlVPVmplLVB3SHhPMlk4RHQtaWRPU2ViTFROTExScUxCcy00ZHpwUnc?oc=5"
   },
   {
-   "o": "Dimsum Daily",
-   "t": "SpaceX denies report alleging Iran used Starlink against United States forces￼",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVZsa2U1U0xuU2NqMnZ2Q0t0NExFYlhkWG5zOVdkXy1oQlEzcFh5R0ZKQ2dhSVlZcWg4bl9sYkFpUzIyZXZGMFRHb3Jsd3pDN1ExRzVpTi1Sbnh6bVlPUjJuWVpPSTFNQVpXTU8xcFY2aXNNdTU2NERMNHRtY0RVV1A2UzBDZTNTUDJaQ05aWDhHWXZjS0JYZUVyWjhkMjNNMjd3dDBrX21DTkV3T1VXQ0lPZzg?oc=5"
+   "o": "Inshorts",
+   "t": "Republicans demand probe into Trump's Nvidia CEO reinstatement",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVTdTT3diNmhBeGJHOHVTTl9YbElHWU11dnozS3drcjlBakcxc3VETTJTRTQwa1dSeFFWWk1OeTJqTWVkVW9UX2MzZjZpNHpqcVZQY0l3SDJDYjZmbDhvLWl2YTZIMFE2eFJBQktSZm5hT1JVYnNzU0NsWS1yWFNyWmVGcVJlb0RYd0NTNUhLeFZJdDZjU2NTb21Ua00zOHRtX3o3Y215a3o?oc=5"
   },
   {
-   "o": "KuCoin",
-   "t": "SpaceX and Tesla Near Historic $3.4 Trillion Merger",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ19aUkRjRkdTNTJHNVN5cTVPT3JSaVVRekMtS2ZPdWxpMHYwamlrSDFrbHp1Y2I4QkphRkFMa0RVVmgybnE1WlRNMElERTFCV0FIem1XVnlaaGpRV3MweFNHOUp4WnlpcXhaMlNJTlJWbkJYXzZtSWdOdHZyUkU3aWRXR1l1eVRDLXZPeA?oc=5"
+   "o": "The Times of India",
+   "t": "Trump Hails Jensen Huang As The Untouchable Kingpin Of NVIDIA's AI Empire",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZjJOV1VHSTZ5RjRGdThvSDVhTlJhenJLZjA0bldWU2UtTlhIZkpyNERBbmtYQlpXcGJzcE1ZV3Y5bkI0azFaajljQU05V3NRQTJSWmFXMnhDWEtOTWhIQ0NYMmpyS2oySVgtXzIybE5JSmNybHFoYllVSFVUWDVvZE1VUEhCVXlPSW9ydlNnOUxjYlJYaHcwRnFjYWJGWFNCTkNxQUhxd1lDUUh6QmkxWnFPTDJmbEhwZndOVVEtUUdTdjc0NHkzVHp4MGU5X0lPVW1faU5mRHktUDFXNmdITGk1aFFHZEtV0gHuAUFVX3lxTE1STmd2OHEzNzFtT05MamFWMjBpV0V6M2lKdzBJWnZybVVXTGNKaHhPQjhFYW42dTBGWl9LZG05UVN6bHA4cTRNMnJxSWptbVlUMFZSU0Fjd3ptOGpOUTFqU3RoaW1GVlNTVm5wLURSeVFGYUc2S25zWWpCZjZnVUFBNk1CMElsSW5ocXk3OHZqQlJuZmNjNFBfS0JZb3hzekUxMk0wNjJSUGxEeTBmXzhnQm5PQmlqV0tRbE9DT0FhSXoycXBDc2JhM3AtSVM0Q3JiX2drOFcwbEduMkZ4Ym52OGxSdHNHcU5HYjg5S1E?oc=5"
   }
  ],
  "en_espanol": [
-  "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ",
-  "VIDEO | Basura espacial de SpaceX llega a playas de Tamaulipas tras explosión de cohete en Texas; Sheinbaum anuncia diálogo con EE. UU.",
-  "SpaceX y Tesla negocian fusión total en acciones, según WSJ - Investing.com México",
-  "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ"
+  "Gigabyte de Taiwán cae por escándalo de chips Nvidia prohibidos en China"
  ],
  "investing": [
   {
-   "t": "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ",
-   "link": "https://es.investing.com/news/stock-market-news/spacex-y-tesla-negocian-una-fusion-total-en-acciones-segun-el-wsj-3945853"
+   "t": "Gigabyte de Taiwán cae por escándalo de chips Nvidia prohibidos en China",
+   "link": "https://es.investing.com/news/stock-market-news/gigabyte-de-taiwan-cae-por-escandalo-de-chips-nvidia-prohibidos-en-china-3945869"
   }
  ]
 }
