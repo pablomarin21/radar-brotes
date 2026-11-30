@@ -1,79 +1,88 @@
 {
- "ts": "2026-11-30T03:55:04+01:00",
+ "ts": "2026-11-30T04:17:25+01:00",
  "fichas": [
-  "tesla",
-  "spacex"
+  "spacex",
+  "wsj",
+  "tesla"
  ],
- "medios": 12,
- "normal": 3.7,
- "titular": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
- "medio": "The Motley Fool",
- "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONUwxWUstQXBfVWg0b0VMYUw1NFc5WDRyN0JwejVVdi0yaWhwdHZGQnNxRC1vR3k3VW55YXRnYklBQTFrMkZ5c1gyWGJXUUpNM3BUTHI4c3k4VkJKWkZGOTN6cmJSUVBmQzIteWQ3ZkNoSDR1QmJzb081bXU0bEx0T0k1YnYtaEd4QmpiMC0xSUI2SWUycWdVcHkwR1pkd0tyYk1fRkpybF9XZlh6UkhrTjh3eS1TV2FjdkFnZVpnWE5uVkRSaWY0MFVsaUN6RHUtUXQ4RTB3?oc=5",
+ "medios": 47,
+ "normal": 0,
+ "red": "investing",
+ "titular": "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/stock-market-news/spacex-y-tesla-negocian-una-fusion-total-en-acciones-segun-el-wsj-3945853",
  "titulares": [
   {
-   "o": "디지털투데이",
-   "t": "Tesla dominates Canada import quota for China-made EVs",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2J2YmMtemdQQkt5Z1pWa2NtUEhfOFAzTFNNcmthSGN0TEZfVGFibEZxckluOUV2MC1rbEJTV19kMWpudXRKemJBSzNuYW56ZEh3UVIxZFNIQmlwcHN2LXMzWU4wWTdRalVIclVDWnJxRy1VTTdSSnJ1U1hKbE54VllrY2s3VzkwYVhfYk1OYUFEWGd5RmxZUWo0VFBpS2h1cWc?oc=5"
+   "o": "Investing.com España",
+   "t": "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ",
+   "link": "https://es.investing.com/news/stock-market-news/spacex-y-tesla-negocian-una-fusion-total-en-acciones-segun-el-wsj-3945853"
   },
   {
-   "o": "The Motley Fool",
-   "t": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONUwxWUstQXBfVWg0b0VMYUw1NFc5WDRyN0JwejVVdi0yaWhwdHZGQnNxRC1vR3k3VW55YXRnYklBQTFrMkZ5c1gyWGJXUUpNM3BUTHI4c3k4VkJKWkZGOTN6cmJSUVBmQzIteWQ3ZkNoSDR1QmJzb081bXU0bEx0T0k1YnYtaEd4QmpiMC0xSUI2SWUycWdVcHkwR1pkd0tyYk1fRkpybF9XZlh6UkhrTjh3eS1TV2FjdkFnZVpnWE5uVkRSaWY0MFVsaUN6RHUtUXQ4RTB3?oc=5"
+   "o": "Investing.com Nigeria",
+   "t": "SpaceX and Tesla near all-stock merger deal, WSJ reports By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGxjTWdCQUdrMGNwYjJqWEFBSzZ0WWJCNU9kb2dxcXlBcnpFcHRRZUtBTHU0Ni1uc3Rib2RmVTNRSXMzMklXS0ZFckpFX0V0eG9ZeHJuWmk4WDllT0dMd3p1YTA5ZUtVVGVva3c1ZzVuUEpTN0JzTjJ6VlBxOEU2N3Y0LXRpa0VBaGR0RlFEczJXRTI4NmtGcXRtR3ZsQldUa0JWdlNoT0RMLTlhRFhj?oc=5"
   },
   {
-   "o": "디지털투데이",
-   "t": "Without Tesla, BYD has few rivals despite shipping 170,194 vehicles abroad",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS1hjQjFPRTJnNXFrTm5oYVRONkNoYWsza2R2RXpCMm1VTlhOS2Jmd2pMZUxUYmtyVGM5Sk12NUgwVkR2d0NEeHoweHBFcWVEbDhKTFlna2pOVlBoTHd4TzJTS2NMT1llNDNSemlCSk5oUWpzejd0dTlFOEhyOC1sdm5RYlkwQVZYdlQ5N3V2UU9CNDViR054SUNqQjNoUTZhZHFqWHkwc29GWWRVc2szRTB5a0tSWUdWSV91cUtlczBXR1h3VFo4azh5N0JUZw?oc=5"
+   "o": "Investing.com Canada",
+   "t": "SpaceX and Tesla near all-stock merger deal, WSJ reports By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnUzZl9Na0l1Nk42UFMwREdBR2p4WHBoWGU4bkYyVU5RejdveThyVmxQTTZOc3dSVGFjbldpWkxRWDRpU1NBOG9xMVVfZnB4dVEyc3JOeFBSeWp5RGtTNjN6aWJKTW1BYlhiY3k4SC1CZ25tdGR0TDItc1ZCVGxNLU5XV0FPaUMwR181SFc0ZmFjd3FNVk5lY1NCdW5PelZHdFp1WVI3ejZQcFlsNWk4?oc=5"
   },
   {
-   "o": "News18",
-   "t": "'Gaadi premium, delivery self-service!': Delhi-Origin Woman's Tesla Pickup In Melbourne Goes Viral",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSmU2VzVZMUlCeW9YNElEV0FIWUFGVUxWMnNYYjFqNGsxVzZVbDNCcUd2RzVtdFZfcmFFcTlucnM1TGlERXMtWEk3T08zUmdJYnh5TWpfdTRKTkpwV3Q0UGRaQVA4Um5PVnNQd2gzUFRBZnBmd2lXTktWZDZSbVZpdDBHNDZ6N01CZWUwaTVhUHlHZmlyQ3IwcS0xdnQ5SW1VOGFOVzQ2cU1BaVRGRW10Q3hCMDZIcnVIcUhSSi0tajFaQWxjRnhUZU5VUU41cFhxbUh4NjdiNllKVy040gHcAUFVX3lxTE9KZTZXNVkxSUJ5b1g0SURXQUhZQUZVTFYyc1hiMWo0azFXNlVsM0JxR3ZHNW10Vl9yYUVxOW5yczVMaURFcy1YSTdPTzNSZ0lieHlNal91NEpOSnBXdDRQZFpBUDhSbk9Wc1B3aDNQVEFmcGZ3aVdOS1ZkNlJtVml0MEc0Nno3TUJlZTBpNWFQeUdmaXJDcjBxLTF2dDlJbVU4YU5XNDZxTUFpVEZFbXRDeEIwNkhydUhxSFJKLS1qMVpBbGNGeFRlTlVRTjVwWHFtSHg2N2I2WUpXLTg?oc=5"
+   "o": "Investing.com India",
+   "t": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTHRXWVozem9zM2U5YTdkSmwwVHNpSXF4V3c3cGV4YnlyLXVqQkQtVDk3NEZUVE9lbGVYaGlvWVpoNHlUSXgwZ3lVN1pJemxfN3VMU1E4QU1PQl94UWk4aUh4bnQxemNVTTAwX3pyZUh3MFdkZ1Z6NUJ4MFBkazlHWmQtbThBaGpZdGJFcGVPUFRUVWZmT291RHg1ME05a0Rjc0ZDaEhVMTdQcjJjRnc4?oc=5"
   },
   {
-   "o": "FourWeekMBA",
-   "t": "WSJ: SpaceX y Tesla cerca de fusionarse; el acuerdo podría concretarse antes de fin de año.",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTlfOE5xWmwxclJRdE5vbUR4S3FTQ21oWjhKMFhnNFZpMU94azBIRkFmY0NQT1d4NlNvOHBKbjhYUW9DekpidGY0RFREVkoxdmF4TUdTY0IwX25SejJrNUVhc0hMQ3l0eVFnQld6WE1ZMHBqOWg1bTR2eFhfc2l2bU5fNWxramd2bzU4MUpjNExVYkpBaFE?oc=5"
+   "o": "Grupo Marmor",
+   "t": "VIDEO | Basura espacial de SpaceX llega a playas de Tamaulipas tras explosión de cohete en Texas; Sheinbaum anuncia diálogo con EE. UU.",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSVdWWmYzVUhGVDBySkxMVE1nalJYbHUtREZGU0Z6dnJkank4MlJnUkdkc0ZKUGxnMXZtZ2NsUlRRM0Nkel9TN1ZQb21QcncwRHFsZ29UYURXQUZDblZsR3VrQTI2S01NdERpVjZKOUhJZExtWUFWYlE5WlljS1FacGU2c2xMSHB4anhnd1A1ZjhaaGRLTFZmTjdKUS1WTGY0ZEZTeEtjWGswZmJ1WW1UeFVDRVlweVBOYlpFemN0VVdJRlVDcUJlaUotSEhzYWtVeXczS1VYSkpnc3pzSzR1ME5pR3BIVFhyZl9xcmk2Nkh6MnFOX0h0bU9BeXlWQQ?oc=5"
   },
   {
-   "o": "BraveWords",
-   "t": "TESLA’s DAVE RUDE Shares New Video, “How I Use My Ear To Improvise Guitar Solos”",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSm42d1RVa2h1YUJpekhqamQyTld6ajBoY2ZpYzY1MjNUTWpvVWZ0VE1KUDl3TTNmcnJiQk9qdzR0SGtKME4tT2J0V3dQengxVzdnUm9BR2I5bkFmSFlBS2YzaDYzYTZWWFVnTVFwdUYtZkMwc0V4VUwxa1JiUS1BZEphVmNBcnRFZ3pSSmpra2YzeXhUY2ltYjl0SEpJWi04cTFEUzNZaUk?oc=5"
+   "o": "Investing.com",
+   "t": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekl5R2Utc2VVWWVUTHpuc2FMaXhtRWFFa3V6RzU4c2w0SlZmbkJscm5LQXRYV1pPMEJka1NreHQ3YmRIc3F3UkFqTkstRVpfVllSeG1idXFqMy1MWTAxZDVsZ29kZjNZZnZEMEVCYzRmcC1vTEJRYnktX0Z1OHBqVEpJYVJLSXJPaWdGTnQyblpSWVEzTWxFd3lXOTB3b3JQdnhSYnQzVGltaU1UdHQxVA?oc=5"
   },
   {
-   "o": "AOL.com",
-   "t": "If SpaceX Buys Tesla at a 30% Premium, a $10,000 Tesla Stake Would Turn Into This Many SpaceX Shares",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OU3hyLVQ1dnY5V0Q3ZExWTTc4RzlRaUFuUS01VlEwZHRoek1MTHFnQXFIdnBBTEVUMEVZNnlsZnludDZsc0JyYzQtRWhyUnhhQ05felVCTFZva2hQUVM2SzJfclY0QWVvMGxWZ0wwQ0xHQzhjY3IzTVBLNnA?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "SpaceX y Tesla negocian fusión total en acciones, según WSJ - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdWNlLVZnX2IzYk1OVVB1NXVQZnFsaFdlRFdZZ0lJWWkyb2tMV01oT3JRcHFSSVBCcXhQTVlCc3FqeVplM0RSbFFSaXdZNGxQakFld012N2pGLWNHbC0tWV9vd3REajl4QXpKTFBRSWMyd0h3ZGZwNmNaT0s4cFRXOURUZlZmQWdReUlxZTBPTURvcW9wczlvY01LZkNjZ19sVFk4MUV4WFMzanZGVGQ3REt5Vng?oc=5"
   },
   {
-   "o": "www.tokenpost.com",
-   "t": "SpaceX, Tesla Evaluate All-Stock Merger Valued at $3.4 Trillion",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBbXV6VE1YWVRUNmdyNXFxYUJOdEFxNEMyNHMtbjJzTlQ5VTdCQlpwYkxsTWlsaDFiQmM2R1dKSldBUEZYVVZreEtqUF9DVkwxQnc2Slludnk?oc=5"
+   "o": "Investing.com UK",
+   "t": "SpaceX and Tesla near all-stock merger deal, WSJ reports By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSU1HdVVqRU53NnJLMkRfVE1sYmhwbmFFWlZmN0U0ZU1PWXRKXzVtUHF1WWQ3YVVmd2JFWmktQjdXZmJRUm5vbE5xMC1FMUFNVzFiWkF3QkRSUnNtZTZOVy1YeWZKUXBfWjVZcmhfV0I2dGFOQlFxRGJ3bEE0WHBmU1VFYTRkaV9FdGZGbWR2Y2ExenY2MDlrbFJvTk5FYV8yNDBFYnJaSDhxWkczMDZj?oc=5"
   },
   {
-   "o": "Pluang",
-   "t": "Tesla shareholders likely need a 30% premium to approve a merger with SpaceX, giving them majority control.",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNVRVWUI2eFpTdlN5QXRPcFk4WUFITUZlUHZqRS1xRFVJYlYzaEwwODVONGZyN3pEbDRGY29XaEh3ZHNieDQ5dnZrTmNuYTJHQTZiVGJzWlhMM2x2a3BJZHZfNEkyTGJlUzZTSmZXeWlhbWQ4azdJZ2x5bEJWbWhPUnRFcw?oc=5"
+   "o": "Investing.com España",
+   "t": "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWkRXMXkxbnhzVDlvRXdtX1Y4VjJFMXBPYThiaVp5X2hrbmZjMVFYRUJ2Z0FpQWdicUN4aXA0YjJXalU1LVdwaDQtWXdNRV9WUnRSbk4yNFk1Z3ZzcERrWGNDMGt5cXl6TE1JOGNuWG95dEd5aTdUaGFWSTJBTk9aejZpZFd5eXg2NTVlTVVYSm1td2RNQlNkcHpCQmtXNjM5MTBxU1ZXcUs1cGlNTk0tYnEzQ1VLb0VTczFWcjl3?oc=5"
   },
   {
-   "o": "Digg",
-   "t": "SpaceX and Tesla reportedly edge toward one enormous Musk bundle",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBqc0pvalp5MFVXbXhUVXpjVVVmcmtTQ2RxVEtEMW5YbVJ0ZzBMV1lqQTJGaU9UZk1IZ0xaM1hrdG9mMGZq?oc=5"
+   "o": "ARN News Centre",
+   "t": "Elon Musk's SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWDZyc2lvbFVpUkxlcG5pS1FfejJtUHFTcS1RdFdYWW9yQVBqaEhtb3EzSDFNM0I1QmEwTVpGOFFxUU9hOGJSLVlXWHI2NGNMdU9ab3NfbmYxUDE2NFJHRWlwTDZzdWoxS2VyaFNJUm9Ma19EUDE1cEh4X0tCVHotNG9RbW9RTHdHQW05VTFKbUJtcmJkYW1WMDlPNUVfZ2h3WWx2aVN4WFlTSUN6Z3otajFwel9XRnNTSUZubHAwd1BXQ1h2MkRmeDNTM1FVOVA4UnkzdQ?oc=5"
+  },
+  {
+   "o": "Dimsum Daily",
+   "t": "SpaceX denies report alleging Iran used Starlink against United States forces￼",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVZsa2U1U0xuU2NqMnZ2Q0t0NExFYlhkWG5zOVdkXy1oQlEzcFh5R0ZKQ2dhSVlZcWg4bl9sYkFpUzIyZXZGMFRHb3Jsd3pDN1ExRzVpTi1Sbnh6bVlPUjJuWVpPSTFNQVpXTU8xcFY2aXNNdTU2NERMNHRtY0RVV1A2UzBDZTNTUDJaQ05aWDhHWXZjS0JYZUVyWjhkMjNNMjd3dDBrX21DTkV3T1VXQ0lPZzg?oc=5"
   },
   {
    "o": "KuCoin",
-   "t": "Elon Musk’s SpaceX and Tesla Near $3.4 Trillion Merger Deal",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSFh0N1JVRGVhS2c4bUxqZWota0FPSzA3b2cxbDJ4Nnc4R1VjLWFjLUtFdXZzbkxEVXNLamx5SmJxSlNEMklLTEgyM1dtMDBBSjdtZzhoODNjVDY4ZU53RU9lRmx2cHVSby1GYmgxZlhwbXBGd1E2bWpVWjdoa1VNbk0yeGhuNlBKUF83QQ?oc=5"
-  },
-  {
-   "o": "El Economista",
-   "t": "Tesla se dispara tras intención de comprar a EMAG",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHY5Y2wyRzVmcjFscXZIOXY4S3FiMW1HdEdyV2tnTzFzWDBRNkVlc3RGajVVV29jcnNBVlZ6NUkwZjdDaVI4bElyT3Ffd012NEt2QXkzZkZVRHFSWU15SW9FVlYxVGVEcnZIOElYb1FKVVA1RC1rNlZPdE9UbjNVOXR3VFgzcGRvRGxfdHI0TDFzTWQ4SWVpWHhPMmptaGPSAaQBQVVfeXFMUEZpbHlINm51WGR0Z2I3TENkcExtdTNxMlhqMUR2czlPQlFzZy1zVjNXVmk1dS1BV004WUhoTDJNUXdjTDhySlF5bkYwMXoxWU1OcUdnUmwyZXdRQURBZDZPdTdZbjNNOFFPSjJsWlRuZlpOWkphTWlQazI0a3lrSmVobzBUQ3llZ1BuT3ZJcEFtVXFlTUVablQ4TE1sS2tlOVRhakQ?oc=5"
+   "t": "SpaceX and Tesla Near Historic $3.4 Trillion Merger",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ19aUkRjRkdTNTJHNVN5cTVPT3JSaVVRekMtS2ZPdWxpMHYwamlrSDFrbHp1Y2I4QkphRkFMa0RVVmgybnE1WlRNMElERTFCV0FIem1XVnlaaGpRV3MweFNHOUp4WnlpcXhaMlNJTlJWbkJYXzZtSWdOdHZyUkU3aWRXR1l1eVRDLXZPeA?oc=5"
   }
  ],
  "en_espanol": [
-  "Tesla se dispara tras intención de comprar a EMAG",
-  "WSJ: SpaceX y Tesla cerca de fusionarse; el acuerdo podría concretarse antes de fin de año."
+  "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ",
+  "VIDEO | Basura espacial de SpaceX llega a playas de Tamaulipas tras explosión de cohete en Texas; Sheinbaum anuncia diálogo con EE. UU.",
+  "SpaceX y Tesla negocian fusión total en acciones, según WSJ - Investing.com México",
+  "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "SpaceX y Tesla negocian una fusión total en acciones, según el WSJ",
+   "link": "https://es.investing.com/news/stock-market-news/spacex-y-tesla-negocian-una-fusion-total-en-acciones-segun-el-wsj-3945853"
+  }
+ ]
 }
