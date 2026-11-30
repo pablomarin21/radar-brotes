@@ -1,69 +1,87 @@
 {
- "ts": "2026-11-30T09:14:44+01:00",
+ "ts": "2026-11-30T09:53:50+01:00",
  "fichas": [
-  "bitcoin",
-  "trump",
-  "liberty",
-  "world"
+  "ibex"
  ],
- "medios": 6,
+ "medios": 24,
  "normal": 0,
  "red": "investing",
- "titular": "El token cripto de World Liberty respaldado por Trump cae un 50%",
+ "titular": "El Ibex 35 sube tras la victoria del PP en las elecciones del 29N: qué esperar",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/cryptocurrency-news/el-token-cripto-de-world-liberty-respaldado-por-trump-cae-un-50-3945701",
+ "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVpoNVdqaUlGSFFTdUhCeUpIbzNNTmhldU5qUnZ5QkpBeWU5amNGWlllcmUtZVFscXBtcW5kV3ZST0U5aDBwcWZrT1R4eVEzR3Fzc0oyS2tULVdBTUI3MjU0UWRGYTRfcHRFdi1wd0taSS1Zak82cmMtUlAzZ1ZrWFczYzVtVHo0MzJuXzVfcGFacWZ4OXhHeFVkQS1PM1pidFItRmVwdEp2R3VGclZ2VXBWbmpXM1B0VjVKNHk4N2VlTTRSbTJGdlQ3ZHctQQ?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "El token cripto de World Liberty respaldado por Trump cae un 50%",
-   "link": "https://es.investing.com/news/cryptocurrency-news/el-token-cripto-de-world-liberty-respaldado-por-trump-cae-un-50-3945701"
+   "t": "El Ibex 35 sube tras la victoria del PP en las elecciones del 29N: qué esperar",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVpoNVdqaUlGSFFTdUhCeUpIbzNNTmhldU5qUnZ5QkpBeWU5amNGWlllcmUtZVFscXBtcW5kV3ZST0U5aDBwcWZrT1R4eVEzR3Fzc0oyS2tULVdBTUI3MjU0UWRGYTRfcHRFdi1wd0taSS1Zak82cmMtUlAzZ1ZrWFczYzVtVHo0MzJuXzVfcGFacWZ4OXhHeFVkQS1PM1pidFItRmVwdEp2R3VGclZ2VXBWbmpXM1B0VjVKNHk4N2VlTTRSbTJGdlQ3ZHctQQ?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Bitcoin se recupera hasta los 60.500 dólares, pero persisten los temores regulatorios",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-recupera-hasta-los-60500-dolares-pero-persisten-los-temores-regulatorios-3944528"
+   "o": "XTB.com",
+   "t": "El Ibex 35 empieza la sesión con subidas después de la jornada electoral",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFhFOFQtMERrYmpNcjVnYTBjU09GblJiRzJFQXAzLUFmOXBMY3JZaDNXNlNIajJ3aElNbzVUYUNXZzcxNlhQV0szVzhUcS1YMV82ZHJtU2Y1SFFNOHpBWWY1NTZIZTRGY2FTTGwwdDZ2YW5FVVN0M0I5MlRmTzFabTF4cXdMdzEwT056NmsyRngwX20tV2FLX0tBZ1k4MjI0ZmV3ZlZfZE1YOWtUQXZfMkQ0a25lQQ?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "Las webs de Ikea, Zoom y HSBC sufren un ciberataque para robar criptomonedas e infectar a los usuarios de iPhone",
-   "link": "https://cincodias.elpais.com/criptoactivos/2026-11-17/las-webs-de-ikea-zoom-o-hsbc-sufren-un-ciberataque-para-robar-criptomonedas-e-infectar-a-los-usuarios-de-iphone.html"
+   "o": "Idealista",
+   "t": "El Ibex 35 abre con un alza del 1,1% y supera los 19.600 puntos tras la victoria del PP en las elecciones",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbmZxbzJLUXI1WlBqMkRaS2hXbjNYd00xRWpEY1E1YjNreGxXOWhLaGUwS0xUQWJEem9uSjZsVEtwRXM1aDRRQWxHVUpmc2xEYzJYY1RPTWw5MmhOMWdvYndwTkwxZExYb0NWMGtOYXdNRnFvOG1TekdxclhPcTFGRl9oN0l2YjNoSEhXcEFVQ3NUNzk1YTNQQ0M2Yi11RkZVc2hsNWNoekd4NFB3Y1U0VUR1M1E3aHF3d1NvX0JuWTJYNnNKUHlfbFUxcGQxRzBqa1lRaGhnVE9xZjBpLUJaNmlJeVB2YUdB0gHuAUFVX3lxTE5VSGs3TjZBWWhudGgtWVZyd3pjZ3loUUJESTdhZEpJZE9wMWtjdi0tYkcycGtqaVY5NTFpUm9BMjJDTVhQRmc4SFFpYm9oajlzX2pUZHFlWUtvU3l4aU5tT3pRQ00wSGxwTzVEckI1WE9VNXVGMmkwbnlEbzBGSjBSclZKVHBXUjhwUmZ3bHpXQ1lKVXg3OUNmdUtFWTVzWVY2WUpFLVU3amhXZVpvQUVMcjVkYTd3X2VkcUw5RUtFQk12dDBrQjhzbVpyekRLZUFkcXM0WUxvempTOEF1MmZDRUxUa3piMmM2dXJZTFE?oc=5"
   },
   {
-   "o": "CryptoPotato",
-   "t": "Bitcoin Braces for a Big Week: Jobs Data, Nvidia Drama, and the Fed in Focus",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSUpPbmR2cjZzXzZPUl9XNWwwLVQxSUhPYThuUzNKcThmLXRCX0dwVTI5RUVQbjRnYzY2V2JRS3pzLWtpWmhIeTZQNjJNZGtRNFJNWVlNU1lPNWlLbUs1WHF2OTZvQlJUQlhNbDlLQlBUVHIwNDV4RnRxa1ZzZzRCWE1LTVZ1WWEyRUs1Sk1DUjZCVzlBcnpJdS1BMUp2YzUt?oc=5"
+   "o": "Finect",
+   "t": "Los cinco valores del Ibex 35 y el continuo que podrían beneficiarse de la victoria de PP y Vox",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjIzcXZrRkU5WWwteE1hSFM0Vnd3NmlJQTItWDNZQjBsZmlVc0t3OU80X050ZldaUE1GY0lzdXh6QlJNeFNGdXZoYmhWYXUzczg3R3FHdGh0bTdqdTNGbFFFbWF6NUN3SjFyMU1ONnYxWXJlRGhzajhwdW5rVHEta0wxZW41RzRSbTZMdDNWWHN2eXZ6dks0OWJTWWFZMi10bGJYVVVUamphSVhIZ1FzMVFFemExN2dpei12eUhDVDR2NVRuSFN6bA?oc=5"
   },
   {
-   "o": "The Crypto Times",
-   "t": "Crypto Week Ahead: Fed Hike, MSCI Deletions, Nvidia CEO Huang’s Hearings, Zero Mainnet",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOXktNEJfNkdaTmE5VTlIRy1tMFd6UGljR3ZvWVRIVzRPVTNQeDIxbnFRYjlHdVVXSEZVdVY4dEt6REt2NExuNmczdDJmQ3d6WFFMN1UyVDNXRjh3UkdDNlhMazFxNURMWUJ3dkdqRk5jdVNteE9ZUEJQSXdhSEpHaDdJNm5xYzhfZVJWeGt4am8yQUJCWDdqWjFGZnQtZDBaRmlRbl9Odzg2ajIzb2lmbkFpc3I0Z1BCNWhNYQ?oc=5"
+   "o": "MarketScreener España",
+   "t": "Este valor podría salvar al Ibex de la quema",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRW9jRGdpQlg2d0ZMM0JTWlU1MmxFWFZjTjBzTmxIdXJpLUFOMXdtQ1dNenpxUThJejZUNGFQb2RaN1l6T0Y4V2YtU04xdUN3d2xqaVdsUGFub0FNeW5OdENtSzNnZ0dMa1M2SFFDNEs1aUUyLUx6VjYtNnp2M0FfRGNSTy1vNUFGRHRrMEI5MUEwTGhMejNHaXBwdEpORlo4UFE?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-   "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
+   "o": "El Periódico de Ceuta",
+   "t": "La Bolsa celebra el resultado electoral: el Ibex sube más del 1% y supera los 19.600 puntos",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdTNuMGR3eTVBLUVxZlVyQkxibzJYUFVjQVFXNmlTN042SUF0ZUpMbjUxOWNTZmFRd0wyRFhXNnpFb1Nsd0dOYzVfakZaYlRkZGZMaTJhTlNqczUzN1ZkSGVTdG1JaWloMDFNUnVLcnQyMDVCeTdxelZob3hnUFBVQ1AxWmFwVXhncTF3YWxPTWRYOVNZZmFpQ2xGN0lzRE9kQXphdnRIOWVqcFNFSmprZkNNQ0ZlcW9zSDdhb0loSldRZw?oc=5"
   },
   {
-   "o": "CoinDesk",
-   "t": "BTC, ETH, SOL price news: Bitcoin climbs back above $60,000",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5"
+   "o": "Demócrata",
+   "t": "El Ibex 35 arranca con un avance del 1,1% y rebasa los 19.600 puntos tras la victoria del PP",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTmlZcktzYjkwSXdUcEhQaDNSS3htdUZOMC1ZQVlCTFhOek4wRlJOYnhnVHo4UTdDTURJX2ZnWlFkRzJRM1Rfd0VQdlhPdnJwN0s3WjktWGJwV2FCY0h1dW5lTEFUbXJVU1hLNC1vYlVIcHJybDl6MlBhMnp3RDEyYTR6RVRmR2QzWE5MMnMyY2xhRF9YYkNEZXJIbEl1TmRSMUoxeEswdzFVb0dBVHFGajBOeHBLSlNDUTNOcVRaNGZDNzJm0gHKAUFVX3lxTE9BNWdLUkZISzdQdUdPRUg2RnRQMVdDd09EVjUyTmNaU21vMUFydWZUY05CWmgzdlVGbE04M0FQWFV6Y1NVQ2ZuUXQySnBwUjVNU2dCT2t3THBiNVFIYjJQWVpSZzFwd0tldUVHUmlwWG93bWNuOHNaWUZIQTMtUGZEV2V5eXZVODN1ck95V0ZJZUNzV01ycFRmYlduZjlrS1dUS3RTcWVMX2Z6VGxDb0ZYd25xdHNZZzl0ZHFEZ2VqOUxtUDI0LTgycGc?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Bitcoin se estabiliza por encima de los 60.000 dólares pero camino de grandes pérdidas en noviembre",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-estabiliza-por-encima-de-los-60000-dolares-pero-camino-de-grandes-perdidas-en-noviembre-3945924"
+   "o": "OkDiario",
+   "t": "La Bolsa española se dispara tras las elecciones: la victoria del PP impulsa al Ibex 35 a los 20.000 puntos",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYnlXa3BHREVSdXM4Z2hVQ0NYMVF0WWZjZlVWb2d0aUJoTUNxaFFnTjR3QUVNY0otOEtBMGFobGhzMExabkdHUGU5UmNkSC1vOWdyaXY1M1FsUlRqQm5hRDZJNWtwZkd6aEpHUkNOUVJmaHoxamVlRUdEeUxOS2NmdXJiRUtfVkktalB4Q0F0Q1EzRkc0V3U5NWZjT284RVpIaUFUOHN1eVJaeDVxWGNJZklRbUI1VHNadXNfTWlya2kxT0xCNWfSAcsBQVVfeXFMT1pJcm53VGRGclJBYWZybWtzbTBEcmwxR3k5Y3BLUFZ6NDE0NkRvYXE3V3prZlVNMElsVjBrQ3lMS1M5MENibFZaendTWjZjdVl4WlhvajRHQ3p4S042TVd6cEE5WXQ0Q19uQ2IyQWRiNDlZck42SHdJVWdSMWNUalB1bV9NRGtndGx6UlZDRk40eklHMDBMSTZVVk1zTGVCbFMwSkNRZjk5S3hpRXdSdzc1Tkh4OC0zNW5ocFZhYnhJRXkxNDZpZ1BwMDg?oc=5"
+  },
+  {
+   "o": "BeritaJejaring.co.id",
+   "t": "El Ibex 35 supera los 19.500 puntos tras las elecciones",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GZWVSVW94ODJRYi1yV0hWOUVDYUZ3OXlpRzVqRTFYa3Z3ZzE3c25OM19oZ1R5TU1oQV8zZVRGdlZDbkpEa09xSGl5Mm01NFc0WUtxX1EtS1g0RjBMeVp6a1YxbVZ3NkNEaTlCTE5UN0c?oc=5"
+  },
+  {
+   "o": "Infobae",
+   "t": "El Ibex 35 abre en positivo pero sin euforia tras la victoria de PP y Vox",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmNvbEJ5RHJaY2h1TFkzajQtQ19OUWQ1R2d2amdKYkp2d1lfeExOU2o5ZVF1QlJqNDRGbUdLd3N0b1FNakZOcjZLZW1RSjRjU0RVOVRQU0xRUURwWWxHRDRYUDR2Zy0tTHVIaXBQUDZSS0ZmLS16REhhRUhuTFJNdWVqWWNRbkl3cnIwYTVtQVJoVXB6LWFmZmhoS2xnVm9iNlFJOFlJVzhzQVA4LVdjLUdpSGIyb3pKSVJDSUVaZlhKckxUeGgyVGRn0gHkAUFVX3lxTE5YNkxXMXpjQTN2al92U2VISzE2WWk0bGFfLTBWVjhjd3RKVVI4UEJOalpodllIazBfWFlRVFZQNEE4VWpyd1RQWm16T2hMUk1IdHVQd05wWE1fbzRnTWV1Z0ZxLUpnSGRRYmRXRDVQbFVlT3B2dHd3UmlleUZ1ZG1saDV0bEZvaTdJZENNbXljS3Nxd2lsMWxwWHo1UkZOSHlCX3lPSW45VndvMjhPeFY3Nm1ad2Uza0tzVnVCeDhoV2dqRUNJY2pNalhIRjN4X0VUUWdFR0RBZFo1NEF3ZzVFdFA5ZQ?oc=5"
+  },
+  {
+   "o": "Europa Press",
+   "t": "El Ibex 35 abre con un alza del 1,1% y supera los 19.600 puntos tras la victoria del PP en las elecciones",
+   "link": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-abre-alza-11-supera-19600-puntos-victoria-pp-elecciones-20261130091858.html"
+  },
+  {
+   "o": "TradingView",
+   "t": "El Ibex 35 abre con un alza del 1,1% y supera los 19.600 puntos tras la victoria del PP en las elecciones",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96QUJmYlY0TVNyV0o4YXBpYkxVTUFRaUdxWVNLXzlsOEtCMXVkSFJDaEdMc2RiSGNnLWNjSEtQU0o3c09GY0J5LXpUMHNoMktVWFZOQUxBLU13bmxvS0tteWg2UHhqS0IwdFI0SA?oc=5"
   }
  ],
  "en_espanol": [
-  "El token cripto de World Liberty respaldado por Trump cae un 50%",
-  "Bitcoin se recupera hasta los 60.500 dólares, pero persisten los temores regulatorios",
-  "Las webs de Ikea, Zoom y HSBC sufren un ciberataque para robar criptomonedas e infectar a los usuarios de iPhone",
-  "Bitcoin se estabiliza por encima de los 60.000 dólares pero camino de grandes pérdidas en noviembre"
+  "El Ibex 35 sube tras la victoria del PP en las elecciones del 29N: qué esperar",
+  "El Ibex 35 empieza la sesión con subidas después de la jornada electoral",
+  "El Ibex 35 abre con un alza del 1,1% y supera los 19.600 puntos tras la victoria del PP en las elecciones",
+  "Los cinco valores del Ibex 35 y el continuo que podrían beneficiarse de la victoria de PP y Vox",
+  "Este valor podría salvar al Ibex de la quema"
  ],
  "investing": [
   {
-   "t": "El token cripto de World Liberty respaldado por Trump cae un 50%",
-   "link": "https://es.investing.com/news/cryptocurrency-news/el-token-cripto-de-world-liberty-respaldado-por-trump-cae-un-50-3945701"
+   "t": "El Ibex 35 sube tras la victoria del PP en las elecciones del 29N: qué esperar",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVpoNVdqaUlGSFFTdUhCeUpIbzNNTmhldU5qUnZ5QkpBeWU5amNGWlllcmUtZVFscXBtcW5kV3ZST0U5aDBwcWZrT1R4eVEzR3Fzc0oyS2tULVdBTUI3MjU0UWRGYTRfcHRFdi1wd0taSS1Zak82cmMtUlAzZ1ZrWFczYzVtVHo0MzJuXzVfcGFacWZ4OXhHeFVkQS1PM1pidFItRmVwdEp2R3VGclZ2VXBWbmpXM1B0VjVKNHk4N2VlTTRSbTJGdlQ3ZHctQQ?oc=5"
   }
  ]
 }
