@@ -1,90 +1,86 @@
 {
- "ts": "2026-12-01T00:00:16+01:00",
+ "ts": "2026-12-01T01:03:16+01:00",
  "fichas": [
-  "bloom",
-  "spacex",
-  "energy",
-  "texas"
+  "nvidia"
  ],
- "medios": 12,
- "normal": 2.7,
- "titular": "Bloom Energy spikes late as SpaceX said to use company's systems at large Texas data center",
- "medio": "Seeking Alpha",
- "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMG5mSHdsZUk1UkdWOVVxR1RhU1VuS2VrRUQ0ZGNZM2V1SGlWMmh0OEJ0TmRlU0VtOXJfWEItNERBQzdNTkNJZzhJcVhDX0dhMm5hbzhwV3FTczBLcFp1dDRSb3o0UjRzNGtDSk9EZHRiYXRjdVVPV0RQWWdIUjBDZWRXOTlqNkJkQU9LQjhMY2ZHR3hKM3JkU0h2YXI0bVcxUEMzbm9vNzU4U1NWRWQxVl9KVFlTWjFUdi1LakhheHZncVhYNDdJ?oc=5",
+ "medios": 110,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Los futuros de las acciones de EE.UU. suben tras las pérdidas de noviembre; la atención se centra en Nvidia",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaVprREFYOTM4UUwyUzZDU1ZkQURITVFOZnNlUUhJaTNxbXJBVWt3ODNGeDhyb04wYjFnYW9YTEpTd3hPeUY0RHhDTkwyamJ3WVBFYVdQZDBrOWpFcGpFNHlLTWR0YXJEZkhLdzFkTXY3azVoTFF4Q29QV3JWcE5wajlkcTZLV2g2MHd2bG5WZTJ6eDFXR05aLTFpRnlGbUNoeDk2V1VxSlN5bG9pejFtUXNxU0FIMHRUT2E5VTROWHNJVHZZb2ZXWkcwYk91emZtV1hNVV81ZkdLVWZ4b0I4V0RfU09yNUlQUzRXTy1ncUk1UQ?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Bloom Energy se dispara un 18% con SpaceX como posible gran cliente",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1hMSEtnTkVpVGVPdjduVllvTEQtQTZFbkc4YjdsLWMzaHBpc2IzUy05NEdUcXhweUxoU2kzM2Q2TVNNWnNSbXlKUlRjcnlfeEtYQkY4NDBlNVBtVnYyNnM3SnpxUzIxbHlsQVJlRjFNOG1USEVCY1dzamdGR3prTlVmSDB1SVZwNnZxTUFGdTVtNGFfVWpRM3FNSE5KREwxSDdidkllaTZHTmNWY1ptRWNQMkJZU0M0X2FhTENObw?oc=5"
+   "t": "Los futuros de las acciones de EE.UU. suben tras las pérdidas de noviembre; la atención se centra en Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaVprREFYOTM4UUwyUzZDU1ZkQURITVFOZnNlUUhJaTNxbXJBVWt3ODNGeDhyb04wYjFnYW9YTEpTd3hPeUY0RHhDTkwyamJ3WVBFYVdQZDBrOWpFcGpFNHlLTWR0YXJEZkhLdzFkTXY3azVoTFF4Q29QV3JWcE5wajlkcTZLV2g2MHd2bG5WZTJ6eDFXR05aLTFpRnlGbUNoeDk2V1VxSlN5bG9pejFtUXNxU0FIMHRUT2E5VTROWHNJVHZZb2ZXWkcwYk91emZtV1hNVV81ZkdLVWZ4b0I4V0RfU09yNUlQUzRXTy1ncUk1UQ?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Bloom Energy se dispara un 18% con SpaceX como posible gran cliente",
-   "link": "https://es.investing.com/news/stock-market-news/bloom-energy-se-dispara-un-18-con-spacex-como-posible-gran-cliente-3947120"
+   "o": "Investing.com Australia",
+   "t": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTjdsSUNmU1A3YlRFYUFIek9NY1BxcTJ0Y0FrU2tDNW9DeTFxWHk3TXUxdVNab2xHUC13VUFPZTR4bXJTb1BYUTk2b21sQ1FuNEp2Q2JIdV9ybTF5Rmx3dzFpbmN0UzdjSmtDWHBCR3R0cHlzTVNIT2Y0cVlGTGctSEtxYXV3N3RILVdhdHBTNGtnd1A2bUFRZlhSOEwwVnY5SGxTWUdpT3A3VGNVNi1wNExSTkJBYTNiSG5NcDl1NC1qUWNPMmRJ?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Bloom Energy soars 18% as SpaceX emerges as potential major customer",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnZlOXVoNmkzZ2ZyeC02M2c1cnZmT05PenIyb0w4eTZnLTRVdHZiY0FNUmp0MmYzdzFvMGtzWnBjZnNwX0dfMXctZDJQQi1qWVh0YTZOVC1KWGM4WXF5SzBERTdFZ09xRzh1ZXl5bTNwYllvamM4NHFtN0RFTHI0bVRBODNUOEE2SE5iUHlKNFRQbHdHVy1tY0F3aXZOUFBuWHBkWUx2LXlWcDdFbzR2QWdTdGo4YzBkanJGNHJtU2JxQQ?oc=5"
-  },
-  {
-   "o": "Bloomberg.com",
-   "t": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHRnLXRNbC1Qb0hhYUNoekMxbHRabG1vcGdPMFZzSmRqNVVpcWtrdGRpUm5fb0s3MWNEazFXU19seUdmUGlkRWtDSnlUUjB0UU1rVEhJbktiazQyVXpzUF9pQTBmejdDeVRGVHlLWGFhNk9zNk04aDVva1h1RWViODlKZmdndzB6VWhmNXVpdkRhUVZSOE9MWFoyYm04aU5GZmMtNFNZbmoyMnlWUUZ2bVQ1R0I?oc=5"
+   "o": "UCV radio",
+   "t": "Trump defiende a Jensen Huang antes de su comparecencia ante el Congreso por el caso Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTF0TDVOS0U0Z3Ayc1E3TW0zeE5vUmxnY041Wlp2dWIyMFB2d0N6dmx6R09RTVJKak1PYklQaE9Jd3hteVk0MWZzRmVCa0ZiOHVmdXFBdjBXM0RBRTc3NHlWajR1X0ZSdE5tMEFTWUFBc2x2cmhrUVVYVDFHX283eWJRMF94cDNwbHFTRjdRaWY2VlBNb2MwelZSVHpyQjhsVXZkTTN1bFBvekVsZnBpVFkxS1JpbHdX?oc=5"
   },
   {
    "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Bloom Energy sube 18% con SpaceX como posible gran cliente - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd3loMEZ1cWdKejJvMUVRUjRpZDNTOEVZVGRJckxhUm5KUDFFcHdVUVRLcUdZXzRtTUIzMl9NVHU4eTJHQ1U1Uk16M0duM0dJNkZfeTBfQ3g0enlrMmo5NjZxNXhVTGhWRHRRZWx2M3I4c3hQdFo4Y3RRS2xndzZsZHVkLXRYeUZvRFczMjczM29GTGJiX0VWM2F5bzdJMTdGWlcwdDN1ZjRZODJKOWY5ZXNNNA?oc=5"
+   "t": "Futuros de EE.UU. suben tras pérdidas en noviembre; Nvidia en foco - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY2NSTFZwLS1HTF9CYXlXZW84VkhTY3JnQmdqNmZLOS1oNGtLbVROVDcwaUNGdnpJekJDZVNsN2gzUUtva1hwX3lYTTJYVkYtWk96ZzlhZGlZWk9RcGx0N21xcDI2ZnNzM2EyQ0JZSEFSMGsyd0lCUjZmcHZpcGw3VTNNN3oydEctdlZsekk3UzF0VDZRc2hkbE5GeE5tazVFcEpFM2x2UDh1VGNyak02VG1kYVhrUFRFVmpB?oc=5"
   },
   {
-   "o": "Seeking Alpha",
-   "t": "Bloom Energy spikes late as SpaceX said to use company's systems at large Texas data center",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMG5mSHdsZUk1UkdWOVVxR1RhU1VuS2VrRUQ0ZGNZM2V1SGlWMmh0OEJ0TmRlU0VtOXJfWEItNERBQzdNTkNJZzhJcVhDX0dhMm5hbzhwV3FTczBLcFp1dDRSb3o0UjRzNGtDSk9EZHRiYXRjdVVPV0RQWWdIUjBDZWRXOTlqNkJkQU9LQjhMY2ZHR3hKM3JkU0h2YXI0bVcxUEMzbm9vNzU4U1NWRWQxVl9KVFlTWjFUdi1LakhheHZncVhYNDdJ?oc=5"
+   "o": "Investing.com",
+   "t": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNG90ejR5MXIwM3pSeDA1VVNNajNkTUo1dzg2NDAtTmpQQ3dfaTJLblVDVlFRLTNOWU5kTXd5VE5JaENWRmwzRnlBUUtUdHNOVHlhWkVaOFV4WGsxRGJZSEg1YjV1M21OSnQ1dWhSUzdJQ1dOREYxY3JPX1c4UjM4bFVFZ3pRSnhZaWtqM1BBMjQxU1JEbFhERUxIbEE0MWNTY1VLYVZNM05vZzFIUlhDOGZ1aFRUOW9SRnZlaktXT1dNNWJjai1aYg?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Bloom Energy spikes late as SpaceX said to use company's systems at large Texas data center",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZVZGYjktbVpLWWdzRVpiOXNndUlqNjhrYXNQZDdHb014TTljTm83eUdIRHJublBPellrMjBSa3VBYkVmNU1TTGVLY3FCZXp6Z2lncEZKVFNYNERHOEs1Y1dfdlZmd2gwazRSVnN4OEFHREc3bkt5Vzg2anVNbWtNSlhnT2g5MEx4bjFfYjhTWjlQRUpPeGJaOXBwbGhqQlZtcnBncEVyZVFRQjVJTFI5aW5lSFNvcHhaRzZKcV95WHlvTFhtcjhpVDN5UWdodVZrMUpyUkRVd1p6dnhybDlwNXNVWEdIbmN1Znc?oc=5"
+   "o": "Newsweek",
+   "t": "GOP Senator Set to Grill Nvidia CEO Says Jensen Huang Has ‘No Credibility’",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNENNa0l6bjExaUpRdm1KeDc2YS1USE5ZVHlhWHIzaDVOVG9uQlQ5RElqTlZnNzBreXduNk5YZkJiaDBaODNHOHJTa2NXZ1BmTmY4WnAxU2JlaW1LX1lDQTBNWmI2TWxaNjI2aUE5djJTaEFkMGVtXzFIdkxZU2tZWWxOX0wwV1E?oc=5"
   },
   {
-   "o": "Investor's Business Daily",
-   "t": "Bloom Energy Stock Rockets On Huge SpaceX AI Data Center Order",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdjZCbmZab2EwMzE4N1JscktTdEFuTURHa2tIdU9hRzhoTmlTZ1VieV9kWm5fbFFreTZCWjVjSE5LWjBFZm8wa3hqa0NpWDZ0aGlqVy1TUjBseDgwakc1bmZmUmJieWFJLWZJM2lEdl92b2w0MkNZclRQNFVfOTNjX1hYNmpKNURZcThLb3B3R0pqdF9TVkhhYQ?oc=5"
+   "o": "Bloomberg.com",
+   "t": "Watch Rep. Ivey: Huang Shouldn't Have Been Reinstated at Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSy1SdTE4MTk4dU5BUzZRSWZyZmgwbEc2a3V6eGtWX2NhU2tiandDWXAwWkdqOG5peXNJOHFqakRqWGVYd25NRWx0Zm5WTHdfcFVJc0llWUNaM2hGYVBUc0ROSkQtTkVNMVlxbWdmbHJzNGVsZThyUHhYWDR0TUdQQnMtMmZPU1UzQnBOLUFIRU8yMGttWjg4V2xOdEtwcHdoYmY4ZkRZb1U?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "SpaceX Taps Bloom Energy for $24 Billion Texas Data Center, Shares Soar",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeE1jQjI2alBXUVdlTVM1WVhqVXZNZjZHT1NFZ3NjNTlTaFBLWUFLSzJfcDJQRFl5YXJsRklFNnMzb3JERS1iWjdfUjA4V0FwMUF2MGNEelU2VzBtVlRkRTRma08xaWJPUGxWRExMbkZobEFnbTFRcHoxaklENmFtY21PVkc0cm52NTg1OEFWM3hkQVA3UnNxWFIxU0UtZ2pER29GRDlfckI5a2pJckRHWEpMS2R5OV9vUDl0TzlqTGFJRjMtSlVpWUNB?oc=5"
+   "o": "Manistee News Advocate",
+   "t": "Nvidia y otras empresas presentan planes para ampliar fábricas de IA en Israel",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFJsOW55TFBlOFhVLVBhelU2a1ZJbTZpZWxBSDAxaGxKMFpPaVkxTTl5aTQ4ZDNGdUNpa201Z3hrWVNoSDNnOUVBYmctdFJyNUNyT3RCdVlOZFktU2NhTjZrb3phNE9hS09FWVpUOXdUWEN0LVNpd3FQNzE3UXZhRWF4OVgtcnVYamFIZ1NWUU9NemhualBKdC04cDVNYkNDeXFSVGtEWQ?oc=5"
   },
   {
-   "o": "Barron's",
-   "t": "Bloom Energy Stock Soars. SpaceX Could Be Its Next Big Customer.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2JqdGphY3ptOHVNLTdMQVZNbGZ3NGtKcXlGbi1ZSjhTaVBBbGJvWUhSVDF0SzZZOW9pSjE0UTB1VzhtOVd6clZyUnRMRUw3ZDNmU2lkcmowTS1NbnZfb2hIRzM2QlY0WWNSY3V5TWZVcXhITmxIMnhEQlA5S1VIWU05azQySzFuc0E?oc=5"
+   "o": "NBC News",
+   "t": "Nov. 30: Congress Questions Nvidia CEO Jensen Huang; And, Can Israel Break Its Political Deadlock?",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa1dNaXZ3SThDS0RzeDcxaHl5M3I3UTIwTjREdkdOZ3g4ZDVOWHJMZ2NhQlU5OFF2aThLTnY0Q2JfY2lBcG9lcFhFVncyOGZrcGVHMzR0WHlaYXByTUNtNkxpczV3Zm1VeWgtb1JXRmlTRDBDTUJSQ2p4U3lEbkk2Q1pvZ1FLb2ZlVl9USlNfSnJBbjgtYlh0NWxlcGtjX1QtY0NWTHZIenF3N3dYM2ZiQjRGYmF0TmlIQWRucGJXaW0wdzUyN3F1MnI3UF9OTXRVM0E?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "BE Stock Leaps As SpaceX Reportedly Chooses Bloom Systems To Power Starbase AI Campus",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQc2JVN2xWaHh4S0lBdC1yRXlIeTZ4MDJ0MFNEMEJvOUhvTkhVa1BrRjFUQ1I0MEhENnJRZW5td0JSYkJGQWpHNkdDTEJJRGQ4cDRsMVFqenV6ajNIOTRKN2xRRDh5b3dtRGhQWFZ5RTc3LTlOWEhkb2VBRDFMaW1TRnVOb3V0UERPLXpFc1VxY1ZLbVZFYURkSEhzcTF3OTR4eXZqWHAtYlpOS3N2aW54OXJYQ1lYOEU5MS1yVng5TWpZcXJqcEF6NkRCQkpxNjRHUHhSZ0lrSGhNR3IyWG1N?oc=5"
+   "o": "The Detroit News",
+   "t": "From Nvidia to the Lions, readers weigh in | Letters to the editor",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlFfR1loX2F3NDI5eE80MlgyazNYaGRRZVdWaFVjUDZHT1ladEFneFUwZDF2bThwX3ZXZTQ2SmJqbkhKODk3MTREQVpjRXRqLXktQ29iazExMXp5R0VUalV4SEZLZF9XYlM4UUZYY05nRzB2a2hLNDdmM0RtV2p1eHlESDNwTFhMMnJQOVRxSHdHSGx1QkFPeEplWWZrVEswVjZhSzhQWm5CdExKaDJQVzh2WXpkdy10dHN1em5mMEhzNzE3cHVzSWI5am9BOXQ4NmNj?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "New York Stocks Rebound as AI Fears Ease; Anthropic Jumps 16%, Bloom Energy 18%",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UZ29scWx2bi1tNG5XYmpxNmg4bFp3dVRydUxGZFVkUzFjeWp0c3lSY0dPR29PdHNwejJtS0RXa1VudTNKZlFoMWVLU0xVZkFNdjRaS19TVEx5T3BhQWIwelFmZVNZRlJYTXZ2cDFVTjFZNW9vRUE?oc=5"
+   "o": "The Star",
+   "t": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMFYtMEZ0VW94YlJLeUtNSVdrdWhlbS04RDRGT00zRXVjeFBKU1B1OElOenZoa1JaMlVEVjE5U1hkRTVDSDlEZVRKUXFJSnZ0S21yeEpvWC1kN1Q4UWF3emhNb0xBOEEwZTUwNlJ1cXFibF9PdVcxVmFnMm5ZVFQxYlhQbm9YSXlYUHVHZzJrSzVFYktqdzZzaVo5UEVFQzBxYU9aT0hSc0FMNGJhMmpQQmk5QXcxYlFpYkxuaUJkTEpMUi13cVVGeEowbHhnTllZWXR3?oc=5"
+  },
+  {
+   "o": "PBS",
+   "t": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXJFanRqaHJCbjV1T1ZnMUNUNHNvOWJaQTRVc09zd3k3MzdNRE1OSERWR0RORHd4Vm5FdWd6dU04R0JEY0RXZUIwanptYU1MYV9xdlkwa3o2Y3I3Q0VkOWUtdGVPWUNBeGRKcjJBMS11V05YTGNodlB6eFUwUUlMM2V4SW44WDBrSHcyak5ucElITnFjRzFvZXZ2Nm9tclpjbUsxc2hJcFZidw?oc=5"
   }
  ],
  "en_espanol": [
-  "Bloom Energy sube 18% con SpaceX como posible gran cliente - Investing.com México",
-  "SpaceX recurrirá a las pilas de combustible de Bloom para un centro de datos de IA en Texas, según Bloomberg News"
+  "Los futuros de las acciones de EE.UU. suben tras las pérdidas de noviembre; la atención se centra en Nvidia",
+  "Trump defiende a Jensen Huang antes de su comparecencia ante el Congreso por el caso Nvidia",
+  "Futuros de EE.UU. suben tras pérdidas en noviembre; Nvidia en foco - Investing.com México",
+  "Nvidia y otras empresas presentan planes para ampliar fábricas de IA en Israel"
  ],
  "investing": [
   {
-   "t": "Bloom Energy se dispara un 18% con SpaceX como posible gran cliente",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1hMSEtnTkVpVGVPdjduVllvTEQtQTZFbkc4YjdsLWMzaHBpc2IzUy05NEdUcXhweUxoU2kzM2Q2TVNNWnNSbXlKUlRjcnlfeEtYQkY4NDBlNVBtVnYyNnM3SnpxUzIxbHlsQVJlRjFNOG1USEVCY1dzamdGR3prTlVmSDB1SVZwNnZxTUFGdTVtNGFfVWpRM3FNSE5KREwxSDdidkllaTZHTmNWY1ptRWNQMkJZU0M0X2FhTENObw?oc=5"
-  },
-  {
-   "t": "Bloom Energy se dispara un 18% con SpaceX como posible gran cliente",
-   "link": "https://es.investing.com/news/stock-market-news/bloom-energy-se-dispara-un-18-con-spacex-como-posible-gran-cliente-3947120"
+   "t": "Los futuros de las acciones de EE.UU. suben tras las pérdidas de noviembre; la atención se centra en Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaVprREFYOTM4UUwyUzZDU1ZkQURITVFOZnNlUUhJaTNxbXJBVWt3ODNGeDhyb04wYjFnYW9YTEpTd3hPeUY0RHhDTkwyamJ3WVBFYVdQZDBrOWpFcGpFNHlLTWR0YXJEZkhLdzFkTXY3azVoTFF4Q29QV3JWcE5wajlkcTZLV2g2MHd2bG5WZTJ6eDFXR05aLTFpRnlGbUNoeDk2V1VxSlN5bG9pejFtUXNxU0FIMHRUT2E5VTROWHNJVHZZb2ZXWkcwYk91emZtV1hNVV81ZkdLVWZ4b0I4V0RfU09yNUlQUzRXTy1ncUk1UQ?oc=5"
   }
  ]
 }
