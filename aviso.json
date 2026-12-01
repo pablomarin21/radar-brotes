@@ -1,60 +1,76 @@
 {
- "ts": "2026-12-01T08:39:42+01:00",
+ "ts": "2026-12-01T09:50:35+01:00",
  "fichas": [
-  "aranceles",
-  "pennon"
+  "november",
+  "tesla"
  ],
- "medios": 6,
- "normal": 0,
- "red": "investing",
- "titular": "Los ingresos de Pennon suben un 8,5% por mayores aranceles del agua",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMl9fdVR4aENuZllGdDZBTXFRamw4anFTVnBJZ2RNQWN2bTc0SDVWNGllMVJlUWtza08zdk1jUGQ5S0tKVEtTSkhmSUpjcjBjVy1rQ3I1NHBjbWVaWElYUXRxMWlWWEVVMXk5ck0teXJUR1pURVdld0x3NHN1bjNXUHNBbDlHeVY3OUxJdTE4YmljWnpMS3lBcjBtYVF1RVJ6WF9sMXgtOWgxbGVITTFGTGNB?oc=5",
+ "medios": 12,
+ "normal": 0.5,
+ "titular": "Tesla new registrations in Denmark rise 40.5% year-on-year in November",
+ "medio": "Reuters",
+ "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWhfbW45N1JXTUdhSkF5SVk1aUY3dEpiN0NQSzlpcU91STBnNjROQUNqN3dxQVhNa3hKS0pfd3hXc1JmQjNrQUM0azJ1QTdaeXpoLWk1eERvVTYyUGNURTgyN2d4VmR4SmlsNTFyb2t4VUNtQ3N6c05EYnRvbmNQWk9pWnpiYl9Qdmh2MTFndWVzejNRWDBKWEpuOG83SUNmcjBvOXdrWQ?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Los ingresos de Pennon suben un 8,5% por mayores aranceles del agua",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMl9fdVR4aENuZllGdDZBTXFRamw4anFTVnBJZ2RNQWN2bTc0SDVWNGllMVJlUWtza08zdk1jUGQ5S0tKVEtTSkhmSUpjcjBjVy1rQ3I1NHBjbWVaWElYUXRxMWlWWEVVMXk5ck0teXJUR1pURVdld0x3NHN1bjNXUHNBbDlHeVY3OUxJdTE4YmljWnpMS3lBcjBtYVF1RVJ6WF9sMXgtOWgxbGVITTFGTGNB?oc=5"
+   "o": "TradingView",
+   "t": "IXIC: Nasdaq Gains 1.4% as AI Stocks Rally, but November Ends in the Red",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVl0RlRrRWVKWFk3aHltdlF3M0lsZXRaRzROTUtKRGVUWHItTk1wMDBOekF2NGl3dldmMWxtWU9oamdoa09wLVd4X2hGcFFvcW5MYlRzYTZRYVB3ZktPaTNtLUpDTUZlWG44aU05ZjROUEVjc2hBTkFIWFFpaW5LYTl4VU9QV05CaW8zTGE0MGRqa3g2VmtOZ2RSVkNoem5jekt3Ql9qMjFMcXUtTG1aNnRMUjJVSEVnMzlYUFRzVkJzMVowNzRDclU1QQ?oc=5"
   },
   {
-   "o": "Investing.com Nigeria",
-   "t": "Pennon first-half revenue rises 8.5% on higher water tariffs By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcllydUpiOC1OT2JqTjVBM2tWdThxbVVGTkdHNGRVdG82SEhOTlNYd3hPNXRfdFhkNWpsZktmTnA5Ym9xVjZFTWpkZEdfdVNBS29fVHB0aVVTZkhlNi1Ca0UySXlNLXRKNm9OdGNPd1g0ZmZrY25QVV8yeTJfTUhRMGh0SW1JUUk0QzZfM0JvYjgwNVFvRWJpakJWejVkRnlKTzdKUVRJQQ?oc=5"
+   "o": "TradingView",
+   "t": "Big Tech's November hangover: Nvidia, AI stocks among Wall Street's biggest losers",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUzJTUXRZbFl1bXk0Y2F0VTdqX01MdHVmd2hxMlJEY3dsZUVkclZpSzk0TVhIckZ2VFZrNS1fYWwyV1lWWFZXV3RxNjBZc3hOcGdlZWhZTGRUTmFFRUZacTZmR3F5bTBUUGFQWGs2ODdFNnFvY3QzT3lNVVEzMlBjTzltcVFMczhteExrYVM3UmJKZkFvWWlvc3JPcTNfZzk3U3hweVUzMUVDcTFvV3ppWS15VlpPeUYweVplcXk0amVIUnRCQk5palNBZVBWU21kM0p2bnh1QzFtT0E?oc=5"
   },
   {
-   "o": "Mezha.net",
-   "t": "Los demócratas sopesan derogar los aranceles de Trump y decidir cuáles mantener",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGtRZGF0ZC1WWmNSNUdKRGNUQ0FMRDlUeURqWC10VTNhRnh1UXBIUUZ0bW8wMXQyOVhUTVlhUWtFbDc3RmxFSC1BTWxkTXJwb0VSRDdqelhOT09PRmduYkJLaDk3ZG5LWHZUZWxPVWEyWndld05iZGdmM01iaG9JWlcwOVNTdFZZRGxxaVNjVm5JZTZURHV6QWpwTFBLV1ZwODJnUA?oc=5"
+   "o": "Euronext Markets: Real-time Stock Market Data | live",
+   "t": "Tesla new registrations in Denmark rise 40.5% year-on-year in November - Euronext Markets: Real-time Stock Market Data | live",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1BEN3RPclZNRjByRlg0OU9sNGwyN2NrdWU3eGl4T05yT1dEZi1MR2UxY1d6c2p0Y0dPVnFPeEJLRDl4Sk10Rk5NVk91RFg4dWRHY3kwZXhhZ3dIbE5TLUtObVFMeEJ1SDFpUEZQZjdnV2dHckdubDhPR2FlemxiOUhhcU5mYS05clpuRE1oOHdCbFlnMldBbkQzYnZXQkNwVlJJLVln?oc=5"
   },
   {
-   "o": "Mezha.net",
-   "t": "Democrats weigh repealing Trump tariffs while considering which to keep",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVNyV0dDdkhOOEN2NW56Q2ZfclhUZlk4XzROY0VOa3dhQ1lvNV9keTNwZU10azBHY2xsSnpHbUhOUWRlZXBwTnJpeTJSV2czc19zR0dUNHVZWEdUX0gzcEF1OWRaRGJYcHAyaTFuUmh5ZG5IeC01N3NrbEJkNXY1aElnUEh5ZG05elg2TA?oc=5"
+   "o": "Reuters",
+   "t": "Tesla new registrations in Denmark rise 40.5% year-on-year in November",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWhfbW45N1JXTUdhSkF5SVk1aUY3dEpiN0NQSzlpcU91STBnNjROQUNqN3dxQVhNa3hKS0pfd3hXc1JmQjNrQUM0azJ1QTdaeXpoLWk1eERvVTYyUGNURTgyN2d4VmR4SmlsNTFyb2t4VUNtQ3N6c05EYnRvbmNQWk9pWnpiYl9Qdmh2MTFndWVzejNRWDBKWEpuOG83SUNmcjBvOXdrWQ?oc=5"
   },
   {
-   "o": "Traders Union",
-   "t": "Malaysia warns U.S. tariffs on goods could reach 28%",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSHNqWmUyTU56UFNYYWlmY3A2OTZaRGdHQ1U4YTVXZDVub2p6M3AzblBINUZILW5fdEpoQUhESGFuUXdUdk00UmhfUDBOamJLTXZPai1kN2ZrVXBLdDJoWWlNT01ZQTMwZWpVZWQ2dEd3U05JN3c4X3B2My1OalB6TnJsREFoalE1MzNGVFJCanFaRXJoQUN0SXIyYXZfRWc?oc=5"
+   "o": "AOL.com",
+   "t": "Tesla new registrations in Denmark rise 40.5% year-on-year in November",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZTExY3NFbGhJSEd0b0xrRHdxX2llVWQzbWRxSHlWZUl6eTh0ZXRkTUpFQlFNbHhpR3VudlN6VGctQUJCbDR1eEZjRE5hRDIzRW1TaGFpeXloY09pQjdPT0VUMDU5NkhwSlNyc3h5bjl1ZDhmOXNGVW1JSnZ2NHRaamFlTV9iQQ?oc=5"
   },
   {
-   "o": "ACEA - European Automobile Manufacturers' Association",
-   "t": "One month left to avert damaging tariffs on European EV exports to the UK - ACEA - European Automobile Manufacturers' Association",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVVdkWWZwTjQtYnB6OEM5Yy1SdHVRQ2ZWeGVwcXNwZ2lHeEMzZ0ZlUnFmd2c1WWFMLWhjS1RpczJ6X2ZiaDIzdVVUOHNYSkQteTlnX1JNMXpab0wwTlpZZkRBQjE2d3EyRzBBemtZUXBibm12VEFidTJQMFNpYkRpczJZdG5TQnI5Zl9hdjZ2NUlxeU1HcFVBamJJT3JYN2pkQndINkZzNmhxVVlpcldN?oc=5"
+   "o": "Global Banking & Finance Review",
+   "t": "Tesla Registrations in Denmark Jump 40.5% YoY in November 2023",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUhiaEg2eVJZN3h5OVFNU3lRV2tCYWtBNWpVMW1XRGZnd1hQNVZ1Ny1JQ2xfU1RsWE9PcXkxNV9vbDJjbjRzLXZxU2dFNkp4WjZUQjJzTUJPMW9tZEF6MllFeTVuZjQwTXJ6NFRTRHRSU19JSDh4Ul9qY0pNZTY2RHRMdU1hLXBZRVN4NkpQeEZSd0lCWEh1cTVvaw?oc=5"
   },
   {
-   "o": "bloomingbit",
-   "t": "Senate Democrats Push to Roll Back Trump Tariffs, but Levies Protecting Key Industries May Remain",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ESFJlMjVKREdqNG56SjhmV1lrV0ZjZGVvRFptYnJnckNLZEQxeXhBQkJHdVFYQ243RVpJU1B1UkpJZ2tQS2tka3BsUC1nc1c4ZlBEdg?oc=5"
+   "o": "TradingView",
+   "t": "Tesla new registrations in Norway fall 30% year-on-year in November",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdFBRQnJSaEpnczNDWHdMOTFXblRhb1g0VFdKb2xzWjdEcjJqY1VFNHZ4SW9PZXpmNHZjR2RncTVaS1E4Qm5mb3pWNWt2VTRNZVBIWjVObkVCR1NGTWNjVUlIQTdMSVRuWVFEUWM1clJ0QVk0UGpZZER2MnFDV0hHcVNlaGYxTTNuaklqNFFFd1ZKX1RRdzMxcDk2MFlwVjdrcEhLd3FKTXFXc2owRWlTenVBaHdmZEIyejl3UHlRaEtNdGNQdDVyQ3R3WmZSaXFiMUE?oc=5"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "Tesla new registrations in Norway fall 30% year-on-year in November",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHVhQmZPem5hYUR2a3B1Zm93elV4czZJQ203VmhtOHNZLWxDTFNucXVqdmc4eUg0SlFGbUVTaHJkT3VvQ1JibEZ4eVVIY09wSEVyOFY1RUdFUnNIdlV3cDcxYVFUSWl0WUtLYXpQRFZ4RnVCRmlDaHhSZHZza1NrbjlWb1VQMjNDUXBzelFNdERSbVJYV2IxV1pNa0h6azZrWGpRUGRLbmxiM1dBSjFrZHB3Njh5Q3NpdzdR?oc=5"
+  },
+  {
+   "o": "Nacionale",
+   "t": "Is CrowdStrike reporting earnings today? No, its Q3 results came out early, on November 23",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjZ4RXJJZEFHakMzZW1nZ0xlTE5XaFA2NEw2ajdtVEd4SFJqRmNnMVlyTkZMTEh6dnNnZlZZZkU5ODNoM29TMVBRdE9WbDRLV2RFUk5PczRlS2F2d3NlYUpRSWlCSEw3NDBneVJSQTNRb0M5OU91RDkxQ1BXNWRwSzQ1czZad2ZHRXotSlE2dnlIc1drNTBHVXl4UDF2a1d3cE0tTFJnVmNPQmZVdjFoc0VQbEVLTXVodFFUZ1JhVm0?oc=5"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "Tesla new registrations in Sweden rise 25% year-on-year in November",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT29PczhMSWxrWF8wand2ampMVDZ6SFpaWS1BMU5DLVBwUUxvUkwwZUJyMVoyeFd3N3A5aHF6Z0dXR3pvdkE1Vm9QbkphMXh1NW9lSlpJT0E3aEJDbloyc2FDQlRlSlpfampTaGlJQWpCU09fSGRXeFBKcWFNcUwtbFhFUVNLdE8yQnZkV0tONGZJSTh4cWZqZjRUclA0M19pT21oOFNkSDF1TnVZNjVrOFZTbG94OVdJdjVj?oc=5"
+  },
+  {
+   "o": "BASENOR - Tesla Accessories",
+   "t": "Tesla France Sales Jump 479% in November, Hit 6% Market Share - BASENOR",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTXhQejVEVXhnZlVZaExIaGE1emg4WmhfaGdZZ3habEtnNWI5YVFuY01OME9sSEhpSjdVZ0VrRXVILTNRLVVtMUxsUG5Da09wbWh5djNaS3RDQzNCTjdCSjhjXzFoVTN4QlFZUXZfUXRtejd2TTZXTmFOZDg4REtpcGZYUEFUVU0xS091ZVBMaWgtLUpKWUh5Wg?oc=5"
+  },
+  {
+   "o": "Investing.com UK",
+   "t": "Form 4 Neuropace Inc: Joel Becker (Director, CEO) For: 27 November",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSFMzR1pCMC1BLWJib2UyS25iMGNaRzZGY2xjZlJkMlB4TjZYWEVOYy1uX0NMczRzcG53ckQycHFRN1FMVV9NamxNYkk2czZzV2s2aV9qZFRyM2NweWhsZEpsTE9VQkhRRlg4emxpZUVoWXRDcFVRQURjVk1MWXNmRFFTcWhqX3ZsSXE0Q2ZPX1p1eXl1NHFpWEg2LTVsR0hrR2lVeWFKY1R5dExsaGthNWV3U1FWVF9lZm9mZWtUZw?oc=5"
   }
  ],
- "en_espanol": [
-  "Los ingresos de Pennon suben un 8,5% por mayores aranceles del agua",
-  "Los demócratas sopesan derogar los aranceles de Trump y decidir cuáles mantener"
- ],
- "investing": [
-  {
-   "t": "Los ingresos de Pennon suben un 8,5% por mayores aranceles del agua",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMl9fdVR4aENuZllGdDZBTXFRamw4anFTVnBJZ2RNQWN2bTc0SDVWNGllMVJlUWtza08zdk1jUGQ5S0tKVEtTSkhmSUpjcjBjVy1rQ3I1NHBjbWVaWElYUXRxMWlWWEVVMXk5ck0teXJUR1pURVdld0x3NHN1bjNXUHNBbDlHeVY3OUxJdTE4YmljWnpMS3lBcjBtYVF1RVJ6WF9sMXgtOWgxbGVITTFGTGNB?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
