@@ -1,87 +1,56 @@
 {
- "ts": "2026-12-01T04:36:30+01:00",
+ "ts": "2026-12-01T06:18:30+01:00",
  "fichas": [
-  "wallstreet",
-  "termina",
-  "investingpro"
+  "bonos",
+  "spire"
  ],
- "medios": 51,
+ "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "Termina hoy: 5 herramientas de InvestingPro para Wall Street, con hasta un 60% de descuento",
+ "titular": "Spire fija 450 millones de dólares en bonos convertibles al 3,75% con vencimiento en 2029",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/termina-hoy-5-herramientas-de-investingpro-para-wall-street-con-hasta-un-60-de-descuento-3947382",
+ "link": "https://es.investing.com/news/company-news/spire-fija-450-millones-de-dolares-en-bonos-convertibles-al-375-con-vencimiento-en-2029-93CH-3947429",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Termina hoy: 5 herramientas de InvestingPro para Wall Street, con hasta un 60% de descuento",
-   "link": "https://es.investing.com/news/stock-market-news/termina-hoy-5-herramientas-de-investingpro-para-wall-street-con-hasta-un-60-de-descuento-3947382"
+   "t": "Spire fija 450 millones de dólares en bonos convertibles al 3,75% con vencimiento en 2029",
+   "link": "https://es.investing.com/news/company-news/spire-fija-450-millones-de-dolares-en-bonos-convertibles-al-375-con-vencimiento-en-2029-93CH-3947429"
   },
   {
-   "o": "Comercio TV",
-   "t": "S&P 500 y Nasdaq cierran su peor noviembre desde 2008 pese al repunte tecnológico del lunes",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CdmtzTXV6X0Nrc041TGRNYUQ3ZC1vWk5XeE8zd1ZEbTlveDhYUkxWV2h3SUdwS2xMeHM1ZzFBR1lmbDEtUFVWcTZwY0dqS0F5bDdTUHRSRUg4WXFmS21Da2xFV3p3eG15eFk5M0NoY0tsVE0?oc=5"
+   "o": "VT Markets",
+   "t": "NZD/USD Slides Below 0.5450 as US Yields Firm and Fed Hike Bets Build",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3hWTEI1aFVzN3p6QUI2UUluWXJ6T2pxQ2Z6T3RQWFhiVTlHNmsyTXBWRXc2OXMtaVFOTWhDU201QTRZU3hyMFViMnJqeGtCZFpoNXFqUVZaN1Zub3RoRzMxNkNKWVF3MUMyMjhlVFdJcjN6cU9qd2tJbE1zZGpzdHJ3UFRjdFRWZl8xMFNqc1hFSWo4aDJpY3VvUGt1aGZQV1VWVnowa1g0bVFUSmpsNVhYSWRFZw?oc=5"
   },
   {
-   "o": "Seeking Alpha",
-   "t": "Applied Materials Stock: Christmas Has Come Early (Rating Upgrade) (NASDAQ:AMAT)",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR2xVNGdNRXBUdnFqVE41NjdmU1JtZS1TMm5uVEp0X01uaVp3cFNHNUd5T1VCa21YbklxRG9qUkFfTkIzZWJQWU5INXdmTkdoZXdEbkV6aXBGbUtYSnNad2pRNmZ4VlVpOHJVb3JHeU9kVjBvMXFiTU54aWUtNVNGeDh4bDVCaDR3YVN2dnI5WF9KdFZoLTk2OGFtUmVsOXc?oc=5"
+   "o": "MarketScreener España",
+   "t": "Bolsa india, rupia, bonos, 'swaps' y mercado interbancario a las 10: 25 horas IST",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTEM1dUpwQVJxLVI5WUF4VTdWWlQyUFZPMlhkdVMwS1J6VE1wMG5za3hmWEJfdkY1Sk1JeHZkM3RPR3l6VGd6V3I4UVZiQjJERGNVVWtWWVZSc3gyNWZqTThkcDBQN2kwQlUwNGRCTjZ2amhra1dhWDdnOGRDV2xabVc3akNNZ01NNkFmVWduVDYtYVJvSEx6V2pYeTlrbjU5YWQzektpUl9TamhuT2xpVWtiZ3REX18tanhUZG1abjVoMXJzOWFaYWlxVQ?oc=5"
   },
   {
-   "o": "The Times of India",
-   "t": "Billions poured in AI, but will it payback? Wall Street ends November in red as investors confidence fade",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPWjA5WmdSSmVKQnBGdVoydjlMa3RqYWZlZXlPbEJzdEdBazJqRjdpajR5ejBNNWtxUVkza2drY3hfUTBvMEdvclZ5YlM4Q3p6Z205cThKQ201WndtQ2R4OEMzQWxKdi1zT196c05nN0JEeUE3V3JUU0RNTUYxMVdCWmlkaU81b2xBM1RLTFNWaVdJSFYxQ1NxNTNSdEgzZV9mcGJNVWFTYnJQQ1cwVUpQc3VQRkhTWFFXY0YzTV9PSXZaYnVFQzVOUzhzdnYzTEd5MmxicmtSMFR3Ukx0czBXZGhqYS1KQzRuTzJ6cHpzSFdkXzJJbS1LR0RvSVpxaG5pRjF4Q0xPQnNLUVp5SFBYMGxIb3hyZGVBOXRFdHEtZXV0cnhydWZ2WTNBZUd3d3FpbS1TLTdGRm1qQ2JiTklyMzUzaXI5dUo1a2xGcFdkMUhDQ01Ec0NSYmRVNDYtSXhTVXZlRU9UbWRhaGRUbG1lUm9IWnnSAaoCQVVfeXFMTVNOMVgtNElyT0xUOG42TUtLUTMwNXZaWC1kcnA0a19KYW5CdE5PRVJsbjVRcGcyR3RQemx1dF96bUR2cUtjMG05bEM0czlsQ1BEM0hEbXZsdHhpSjNFRmNlYnByMFhobW5TUzJiX21WNi1SZFRocTJoMW1wMTI1WUhSWUFYOC10Q3o0aHhVcGNWcjhUN1FFMXNTdlhBNWsyOElyeno0NkRzcXJ2U1Zldlp1SWpmOUZiaG9QQ3U0TS1ZS1U2RlJfeFRvdVg0alJNZ2ZkOHFtVHBBek1HTE0wRjdsQmxEVmpiaGRYeWtfUDBKTmJCVEtINlh0TE96aU1vamZBU3hfRFVlOEdJNlJNeG9ZMHZ6elFLUDNROXlQdkJZbzNSUkktREktdw?oc=5"
+   "o": "Bloomberg",
+   "t": "Chinese LGFV Offers Higher Yield After Bond Sale Falls Through",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through"
   },
   {
-   "o": "Investing.com Australia",
-   "t": "Ends today: 5 InvestingPro tools for Wall Street, at up to 60% off By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRDJPUW1IWUV0LVU0b21NQklvSHhxR0k5TGhSLS1CQU9GWjBZVFd4THg5VXhFeGowWTduYzVkMERYZDVxdHpJREloZUhlWXVmNG5FWWZCS0pIS1ZtMU1oVmhpWDNrY3JYYlc0NzBiMklMeDN0Ukc1YUg1YUtkLUJKZ3o2UTZaanRMOTlkT01oejB4M3M4dXJqUEtGcXVRNlZzSm5WX1JoQ1lBYWdsUVhqN2htMlBMbHM1QlZV?oc=5"
+   "o": "The Economic Times",
+   "t": "Japanese bond yields edge higher as markets brace for December BOJ rate hike",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQmhwc19OUVdzUWR4dnRyUnNsQnNUeWxqM1l3YkRrZjhtWW9kYktHTkRjdXByVlgwM0t5N0QzemVpclhhSUwzXzg1dlk5ZWcwbndDZ2F2WlNpVDFTY2RWZmNUNWVOM0ZrOWhZZzlfNWVVZXd0bmhfS1JuVzM5Z1lzRHN5RHdfd0duVG5iQ3VGYVh6czlZUVVqY3BMbGlsbVpMTGVwN0U2OTFfYVdvN0FZRWdteEJaUUtGQW9oOHNCM2dBN1FBYzhZdjYwRzBzRkltaVc5VjBuTkdXLTZtVEhFRlBzZl9qeEVw0gHuAUFVX3lxTFA3a24tRy12amxfWHBQVVpHQ3k1UVVQWTBKX1JHcXVLcDl5dldzVnJxcGZSbHdxcU8wSEF6UXA2QWthZnpXQ1dQdHZldmJ1SC1vNXhfWjhMbllSVUYydW81M2J4eVU0b3p3dklPNmIzWHh6TzdHNHdCTVpBX1BKVXYyeERWak5PakZKR0NFekdrZ0NvTTI2YVhyajBLaHlCVmZYamwweXpTR0VWYnpUMWVrNlZzV19yZll3T3V1UjhVakRaV0RiUFA5ZV8zcmdzd0J2X3RLVHNyb3ZKaVRSbEJWazRJNXl4WmdpM0pvamc?oc=5"
   },
   {
-   "o": "investingLive",
-   "t": "Las acciones asiáticas cobran fuerza mientras el optimismo de Wall Street aumenta al inicio de diciembre",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR2FiNzRfa0dEQm5PdWxwTVJzdDEwa0plOTlPcVRxa25xR2hKcEZhT1Atbm5JR0p6dnVNVzVpeU8tSm9KYnl1Xy1vZ01iZ2ZfYlpTajZ1MWFiZzRQczNYQUIxazVlVUpZMWpkdXdmdGxhVGpGV01tVmFhS0xib0hlcEdmbnlsc0dGRk1NdXAxQ3M2X2VrV1JxbFdrX0JYaS1ydkdNT2JpQ084bGNVRGVLZ2EtaklaWGdubzBIWG1mYk1TQVlvU0FIX0s1SzdGaGZGZjFobk5pQkRMbkE?oc=5"
-  },
-  {
-   "o": "CNBC",
-   "t": "Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
-   "link": "https://www.cnbc.com/2026/12/01/morgan-stanley-china-stocks-market-bottom.html"
-  },
-  {
-   "o": "Investing.com UK",
-   "t": "Ends today: 5 InvestingPro tools for Wall Street, at up to 60% off By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUdvQXRneEl0Z2s5ZkViX3QydDFFYjRXcDU3cmVmSmRQYWxCWlJRTXdkejBnUUQ1NS1jY0w3djZOMVdKaDd5NnlPZDdHRmRuejFxaXRXSzMwQWwzZEZCaElTLWhCUlg2NUI4b1FMOEpHQmhzeFUyRlZ6MXp0REhMWTFsektSemU4Z3hLTlRDTTl1dnk1WUxnNjRWblBBMVl5eFZ6Y1VjTDRQVXZTXzZQWE1SRjdJM2NOalpV?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Ends today: 5 InvestingPro tools for Wall Street, at up to 60% off By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEpxS3ZGcnVVbU4tYWVleDdsejJ0V2Z0eW50NW9XeUxCc01TMWwzYnBQMGt5ZTRWa3FGWU9IbEJDcVlQUGl4RnR2ZHBSXzJCTGZqeU9PWlRLUF9JaUVfZ282dlg5dGRYODFlUWU5VnNZSElqR0k1OVBEa1NMTjg0cThZcjJDLWV0Zmh2ZkVGY0d1N0NyUEl4XzgwZ2JsUDN2bzMyb1BneDBVRU9rWnN3WThQdWRsamZPYkxtVA?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnBQb29NZE9SdEFWcV9yTmQzSjl1Zk5hXzBMN2lERU1fU2ppTElRVVJIQTB4QnlpSG1peVJxcFZKLUZYQ3FURzlXLXFUTWRza2x0VTI3eHNQWkwtUjRrRFZIR0VlNUdUWDd6clRHZVkxWWoydVJmbnZUS0RZbWFhTGpqMUVGaFhaOFhTeHVwVVRJLWc0SWkzZ2Z1ZnVraHBxYWd4WllDU05kR0o5T0xmNUZob0FfLUJ3NnQyaHVsMG5QQ1k?oc=5"
-  },
-  {
-   "o": "Webull",
-   "t": "3 AI Hardware Stocks Retail Investors Are Watching After The Apple OpenAI Legal Fight",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KRElRdzdZM1JWMUhrM2xST0ZqaGFTdzRvSkZHaUVFV3Fid1BEbkUzUlJWSVhJM0dzaTlmQXNjV3hHSHluQ2VPWmFGQ2ZDeDhPT09PYlRDbnU?oc=5"
-  },
-  {
-   "o": "HDFC Sky",
-   "t": "US Stocks Today: Lindblad, CoreWeave Shares Surge",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeThfeXpDVEZoeGhiZUdPQWtVY3RadDVCVWdGdVA1YnM0VzFZaGU4a1RnV055OWd6cVoxSGV3YnZiSjVJZ3BqMEoyeTlWdnk1ZEpyQ0hRRWJUM0NZSUJHTnpoUmk2cjdmYzgxUEh0dEY3WmFMRGgyYnJoRTRublpiZlRzWGxiU3YtQVBsNEx2SWktcmJPN3o5RHhaSE5JdzlVVUJ5bDhrODFqQ3JpUHJHQ2pUTVBzTV9SMVQ5dXRhUjFDRVJYTGc2U2t3VDdHUQ?oc=5"
+   "o": "El Cronista",
+   "t": "Los mercados, divorciados: suben las acciones pero caen los bonos. ¿Qué pasa?",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnFGblhTb3pFNDlFbTM4MU0zUUJFcU1oZUl5M29EN0hNRFpHTHlQMmJJMEU5VzA0MW1HV0dxb1BGZUN0QU5UMWJKQUhjTmtDM0l3emVWd1MzQW9BLVN3WEJxV01xcUxJQjM0NzBvRXpnNlRrTzJGc2FFNFZHVC1ScG1KbXRyM2pTQnhMcUNhQ3FYXzBlaDRRMUZZTGw1bHVzb0x5YWN5VkJ1OVhkOTZTZkdBT0N4MzjSAdIBQVVfeXFMT2ZEbzBzaExsLWFzcjdER0NjeDh5azAzaFR5QkhIQjhDaWM0NkRTQnZGNWt2NTV6cjFLSFYzTkRFMzE2RE9mMlBkRXg1ekdnZ2x3MmNfczJQVm82R3FOVG9IRnMwaDhSanFUc2xINlVJWUMtODY1Sjh3UVhTZ3FXbVp2QTMyM1dOXzZ0UmNVVXZzQnlsdFBELVBXMTlDd1haYTZJNlNhbUNzTkdHTENQQThDOVM2Wk1SUnNhQktIa0s4a0dFdDJCcXZkamlEcDd3elB3?oc=5"
   }
  ],
  "en_espanol": [
-  "Termina hoy: 5 herramientas de InvestingPro para Wall Street, con hasta un 60% de descuento",
-  "S&P 500 y Nasdaq cierran su peor noviembre desde 2008 pese al repunte tecnológico del lunes",
-  "Las acciones asiáticas cobran fuerza mientras el optimismo de Wall Street aumenta al inicio de diciembre"
+  "Spire fija 450 millones de dólares en bonos convertibles al 3,75% con vencimiento en 2029",
+  "Bolsa india, rupia, bonos, 'swaps' y mercado interbancario a las 10: 25 horas IST",
+  "Los mercados, divorciados: suben las acciones pero caen los bonos. ¿Qué pasa?"
  ],
  "investing": [
   {
-   "t": "Termina hoy: 5 herramientas de InvestingPro para Wall Street, con hasta un 60% de descuento",
-   "link": "https://es.investing.com/news/stock-market-news/termina-hoy-5-herramientas-de-investingpro-para-wall-street-con-hasta-un-60-de-descuento-3947382"
+   "t": "Spire fija 450 millones de dólares en bonos convertibles al 3,75% con vencimiento en 2029",
+   "link": "https://es.investing.com/news/company-news/spire-fija-450-millones-de-dolares-en-bonos-convertibles-al-375-con-vencimiento-en-2029-93CH-3947429"
   }
  ]
 }
