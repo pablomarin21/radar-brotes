@@ -1,64 +1,60 @@
 {
- "ts": "2026-12-01T07:03:30+01:00",
+ "ts": "2026-12-01T08:39:42+01:00",
  "fichas": [
-  "inflacion",
-  "unido",
-  "reino"
+  "aranceles",
+  "pennon"
  ],
  "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "La inflación de precios en tiendas del Reino Unido sube al 2,2% en noviembre",
+ "titular": "Los ingresos de Pennon suben un 8,5% por mayores aranceles del agua",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-precios-en-tiendas-del-reino-unido-sube-al-22-en-noviembre-3947437",
+ "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMl9fdVR4aENuZllGdDZBTXFRamw4anFTVnBJZ2RNQWN2bTc0SDVWNGllMVJlUWtza08zdk1jUGQ5S0tKVEtTSkhmSUpjcjBjVy1rQ3I1NHBjbWVaWElYUXRxMWlWWEVVMXk5ck0teXJUR1pURVdld0x3NHN1bjNXUHNBbDlHeVY3OUxJdTE4YmljWnpMS3lBcjBtYVF1RVJ6WF9sMXgtOWgxbGVITTFGTGNB?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "La inflación de precios en tiendas del Reino Unido sube al 2,2% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-precios-en-tiendas-del-reino-unido-sube-al-22-en-noviembre-3947437"
+   "t": "Los ingresos de Pennon suben un 8,5% por mayores aranceles del agua",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMl9fdVR4aENuZllGdDZBTXFRamw4anFTVnBJZ2RNQWN2bTc0SDVWNGllMVJlUWtza08zdk1jUGQ5S0tKVEtTSkhmSUpjcjBjVy1rQ3I1NHBjbWVaWElYUXRxMWlWWEVVMXk5ck0teXJUR1pURVdld0x3NHN1bjNXUHNBbDlHeVY3OUxJdTE4YmljWnpMS3lBcjBtYVF1RVJ6WF9sMXgtOWgxbGVITTFGTGNB?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "Mi contrato está en tácita reconducción. ¿La actualización de la renta se hace conforme el IPC?",
-   "link": "https://elpais.com/economia/vivienda/consultorio/2026-11-26/mi-contrato-esta-en-tacita-reconduccion-la-actualizacion-de-la-renta-se-hace-conforme-el-ipc.html"
+   "o": "Investing.com Nigeria",
+   "t": "Pennon first-half revenue rises 8.5% on higher water tariffs By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcllydUpiOC1OT2JqTjVBM2tWdThxbVVGTkdHNGRVdG82SEhOTlNYd3hPNXRfdFhkNWpsZktmTnA5Ym9xVjZFTWpkZEdfdVNBS29fVHB0aVVTZkhlNi1Ca0UySXlNLXRKNm9OdGNPd1g0ZmZrY25QVV8yeTJfTUhRMGh0SW1JUUk0QzZfM0JvYjgwNVFvRWJpakJWejVkRnlKTzdKUVRJQQ?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "ING: La moderacion de la inflacion alemana cuestiona el relato de subidas de tipos del BCE mas alla de diciembre",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUE5SY3dYWlpJOVV0bXlDZWJnak9WNzNzenpGOGR3UkhOY1ptQVdPWGlzX3FxaXVNX244eGFjeUJleXozWTZDb0hrRmd6d1U5a0t2dmJIbU5OcF9RMGRPZnhab2RPMkZtQzA0Q1JVVkY3R2JzZ254amh0TG9teVFWanRUMC1JeFd2aERsV3F1M1hEakVnOTFrQUdfUkVBN3VONmlJWUVvNDRvNGI4OW1mNjdhYnd0dzJiYTBOU0swcW93WmZsdXFycU5jSE9iZWFwSFRmXzlsaUdCM1FtbGlmTVV2d2J5ZFl0b2c?oc=5"
+   "o": "Mezha.net",
+   "t": "Los demócratas sopesan derogar los aranceles de Trump y decidir cuáles mantener",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRGtRZGF0ZC1WWmNSNUdKRGNUQ0FMRDlUeURqWC10VTNhRnh1UXBIUUZ0bW8wMXQyOVhUTVlhUWtFbDc3RmxFSC1BTWxkTXJwb0VSRDdqelhOT09PRmduYkJLaDk3ZG5LWHZUZWxPVWEyWndld05iZGdmM01iaG9JWlcwOVNTdFZZRGxxaVNjVm5JZTZURHV6QWpwTFBLV1ZwODJnUA?oc=5"
   },
   {
-   "o": "Emisora Atlántico 1070 AM",
-   "t": "Banco de la República mantiene meta de inflación del 3 % y prevé que baje del 5 % en 2027 - Emisora Atlántico",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZlU2Xzl2M1RyT0tKSjBBNWxUd2pkdjZZQy1Yc2NPWGwwNmZEaUVrZFlsVFc4b1g4WDBzOFA1SGhlQTFqUF9vVmtlR1RBdFlmQ1BsTnBhTzF3cG4wd3U1NlB0cldiVDdzeEF6aEdrU2VBZFlOTms1blhjSlRVWURsNXFjNGQ1aGt6am1jek5KNWdQaE03eW9RWEktZVlWQ0c0ZUdpMHpRTkYtY21pRzl6aFlGQW5jc2kycVpCUWM0YU1YMGlLb0HSAc4BQVVfeXFMTWF3ZDBTTXQ4Tkh6cHg2TUVCaFB1STk4MFZpaWluT0VGYXI0U2ZqNnpyREo4enpnRW1WUjdRM1RuVEVJdlowTzBMbDNEcG5wZGxFVUZydkdHaTBtTW1FdkpBNjJiNnMtUmtqMnEtSDZlTTlIc2R4aEd4SlpXVHBQMGNjMFBYaC13ZlM5Z1VpSS1fWmdnV2lHNlBWYlJ5RHRXcVBhNTZHNDU4VElrd2FxU3ktVlJWN3RSMFZKb2xPcTFnTGx5S0o0UDl3NnRlT3c?oc=5"
+   "o": "Mezha.net",
+   "t": "Democrats weigh repealing Trump tariffs while considering which to keep",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUVNyV0dDdkhOOEN2NW56Q2ZfclhUZlk4XzROY0VOa3dhQ1lvNV9keTNwZU10azBHY2xsSnpHbUhOUWRlZXBwTnJpeTJSV2czc19zR0dUNHVZWEdUX0gzcEF1OWRaRGJYcHAyaTFuUmh5ZG5IeC01N3NrbEJkNXY1aElnUEh5ZG05elg2TA?oc=5"
   },
   {
-   "o": "Dosya Haber",
-   "t": "Central Banks Resume Rate Hikes as Energy Costs Fuel Inflation",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3dpRUg5eW12MEt6Qk1iaU9odjVDOExxVHdtbGVaYnRTQk5hRXJWSXdxWlJyeUNHZkxFZHA5MFBTYzc2YnNsdFNTVlNsTFAxMXFZek9lQVd3dVQtN19xcGE3S1pWNHNmOWNsNUt1RThzUmdLRXJNcHhRZ2d5QzFPMk1ndE1LZHZpYWQ5S2JOQWpyaDItT0tKMWJrRzVFOWJ2YTJjWTBVZVY?oc=5"
+   "o": "Traders Union",
+   "t": "Malaysia warns U.S. tariffs on goods could reach 28%",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSHNqWmUyTU56UFNYYWlmY3A2OTZaRGdHQ1U4YTVXZDVub2p6M3AzblBINUZILW5fdEpoQUhESGFuUXdUdk00UmhfUDBOamJLTXZPai1kN2ZrVXBLdDJoWWlNT01ZQTMwZWpVZWQ2dEd3U05JN3c4X3B2My1OalB6TnJsREFoalE1MzNGVFJCanFaRXJoQUN0SXIyYXZfRWc?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "Inflación e incertidumbre, un lastre para la campaña navideña",
-   "link": "https://cincodias.elpais.com/opinion/2026-11-28/inflacion-e-incertidumbre-un-lastre-para-la-campana-navidena.html"
+   "o": "ACEA - European Automobile Manufacturers' Association",
+   "t": "One month left to avert damaging tariffs on European EV exports to the UK - ACEA - European Automobile Manufacturers' Association",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVVdkWWZwTjQtYnB6OEM5Yy1SdHVRQ2ZWeGVwcXNwZ2lHeEMzZ0ZlUnFmd2c1WWFMLWhjS1RpczJ6X2ZiaDIzdVVUOHNYSkQteTlnX1JNMXpab0wwTlpZZkRBQjE2d3EyRzBBemtZUXBibm12VEFidTJQMFNpYkRpczJZdG5TQnI5Zl9hdjZ2NUlxeU1HcFVBamJJT3JYN2pkQndINkZzNmhxVVlpcldN?oc=5"
   },
   {
-   "o": "Wisevoter",
-   "t": "EUR/USD Holds Near 1.0885 Ahead of Eurozone Inflation Data",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlZSMHZpZ3hONGxNODZQZ1lGM1JwbU1GYVZ1c19aUFFxelVZalhaTXpTajlaeXdoN3JvdzN3TXdrVjZ0TDFaQzI5aVE5aG5BV3UxazNyMWRwYW4wT1V1bHNnZVc5UlNMSklEbHVRbXVkanRnQWlBUHZoT1lCQUVJeHdJT1NnYkFqaDhOckRn?oc=5"
+   "o": "bloomingbit",
+   "t": "Senate Democrats Push to Roll Back Trump Tariffs, but Levies Protecting Key Industries May Remain",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ESFJlMjVKREdqNG56SjhmV1lrV0ZjZGVvRFptYnJnckNLZEQxeXhBQkJHdVFYQ243RVpJU1B1UkpJZ2tQS2tka3BsUC1nc1c4ZlBEdg?oc=5"
   }
  ],
  "en_espanol": [
-  "La inflación de precios en tiendas del Reino Unido sube al 2,2% en noviembre",
-  "Mi contrato está en tácita reconducción. ¿La actualización de la renta se hace conforme el IPC?",
-  "ING: La moderacion de la inflacion alemana cuestiona el relato de subidas de tipos del BCE mas alla de diciembre",
-  "Banco de la República mantiene meta de inflación del 3 % y prevé que baje del 5 % en 2027 - Emisora Atlántico",
-  "Inflación e incertidumbre, un lastre para la campaña navideña"
+  "Los ingresos de Pennon suben un 8,5% por mayores aranceles del agua",
+  "Los demócratas sopesan derogar los aranceles de Trump y decidir cuáles mantener"
  ],
  "investing": [
   {
-   "t": "La inflación de precios en tiendas del Reino Unido sube al 2,2% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-precios-en-tiendas-del-reino-unido-sube-al-22-en-noviembre-3947437"
+   "t": "Los ingresos de Pennon suben un 8,5% por mayores aranceles del agua",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMl9fdVR4aENuZllGdDZBTXFRamw4anFTVnBJZ2RNQWN2bTc0SDVWNGllMVJlUWtza08zdk1jUGQ5S0tKVEtTSkhmSUpjcjBjVy1rQ3I1NHBjbWVaWElYUXRxMWlWWEVVMXk5ck0teXJUR1pURVdld0x3NHN1bjNXUHNBbDlHeVY3OUxJdTE4YmljWnpMS3lBcjBtYVF1RVJ6WF9sMXgtOWgxbGVITTFGTGNB?oc=5"
   }
  ]
 }
