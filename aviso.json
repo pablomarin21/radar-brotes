@@ -1,56 +1,64 @@
 {
- "ts": "2026-12-01T06:18:30+01:00",
+ "ts": "2026-12-01T07:03:30+01:00",
  "fichas": [
-  "bonos",
-  "spire"
+  "inflacion",
+  "unido",
+  "reino"
  ],
  "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "Spire fija 450 millones de dólares en bonos convertibles al 3,75% con vencimiento en 2029",
+ "titular": "La inflación de precios en tiendas del Reino Unido sube al 2,2% en noviembre",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/company-news/spire-fija-450-millones-de-dolares-en-bonos-convertibles-al-375-con-vencimiento-en-2029-93CH-3947429",
+ "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-precios-en-tiendas-del-reino-unido-sube-al-22-en-noviembre-3947437",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Spire fija 450 millones de dólares en bonos convertibles al 3,75% con vencimiento en 2029",
-   "link": "https://es.investing.com/news/company-news/spire-fija-450-millones-de-dolares-en-bonos-convertibles-al-375-con-vencimiento-en-2029-93CH-3947429"
+   "t": "La inflación de precios en tiendas del Reino Unido sube al 2,2% en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-precios-en-tiendas-del-reino-unido-sube-al-22-en-noviembre-3947437"
   },
   {
-   "o": "VT Markets",
-   "t": "NZD/USD Slides Below 0.5450 as US Yields Firm and Fed Hike Bets Build",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX3hWTEI1aFVzN3p6QUI2UUluWXJ6T2pxQ2Z6T3RQWFhiVTlHNmsyTXBWRXc2OXMtaVFOTWhDU201QTRZU3hyMFViMnJqeGtCZFpoNXFqUVZaN1Zub3RoRzMxNkNKWVF3MUMyMjhlVFdJcjN6cU9qd2tJbE1zZGpzdHJ3UFRjdFRWZl8xMFNqc1hFSWo4aDJpY3VvUGt1aGZQV1VWVnowa1g0bVFUSmpsNVhYSWRFZw?oc=5"
+   "o": "Cinco Días",
+   "t": "Mi contrato está en tácita reconducción. ¿La actualización de la renta se hace conforme el IPC?",
+   "link": "https://elpais.com/economia/vivienda/consultorio/2026-11-26/mi-contrato-esta-en-tacita-reconduccion-la-actualizacion-de-la-renta-se-hace-conforme-el-ipc.html"
   },
   {
    "o": "MarketScreener España",
-   "t": "Bolsa india, rupia, bonos, 'swaps' y mercado interbancario a las 10: 25 horas IST",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTEM1dUpwQVJxLVI5WUF4VTdWWlQyUFZPMlhkdVMwS1J6VE1wMG5za3hmWEJfdkY1Sk1JeHZkM3RPR3l6VGd6V3I4UVZiQjJERGNVVWtWWVZSc3gyNWZqTThkcDBQN2kwQlUwNGRCTjZ2amhra1dhWDdnOGRDV2xabVc3akNNZ01NNkFmVWduVDYtYVJvSEx6V2pYeTlrbjU5YWQzektpUl9TamhuT2xpVWtiZ3REX18tanhUZG1abjVoMXJzOWFaYWlxVQ?oc=5"
+   "t": "ING: La moderacion de la inflacion alemana cuestiona el relato de subidas de tipos del BCE mas alla de diciembre",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUE5SY3dYWlpJOVV0bXlDZWJnak9WNzNzenpGOGR3UkhOY1ptQVdPWGlzX3FxaXVNX244eGFjeUJleXozWTZDb0hrRmd6d1U5a0t2dmJIbU5OcF9RMGRPZnhab2RPMkZtQzA0Q1JVVkY3R2JzZ254amh0TG9teVFWanRUMC1JeFd2aERsV3F1M1hEakVnOTFrQUdfUkVBN3VONmlJWUVvNDRvNGI4OW1mNjdhYnd0dzJiYTBOU0swcW93WmZsdXFycU5jSE9iZWFwSFRmXzlsaUdCM1FtbGlmTVV2d2J5ZFl0b2c?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Chinese LGFV Offers Higher Yield After Bond Sale Falls Through",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-lgfv-offers-higher-yield-after-bond-sale-falls-through"
+   "o": "Emisora Atlántico 1070 AM",
+   "t": "Banco de la República mantiene meta de inflación del 3 % y prevé que baje del 5 % en 2027 - Emisora Atlántico",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZlU2Xzl2M1RyT0tKSjBBNWxUd2pkdjZZQy1Yc2NPWGwwNmZEaUVrZFlsVFc4b1g4WDBzOFA1SGhlQTFqUF9vVmtlR1RBdFlmQ1BsTnBhTzF3cG4wd3U1NlB0cldiVDdzeEF6aEdrU2VBZFlOTms1blhjSlRVWURsNXFjNGQ1aGt6am1jek5KNWdQaE03eW9RWEktZVlWQ0c0ZUdpMHpRTkYtY21pRzl6aFlGQW5jc2kycVpCUWM0YU1YMGlLb0HSAc4BQVVfeXFMTWF3ZDBTTXQ4Tkh6cHg2TUVCaFB1STk4MFZpaWluT0VGYXI0U2ZqNnpyREo4enpnRW1WUjdRM1RuVEVJdlowTzBMbDNEcG5wZGxFVUZydkdHaTBtTW1FdkpBNjJiNnMtUmtqMnEtSDZlTTlIc2R4aEd4SlpXVHBQMGNjMFBYaC13ZlM5Z1VpSS1fWmdnV2lHNlBWYlJ5RHRXcVBhNTZHNDU4VElrd2FxU3ktVlJWN3RSMFZKb2xPcTFnTGx5S0o0UDl3NnRlT3c?oc=5"
   },
   {
-   "o": "The Economic Times",
-   "t": "Japanese bond yields edge higher as markets brace for December BOJ rate hike",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQmhwc19OUVdzUWR4dnRyUnNsQnNUeWxqM1l3YkRrZjhtWW9kYktHTkRjdXByVlgwM0t5N0QzemVpclhhSUwzXzg1dlk5ZWcwbndDZ2F2WlNpVDFTY2RWZmNUNWVOM0ZrOWhZZzlfNWVVZXd0bmhfS1JuVzM5Z1lzRHN5RHdfd0duVG5iQ3VGYVh6czlZUVVqY3BMbGlsbVpMTGVwN0U2OTFfYVdvN0FZRWdteEJaUUtGQW9oOHNCM2dBN1FBYzhZdjYwRzBzRkltaVc5VjBuTkdXLTZtVEhFRlBzZl9qeEVw0gHuAUFVX3lxTFA3a24tRy12amxfWHBQVVpHQ3k1UVVQWTBKX1JHcXVLcDl5dldzVnJxcGZSbHdxcU8wSEF6UXA2QWthZnpXQ1dQdHZldmJ1SC1vNXhfWjhMbllSVUYydW81M2J4eVU0b3p3dklPNmIzWHh6TzdHNHdCTVpBX1BKVXYyeERWak5PakZKR0NFekdrZ0NvTTI2YVhyajBLaHlCVmZYamwweXpTR0VWYnpUMWVrNlZzV19yZll3T3V1UjhVakRaV0RiUFA5ZV8zcmdzd0J2X3RLVHNyb3ZKaVRSbEJWazRJNXl4WmdpM0pvamc?oc=5"
+   "o": "Dosya Haber",
+   "t": "Central Banks Resume Rate Hikes as Energy Costs Fuel Inflation",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc3dpRUg5eW12MEt6Qk1iaU9odjVDOExxVHdtbGVaYnRTQk5hRXJWSXdxWlJyeUNHZkxFZHA5MFBTYzc2YnNsdFNTVlNsTFAxMXFZek9lQVd3dVQtN19xcGE3S1pWNHNmOWNsNUt1RThzUmdLRXJNcHhRZ2d5QzFPMk1ndE1LZHZpYWQ5S2JOQWpyaDItT0tKMWJrRzVFOWJ2YTJjWTBVZVY?oc=5"
   },
   {
-   "o": "El Cronista",
-   "t": "Los mercados, divorciados: suben las acciones pero caen los bonos. ¿Qué pasa?",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnFGblhTb3pFNDlFbTM4MU0zUUJFcU1oZUl5M29EN0hNRFpHTHlQMmJJMEU5VzA0MW1HV0dxb1BGZUN0QU5UMWJKQUhjTmtDM0l3emVWd1MzQW9BLVN3WEJxV01xcUxJQjM0NzBvRXpnNlRrTzJGc2FFNFZHVC1ScG1KbXRyM2pTQnhMcUNhQ3FYXzBlaDRRMUZZTGw1bHVzb0x5YWN5VkJ1OVhkOTZTZkdBT0N4MzjSAdIBQVVfeXFMT2ZEbzBzaExsLWFzcjdER0NjeDh5azAzaFR5QkhIQjhDaWM0NkRTQnZGNWt2NTV6cjFLSFYzTkRFMzE2RE9mMlBkRXg1ekdnZ2x3MmNfczJQVm82R3FOVG9IRnMwaDhSanFUc2xINlVJWUMtODY1Sjh3UVhTZ3FXbVp2QTMyM1dOXzZ0UmNVVXZzQnlsdFBELVBXMTlDd1haYTZJNlNhbUNzTkdHTENQQThDOVM2Wk1SUnNhQktIa0s4a0dFdDJCcXZkamlEcDd3elB3?oc=5"
+   "o": "Cinco Días",
+   "t": "Inflación e incertidumbre, un lastre para la campaña navideña",
+   "link": "https://cincodias.elpais.com/opinion/2026-11-28/inflacion-e-incertidumbre-un-lastre-para-la-campana-navidena.html"
+  },
+  {
+   "o": "Wisevoter",
+   "t": "EUR/USD Holds Near 1.0885 Ahead of Eurozone Inflation Data",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlZSMHZpZ3hONGxNODZQZ1lGM1JwbU1GYVZ1c19aUFFxelVZalhaTXpTajlaeXdoN3JvdzN3TXdrVjZ0TDFaQzI5aVE5aG5BV3UxazNyMWRwYW4wT1V1bHNnZVc5UlNMSklEbHVRbXVkanRnQWlBUHZoT1lCQUVJeHdJT1NnYkFqaDhOckRn?oc=5"
   }
  ],
  "en_espanol": [
-  "Spire fija 450 millones de dólares en bonos convertibles al 3,75% con vencimiento en 2029",
-  "Bolsa india, rupia, bonos, 'swaps' y mercado interbancario a las 10: 25 horas IST",
-  "Los mercados, divorciados: suben las acciones pero caen los bonos. ¿Qué pasa?"
+  "La inflación de precios en tiendas del Reino Unido sube al 2,2% en noviembre",
+  "Mi contrato está en tácita reconducción. ¿La actualización de la renta se hace conforme el IPC?",
+  "ING: La moderacion de la inflacion alemana cuestiona el relato de subidas de tipos del BCE mas alla de diciembre",
+  "Banco de la República mantiene meta de inflación del 3 % y prevé que baje del 5 % en 2027 - Emisora Atlántico",
+  "Inflación e incertidumbre, un lastre para la campaña navideña"
  ],
  "investing": [
   {
-   "t": "Spire fija 450 millones de dólares en bonos convertibles al 3,75% con vencimiento en 2029",
-   "link": "https://es.investing.com/news/company-news/spire-fija-450-millones-de-dolares-en-bonos-convertibles-al-375-con-vencimiento-en-2029-93CH-3947429"
+   "t": "La inflación de precios en tiendas del Reino Unido sube al 2,2% en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-precios-en-tiendas-del-reino-unido-sube-al-22-en-noviembre-3947437"
   }
  ]
 }
