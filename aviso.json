@@ -1,86 +1,87 @@
 {
- "ts": "2026-12-01T01:03:16+01:00",
+ "ts": "2026-12-01T04:36:30+01:00",
  "fichas": [
-  "nvidia"
+  "wallstreet",
+  "termina",
+  "investingpro"
  ],
- "medios": 110,
+ "medios": 51,
  "normal": 0,
  "red": "investing",
- "titular": "Los futuros de las acciones de EE.UU. suben tras las pérdidas de noviembre; la atención se centra en Nvidia",
+ "titular": "Termina hoy: 5 herramientas de InvestingPro para Wall Street, con hasta un 60% de descuento",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaVprREFYOTM4UUwyUzZDU1ZkQURITVFOZnNlUUhJaTNxbXJBVWt3ODNGeDhyb04wYjFnYW9YTEpTd3hPeUY0RHhDTkwyamJ3WVBFYVdQZDBrOWpFcGpFNHlLTWR0YXJEZkhLdzFkTXY3azVoTFF4Q29QV3JWcE5wajlkcTZLV2g2MHd2bG5WZTJ6eDFXR05aLTFpRnlGbUNoeDk2V1VxSlN5bG9pejFtUXNxU0FIMHRUT2E5VTROWHNJVHZZb2ZXWkcwYk91emZtV1hNVV81ZkdLVWZ4b0I4V0RfU09yNUlQUzRXTy1ncUk1UQ?oc=5",
+ "link": "https://es.investing.com/news/stock-market-news/termina-hoy-5-herramientas-de-investingpro-para-wall-street-con-hasta-un-60-de-descuento-3947382",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Los futuros de las acciones de EE.UU. suben tras las pérdidas de noviembre; la atención se centra en Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaVprREFYOTM4UUwyUzZDU1ZkQURITVFOZnNlUUhJaTNxbXJBVWt3ODNGeDhyb04wYjFnYW9YTEpTd3hPeUY0RHhDTkwyamJ3WVBFYVdQZDBrOWpFcGpFNHlLTWR0YXJEZkhLdzFkTXY3azVoTFF4Q29QV3JWcE5wajlkcTZLV2g2MHd2bG5WZTJ6eDFXR05aLTFpRnlGbUNoeDk2V1VxSlN5bG9pejFtUXNxU0FIMHRUT2E5VTROWHNJVHZZb2ZXWkcwYk91emZtV1hNVV81ZkdLVWZ4b0I4V0RfU09yNUlQUzRXTy1ncUk1UQ?oc=5"
+   "t": "Termina hoy: 5 herramientas de InvestingPro para Wall Street, con hasta un 60% de descuento",
+   "link": "https://es.investing.com/news/stock-market-news/termina-hoy-5-herramientas-de-investingpro-para-wall-street-con-hasta-un-60-de-descuento-3947382"
+  },
+  {
+   "o": "Comercio TV",
+   "t": "S&P 500 y Nasdaq cierran su peor noviembre desde 2008 pese al repunte tecnológico del lunes",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9CdmtzTXV6X0Nrc041TGRNYUQ3ZC1vWk5XeE8zd1ZEbTlveDhYUkxWV2h3SUdwS2xMeHM1ZzFBR1lmbDEtUFVWcTZwY0dqS0F5bDdTUHRSRUg4WXFmS21Da2xFV3p3eG15eFk5M0NoY0tsVE0?oc=5"
+  },
+  {
+   "o": "Seeking Alpha",
+   "t": "Applied Materials Stock: Christmas Has Come Early (Rating Upgrade) (NASDAQ:AMAT)",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR2xVNGdNRXBUdnFqVE41NjdmU1JtZS1TMm5uVEp0X01uaVp3cFNHNUd5T1VCa21YbklxRG9qUkFfTkIzZWJQWU5INXdmTkdoZXdEbkV6aXBGbUtYSnNad2pRNmZ4VlVpOHJVb3JHeU9kVjBvMXFiTU54aWUtNVNGeDh4bDVCaDR3YVN2dnI5WF9KdFZoLTk2OGFtUmVsOXc?oc=5"
+  },
+  {
+   "o": "The Times of India",
+   "t": "Billions poured in AI, but will it payback? Wall Street ends November in red as investors confidence fade",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPWjA5WmdSSmVKQnBGdVoydjlMa3RqYWZlZXlPbEJzdEdBazJqRjdpajR5ejBNNWtxUVkza2drY3hfUTBvMEdvclZ5YlM4Q3p6Z205cThKQ201WndtQ2R4OEMzQWxKdi1zT196c05nN0JEeUE3V3JUU0RNTUYxMVdCWmlkaU81b2xBM1RLTFNWaVdJSFYxQ1NxNTNSdEgzZV9mcGJNVWFTYnJQQ1cwVUpQc3VQRkhTWFFXY0YzTV9PSXZaYnVFQzVOUzhzdnYzTEd5MmxicmtSMFR3Ukx0czBXZGhqYS1KQzRuTzJ6cHpzSFdkXzJJbS1LR0RvSVpxaG5pRjF4Q0xPQnNLUVp5SFBYMGxIb3hyZGVBOXRFdHEtZXV0cnhydWZ2WTNBZUd3d3FpbS1TLTdGRm1qQ2JiTklyMzUzaXI5dUo1a2xGcFdkMUhDQ01Ec0NSYmRVNDYtSXhTVXZlRU9UbWRhaGRUbG1lUm9IWnnSAaoCQVVfeXFMTVNOMVgtNElyT0xUOG42TUtLUTMwNXZaWC1kcnA0a19KYW5CdE5PRVJsbjVRcGcyR3RQemx1dF96bUR2cUtjMG05bEM0czlsQ1BEM0hEbXZsdHhpSjNFRmNlYnByMFhobW5TUzJiX21WNi1SZFRocTJoMW1wMTI1WUhSWUFYOC10Q3o0aHhVcGNWcjhUN1FFMXNTdlhBNWsyOElyeno0NkRzcXJ2U1Zldlp1SWpmOUZiaG9QQ3U0TS1ZS1U2RlJfeFRvdVg0alJNZ2ZkOHFtVHBBek1HTE0wRjdsQmxEVmpiaGRYeWtfUDBKTmJCVEtINlh0TE96aU1vamZBU3hfRFVlOEdJNlJNeG9ZMHZ6elFLUDNROXlQdkJZbzNSUkktREktdw?oc=5"
   },
   {
    "o": "Investing.com Australia",
-   "t": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTjdsSUNmU1A3YlRFYUFIek9NY1BxcTJ0Y0FrU2tDNW9DeTFxWHk3TXUxdVNab2xHUC13VUFPZTR4bXJTb1BYUTk2b21sQ1FuNEp2Q2JIdV9ybTF5Rmx3dzFpbmN0UzdjSmtDWHBCR3R0cHlzTVNIT2Y0cVlGTGctSEtxYXV3N3RILVdhdHBTNGtnd1A2bUFRZlhSOEwwVnY5SGxTWUdpT3A3VGNVNi1wNExSTkJBYTNiSG5NcDl1NC1qUWNPMmRJ?oc=5"
+   "t": "Ends today: 5 InvestingPro tools for Wall Street, at up to 60% off By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRDJPUW1IWUV0LVU0b21NQklvSHhxR0k5TGhSLS1CQU9GWjBZVFd4THg5VXhFeGowWTduYzVkMERYZDVxdHpJREloZUhlWXVmNG5FWWZCS0pIS1ZtMU1oVmhpWDNrY3JYYlc0NzBiMklMeDN0Ukc1YUg1YUtkLUJKZ3o2UTZaanRMOTlkT01oejB4M3M4dXJqUEtGcXVRNlZzSm5WX1JoQ1lBYWdsUVhqN2htMlBMbHM1QlZV?oc=5"
   },
   {
-   "o": "UCV radio",
-   "t": "Trump defiende a Jensen Huang antes de su comparecencia ante el Congreso por el caso Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTF0TDVOS0U0Z3Ayc1E3TW0zeE5vUmxnY041Wlp2dWIyMFB2d0N6dmx6R09RTVJKak1PYklQaE9Jd3hteVk0MWZzRmVCa0ZiOHVmdXFBdjBXM0RBRTc3NHlWajR1X0ZSdE5tMEFTWUFBc2x2cmhrUVVYVDFHX283eWJRMF94cDNwbHFTRjdRaWY2VlBNb2MwelZSVHpyQjhsVXZkTTN1bFBvekVsZnBpVFkxS1JpbHdX?oc=5"
+   "o": "investingLive",
+   "t": "Las acciones asiáticas cobran fuerza mientras el optimismo de Wall Street aumenta al inicio de diciembre",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOR2FiNzRfa0dEQm5PdWxwTVJzdDEwa0plOTlPcVRxa25xR2hKcEZhT1Atbm5JR0p6dnVNVzVpeU8tSm9KYnl1Xy1vZ01iZ2ZfYlpTajZ1MWFiZzRQczNYQUIxazVlVUpZMWpkdXdmdGxhVGpGV01tVmFhS0xib0hlcEdmbnlsc0dGRk1NdXAxQ3M2X2VrV1JxbFdrX0JYaS1ydkdNT2JpQ084bGNVRGVLZ2EtaklaWGdubzBIWG1mYk1TQVlvU0FIX0s1SzdGaGZGZjFobk5pQkRMbkE?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Futuros de EE.UU. suben tras pérdidas en noviembre; Nvidia en foco - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY2NSTFZwLS1HTF9CYXlXZW84VkhTY3JnQmdqNmZLOS1oNGtLbVROVDcwaUNGdnpJekJDZVNsN2gzUUtva1hwX3lYTTJYVkYtWk96ZzlhZGlZWk9RcGx0N21xcDI2ZnNzM2EyQ0JZSEFSMGsyd0lCUjZmcHZpcGw3VTNNN3oydEctdlZsekk3UzF0VDZRc2hkbE5GeE5tazVFcEpFM2x2UDh1VGNyak02VG1kYVhrUFRFVmpB?oc=5"
+   "o": "CNBC",
+   "t": "Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
+   "link": "https://www.cnbc.com/2026/12/01/morgan-stanley-china-stocks-market-bottom.html"
+  },
+  {
+   "o": "Investing.com UK",
+   "t": "Ends today: 5 InvestingPro tools for Wall Street, at up to 60% off By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUdvQXRneEl0Z2s5ZkViX3QydDFFYjRXcDU3cmVmSmRQYWxCWlJRTXdkejBnUUQ1NS1jY0w3djZOMVdKaDd5NnlPZDdHRmRuejFxaXRXSzMwQWwzZEZCaElTLWhCUlg2NUI4b1FMOEpHQmhzeFUyRlZ6MXp0REhMWTFsektSemU4Z3hLTlRDTTl1dnk1WUxnNjRWblBBMVl5eFZ6Y1VjTDRQVXZTXzZQWE1SRjdJM2NOalpV?oc=5"
   },
   {
    "o": "Investing.com",
-   "t": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNG90ejR5MXIwM3pSeDA1VVNNajNkTUo1dzg2NDAtTmpQQ3dfaTJLblVDVlFRLTNOWU5kTXd5VE5JaENWRmwzRnlBUUtUdHNOVHlhWkVaOFV4WGsxRGJZSEg1YjV1M21OSnQ1dWhSUzdJQ1dOREYxY3JPX1c4UjM4bFVFZ3pRSnhZaWtqM1BBMjQxU1JEbFhERUxIbEE0MWNTY1VLYVZNM05vZzFIUlhDOGZ1aFRUOW9SRnZlaktXT1dNNWJjai1aYg?oc=5"
+   "t": "Ends today: 5 InvestingPro tools for Wall Street, at up to 60% off By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEpxS3ZGcnVVbU4tYWVleDdsejJ0V2Z0eW50NW9XeUxCc01TMWwzYnBQMGt5ZTRWa3FGWU9IbEJDcVlQUGl4RnR2ZHBSXzJCTGZqeU9PWlRLUF9JaUVfZ282dlg5dGRYODFlUWU5VnNZSElqR0k1OVBEa1NMTjg0cThZcjJDLWV0Zmh2ZkVGY0d1N0NyUEl4XzgwZ2JsUDN2bzMyb1BneDBVRU9rWnN3WThQdWRsamZPYkxtVA?oc=5"
   },
   {
-   "o": "Newsweek",
-   "t": "GOP Senator Set to Grill Nvidia CEO Says Jensen Huang Has ‘No Credibility’",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNENNa0l6bjExaUpRdm1KeDc2YS1USE5ZVHlhWHIzaDVOVG9uQlQ5RElqTlZnNzBreXduNk5YZkJiaDBaODNHOHJTa2NXZ1BmTmY4WnAxU2JlaW1LX1lDQTBNWmI2TWxaNjI2aUE5djJTaEFkMGVtXzFIdkxZU2tZWWxOX0wwV1E?oc=5"
+   "o": "Investing.com",
+   "t": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnBQb29NZE9SdEFWcV9yTmQzSjl1Zk5hXzBMN2lERU1fU2ppTElRVVJIQTB4QnlpSG1peVJxcFZKLUZYQ3FURzlXLXFUTWRza2x0VTI3eHNQWkwtUjRrRFZIR0VlNUdUWDd6clRHZVkxWWoydVJmbnZUS0RZbWFhTGpqMUVGaFhaOFhTeHVwVVRJLWc0SWkzZ2Z1ZnVraHBxYWd4WllDU05kR0o5T0xmNUZob0FfLUJ3NnQyaHVsMG5QQ1k?oc=5"
   },
   {
-   "o": "Bloomberg.com",
-   "t": "Watch Rep. Ivey: Huang Shouldn't Have Been Reinstated at Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSy1SdTE4MTk4dU5BUzZRSWZyZmgwbEc2a3V6eGtWX2NhU2tiandDWXAwWkdqOG5peXNJOHFqakRqWGVYd25NRWx0Zm5WTHdfcFVJc0llWUNaM2hGYVBUc0ROSkQtTkVNMVlxbWdmbHJzNGVsZThyUHhYWDR0TUdQQnMtMmZPU1UzQnBOLUFIRU8yMGttWjg4V2xOdEtwcHdoYmY4ZkRZb1U?oc=5"
+   "o": "Webull",
+   "t": "3 AI Hardware Stocks Retail Investors Are Watching After The Apple OpenAI Legal Fight",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KRElRdzdZM1JWMUhrM2xST0ZqaGFTdzRvSkZHaUVFV3Fid1BEbkUzUlJWSVhJM0dzaTlmQXNjV3hHSHluQ2VPWmFGQ2ZDeDhPT09PYlRDbnU?oc=5"
   },
   {
-   "o": "Manistee News Advocate",
-   "t": "Nvidia y otras empresas presentan planes para ampliar fábricas de IA en Israel",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMFJsOW55TFBlOFhVLVBhelU2a1ZJbTZpZWxBSDAxaGxKMFpPaVkxTTl5aTQ4ZDNGdUNpa201Z3hrWVNoSDNnOUVBYmctdFJyNUNyT3RCdVlOZFktU2NhTjZrb3phNE9hS09FWVpUOXdUWEN0LVNpd3FQNzE3UXZhRWF4OVgtcnVYamFIZ1NWUU9NemhualBKdC04cDVNYkNDeXFSVGtEWQ?oc=5"
-  },
-  {
-   "o": "NBC News",
-   "t": "Nov. 30: Congress Questions Nvidia CEO Jensen Huang; And, Can Israel Break Its Political Deadlock?",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa1dNaXZ3SThDS0RzeDcxaHl5M3I3UTIwTjREdkdOZ3g4ZDVOWHJMZ2NhQlU5OFF2aThLTnY0Q2JfY2lBcG9lcFhFVncyOGZrcGVHMzR0WHlaYXByTUNtNkxpczV3Zm1VeWgtb1JXRmlTRDBDTUJSQ2p4U3lEbkk2Q1pvZ1FLb2ZlVl9USlNfSnJBbjgtYlh0NWxlcGtjX1QtY0NWTHZIenF3N3dYM2ZiQjRGYmF0TmlIQWRucGJXaW0wdzUyN3F1MnI3UF9OTXRVM0E?oc=5"
-  },
-  {
-   "o": "The Detroit News",
-   "t": "From Nvidia to the Lions, readers weigh in | Letters to the editor",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRlFfR1loX2F3NDI5eE80MlgyazNYaGRRZVdWaFVjUDZHT1ladEFneFUwZDF2bThwX3ZXZTQ2SmJqbkhKODk3MTREQVpjRXRqLXktQ29iazExMXp5R0VUalV4SEZLZF9XYlM4UUZYY05nRzB2a2hLNDdmM0RtV2p1eHlESDNwTFhMMnJQOVRxSHdHSGx1QkFPeEplWWZrVEswVjZhSzhQWm5CdExKaDJQVzh2WXpkdy10dHN1em5mMEhzNzE3cHVzSWI5am9BOXQ4NmNj?oc=5"
-  },
-  {
-   "o": "The Star",
-   "t": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMFYtMEZ0VW94YlJLeUtNSVdrdWhlbS04RDRGT00zRXVjeFBKU1B1OElOenZoa1JaMlVEVjE5U1hkRTVDSDlEZVRKUXFJSnZ0S21yeEpvWC1kN1Q4UWF3emhNb0xBOEEwZTUwNlJ1cXFibF9PdVcxVmFnMm5ZVFQxYlhQbm9YSXlYUHVHZzJrSzVFYktqdzZzaVo5UEVFQzBxYU9aT0hSc0FMNGJhMmpQQmk5QXcxYlFpYkxuaUJkTEpMUi13cVVGeEowbHhnTllZWXR3?oc=5"
-  },
-  {
-   "o": "PBS",
-   "t": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXJFanRqaHJCbjV1T1ZnMUNUNHNvOWJaQTRVc09zd3k3MzdNRE1OSERWR0RORHd4Vm5FdWd6dU04R0JEY0RXZUIwanptYU1MYV9xdlkwa3o2Y3I3Q0VkOWUtdGVPWUNBeGRKcjJBMS11V05YTGNodlB6eFUwUUlMM2V4SW44WDBrSHcyak5ucElITnFjRzFvZXZ2Nm9tclpjbUsxc2hJcFZidw?oc=5"
+   "o": "HDFC Sky",
+   "t": "US Stocks Today: Lindblad, CoreWeave Shares Surge",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeThfeXpDVEZoeGhiZUdPQWtVY3RadDVCVWdGdVA1YnM0VzFZaGU4a1RnV055OWd6cVoxSGV3YnZiSjVJZ3BqMEoyeTlWdnk1ZEpyQ0hRRWJUM0NZSUJHTnpoUmk2cjdmYzgxUEh0dEY3WmFMRGgyYnJoRTRublpiZlRzWGxiU3YtQVBsNEx2SWktcmJPN3o5RHhaSE5JdzlVVUJ5bDhrODFqQ3JpUHJHQ2pUTVBzTV9SMVQ5dXRhUjFDRVJYTGc2U2t3VDdHUQ?oc=5"
   }
  ],
  "en_espanol": [
-  "Los futuros de las acciones de EE.UU. suben tras las pérdidas de noviembre; la atención se centra en Nvidia",
-  "Trump defiende a Jensen Huang antes de su comparecencia ante el Congreso por el caso Nvidia",
-  "Futuros de EE.UU. suben tras pérdidas en noviembre; Nvidia en foco - Investing.com México",
-  "Nvidia y otras empresas presentan planes para ampliar fábricas de IA en Israel"
+  "Termina hoy: 5 herramientas de InvestingPro para Wall Street, con hasta un 60% de descuento",
+  "S&P 500 y Nasdaq cierran su peor noviembre desde 2008 pese al repunte tecnológico del lunes",
+  "Las acciones asiáticas cobran fuerza mientras el optimismo de Wall Street aumenta al inicio de diciembre"
  ],
  "investing": [
   {
-   "t": "Los futuros de las acciones de EE.UU. suben tras las pérdidas de noviembre; la atención se centra en Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaVprREFYOTM4UUwyUzZDU1ZkQURITVFOZnNlUUhJaTNxbXJBVWt3ODNGeDhyb04wYjFnYW9YTEpTd3hPeUY0RHhDTkwyamJ3WVBFYVdQZDBrOWpFcGpFNHlLTWR0YXJEZkhLdzFkTXY3azVoTFF4Q29QV3JWcE5wajlkcTZLV2g2MHd2bG5WZTJ6eDFXR05aLTFpRnlGbUNoeDk2V1VxSlN5bG9pejFtUXNxU0FIMHRUT2E5VTROWHNJVHZZb2ZXWkcwYk91emZtV1hNVV81ZkdLVWZ4b0I4V0RfU09yNUlQUzRXTy1ncUk1UQ?oc=5"
+   "t": "Termina hoy: 5 herramientas de InvestingPro para Wall Street, con hasta un 60% de descuento",
+   "link": "https://es.investing.com/news/stock-market-news/termina-hoy-5-herramientas-de-investingpro-para-wall-street-con-hasta-un-60-de-descuento-3947382"
   }
  ]
 }
