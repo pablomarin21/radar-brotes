@@ -1,76 +1,88 @@
 {
- "ts": "2026-12-01T09:50:35+01:00",
+ "ts": "2026-12-01T10:11:01+01:00",
  "fichas": [
-  "november",
-  "tesla"
+  "inflacion",
+  "austria"
  ],
  "medios": 12,
- "normal": 0.5,
- "titular": "Tesla new registrations in Denmark rise 40.5% year-on-year in November",
- "medio": "Reuters",
- "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWhfbW45N1JXTUdhSkF5SVk1aUY3dEpiN0NQSzlpcU91STBnNjROQUNqN3dxQVhNa3hKS0pfd3hXc1JmQjNrQUM0azJ1QTdaeXpoLWk1eERvVTYyUGNURTgyN2d4VmR4SmlsNTFyb2t4VUNtQ3N6c05EYnRvbmNQWk9pWnpiYl9Qdmh2MTFndWVzejNRWDBKWEpuOG83SUNmcjBvOXdrWQ?oc=5",
+ "normal": 0,
+ "red": "investing",
+ "titular": "La tasa de inflación de Austria cae al 3,2% en noviembre",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/economic-indicators/la-tasa-de-inflacion-de-austria-cae-al-32-en-noviembre-93CH-3947637",
  "titulares": [
   {
-   "o": "TradingView",
-   "t": "IXIC: Nasdaq Gains 1.4% as AI Stocks Rally, but November Ends in the Red",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQVl0RlRrRWVKWFk3aHltdlF3M0lsZXRaRzROTUtKRGVUWHItTk1wMDBOekF2NGl3dldmMWxtWU9oamdoa09wLVd4X2hGcFFvcW5MYlRzYTZRYVB3ZktPaTNtLUpDTUZlWG44aU05ZjROUEVjc2hBTkFIWFFpaW5LYTl4VU9QV05CaW8zTGE0MGRqa3g2VmtOZ2RSVkNoem5jekt3Ql9qMjFMcXUtTG1aNnRMUjJVSEVnMzlYUFRzVkJzMVowNzRDclU1QQ?oc=5"
+   "o": "Investing.com España",
+   "t": "La tasa de inflación de Austria cae al 3,2% en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-tasa-de-inflacion-de-austria-cae-al-32-en-noviembre-93CH-3947637"
   },
   {
-   "o": "TradingView",
-   "t": "Big Tech's November hangover: Nvidia, AI stocks among Wall Street's biggest losers",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUzJTUXRZbFl1bXk0Y2F0VTdqX01MdHVmd2hxMlJEY3dsZUVkclZpSzk0TVhIckZ2VFZrNS1fYWwyV1lWWFZXV3RxNjBZc3hOcGdlZWhZTGRUTmFFRUZacTZmR3F5bTBUUGFQWGs2ODdFNnFvY3QzT3lNVVEzMlBjTzltcVFMczhteExrYVM3UmJKZkFvWWlvc3JPcTNfZzk3U3hweVUzMUVDcTFvV3ppWS15VlpPeUYweVplcXk0amVIUnRCQk5palNBZVBWU21kM0p2bnh1QzFtT0E?oc=5"
+   "o": "Bloomberg",
+   "t": "Bullock Says RBA Must be Agile as Inflation ‘Uncomfortably’ High",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/bullock-says-rba-must-be-agile-as-inflation-uncomfortably-high"
   },
   {
-   "o": "Euronext Markets: Real-time Stock Market Data | live",
-   "t": "Tesla new registrations in Denmark rise 40.5% year-on-year in November - Euronext Markets: Real-time Stock Market Data | live",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNS1BEN3RPclZNRjByRlg0OU9sNGwyN2NrdWU3eGl4T05yT1dEZi1MR2UxY1d6c2p0Y0dPVnFPeEJLRDl4Sk10Rk5NVk91RFg4dWRHY3kwZXhhZ3dIbE5TLUtObVFMeEJ1SDFpUEZQZjdnV2dHckdubDhPR2FlemxiOUhhcU5mYS05clpuRE1oOHdCbFlnMldBbkQzYnZXQkNwVlJJLVln?oc=5"
+   "o": "The Officer",
+   "t": "Diciembre decisivo para las bolsas: inflación, tipos y carteras de 2027",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd0FmT3pSVExRcjdyZXp2aXBHbE9GSHpMRGVGN1QyZ25SRGlkYWJDLUZkVXAtSVhwWV9UZG0wdFNibmtlWnBfOVZFU2wwZjlQajRKOUM3c1l6WXc5WGZUbUVfdlIxaFI0N2lIUkh4SW1ScTV3ODQxLUpUWEFFZWcwNDJxYnQtRFRiMEVfQlZGR1FPN2xsU0pz?oc=5"
   },
   {
-   "o": "Reuters",
-   "t": "Tesla new registrations in Denmark rise 40.5% year-on-year in November",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWhfbW45N1JXTUdhSkF5SVk1aUY3dEpiN0NQSzlpcU91STBnNjROQUNqN3dxQVhNa3hKS0pfd3hXc1JmQjNrQUM0azJ1QTdaeXpoLWk1eERvVTYyUGNURTgyN2d4VmR4SmlsNTFyb2t4VUNtQ3N6c05EYnRvbmNQWk9pWnpiYl9Qdmh2MTFndWVzejNRWDBKWEpuOG83SUNmcjBvOXdrWQ?oc=5"
+   "o": "el boletin",
+   "t": "El Ibex 35 arranca diciembre con una subida del 0,84% y supera los 19.500 puntos pendiente de la inflación europea",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVJ6VGRNSnhSQzU4RjlpNS1jYWhuSnZvRVNyZ1F0cW5SNjhrSTFFekw5YUx1aWFfWE9vNTQ3WHZ4cmszWlN0bkR4YmRTNmU4aFRIMXBHSEk2QUFZR0pIZVcyNFFJRVdKelpMTVZPbUZWc3FoTDNhUmxLSm5HZmQ5QUdmeDUyTXVjRVo4Q3ZmNU5Xa3JPalVCTGF1eDJ1U21iblhFNTFwMGMyLVdxclpNei1jSm1sd09KY3ltYld0R1ZHaE4wdk43aWRVeUpTRjBWcEJXTVhR0gHbAUFVX3lxTFByR3ZXcmpuTE94VWtOVHNVcGpra045RU5PM0NTemltb2otRkpYZWhaUENxRVRUUEdsRnJaN252QzFTa0d2czZ2MlRDRDRjbmNJaDNQRE9pMUFWRF83Ynh6eHJlX21TNHl6cU9QN2dEclNCTnZhdHA0Ui1OTXBNZlZ0OWpKb2JSZVd1UXFsajJzQkVLTDI0cU52U1lKZGl5MW9odzJodGJudkY5RzZGMEFKWWJab2U1cGcwSlphOGhpNWFiRHBWbFlFUFozQ2NlaTFXcjFwYVdsX0FHbw?oc=5"
   },
   {
-   "o": "AOL.com",
-   "t": "Tesla new registrations in Denmark rise 40.5% year-on-year in November",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZTExY3NFbGhJSEd0b0xrRHdxX2llVWQzbWRxSHlWZUl6eTh0ZXRkTUpFQlFNbHhpR3VudlN6VGctQUJCbDR1eEZjRE5hRDIzRW1TaGFpeXloY09pQjdPT0VUMDU5NkhwSlNyc3h5bjl1ZDhmOXNGVW1JSnZ2NHRaamFlTV9iQQ?oc=5"
+   "o": "Investing.com España",
+   "t": "La inflación en México se acelera al 3,96% tras el recorte sorpresa de Banxico",
+   "link": "https://es.investing.com/news/world-news/la-inflacion-en-mexico-se-acelera-al-396-tras-el-recorte-sorpresa-de-banxico-3942286"
   },
   {
-   "o": "Global Banking & Finance Review",
-   "t": "Tesla Registrations in Denmark Jump 40.5% YoY in November 2023",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOUhiaEg2eVJZN3h5OVFNU3lRV2tCYWtBNWpVMW1XRGZnd1hQNVZ1Ny1JQ2xfU1RsWE9PcXkxNV9vbDJjbjRzLXZxU2dFNkp4WjZUQjJzTUJPMW9tZEF6MllFeTVuZjQwTXJ6NFRTRHRSU19JSDh4Ul9qY0pNZTY2RHRMdU1hLXBZRVN4NkpQeEZSd0lCWEh1cTVvaw?oc=5"
+   "o": "Cinco Días",
+   "t": "Inflación e incertidumbre, un lastre para la campaña navideña",
+   "link": "https://cincodias.elpais.com/opinion/2026-11-28/inflacion-e-incertidumbre-un-lastre-para-la-campana-navidena.html"
   },
   {
-   "o": "TradingView",
-   "t": "Tesla new registrations in Norway fall 30% year-on-year in November",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdFBRQnJSaEpnczNDWHdMOTFXblRhb1g0VFdKb2xzWjdEcjJqY1VFNHZ4SW9PZXpmNHZjR2RncTVaS1E4Qm5mb3pWNWt2VTRNZVBIWjVObkVCR1NGTWNjVUlIQTdMSVRuWVFEUWM1clJ0QVk0UGpZZER2MnFDV0hHcVNlaGYxTTNuaklqNFFFd1ZKX1RRdzMxcDk2MFlwVjdrcEhLd3FKTXFXc2owRWlTenVBaHdmZEIyejl3UHlRaEtNdGNQdDVyQ3R3WmZSaXFiMUE?oc=5"
+   "o": "The Objective",
+   "t": "La Bolsa española abre con ganancias del 0,84% pendiente de la inflación de la eurozona",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DWTAyeFFrQmI5UDlOeE9hTklGR3dCMWR0NDNTQ1lQQUhTSmYwU3plaXgtc2JBZUxvdGxQc3ZjZ2twNDBNc0ZBSkxmV1RPVl9xTXVacHN1M1U3MXpGa081cmZNZDdPcUdUY0VobTN4QkdFVkZQZFVzcTBjVVh3SW_SAYQBQVVfeXFMTnFIR2hLYkRtaEl4VHQ5MThrS0taN3BoYnBGYWRKMEtUZlpSOWN0SC1RSWhjYUJfNk0zTFRuN3JXTFJVUENyS3JhaExZSWE3WGx2WGVqbGpvb0hTdmNvQVhGeGxCZ0ZKcjNhbHFSeUF0R0xQYkVYaENLOXRBU1h3Y0FvaFpF?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Tesla new registrations in Norway fall 30% year-on-year in November",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHVhQmZPem5hYUR2a3B1Zm93elV4czZJQ203VmhtOHNZLWxDTFNucXVqdmc4eUg0SlFGbUVTaHJkT3VvQ1JibEZ4eVVIY09wSEVyOFY1RUdFUnNIdlV3cDcxYVFUSWl0WUtLYXpQRFZ4RnVCRmlDaHhSZHZza1NrbjlWb1VQMjNDUXBzelFNdERSbVJYV2IxV1pNa0h6azZrWGpRUGRLbmxiM1dBSjFrZHB3Njh5Q3NpdzdR?oc=5"
+   "o": "Investing.com",
+   "t": "European shares kick off Dec at over one-week highs ahead of CPI",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQclBqRU53X3lhLWM1QTA5OHBqc3B2RDRaWFBuNHlyMlZlOUN6ZVlCN2lveGpwb1lkZmNfWHZxdExvZXJvYXNZc2JxQ1dhV3RGZkhzVndqdDJkRC1fZzNnU1F1RlByX1hIVEdNS2R1WmpKd0pJTm1HWWhUNUxpY1Z6SDEwYmEzRHI3N2dqUW0yajk1ZlFVZ1JiUGFOTFRGR2ZPci0tdU5CalhqU3VILTNqdkZzMEF4ZUFDbnpadHlR?oc=5"
   },
   {
-   "o": "Nacionale",
-   "t": "Is CrowdStrike reporting earnings today? No, its Q3 results came out early, on November 23",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjZ4RXJJZEFHakMzZW1nZ0xlTE5XaFA2NEw2ajdtVEd4SFJqRmNnMVlyTkZMTEh6dnNnZlZZZkU5ODNoM29TMVBRdE9WbDRLV2RFUk5PczRlS2F2d3NlYUpRSWlCSEw3NDBneVJSQTNRb0M5OU91RDkxQ1BXNWRwSzQ1czZad2ZHRXotSlE2dnlIc1drNTBHVXl4UDF2a1d3cE0tTFJnVmNPQmZVdjFoc0VQbEVLTXVodFFUZ1JhVm0?oc=5"
+   "o": "ValueWalk",
+   "t": "ECB holds rates as inflation climbs to 4%, Lagarde tells MEPs",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTF81ZnJ1R3VRV0tkbjhCXzh3TGtldm4ySDJmYzJ2a0h1WmxrZDJDdkZ4VkZ0R1BLbU0zZkgxOVM2em5KMjZXWnh6dExUTWNBZWYybllDWkNSWVVEcU1PcUtTUndoSTdVV3pkOEY1NGlaal9LRnpnRHpnSVZYV0pHc3p6Q2p6ekNuSUs1TQ?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Tesla new registrations in Sweden rise 25% year-on-year in November",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPT29PczhMSWxrWF8wand2ampMVDZ6SFpaWS1BMU5DLVBwUUxvUkwwZUJyMVoyeFd3N3A5aHF6Z0dXR3pvdkE1Vm9QbkphMXh1NW9lSlpJT0E3aEJDbloyc2FDQlRlSlpfampTaGlJQWpCU09fSGRXeFBKcWFNcUwtbFhFUVNLdE8yQnZkV0tONGZJSTh4cWZqZjRUclA0M19pT21oOFNkSDF1TnVZNjVrOFZTbG94OVdJdjVj?oc=5"
+   "o": "EFE - Agencia de noticias",
+   "t": "La Bolsa española abre con ganancias del 0,84 % pendiente de la inflación de la eurozona - EFE",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DYnVUeS05NFhOU0FPVDRlbDZfWTNIbWhHUFFWNmVWTjB2Mi1YVUFRMENCaERKMFJEQ2NaeGpEazJ1bEd2R0JrVlBFVEd1ZjhHV2o3c25ZWDJVVXBwVHFRN0RDNm81NkpkOGJtWjRhR3M?oc=5"
   },
   {
-   "o": "BASENOR - Tesla Accessories",
-   "t": "Tesla France Sales Jump 479% in November, Hit 6% Market Share - BASENOR",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTXhQejVEVXhnZlVZaExIaGE1emg4WmhfaGdZZ3habEtnNWI5YVFuY01OME9sSEhpSjdVZ0VrRXVILTNRLVVtMUxsUG5Da09wbWh5djNaS3RDQzNCTjdCSjhjXzFoVTN4QlFZUXZfUXRtejd2TTZXTmFOZDg4REtpcGZYUEFUVU0xS091ZVBMaWgtLUpKWUh5Wg?oc=5"
+   "o": "Renta 4 Banco",
+   "t": "IPC europeo y comparecencia de Huang (Nvidia), focos de atención hoy",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2U5X3lPakJ5ZnZXZlhfdGlYSXpWYVNWVkNBaWlzNENXNVd0dlFtZFpBWEx6X3F1b1p4UUVGNWE0SURTcG96OFpJWnBBWFozem83QnNIOWdLRVZpSWJkUXdRanRrb1ZHR2RYdFlWal9vVGNOOVNCNExVamdWeFpwcE9zTGZLMGp6cXUyMHRlalJubmxCQUkwMkVPMGpvaWdmUjU5S1ZFc1NjRkRfbVhfX2lIWW5qZjhXN0R4dGg0a3hjUk84?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Form 4 Neuropace Inc: Joel Becker (Director, CEO) For: 27 November",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSFMzR1pCMC1BLWJib2UyS25iMGNaRzZGY2xjZlJkMlB4TjZYWEVOYy1uX0NMczRzcG53ckQycHFRN1FMVV9NamxNYkk2czZzV2s2aV9qZFRyM2NweWhsZEpsTE9VQkhRRlg4emxpZUVoWXRDcFVRQURjVk1MWXNmRFFTcWhqX3ZsSXE0Q2ZPX1p1eXl1NHFpWEg2LTVsR0hrR2lVeWFKY1R5dExsaGthNWV3U1FWVF9lZm9mZWtUZw?oc=5"
+   "o": "Investing.com España",
+   "t": "Las acciones europeas inician diciembre en máximos de más de una semana antes del IPC",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-inician-diciembre-en-maximos-de-mas-de-una-semana-antes-del-ipc-3947568"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "La tasa de inflación de Austria cae al 3,2% en noviembre",
+  "Diciembre decisivo para las bolsas: inflación, tipos y carteras de 2027",
+  "El Ibex 35 arranca diciembre con una subida del 0,84% y supera los 19.500 puntos pendiente de la inflación europea",
+  "La inflación en México se acelera al 3,96% tras el recorte sorpresa de Banxico",
+  "Inflación e incertidumbre, un lastre para la campaña navideña"
+ ],
+ "investing": [
+  {
+   "t": "La tasa de inflación de Austria cae al 3,2% en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-tasa-de-inflacion-de-austria-cae-al-32-en-noviembre-93CH-3947637"
+  }
+ ]
 }
