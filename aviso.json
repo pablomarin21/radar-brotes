@@ -1,89 +1,89 @@
 {
- "ts": "2026-12-02T09:39:04+01:00",
+ "ts": "2026-12-02T10:43:37+01:00",
  "fichas": [
-  "bce",
-  "nvidia"
+  "grifols",
+  "abia",
+  "jose",
+  "ignacio"
  ],
  "medios": 12,
- "normal": 2.0,
- "titular": "Las acciones europeas pausan cerca de máximos de dos semanas por Nvidia y el BCE",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlZ0dGhid285RUdydGdwT0dZQTJiMk9GeEpQLS1FLWxLWFZHaTRjeFBONC0tQjROdTFiNkpEWmFRWXg0dXVjNm5MclVpWERYbXRzdjlGeHN2ZWdUbnVxYmVtODlJdWcyVTFHVFppVE5kbld3cTJ6cnVIdUwzMzRVaDN5aGs1WklXcGZ2TWRJRGhDMXM3c3BscHlRLTIxRF9MdXAwV2RnS3EzeGRwQWZNS1MyZVI3UXdnTlhBaVREYlR3ZFhHaVdEQkhrYTFtX2ZYSFE?oc=5",
+ "normal": 1.0,
+ "titular": "Grifols se deploma más de un 5% tras anunciar la salida de su consejero delegado, José Ignacio Abia",
+ "medio": "Europa Press",
+ "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX0VqQmM2TzFFem1kQnpYTmczYlpQYmVEUGtoemJjb3ZOVTBMUUIyZVI1UWxtR05LNnBOX29tbGNCQWVyUDNhamt3TzNaU3p2bm4ydDd6a1ZHZVl0OE81TUJHdS1OWDhuUWc4SlMzaS03WXpRUHVHQk4tRkFZVm8yTEMta25Udk5tTTM3X0NMNTFyNlBZVFVuek1rN0hzRkNNSlFfS3V2bUtVdmFWZ2Q3VzRfZkt0ejlYanlnN3Q5SGVJbktubHZuaERNWGp4clkzSVA5NS1pQ2ZxX1BaZ2FSTTBB?oc=5",
  "titulares": [
   {
-   "o": "CricTracker",
-   "t": "PCB, ECB formalise long-term partnership to facilitate Pakistan players' participation in ILT20",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOFphR01kclFvTnk0YUNmV1ZONEo0RjYyLUd0QXktOFlaRUpNQkI4VDdlV1M3SDV2M3M4WENtM1A5RTFpNkxnM0xXZ1VxVkkycXBPMjU3N2I5bkh6MjZDWmtLYTBZbVpIdzFRQlVidUVRVEFRWUFfbjdLQW5BcTVOOG5vb1JqejNITEhkN2RIRjQtX1dhLXU1Q3FabFZBR3doTkNOZjFQbGdlV0txcGthSS1hc0tkaTZhTkxFa2p4MDdvanVnekYyR0NCYklWR1Zj0gHYAUFVX3lxTE1ZTXlGb2VDbWxCazl0dTNlX0h4b3htb05WSjQwd2ZJSlNjS2Z5eEJJYWlRaG01cHQyR1ozbzBxTDA3VUQwRTFDOUVaSnBYTW5LZXd0MkpQUkx1U3FaMHNrMmRCNHRWNjYzcDNvMXVhNnY2NEMzcXVIVW1wbUkycnJpc2NFaXhJbzJ1eUFUVlV0eHFNSzNuTlZqSXlKdzROLWpoYnRGZkJHdm9lcGtMcTdVRUxad09NakpLNXN6T3NFYTZKa0U5MGh3a1NKTEhJcjg0VmFybkdDMA?oc=5"
+   "o": "Radio Intereconomía",
+   "t": "Grifols busca su cuarto CEO en cuatro años",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSDFPUUh2ZW5PMXhteGs3blVrc0p6dUZhOFVxUVV6UnpDWTd5QmY0MG9FMTRsR25aVVlfUTBKb1dfMzBNQ004LU9JQnl3dnBVVEQxczA2RHZCT2NTSGtaWkFfZjIwNzE1REkzeGcxdVJmY3V5OFJnN1diTjhRN3dIeGNDRV8zMkJrVWtfZTI2aVJuTGlsb3o4RnoxRXo3bkMzWnfSAacBQVVfeXFMTklrdWE4T0tNbUt6ZnRiWHQyYl8yalNQMVJOeGo1QUtJb0pKWFprVl9vRFUySjVaUDItaDd1TUZzcEpqVlNwd1BRTmRHQjUtRHVod2F6Q2R5dGowUTFUZE5BUDhiSzR4d0RhbF9IaHMtRVU0eThxaUZkNndhbm1TUDJ5b25ITVNPbm1nMG5OZTZudFpaOXpVYnlZZVB3b3hvckdPR0djaHc?oc=5"
   },
   {
-   "o": "Serrari Group",
-   "t": "Eurozone Growth Set to Beat 2026 Forecasts, Says Lagarde",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVUxNdzhjUzlzTFItWWlDbGxKY0dleWNqRnctOGJMT1p1NU9EZ25rMGI2LXltVlhlMGMtNF9PZVpkRTFUZTMwTlZRNFJTY1o3MnhmRTJvRGhobWNOa0pnZ3ZxWHBzcGttVmlEVl93N2dLMjMwNFNGOTJ4NWV1dlpMQVlLYU5uZ0Nr?oc=5"
+   "o": "MarketScreener España",
+   "t": "El Ibex aguanta gracias a Inditex y pese a Grifols, en el adiós al 'oráculo de Omaha'",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdU8yUGlYdkRtVHhzZEExX0ZmZ0lLc1ZPSWwzN3R2RkE0dHFtQ2pfMGFWVks4cGN2YXpRSzBmcDR4ZEFLby1xdURNOU92RGZ4OWJOZzR2NnhlYldCNmpFNnhXcEZFbGl5WXRLTVVwVGtIdE5iYzNEcmM2OTZXRFNqRzhHVXFFcjZVM0lOS3ZwWGQyMTZTSS1EQzhDTm9VaDlGUHNvUHhybndfWnhNR3pUclRWZEgwZlpoN2dKQUVkQmQ0RjFmNWFrWkI0eThVclNXcHJiWQ?oc=5"
   },
   {
-   "o": "Equiti Global",
-   "t": "EUR/USD Forecast: Fed Rates, ECB Inflation and Euro Outlook",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnJQa0hUa3hqQkxIY1FPTDYzV1NncEtOdUZoVzdDSlp2T1VtR2ZNcWNfQUxBck5zaGI4ZEVvSVJYNV9CeEJCbU82X3UzaE5qdkhjd3VEUDBzNkpsdDlILW40OFVQTWdkaDNYMXk5bnpfQURzNEZTQnNwUTNHbnlwRFFBM3Z2ejJGWFBWb0NKV1lkQ2h1UFE?oc=5"
+   "o": "MarketScreener España",
+   "t": "El Ibex aguanta gracias a Inditex y pese a Grifols, en el adiós al 'oráculo de Omaha'",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa1YtUExpZXdwelk1X3dJOHBZYXJ6MDh2b2xxTm1EM3kwc05VdTVTdWtZdzg0dHZBdU91ajBVYnpsRHhaSE5Fc0IyYUc1aUJGQTRfakI2eW1Jd3MxNHNEUUxfT2ZCLU5FUEU4dVJhU0N2VWlwcC0xTjJkV2dUMDhxWUtWRGsydlRLcWh0VHYzSzc2UEhfbTJGUEcyM1dxSHpZNWF1WWt5Vk5lOFlTcUFaZGFRWTJLNlhYMXNMc1FtMlNFbUZhaDVyY1RzMDdDRlhQSllaRQ?oc=5"
   },
   {
-   "o": "MENAFN.com",
-   "t": "ECB and PCB enter strategic partnership through a long-term agreement",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckRMRWFjSjlWUWhDekVXR3FUd05FQmdvTTFDRUdvTEZIMzlWUnYtMmh4Z3BpMmMyYXJBZ3JBMS1WS2dsQVliNmtic091RWhXYm9CSTNQeWU5TnhpNnZGb1RCQXRybmNEM2k4dmV2Mmx1VExxYzduX1NMTlBpb3pTYW9TcDNPWU5QMW5WNW4zU2loUGwtNDRPNGtmY0pNbWhO?oc=5"
+   "o": "Estrategias de Inversión",
+   "t": "Grifols cae a la cola del Ibex 35 tras anunciar la marcha del CEO, José Abia",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWURIdUdOaURnUUR1QjRlNjFPVTdlUHdlTVdIazdBdGJvazd2d21DNU5vWl9zR3o5amZJWHF6QUZoeFdheHVsMUxGeW5tb1YwWWNTTTV0alF2c2dXVnUzVFR5U1NmdVg1N0xsUXZrbG5PQ1dKRW5Yd0VrdXVoOEU0TzRKZmtiME1tdGZiZ19qanJjN2VHZGRZekVqSnhLU2RSSFFRYjhXN0MtVl9GeGRIazB6R2xGZUdaRFpmZnJ3VFdrOWtZWEVB0gGgAUFVX3lxTE10ZXpsb09MM2JIUHd5T2JFSzMzRmN5STg1UFl1WWtOSEthQ3dGVm8ybDk2Ymt6N05vVXQ0ZnNsNURfWGoyMmxTODBaZ0JEbWdhbXY3NnJtWTZuVGQ2OEp3VWJjNk9ZM09CbzlPV0NZWWZvYURZeFJFY0s1REcyMjdkQnRhQXVEYjVSNGFQTXVrX29sUnJJRGVWcFFpbHl5bEY?oc=5"
   },
   {
-   "o": "Equiti Global",
-   "t": "EUR/USD forecast: fed and ECB policy divergence pressures the euro",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVW9sTmhtc0VKYmtnUjIwWVZMT3ZQLV85ZmNleVptUFR0RjVJMzVjYVFkZXczRkQ0Mnl3SE9NZ21vcGpTdFJZY3Q2Ylhkek5XYnRVUGNySnZVQ3BDMW03dFJHbUxXa3p0Ymh2b1JkNDZydHgyMERrWTBEa3FWaE5DU09xVWI3aFRzZV9JUXhXaUVCOTFJWXc?oc=5"
+   "o": "Europa Press",
+   "t": "Grifols se deploma más de un 5% tras anunciar la salida de su consejero delegado, José Ignacio Abia",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOX0VqQmM2TzFFem1kQnpYTmczYlpQYmVEUGtoemJjb3ZOVTBMUUIyZVI1UWxtR05LNnBOX29tbGNCQWVyUDNhamt3TzNaU3p2bm4ydDd6a1ZHZVl0OE81TUJHdS1OWDhuUWc4SlMzaS03WXpRUHVHQk4tRkFZVm8yTEMta25Udk5tTTM3X0NMNTFyNlBZVFVuek1rN0hzRkNNSlFfS3V2bUtVdmFWZ2Q3VzRfZkt0ejlYanlnN3Q5SGVJbktubHZuaERNWGp4clkzSVA5NS1pQ2ZxX1BaZ2FSTTBB?oc=5"
   },
   {
-   "o": "The Sentinel - of this Land, for its People",
-   "t": "Injury replacements to continue in County Championship as ECB announces domestic schedule - The Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMWhwck55S1dYdDNGSzBJa0RodlJhRkZEcFBkVDYxQTVWNWpFQUU4TWhxam9hSEgwLUszM1RKZHZIclNnTHR6UkRadzZKTkJva1FDOFNfRmZyN05kUW83UmtMN0NCYm56cWllX1B3Nzh0bzkzcDFRaXMyQW9nVm5LdDE1bldNa3BRdTZlMUQwZzZ0RVNQeUtFblZMVHdwMlViTVN0eVhGQVJsMkNRYW85YnVLOGw1bFYzYUQ1dXctTUtQZTlMVVd5eElQY9IB2AFBVV95cUxNdF8tNFBKdTdhbTAzM1BrcjJSVHBtbkRYa2xlNnpKSFVfTVhVZHV2TWxYN19YY0NVQWtqOEg1WThlN2dnNlFRU3ZWbkFGaFp2clZxMXFoZmx6ekdfUm5zaVMtcFR4WkRoN2Nvc2lMNzVONGMxTktuLVItV0NwdzlxLXJNZXFjTW16aEM1TWFrT3NnX19Wd1ZMRkptbklxd1FsT2RFd0xRRGJpdVAyUXJzYnpXOFFYRWdWZ0k2WDVmQnNhN2NvNm5qcjVRR28zTW4xSmhjX3pGNUc?oc=5"
+   "o": "Europa Press",
+   "t": "Grifols se deploma más de un 5% tras anunciar la salida de su consejero delegado, José Ignacio Abia",
+   "link": "https://www.europapress.es/economia/bolsa-00348/noticia-grifols-deploma-mas-anunciar-salida-consejero-delegado-jose-ignacio-abia-20261202094405.html"
   },
   {
-   "o": "Expansión",
-   "t": "Lagarde se despide de Bruselas apelando a un ajuste cauto de tipos",
-   "link": "https://www.expansion.com/mercados/2026/12/01/lagarde-despide-bruselas-apelando-ajuste-cauto-tipos.html"
+   "o": "Forbes España",
+   "t": "Grifols se deploma más de un 5% tras anunciar la salida de su consejero delegado, José Ignacio Abia",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdTZ0YUFMUlh5TXJvQUVFUm1yZFpTUHdqaEVRb09ZeW9nYXIwaDJSbWlsY1lVdzJmalE4bEg3WVd5TndFNUgtMl95TXNDMGp0a05saTZGM2owMnkweGVjYlRXTW5aM2FOY3JWWEUtMHNxdU04WF9BaHBHdWdPSW5TUHdpRXhaTnJWSlhWdERVU1NtNnBEVmZqR2xucnVTTEd0WE8xbTlPSHZ0U3BVVWVoZXRtYkluTDhLUzRyTnRxQ1Z1emYwMExiRFQzMUhVa3Z1Z1E?oc=5"
   },
   {
-   "o": "EU Today",
-   "t": "Eurozone Inflation Falls to 3.7% but Energy Costs Sustain Pressure on the ECB",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rNklSR0FtUF9TR1MxY2xMU1BVbUJTVEY5R2c3SVZtQng4WDlMNGtqZWZHR2tERFUzYXNfSTMxbG53YzNPbnhTa3daSE1NbmlOaXA1bmRMMFRqYzAzaXZ6eGJsdUhVcTFWOU51Y0tab19pT01LanJz?oc=5"
+   "o": "Demócrata",
+   "t": "Grifols se hunde más de un 5% en Bolsa tras anunciar la salida de su consejero delegado José Ignacio Abia",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVGlOd3FxYU1NZUZRNUlhYkhBREs5NUt4dnBsU0lqa2w0YVJjbzFkRGczQzUtdGJGeVRKdER0Q2I3dk0tN09ZZFdOSWQ1dE5zTEt4djFCVzczNlNBZFYwb2RQeWlYR1B0emJFMzIxeHB2MGxCd3I4d3hHNVNnb1VSa3RuUzc2Mzc1WTBkbmxXaVFuYXR2ZXU1VkR6aGFYOUtsWmtxQUNUamNHMTd1OU94WURVS0I1WS1Nc2t5c1BkaFJOQnplR2hBd01ya2JYZkFMREFURFNn0gHbAUFVX3lxTE5Ia0hrZEZIdF9WNEhnYmZ5R2pUT3hlRnNzblpZWkZyLXJhWjdlLTRSN1J5Q0pnN2NIRXo4NWRDNTJ0VVpON3hNbk92LXRWN0hJaGJneHlwR0lFMDFMeEduVl9uTmxnVWdyaU5DeS1mcW54bDR6M3dDOWYweDItRldlMnR2VzVzbXpLVkg5aUc3NzBLME9ZUlB5bHBGTDdHNEdHcS1xSFg2Wllmb3J0VlhocTRkd2t3aVllcnBqZ2tFQkMzN25CSzk2bWNUV2JNandYSEk1WUVxOFh1Zw?oc=5"
+  },
+  {
+   "o": "el boletin",
+   "t": "Fuertes caídas de Grifols en Bolsa tras la marcha de su CEO",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPak5LSTA3NEZfNG90TTNBeDlRU2JWbGdNWVlfUUdJV21EamVJZzlxWkxlODF2UzlhbHdfU3dtdFhoYTdEVldGM2xwbVFwT1lLaHRLQ2w5dXNWSGxQVnE0SjAzMXFlaFl4cjVCU0JCUXFMemZXMHhyY0dHdmlDMEtTc2IwUGVyZzA5U2dpell6RdIBlAFBVV95cUxOWDdVcTJoZkEyaHBtTGVSemF6cDF3dHBzS0s3STVtRmh1aE1OR1czUnFaZFJMdnJsa2d6Xy1YWmFjVjh5WnNudndFSGYtVWE5WjVpWHNBbk1mU0pXUTlwRHBhb0poVGRlVTlfT2gxMlphWXJoWUxUazF2akRvaVJSSlBwTDNHZjdpUkhIOThOYW5wWG51?oc=5"
+  },
+  {
+   "o": "Finanzas.com",
+   "t": "Grifols abre otra crisis de confianza tras la salida inesperada del CEO Nacho Abia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa1lqSG56aDNieGNMNnkxMS1Ja3dSdjNpY3M3X2x3TGlxUjFkeDAxTzdiQTAtd0hLdGkzYi0tNzk2azBfUnNtYVI2bkhYbkhMNnlLNlJXVW1VbHdCWjVFQ3hNSVRETkgyUFdPRkVmODNibTkxUHF5Y2FTYTVIajNleHctSVdOSEgwZFVqY1hZU191aFdLMW1ncXZIOFlHZzAtQ0pQZmM2cmnSAa4BQVVfeXFMTVk0V2NZUnVtQUhnUi1hOUNncTVjY2JKUl95WV82N1pjYzEyZWdGcGZ6OEF2cXEtY09fdVo1Z3ZjQmZ4VkZqTHgwN0FBWE9SNG1uUmdWVmMydUZ1bjByZnVndGEyeGtxVWE3LTRMR1VCd3Z5RkU2d29EUk5XaC14VWxNNWY3ZE5MMTFGd002Rnl6Y0JrWVF3SVA1dXZxRE10Q09xSXZwdFpDUm9jMTBB?oc=5"
+  },
+  {
+   "o": "diariofinanciero.com",
+   "t": "Grifols se depsloma más de un 5% tras anunciar la salida de José Ignacio Abia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV2lKQ2FwY1dhM01tdERqVVNzbHdyREdRQWJoQTNDTW1XOTBQQ2NObkxCeXNsYXY5M19ZWU9qaTJJLVpsMlFoRmVTalBpZWpPM2RCWFEzdEpNZS1fQnloenpOcWthLUx1RHRsbm56SjRwWXdRSWtfbXhNQUUtTDUwd212QmRiV21ZdHl2SHhOUjhsVVQyWWRyaG9iYld1WTVmOEtaTy1ndjhUR0RVN3Br?oc=5"
   },
   {
    "o": "Investing.com España",
-   "t": "Las acciones europeas pausan cerca de máximos de dos semanas por Nvidia y el BCE",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlZ0dGhid285RUdydGdwT0dZQTJiMk9GeEpQLS1FLWxLWFZHaTRjeFBONC0tQjROdTFiNkpEWmFRWXg0dXVjNm5MclVpWERYbXRzdjlGeHN2ZWdUbnVxYmVtODlJdWcyVTFHVFppVE5kbld3cTJ6cnVIdUwzMzRVaDN5aGs1WklXcGZ2TWRJRGhDMXM3c3BscHlRLTIxRF9MdXAwV2RnS3EzeGRwQWZNS1MyZVI3UXdnTlhBaVREYlR3ZFhHaVdEQkhrYTFtX2ZYSFE?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "Las acciones europeas pausan cerca de máximos de dos semanas por Nvidia y el BCE",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-pausan-cerca-de-maximos-de-dos-semanas-por-nvidia-y-el-bce-3949445"
-  },
-  {
-   "o": "Investing.com UK",
-   "t": "European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUk9vcU9MRTJlZ284anlUaVEwSjFsMTYwNmEwYUFLUUJNcU5oRXZid25XdExMX0ZWRk43bDBjNGhqWTVjZFdVSXR6dWttdzM1VWlZd0hOdHJwNW90TUhCUEp0MVo2bTh2MllEY3Qzd01INmw4UFNOZVdIT1dRd3daMzNNQ1A4enI1a3pseWhfNnhaUEFwRHZhRzVvdXVPQVBHR2Q0cTBFcV9JdWRuX2dkeXEwY1ZGdXF1UlZUbmFoQWo2LU5tdkxmM1U4RV9BZw?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "European shares pause near 2-week highs as Nvidia scrutiny, ECB speeches temper",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcDEzYml5NUlBNnJaSFNPRE5LUmc0cGhQVE80RFg2WmhBU1hNUUpoZVA3blNVc1Q0OXVraldCVnBXUkRCWjE3dk0zZ3AxajhoZGp5WnExdHFGYmhSVkVycUQzZlZOSTJCZlJxdVhkSjlkVUNXVkg2c1AxYWFFT2xQMDFMbHhOUzV5Szdnei13c05jQWw0dmdOSTg5Mzk1OXVZX2ZqZi0xa1ducVlOdkpLZ1Q5ajA0ZXhiR0ZGSzB0Wkh1RG1GTU5uMURreHBEa2c?oc=5"
+   "t": "¿Por qué cae hoy la acción de Grifols?",
+   "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-grifols-93CH-3949542"
   }
  ],
  "en_espanol": [
-  "Las acciones europeas pausan cerca de máximos de dos semanas por Nvidia y el BCE",
-  "Las acciones europeas pausan cerca de máximos de dos semanas por Nvidia y el BCE",
-  "Lío con el BCE, la financiación privada y el ‘derecho blando’"
+  "Grifols busca su cuarto CEO en cuatro años",
+  "El Ibex aguanta gracias a Inditex y pese a Grifols, en el adiós al 'oráculo de Omaha'",
+  "El Ibex aguanta gracias a Inditex y pese a Grifols, en el adiós al 'oráculo de Omaha'",
+  "Grifols se deploma más de un 5% tras anunciar la salida de su consejero delegado, José Ignacio Abia",
+  "Grifols se hunde más de un 5% en Bolsa tras anunciar la salida de su consejero delegado José Ignacio Abia"
  ],
  "investing": [
   {
-   "t": "Las acciones europeas pausan cerca de máximos de dos semanas por Nvidia y el BCE",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZlZ0dGhid285RUdydGdwT0dZQTJiMk9GeEpQLS1FLWxLWFZHaTRjeFBONC0tQjROdTFiNkpEWmFRWXg0dXVjNm5MclVpWERYbXRzdjlGeHN2ZWdUbnVxYmVtODlJdWcyVTFHVFppVE5kbld3cTJ6cnVIdUwzMzRVaDN5aGs1WklXcGZ2TWRJRGhDMXM3c3BscHlRLTIxRF9MdXAwV2RnS3EzeGRwQWZNS1MyZVI3UXdnTlhBaVREYlR3ZFhHaVdEQkhrYTFtX2ZYSFE?oc=5"
-  },
-  {
-   "t": "Las acciones europeas pausan cerca de máximos de dos semanas por Nvidia y el BCE",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-pausan-cerca-de-maximos-de-dos-semanas-por-nvidia-y-el-bce-3949445"
+   "t": "¿Por qué cae hoy la acción de Grifols?",
+   "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-grifols-93CH-3949542"
   }
  ]
 }
