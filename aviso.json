@@ -1,94 +1,84 @@
 {
- "ts": "2026-12-03T00:02:27+01:00",
+ "ts": "2026-12-03T00:23:27+01:00",
  "fichas": [
-  "salesforce"
+  "dow",
+  "wallstreet",
+  "nvidia",
+  "jones"
  ],
- "medios": 34,
- "normal": 1.0,
- "titular": "Las acciones de Salesforce caen tras una previsión del Q4 decepcionante",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnhLd05pU3FLN3lPSmhnY2pNSWZmYXFlbFZQLXVGZEtOZFBaUHJaSTZRSmpuVXNHQzhiWi0ya1RmcGRrUTNEaS1hMUZ1Q3dId2hUcnFldlk0c1JxXzB3RDFScTVZVmdnZ0VjSDBGcU1ub1BlSkswdXJfN0M3bXBkNXg0V2dZYVRMMk03UmQyaWNkUFZ0YmMtOXhJYVhqUV9kX1gwSUZuVzllUjJqX2I2UUlDc2pfZnhtT3c?oc=5",
+ "medios": 18,
+ "normal": 5.3,
+ "titular": "El Dow Jones se dispara mientras Nvidia vuelve a lastrar Wall Street",
+ "medio": "Negocios.com",
+ "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUVVbXF4c0FzeFlWX2RreDlZNXZBWjJxZUw1eEI0dEYwcWJYOWpBa1lZY0dkWEVBUlVrbDR4aUxuOEs2NDh5X2VfWGh1eVdwWXZmeGp3RnFLdEM4d1JxVlhiZmxxY1BsZlhTOGJSYV9GTTlVZURhVWhkNHlTN0ZTSkNOTFVDVnV6UGpuNDZaZmJpRm5OVDctMFhoTDZtSzRLV1NUTnUydTdVTnVaTGxNT2Z0a09BT3RBT3JDTtIBwgFBVV95cUxQbVE2NmlCS3ZrWDZ0Xy0xVV8tTzZNY01YSHJZNm04am1UdEVqX0FTNWUtalNuVHdpMEd6XzBFMzIzV2FmMzdRRGxSVV92WE9SQjFfa2JRTGtWTFd5M1N1b0l4ZmV4X2FRYVIwUXNKaEJ0WklQeUNzRE03V2l5NjNCb0EzZC1JSmlhWUNFMWRYbEY1VzI4NzJpWk0xcG9RVUFIOGpCbFk2MkxOby11WGF0cXBoVEVod1l6WmV5RDJzeTV4QQ?oc=5",
  "titulares": [
   {
-   "o": "www.cio.com",
-   "t": "Exclusive: OpenAI, Salesforce partner to deliver ChatGPTforce",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXJLUnM0S2IzRnRhazUxelhRYlVtUjJxSWVMUmhFOWVVMWUzVTRmMTZJTTJadnNpZUVwY2RfZDI5V2dfdU4zX2k3aTc3d3VHcUhOZzc2Mmh3S2dYR3VlMmFwNWFkTkJubWRKSFhWN0xvd3lZc1JPak0tY0ZNWHZNdXVoN0JpQ2pzSW5mSEpGR3hMTFYtallhbmc1cF9uZXVMaFE?oc=5"
+   "o": "Alto Nivel",
+   "t": "Dow Jones suma 321 puntos y el Nasdaq retrocede 0.45% tras caídas en la IA",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNakVuYkJiQU5VR1NRZHZjbDR2eWFLQlFqWnZ2YjM3d2Y5TEtNbmpKNHdwSTBHbk5mNTN2dy1Ra2tjclhaYlBrT3h1aWxNcjV4anhaR2tiSXY0TVZZR01yLXd5LWpFd3JHTzZ6UlJ3LUlQUTJqSjlfQTNZT2pHMlp1M1FMV2ZVcXRPZ2JRUUxqTVVubEM1Y3lvZXdXc0t1ZFI2RjBHVnpB?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLTUzR01IcmZ2eVJQSEpzRFZta0xkZGtHTEVmMXFmNThkcnVtVWFyV1BmRWlPTE9KbkNuY2xfbEhfMlBlcGFaMFZQN1ZKRVBoaGF1Z3ZLdEJrZ0VhMkFTamc4TFpVa1JkUmh3RmZ1ZUNoZTJyOXVIcFMwVC1mYzMxNdIBhgFBVV95cUxObENDTTgxSDlmNVo4cFVzWnF5bVBhd0NzeW1XQ3JvN3pBMzViZjg3ZnNqLTZibl91aTl5cS1PY2xWYjd1bF9NZTJ2REEwelVmS3BTX0cwa29lMk9sUnBWOC0weDJoZ0NWOTJHZzRxSkJ3U2JSWno5NTRmYm9sUmFVZ1FwRm9CQQ?oc=5"
+   "o": "TradingKey",
+   "t": "El Dow sube 300 puntos, el Nasdaq pone fin a una racha alcista de tres días; las acciones tecnológicas bajo presión, Nvidia cae un 3%",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUnJnTS1YdkxUeUd2X2hpYUVWaVEzWW9wbVgta2lfdmtSM2ctaXVkbGs4Z0lLZFdTYXVjMWhidHFhNDhqZmVMeEM5UWdGOTRvdzV5ZWNGT3MtVWVtQXdxZm1kdkIxeDZHWTJiaUhzQ3RYN2FlNkJ1by13RnRTRDdLWDhFSVpXd1Y3VFdqSmJMWVFuNElEdHFkNU9mNnhaREVwZmllWVptMWoybFZ2TXNLazZpTk5hYVJlNkotdnZqX1ViVFpSUUlUZ0E1N2Q5QnN2OFFJ?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise"
+   "o": "Comercio TV",
+   "t": "Wall Street cierra mixto: Dow sube y Nasdaq cae por Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54MUhwams5bUNpWVd1MkNvb2VPcWNfVmRPM09lbVBvbnB6UmZWQmEzalBTTXVIb1pfZmhSZjktYUhfMDNZMnJvTTctd3VaWDVLQ2ZCSnZHdnRwcEtYdUVjQ2N1OFhuVGsxcW84cEhyanZkNE1FcVJtVHhR?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Earnings Flash (CRM) Salesforce, Inc. Reports Q3 Revenue $11.63B, vs. FactSet Est of $11.46B",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdjRpVVI1Mkd0Q2lVQ1g5WnpSeDBtSWdlVVJ4U1dGZjFyMEJaVXNsMEh3YnZHUFd1RU5vb0pXSXhQMzlIQ2RZVXp5VGNvb0lxUGNyZFYyazhYbGVZUnlsZWwyb3Q1Y2dWMXRGVlY2bnhQcFdLOVBtZVM2WnJraVZDWjlkT3dTUEpQdVh4cm45VFV3cVdQZ2lXdkZhRWE2M2ZNNWdPb0YtcFg5RGYyQ25BVjJISWNNX2FxaDMtY0hqMWpzTE82eW1HOFRkV2ZuVV93RDNJ?oc=5"
+   "o": "Invezz",
+   "t": "El Nasdaq cae mientras Nvidia baja 3% y el Dow extiende su racha a siete días",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb05NTnYtSTNjVTRXejJOUlVRTF9RNlpZaHBrNVIwQUNkUDBpaHpMV3BKUURoQnlEYXppNjNrYXZCRHhGRnVadUJFRUl6X2wySVhRRzlpclFCaE0zSlRTWTgwaDdsR0hiV0tlUW5PVWJfdmJFOG5UeVBVd1N3cHVjY2h4Y1VFQWI0cWdKRTV0ejJMMnJnbndwMGtEb3pySzFmZlo2U3pTYzdOaGVidmpZOElhWG9IZ0lmelo0NktNZndWMVph?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Flash de resultados (CRM): Salesforce, Inc. registra unos ingresos de 11.630 millones USD en el tercer trimestre, frente a los 11.460 millones previstos por FactSet",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPc0ozVjM1OTZhcF8weS0wZHRacWktVHktMDFBWWFqZGQ5ajVQa2xTb2Izc3N3Q1FpMEJCLW5xZlkzUGMtaGd1UWVyekVBMjBBUFlWS21yQUsyaE9MeDd4dVhCcUs4SmxvOTJzXzFISkR6c1dnNWt0YjZ0WTR2VTNldXZmQ2tpWXpNbXoteV9SSV9pVFB3T2FoTlZmMGl4ckZVYVpaWnBMaTVIZXFBWWxoNnRxb3hPYUtVMG5lX2tlMEtHVVRtREtLZGtzd2VuUTgwU2hXdlN5NTRDRnRnMEpLTWtTYURCUQ?oc=5"
+   "o": "marketscreener.com",
+   "t": "Nasdaq Snaps 3-Day Rally as Nvidia Retreats; Dow Extends Winning Streak",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUmtfcmFNLXIyMy1MQXNENjFpZ0ltc2xuMlJfbUl4Ullob3lTQ3Jtd0tlS0g5RlpHOXRUODFndjZ0RThQWWkxVTluTFp1QmtQbmRmbjZUYURtMkxxWlYxdVBaNThaaEdYM3c2eDBEbkRIR3VkSWhrcHF0cGZTUWVKbEdNTkxJdlk5amFNV01EcVJmdVdRRmlvMWFyUHVhTFE2M05DRnhVNlpoWmRQZTJWVTEyMnhMeUlESkJCOUZfSEc?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Earnings Flash (CRM) Salesforce, Inc. Posts Q3 Adjusted EPS $4.14 per Share, vs. FactSet Est of $3.45",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMzU2YTZQRGIyTHhWcGtqU0dFbW9tVERUamdadkxETFoxWm9ZNE1qUmM1VDN3akdUQnllN0NXcGF3UzY1R1p3Z0hQTEpsWXhOLXl2SGtHek1ZbkZ5bzlSVVJuOFBoY2w4U0ZDeWhkeVZqRjBETW9OdXRiUFhua05XTHJ2Q3Q2aWE1YXYxYzZkZVNfRDMwbDBWcmp0SW9wNjFMZ2UtbWFlblJyWlZLdzU5Z3QwcWF0WFJMU3ZGdWQwVThQWFZhSktwSG1PUHI3bzlvdG5laUM3MWpDdmtHUmc?oc=5"
+   "o": "Negocios.com",
+   "t": "El Dow Jones se dispara mientras Nvidia vuelve a lastrar Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUVVbXF4c0FzeFlWX2RreDlZNXZBWjJxZUw1eEI0dEYwcWJYOWpBa1lZY0dkWEVBUlVrbDR4aUxuOEs2NDh5X2VfWGh1eVdwWXZmeGp3RnFLdEM4d1JxVlhiZmxxY1BsZlhTOGJSYV9GTTlVZURhVWhkNHlTN0ZTSkNOTFVDVnV6UGpuNDZaZmJpRm5OVDctMFhoTDZtSzRLV1NUTnUydTdVTnVaTGxNT2Z0a09BT3RBT3JDTtIBwgFBVV95cUxQbVE2NmlCS3ZrWDZ0Xy0xVV8tTzZNY01YSHJZNm04am1UdEVqX0FTNWUtalNuVHdpMEd6XzBFMzIzV2FmMzdRRGxSVV92WE9SQjFfa2JRTGtWTFd5M1N1b0l4ZmV4X2FRYVIwUXNKaEJ0WklQeUNzRE03V2l5NjNCb0EzZC1JSmlhWUNFMWRYbEY1VzI4NzJpWk0xcG9RVUFIOGpCbFk2MkxOby11WGF0cXBoVEVod1l6WmV5RDJzeTV4QQ?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de Salesforce caen tras una previsión del Q4 decepcionante",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnhLd05pU3FLN3lPSmhnY2pNSWZmYXFlbFZQLXVGZEtOZFBaUHJaSTZRSmpuVXNHQzhiWi0ya1RmcGRrUTNEaS1hMUZ1Q3dId2hUcnFldlk0c1JxXzB3RDFScTVZVmdnZ0VjSDBGcU1ub1BlSkswdXJfN0M3bXBkNXg0V2dZYVRMMk03UmQyaWNkUFZ0YmMtOXhJYVhqUV9kX1gwSUZuVzllUjJqX2I2UUlDc2pfZnhtT3c?oc=5"
+   "o": "AlbertoNews",
+   "t": "Wall Street cierra mixto y el Dow Jones sube un 0,63 %, con caídas de Nvidia y Macy’s",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONFRCYUszd0VLZVI1clpiYzBnbUsxNjZGYXJXeFZaOEhSWXVrV08wT21rTUMybHlTMlV3Y3lNeWhHUWw1ZTk4XzVQSGtqaFUyOG4tQVNNWDZGcTN3NzRhSUh0ZEZGLXBMS3N4S2daVVk1SEZubjNaODhHSktHUTNsSDNNbVc3bVo3Z0FCQ0kyWEQxSkhRMFlWUXpJemFoM1ZsX21SRzZxeU16Zk9xWW5GazJleUlTRXpYVkxwcTBR?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Salesforce shares drop as Q4 outlook misses estimates, Q3 beats",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVhMMmRmU0FCYmJ0WmNGRzhYX0llU01nWDFnU1VBb0p5S2tjUHVUb0tEcFl0eGFXcVQtS2Q1QzdNTy0zeWVPSlpLZ25USFJMd0V5VU0wVXJKRV9pNm1YOWY5T2NKSGp2LUkwLXRIUnpmU21ENC1kVkpXTXN2ak95VFRnWnp3ZHBxQlB0RExiWGtTZTdpTF9ab01RVjlIWWY1T1hjUWdyMXNoa01JalRF?oc=5"
+   "o": "El Comentario",
+   "t": "Cierra Wall Street mixto y el Dow Jones sube un 0.63%, con caídas de Nvidia y Macy’s",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00azY5OUZyRGJLRlpkMmhRX0FMbldWMy04ZHdvYnVDN1dIbGNsUXZDVDFWdnRmNVI3b3VOVTlzLWk4T3VFV294NlJRNmYtY2c?oc=5"
   },
   {
-   "o": "StreetInsider",
-   "t": "Salesforce and OpenAI launch ChatGPTforce integration",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObTNqRjIwTUVzcEV3eVVuRC05cXN5RDRpWXAxZ3gwaUVDTzZQUFpJZUIzOHB3TndhaUI4RkxhakYtWkdZN1o4M2ppeVlva2JJV2lmT0pnUHY3Nk16eUVVSm14X1p1NGFpV202ekxWbWZuWWIzTWhVM09vQmZpS1BWcmdjTGtGTWlnX0VCWEc0Q3dqajktUlozMDd4UHZzYWNKNGhQdDNBSHJ3RmxDZEZ2YlNn?oc=5"
+   "o": "FXStreet",
+   "t": "Dow Jones Industrial Average rises a seventh session as Nvidia falls",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM21ManNXNHdvR3ZMbzBNRnRGNktxX1dGblNRRGRzcVZHaTRtSXB6MG1FWG9leWRnVUlSQUtXQzcyYjZkVlJqdTJnWURnM1l5MmFrUjJGV0JONkZwS3JFUE5JM0U4QUxKUVlWMEdFUGl2V2J5ZnRTbXRxQUp3VkNTQ3pKSFNEZUlISVVuV1NveERfdVlTVWM1X0RLbmpaZFQ0RVkxVGU2a3MtaEg3TjlFNQ?oc=5"
   },
   {
-   "o": "KTVB",
-   "t": "Salesforce: Fiscal Q3 Earnings Snapshot",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWhXTzBfLURzcUl2MWhUa1FXaTZjN205NlRSVkhSdGRnZEp5bmE2WnZFSGJDMUFzbnpwdnRsOF91SDdBRGpLY2NSNU9UR3NvMDRFdFFOT0U5cXF6d01xelk2cndyeUNRdF9DaUdqaEpROHBBUmlSNVpWUEFjdWI2Zk9GM1dCbDhrcmZ0eHJISUNlQ1lvX1FZRk5GWm9wT19PUWdPUFBPRG5XSHRyNnQ5ZHg4d1dEV3hBYWNLWDhsUTZqd3RWWDVDUllXMjNqYzNZU1E?oc=5"
+   "o": "FXStreet",
+   "t": "El Promedio Industrial Dow Jones sube por séptima sesión mientras Nvidia cae",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGstbklGc3I1Zm1JRER0Zi13S2NUSElFSFZST0Vwak1HaThuOUU4ZkhEd2NwWFRzek5yeDgzbEpGWVpkR00zS3RMeS1TWXdpUmNMZktGRG1jTENSVkMxV3drb0FpQXJVS3ZaRGhNN0tLY3pxbHJDSF8xX3dTcnllTkdaY0dXa0xmTktnTHlRd0ZoSkZ1MXlFTEtrME9nNFNUeHI0S1RVX20zU1FYbTFXdzluVDhyNHhDcHc?oc=5"
   },
   {
-   "o": "WSJ",
-   "t": "Salesforce Lifts Guidance, Logs Higher Revenue as AI Product Adoption Accelerates",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdDA3TC10cGdOb3VzOVdOc2szc2l0RlMzYVpvNHdKQ3RyaDlvMHcxZm5xejJOWjZEYXd4b3RNS0xQVktxcHAzZzRRMkxVYklTaXRUdkFmYlVZM1dFS1NvNkJUUE92RnhONUhvdE5fdWhEZ1RhanM5eVMwakRYS1Q3YXowaHdUTzZ4bFpHVW9YRGRZa1ZRalZGa015bHNtV3lmNGVtLThmSEMtYjFkdWJSVUQ4bWFndVJLV2RxakFSN2pGZjlGQkE?oc=5"
+   "o": "The Motley Fool",
+   "t": "Stock Market Today, Dec. 2: Dow Jumps More Than 300 Points as Tech Stocks Slide. Is Wall Street Rotating Away From AI?",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcHB4Sm5rdGRJYU9iRWY0Z01GOTd0dmptckNtTXpxUERQVDFTeVh4ai1ZV3hYLUw4eXZVcHpJZlVQTG04V2FKeUhrRURqZEQ2MVdjUG94Qi01OHNMRm90bkhIXzJQZDNNZnVCRGlZOF82dmVQWFpwUC1hM2oxVmZJNkhRNGVxRkFKNDBTV194b0FaRzBBVDh6R1M2enJBR3VvS3MyQllPQURWTVo5SHJldmN6SDdObUVnbmlPRnUwSjQ4M3V3dDhPMl9RU1V4WXZHOVQ0WGV0YUJFSXNOaG02V0sxdjZ3dnI5WnlxbTVoSHlOMnFmcFpxUkM0Vi1PUVlCQ1ZweA?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones de Salesforce caen 9% por débil perspectiva del Q4 - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1Rta1V1aFZHLTJ0S1B6M0hKRUNxWV9Rbk43U3haTHNpS0VOdnFTd3FhT1NNeERSakxZTnJCTmNULTZwSW5VV0daYzhzRjY4b3NzSnJfZ2FCRGFiTm5xT0I4Z05zMzVsM0kzbUt1UHRXWnBraDQzZEc0TWFfcjc4RjdUeFQ1QS1VSlNGRmtLYVM3c3B4cGljNXVEM2ZQdDlyNXdISGxJd3A?oc=5"
+   "o": "EFE - Agencia de noticias",
+   "t": "Wall Street cierra mixto y el Dow Jones sube un 0,63 %, con caídas de Nvidia y Macy’s - EFE",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TNW5DRjhhQlY4U3BQMDBDc09HUTZQV3hqQ0VWTFdVbVItNHZrTVV3SHBuV2lfY2RIVlljN1BnVS1JalJyVVJOTVJMU3lwY204QTFFX3Y5R0hla3lhV0ZmUEZMUS1XR1VWN05tVldEU2FtNUJsZUlpZzZuOTQzZ1E?oc=5"
   }
  ],
  "en_espanol": [
-  "Flash de resultados (CRM): Salesforce, Inc. registra unos ingresos de 11.630 millones USD en el tercer trimestre, frente a los 11.460 millones previstos por FactSet",
-  "Las acciones de Salesforce caen tras una previsión del Q4 decepcionante",
-  "Acciones de Salesforce caen 9% por débil perspectiva del Q4 - Investing.com México",
-  "Resultados de Salesforce del 3T del año fiscal 2027: los ingresos crecen un 13% mientras cae el flujo de caja",
-  "Salesforce y OpenAI amplían su asociación en CRM y ChatGPT"
+  "El Dow sube 300 puntos, el Nasdaq pone fin a una racha alcista de tres días; las acciones tecnológicas bajo presión, Nvidia cae un 3%",
+  "El Nasdaq cae mientras Nvidia baja 3% y el Dow extiende su racha a siete días",
+  "Wall Street cierra mixto y el Dow Jones sube un 0,63 %, con caídas de Nvidia y Macy’s",
+  "Cierra Wall Street mixto y el Dow Jones sube un 0.63%, con caídas de Nvidia y Macy’s",
+  "Wall Street cierra mixto y el Dow Jones sube un 0,63 %, con caídas de Nvidia y Macy’s - EFE"
  ],
- "investing": [
-  {
-   "t": "Las acciones de Salesforce caen tras una previsión del Q4 decepcionante",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnhLd05pU3FLN3lPSmhnY2pNSWZmYXFlbFZQLXVGZEtOZFBaUHJaSTZRSmpuVXNHQzhiWi0ya1RmcGRrUTNEaS1hMUZ1Q3dId2hUcnFldlk0c1JxXzB3RDFScTVZVmdnZ0VjSDBGcU1ub1BlSkswdXJfN0M3bXBkNXg0V2dZYVRMMk03UmQyaWNkUFZ0YmMtOXhJYVhqUV9kX1gwSUZuVzllUjJqX2I2UUlDc2pfZnhtT3c?oc=5"
-  },
-  {
-   "t": "Salesforce y OpenAI amplían su asociación en CRM y ChatGPT",
-   "link": "https://es.investing.com/news/company-news/salesforce-y-openai-amplian-su-asociacion-en-crm-y-chatgpt-93CH-3950970"
-  },
-  {
-   "t": "Salesforce y OpenAI amplían su asociación en CRM y ChatGPT",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb2hkdXpuXzlkWUlFVVM1eUJuNFpUNWs5MjFmdERYOHhKX0F4TlZzU1JwanIxWGtEZ3lWa0RwUUNhTS1rNGQ5UDN4U0MwR19ya190cmlNNmp3dXlyVXNDS1JuN0pNYWZXcG9mV2p4Q3Q2cXNYU1JzUENDdXh5bHM3MnZXWjllRi1oa1JIQWNqSWQ0QjZXVmZkOV9jVDQ0UGJJV2V0bm9KVzA1Z2lYeXpvQjkzNGY?oc=5"
-  }
- ]
+ "investing": []
 }
