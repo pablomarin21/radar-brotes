@@ -1,78 +1,86 @@
 {
- "ts": "2026-12-02T12:25:12+01:00",
+ "ts": "2026-12-02T13:22:50+01:00",
  "fichas": [
-  "rate",
-  "fed",
-  "hike",
-  "bets"
+  "anthropic",
+  "bitcoin"
  ],
- "medios": 12,
- "normal": 2.0,
- "titular": "Singapore Shares Fall as AI Jitters, US Fed Rate Hike Bets Weigh on Sentiment",
- "medio": "www.marketscreener.com",
- "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdjVJWTB2OWZjZzd2UERMZXY0dWhya3hETy1GTmlJUTJqcFc4cWdxcDA1dFZpbnQ0cFNuLWVrTEhraWg4SFRSSmxGY3lQRmpNOFhubEFWY29tLVJacFAyaDJkR1p3RHROUmFWNW1RcUU5eWdKRzRkSVVZSVBUSGdfYWIxSG4wc0kxY3FPYkhkWTg3UEFwTEhrM0tsMzNNMUg0VE5NWV8wZGlfNXEzX0c4b2ZRSGZadXJ6a2xlc2taS0Vic0tjbHNsQUNCNHp5bXYyb1AtbHNFQUtLcmlVLTlKR3l1Tm9GQmJjQml6YQ?oc=5",
+ "medios": 20,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Bitcoin supera los 60.000 dólares tras caída por temores criptográficos de Anthropic",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-60000-dolares-tras-caida-por-temores-criptograficos-de-anthropic-3947444",
  "titulares": [
   {
-   "o": "Yahoo Finance Singapore",
-   "t": "Singapore Shares Fall as AI Jitters, US Fed Rate Hike Bets Weigh on Sentiment",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN3hMbXJyQ2NlcjhvdlF6TU8zWnJud0JtcjZNNTBrOVRHUUVpVjE2TDVGcnRPTVFiY2hETThhTkQwX3F3WmE5MmtCUWJoZXNrWkpwZGU3VXVzeUk2dFB0NVZRVzNmZ3dHMGpHZW1KWnZUSDRKNVQ1WlI2bXlhZXpSTHdvNXdnVGN6?oc=5"
+   "o": "Investing.com España",
+   "t": "Bitcoin supera los 60.000 dólares tras caída por temores criptográficos de Anthropic",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-60000-dolares-tras-caida-por-temores-criptograficos-de-anthropic-3947444"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Singapore Shares Fall as AI Jitters, US Fed Rate Hike Bets Weigh on Sentiment",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQdjVJWTB2OWZjZzd2UERMZXY0dWhya3hETy1GTmlJUTJqcFc4cWdxcDA1dFZpbnQ0cFNuLWVrTEhraWg4SFRSSmxGY3lQRmpNOFhubEFWY29tLVJacFAyaDJkR1p3RHROUmFWNW1RcUU5eWdKRzRkSVVZSVBUSGdfYWIxSG4wc0kxY3FPYkhkWTg3UEFwTEhrM0tsMzNNMUg0VE5NWV8wZGlfNXEzX0c4b2ZRSGZadXJ6a2xlc2taS0Vic0tjbHNsQUNCNHp5bXYyb1AtbHNFQUtLcmlVLTlKR3l1Tm9GQmJjQml6YQ?oc=5"
+   "o": "IT Pro",
+   "t": "Anthropic research does not threaten post-quantum cryptography, says NCSC",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZENSdm5iZU1VWk9BSmdhcFVyZ1RONHByTnV6WGJUTUw0SFI2NXBpMWVpczd2SUhjdVBmakZHNWNBczdKLWxFcTIzYUduSUYxWk1vTGNCV2YwYjB1YUhELWZJY3VFMEE0Q0hiU1pzbENsODhaUkhfejJLNW9aS2ZudXBadE1qbTFILWp5dkdyMHBFWUFBZ1BMemVGeGJqX2IydkozcG9qWVZ2QV9kVFl6eHhuTTFnNHJqOVE0?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Singapore Shares Fall as AI Jitters, US Fed Rate Hike Bets Weigh on Sentiment",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUDZMZEt2RzFFN2lDZ3c4X3lhYnZQMXQ2dmplT0tDRjVUZkhkZE1FRGRENk02cl9nd2N0dXhGVF9zVVktWmJsN0dKYkNaQnFFbV9YOUpYQV9hem9zcnh6SlRNa3FIZ2l4VlNqWERuZWs4SnFITDE4NmltUTlMWkloWUVXMmpNTW14Mnl2YXIxV3kzR1lqX0JEUlNNdHYzeFNYckhmRF9ZTGpWUGNOMzJvYjV1RWdIZVpUXzZoLWdhdllPUC1idWlqeQ?oc=5"
+   "o": "TIKR.com",
+   "t": "Axios: Anthropic Staff Doubt New Models Can Be “Safely Released.” That’s a Growth Problem for Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQU5ERDcyTUlGbHlxYm91TVluSncyc2k2aVR0am8ySldpRVVScDFpa3F6eVpobFVUMXVGZnZBRjRjdFBIQnpNZDB2TUt3Y1JicGw2QlYzcGw0MTREanZfSC1XVUdORjFHS01fbm11cWtGUTJmQVJIV3YxWWxhcF9mVXFhUTY3TVFrcWpWMXh0RGhjOHdRYkRpdmd1UkFTSWpHTnpxNHNPTzhLNzZ0WXNnem1FcmxFaXJId1NtYkVWakx2X3pwV1FmZFBBekI0Nmwzb1FQZ0t1dzVVT1NvbXo2RkxxbERrMkZQR2VDSG1KVTBMRXhpQjhNWQ?oc=5"
   },
   {
-   "o": "kaohoon international",
-   "t": "US Futures Mixed as Investors Weigh Buffett’s Death and Fed Rate Concerns",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80aUx4c1dkalI5UzEwSW0zZlZ3V0tTa1BJMjRaTTNpSjd5MVlSa0htWV9WVGpnWGN3Mm1DbkhUQkY2ZE1INDFYUUNKMGhKZlF0bE1ZUXNHbHJSVk5jMW1iVg?oc=5"
+   "o": "CSO Online",
+   "t": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRFdHeW1lWEpnRVFCdk5PRFp3endOMF9wNnMxZ1Ewdl9SdUFvOVVOWjdPYmpZeDRYT25LbW44VUthcDFnLXM5RTZVWlpUWGdXT3A3Q0ZlbW8tZFZYRTZIS2RXYjlzQ1V5bzBINGVTS0hPUEJjLU5WcDhOUDRxSlZheGZfT25fUjRnUnBYczBSS3FYa28yOG1tdmtRNkl1M2dBTmszOE5yUWJXNW5mODVMV2pB?oc=5"
   },
   {
-   "o": "MENAFN.com",
-   "t": "Gold Prices Crash Below USD3,600 as Fed Rate Hike Looms",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVk5FOExWWV9Td2tBakJHRkx3RXU1U2RKeHF5eS1aQlk4NHJaNXVTcGZ3VF9vbEZlVmJBZWktSDBpVjNDNm9aVTJZdG95b2d1ZEVIaHBtSU1wUm5weXRlcmY1TFJjenhZYTRfNnA5R3J6RnhiTVA2THRLdmJjRVdrc290cjRKV0djUU1tdA?oc=5"
+   "o": "El Ecosistema Startup",
+   "t": "Anthropic: el miedo a Claude como estrategia de negocio",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlNPcVozY1F0dHdlcjZzRXNsdEx1RVk4YmgwdUpCUk5JUjBnMHpjQVFGM2NkSFY3ZnU2cjdMbm54NWhydVdMOG1XZ3U4c3VOTVBMMW91c29kanJ4aC1SUDRaVzg0djBqT0hPTGpWQzJRNWlLYjIzQ3pnbUZpc0wta3N0V1dUeGVSeWZqOEN3?oc=5"
   },
   {
-   "o": "Gadgets 360",
-   "t": "Bitcoin Slips Below Rs. 55.9 Lakh as ETF Outflows and Fed Rate Hike Concerns Weigh on Sentiment",
-   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPVnExckJhbmpjT2xmVi03eEZzNVN4MWx1cXBJYVRrZ180TWYtYVRuV0hibXZhN1RxQlZCNUpLenkxWko0aE5aYTBTUjJraVd6UkRUZ2NKXzhITHVDeUJYMWhWYmVVWkFRY3VRdEZjN0xaUncydHI2M1oxYmZKV2lhYl9FR1NKdWQyQnMwZU1qTVl2dU4wdjZxZmJyUlpOQ2U4d3M2MTkxTFlvcEpUazhQVExJbGRaWVlCU3VRbHVMZEZROUE1eXdabklCNFhqYVJwR0RvWktZNTVjMWNXanlfUVMtNGNGSE5aSzJweDFKekJnZm9TQndnTDRpUmdueWNsZUp6Y2hjNFJNazFwYTl5Q0pHT1UxbWxjbWR3Rnd3TzJXdG5B0gGqAkFVX3lxTE1YSElpb0YzSGdVU0t3aU9pdXV3ZDZMZko5ZlRURk9FeWRvWGNOb1Bvb0M1MnlmQmpSWDhVdHVkV2hQYWNsYmNWbnRfU1NuM3dReFptN0dOdldWMnpJdmIyZEoybzh1RzVIYW9oU3pFWjhkMjhmaDkteE9MaEhTZXNIaU1Gd3NjajdBNEF1NER4UTB1bjdqaWIxWUV5THBGSXZTVFpzVEdCcFlhRVlvNEFWZXY0RTFhYTFST3p6YVVyZU9rUTI3Z3daV2lhOGZiQ1JibXg3dE9nZGxVemxUYXVZZzhwZ1BtTE1mSnI0MkdCMnlrOC1wVThydjJRZlh6SnlOeEpERlVyR1NxOVh1ODNZcWNnaVVJM1ZibEUya0w5ZUFOYTNSaDlRdnc?oc=5"
+   "o": "MLQ.ai",
+   "t": "Korean police search home after Anthropic flags Claude bomb threat to FBI",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmpOOGxfeG5ybUsxZDVqeWFBYmRteDY1aUtIYUJXNzJVaVN4aGFpZHg5eGZfTms3Y0ZMVGJYcFU0bGZyVmpqZ3FCMEhSUWNSX0JyQVcycTNGV21tUGoyU1h4ekJ3VEdLS2V6TVRJVm1NeWpSRDFKaWVIaW9ORl9Mamg4SElfbC1RLXU2cUFsVFpUY2ZnNmdVbXhn?oc=5"
   },
   {
-   "o": "Yahoo Finance UK",
-   "t": "European Stocks Trade Near Two-Week Highs as Investors Assess Nvidia Scrutiny and Interest Rate Outlook: DAX, CAC, FTSE100",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQekROTTI3MF95aGpnVVNLa0U5TW1hcnJPV3dDQ3hoV2Z4ZTNVaERJb2czZmY1TWR1NG1yNzROTEpwbWlpdm9nRXBNdUJNbTR6aTdsanYxd3ZKZl92V0ppb1JrTmJ6U3dqOHBFb3o3ajB5WGtqQmk0VWF6MkUzaENnelpPSmcxUQ?oc=5"
-  },
-  {
-   "o": "bloomingbit",
-   "t": "Wall Street Bets on US Recession, Fed Rate Cuts Next Year",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE92aFN5aVRjSFg5QjRlTl9QTHJNQzhRYTZramFkSklKVDNWSG5sUE1CODZJRnpKS1QzNkdENU1HUWU1WG5yd3RpRUwzdjh0VGNxSHZfMA?oc=5"
+   "o": "Yahoo Finance Australia",
+   "t": "Anthropic, PBC (ANT) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZNDJHdklDUkJzQzYxTWNxTHBSY2JsM0FmM2JYNlFmQVBDSDBPelJPc3A4eWU3LTgwcG16Nll3NDlHTWN3LUlEM2YtUlZhUUw0?oc=5"
   },
   {
    "o": "Yahoo Finance",
-   "t": "Gold Stabilises Above $3,600 as Strong US Employment Data Reinforces Fed Rate Hike Expectations",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdE1LUWRGSk5pd3NxcE1JWVJxOFhtemU1LTVobzZ5bUtUeHAzTTItVUtIVHY3cXlGMUx2SXZaZVl2T1FUa1hPUTBvZExfUGNrVTRsSkVVSTFXaW9tWGNGeFhfaGJkSzhEaTBxSTBsV1FsUVpacUhCVGV2YnZqS3NPbVB0ZldacHFOdEVfV0RxWTAwWnNhM2RMaTFULUxldw?oc=5"
+   "t": "Jim Cramer: “Anthropic Is Very Much the Key, Not Nvidia.” Its Stock Is Back Above $100",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXlaVWZRaW9NSDJ5bWNkWG9WUTIySTNIaHQyWTk0bzdKYTlYd0FsVUx2dW1mRHJCb2VqVFZuSGwtXzVZRHRyUEg2d0ZNQXN1Q2dRYVpiT044VkUyM0NrbDVyMWRIbm5rV2ZIclVWbHBNLUpIcjgzNTZHVWxUSGx1Y3RuWXFVZjNXNGhrSHlaZGlhYnZXMF91Q2NiTQ?oc=5"
   },
   {
-   "o": "Yahoo Finance UK",
-   "t": "Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVnR2NHBLU1Ezdk5Oc1NtUExURWh0RUlWUU1idnRCejdlREhfRU9HT0VGZkxqaEE2Sk0zckFpUG1NVDIyZmNTbVZXSXlIeUdJZThQV0pZQ3dpMnAwZzBPWGZWR1ZRUkhaUjBaVndSYjZ0WWw5Z0pfMWR4dXUwTGFlQWF2ZTBhNktmRWpB?oc=5"
+   "o": "El blog del Euríbor",
+   "t": "Anthropic retrasa seis semanas su modelo frontera por seguridad",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1hITDhDcjBLcFc4UkdCTWxkZ0o3VnE5RjZWV0EyaGwyaWRUcVI5ajVEMGdxVWJhNy1XdDRpVFFMdjBFRUpqbVM5eUR1aldpeHBnbERFc0kwZUZhREFQa0xDeDU5VlhyZlkyRGJvZjBQbk8tWTBCYTN5d1BORHhvTXl5WEFIdnVleEdiaTBla2NWX0NOaDhSbDJSLVpRWklKRjVYQw?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Wall Street Bets on 'Rate Cuts Next Year' to Prepare for US Recession... 270,000 SOFR Options Pile In",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9jMUlHWmtiV3BqQ040blFZYnh6Vi00ekZTOFlFS1dkR2dMM0FLMDJfcmJ2cjNZazN0WGgtSzQteUxzN29veUlGOU1wNVNFazVrWmZNa3IzaEdoYXgxbkpyYVVYZDA2RHZLREUyRUNDd2s4Q3Fhd2c?oc=5"
+   "o": "Xataka",
+   "t": "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcW55dU15QXVpbGRLRkZacG5KUWtoVElkaF8wTUZ5QnBsZ1VDSFc2NS1IdjFvaGJvTW9WMlRpMDd6eHQtUlhpbWtIaUYzbXZIalVscTRjakc0cmhNYVlJTUdGUVdhREZlZzlmT1M5aXRXU0tBTGxNWlkxblV3MHZrNlJlZ3IwT2hSd0owM3JQQzd2MEl3NDBpYVFKal9hb2xpUUhzSdIBqgFBVV95cUxOOUo5dk1ETDFVLW1EQzJjZWM5ZkZ6R0EySy1BN1NnOEtBUkNoeF9qOUx2VFFCMktaY3Y3cUtfbUdUOW1sak9JdHAtUkpXZHVScUZGcUZJMmE3eFhtZlZMQTlKUm9IbkpSRlVwQ09TNDV3MFotNVN4Q0VlUHVFZkNHNVBTOWx0SGZFdGlZR2V1TVBnSTBZbmRveGF5bDVWMkZZRE9ZSFFaNmkwZw?oc=5"
   },
   {
-   "o": "CNET",
-   "t": "Apple Watch, Ray-Ban Meta or Garmin? Rate Your Favorite Wearable for CNET’s People’s Picks",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iaXFjd1hEaS04MnZKQ1M4UGVkNjllZWt1eTlVQTVRUFFFakQ5NVdoRzN5NmxnVjNNZHlLbENQaVdaOU9sT1RyMTl5WGhPbEkyTTJ2d0F2SHlhT3piaWFtRVVn?oc=5"
+   "o": "CoinDesk",
+   "t": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1NEXzRQcmU1YmhnRmRudEJqamhWS2ZzQVI2anpWalExdW9VT1ZGQ2VKS0tGeWhsQmRLeWNRcWRhRVEtS3BVd1pYZEpISVhwTkdlc29taXFYd25XeVdxZVZSSVlIYjFiU0dtWEg3MzluZW1ZclVNUGhielNJRWlDTk13LWNpUlRQWGtiUXhFM2htdXZ4S1VCQXFuYmxSS3ZiR2M3Tk96b1E2RURiZnF5Rk5mRGFmMnIwY2lRUGtTY2dzODZJTlE?oc=5"
+  },
+  {
+   "o": "Disruption Banking",
+   "t": "Has Anthropic Stock Finally Recovered Its IPO Opening Price?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcEdjZGdwSTVqNUZhRC1PUDdQMy1YdjZoeEJYLTRqa2Q5NVBaUnQxNzQtV0xnY1ZoUEh3aG9vUDBUNVJMblRHaGNJTTQ5TlRwaFZmTVNFWHRIYUJ0RmIxMWRlTUl6Y1J6a3hzRDJjZ3R3dlhMaE9UNEdoTDE3TnQwR01aTFVVY3l1eUtSY00yY3o1LTBBUmVYM05wYkJUa1YycFE0MV93OE0?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Bitcoin supera los 60.000 dólares tras caída por temores criptográficos de Anthropic",
+  "Anthropic: el miedo a Claude como estrategia de negocio",
+  "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya"
+ ],
+ "investing": [
+  {
+   "t": "Bitcoin supera los 60.000 dólares tras caída por temores criptográficos de Anthropic",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-60000-dolares-tras-caida-por-temores-criptograficos-de-anthropic-3947444"
+  }
+ ]
 }
