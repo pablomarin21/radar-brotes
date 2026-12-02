@@ -1,23 +1,18 @@
 {
- "ts": "2026-12-02T07:52:37+01:00",
+ "ts": "2026-12-02T08:57:41+01:00",
  "fichas": [
   "inditex"
  ],
- "medios": 11,
+ "medios": 33,
  "normal": 0.5,
  "titular": "Ventas de Inditex en el tercer trimestre superan previsiones y suben 8% en noviembre",
  "medio": "Investing.com España",
  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEV2SUN5MUdxYjZYZ1BBODVXNkdfaUxGWDJmVzZkWlZ6cDBKRzJrT2dpdzF2MHI1MFRFV1JZb3lreUFuaGVnUmo2eWhNQl9rWUQ0V2RVUmJkbVVnNFV0SFdZbWhUSHZLWXcwNmRKbUpGRlNfN1VFMFVaWk1OZUU5bmYxX2VORk0yb2M5UDNGOEUycFB6WF9WazczYVBIVW5kQXl4RUpVbE9nTzJGOXd2azdJOGpzZ0dUWUlkNFYyV3hNcWxzZjNiZC1R?oc=5",
  "titulares": [
   {
-   "o": "Cinco Días",
-   "t": "Inditex eleva más de un 8% sus ventas y roza los 5.000 millones de beneficio hasta octubre",
-   "link": "https://cincodias.elpais.com/companias/2026-12-02/inditex-eleva-un-8-sus-ventas-y-roza-los-5000-millones-de-beneficio-hasta-octubre.html"
-  },
-  {
-   "o": "Cinco Días",
-   "t": "Inditex eleva más de un 8% sus ventas y roza los 5.000 millones de beneficio hasta octubre",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlFUX1R3Z0RUV3VwakhvTXpnWFplVS1mdzBkcC1vN1ZaQ0NmZGJ4eWFiTGlwYmhxZzF6U20tZ3ZYNHZGZlVjZlllT1h6clJ6QlAycTl6RE5ySk5pdEZDYzVsWWwxV0c2UTdMWVBPa2dZU2xyU1cxcWpnOTJMZ0lNb1Z4dW5oMk9SalhsaVY4RnBUXzNWeWcwajVSVXoyenVhQjRPY1YtUEJES1ZnWFdSWWZGYWk1Nm95Z05ZTTZHb3dxanJMZE83M1lUZk1RbERsSWfSAeYBQVVfeXFMUGNJMDBiLUZlS3hBTDhmNm9mRG9zNXY2aGkwWE91VF90Y3RHUEdmS3FWR2NHMGJqXzU5YnU3UU00TlNYM1dZSzRtaEdPbXpSM3RiWFFTOHAzc1o3RENFSV9xRndtdTVETWllSERvc0I2ckxzTm54OUZHM2RzYldSWFVqNUZyNV9aOE41ZzczbVRDNUdmZGl3QWRUMnY5cXBMVTZzYlhvaHl5dTBLUXZaakJLbXVhaGtCMmhxOFlYRnowYm9TX1Q2bGc2aE5EWTVYc29wWk8zcklOSm5EbU9oWk4tM3V3RHc?oc=5"
+   "o": "Servimedia",
+   "t": "Inditex gana 4.982 millones en los primeros nueve meses del año, un 7,8% más",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjRocGlfUUFkdkFQV1hERHZxYjBSOC0ydHNVRVI4Unh1blpLVTZmUGNJMHVxb3M2V29TQnpmU3ZFSVluNE1KV2lyZjUyR3lBMTNHWHRJTnMxSWcyZENuT25reGlDckNNajdvSjBKUFZZbkdNa1BvcG8yNkxZekJ2X05vQ2ljcjJBYnE1dFI3akVsRW9hRjFiU1VFVE93ckhzSm9ibnBreEs?oc=5"
   },
   {
    "o": "Cinco Días",
@@ -25,39 +20,9 @@
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlFUX1R3Z0RUV3VwakhvTXpnWFplVS1mdzBkcC1vN1ZaQ0NmZGJ4eWFiTGlwYmhxZzF6U20tZ3ZYNHZGZlVjZlllT1h6clJ6QlAycTl6RE5ySk5pdEZDYzVsWWwxV0c2UTdMWVBPa2dZU2xyU1cxcWpnOTJMZ0lNb1Z4dW5oMk9SalhsaVY4RnBUXzNWeWcwajVSVXoyenVhQjRPY1YtUEJES1ZnWFdSWWZGYWk1Nm95Z05ZTTZHb3dxanJMZE83M1lUZk1RbERsSWc?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Inditex, dueña de Zara, registra un sólido arranque de la temporada alta",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeThuZVNzWTRPbzJRYk04Ti1DYm4taHdLTnZoRGVIMk9fVnRvOUlTRXZDdWV3N2l0V0VHSFJhV3VzLUxaT05yZUJka1UzR2xkYUt6YV9sZ01qZi05dXBXY0lsYTNOQnRMLWJSX09KeGlreHdhZWRBZ24wRmdoWEZqNHlIUzZHaWZ1Y2NOYXpZUjJnWkw1d0ZSMHhySnVIek4zaEhab29oaEc0aGg2SVdTa0NwM1dRTzc1YzJBRUowQ05hWV90?oc=5"
-  },
-  {
-   "o": "Columna Digital",
-   "t": "Inditex aumenta ventas y beneficio neto un 8% en nueve meses de 2026",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzNfUkduM29pa042NWhma09kY0U1Q1VxeWg1MWdfeDh2MGtNbk4xeFhSTHh5QmQwcUYwSDQ4TFJ3bmZrUnRrd2l2TnBGYWJUN2VhNU1rWmZBRGYybENaVkFINVJWSmRUYzFGS0E3OFJlYUczOWVkY0Z1WVB1SUc1UUNrcDJ3RHpYSDVOMg?oc=5"
-  },
-  {
-   "o": "El Economista",
-   "t": "Inditex supera las previsiones y alcanza un beneficio histórico tras subir un 8,4% sus ventas",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeGh1U04wV2MxRXJhQVQwSjlxNkwybnhOVU5qOUJENEFkbVdiUFRUd1FoRDB6Y2xFNHVZY2lNVGR2TXJTWVNxYlpTSUUtdHl4LWQzV3NFalpTTjdpTHpqLXVNck5Fc3RPLWJRb2M4YlFlMVlaN05rTXIzeTc1QWoyUWc3X29uNlY1d0RueXMxR2U2NFFnM0dwN2lYbzBCUGpjMDNSbEcwc3RuRm92aFllNzQyRkhDenN4dVc0dFJOOG5nY1IwUi1wdDFrQlgtaXZEb3I0cTNaREpxNnUxaXFKRlhpcWo3VkRibXI4SUJnbTlRV2ltSWfSAeABQVVfeXFMT09PaWtIRFV0UndFaEdoNmRFY2NJbHA2UFdRa3FLVHJjU21BMlBKR2o2U3VtSVRJSG84THhITnp1Z0M1bnpfSVJ5S3gzRlFYUC1JcWFMZnVQRkw3Vzk1MVk3T010SVNLbXR0dlpMNUgtcFludV9wX0F1blJEa1d0ZE5LRy1Id0UtWHE1TndsU2lySzFKXzdhaEFsTDBBVmRqNjU4Z3d1NWVwYVJkcHJEMEgybnQ4VnVFRmhvTlZ0VnNxd0FEWVlaUVhzRVhfdHhfX2JsbGV1VTQ4TlExaFhWT2s?oc=5"
-  },
-  {
-   "o": "La Voz de Asturias",
-   "t": "Inditex gana un 7,8 % más hasta octubre y alcanza los 4.982 millones de euros",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVElQNDdmM0t1OGs1REJTYlhjMjBoRVQteW50ZGxxenc2Tm1xcmNxczA5ZkI4bHlkMFRsc2VEeDNmMGtGdDhoUW9SRVlIUm0yYjRuckdBOTZ1a2ExNXg5UEdFNDBaRHhhQWVFbElJNVotMEpDZ1pqeDRxZDQ0emlqQVVPSDRPWW9xVng3Q0VkeTVfak9mQ0pRTmRMTl9xdU9ndmNnTldwREo4dFVZRWx5WThTLUh5dl9UY3ItajJVSnNscUJiYW5Ub3ViNHl0UzNkVlJ4ZlNWQQ?oc=5"
-  },
-  {
-   "o": "La Opinión A Coruña",
-   "t": "Inditex factura más de 111 millones al día y rebasa por primera vez los 30.000 en nueve meses",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR1ItYk8xVzRlMXpjQ3c3WTRCbU1pQ3pQck1hMERjS0Z6OHdWUjJQX1pYaXZNaTdnc1ZlclBNbVdpOFlneUlkUFVtd3dyeGVabmp2NTQwclVfNk1lbkRJRUhVWkNWeEw5d18tUTQ1SmJ5Z29wcTBRS1NXQ25GYVpKWS1MNWk0QW1sYkxRVHNWblhGcEIwZGNEazRuMkN5RVNYVHfSAacBQVVfeXFMTXkwc2lMeFhXNHA4MmpvNjJGTmZiNloyNFNyQkZhbEFOZGVCTGdNdXFuRkgybGUxVzlFUGJmWEhWbV9SeXRnWDlaNnQ3dS1wNGpEd1Z0Y2pQM01kR1l5SllzZjZWQVZzcXNIUXJXZ3dHZVJNT05CNnQ0Q3J1UFpYV3ZzVkJpdjRHbWRhX29vWDhzMmkzdl80alJsbzBJREJHWU1FelpwUGc?oc=5"
-  },
-  {
-   "o": "MarketScreener España",
-   "t": "INDITEX : Resultados Consolidados Nueve Meses 2026",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTluNEUyUDRaVXRBV01ONmVPLVhjYlFnQURkeWlGbmp3Mmo1UDBIdFVNOERLRzJGQ1VXcU9GNFZ6aTVJbGl4VFYzNEQ3eUIybzBOWjRZcGdMUGlteHdKUmRxQ3R4R0otWDl2QXRMcHgxT3dLeVBIamFPUE9RUmJDdlVlTUgybjI0UnZPUWNnQWlkcHZ3eFdXTmpBdWJ1bXNQRVVlVTJoZw?oc=5"
-  },
-  {
-   "o": "La Razón",
-   "t": "Inditex bate su récord de beneficios al rozar los 5.000 millones de euros de beneficios",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWlEzd0dhNlNHTFZMYWRTcnZNLUZfWGMwN0xiNlNkNFRORG5WbHVlM2tFTGJKV0Y0Nk01ZkZiZEJJODE3V0pEUm9RMDJFZHB3V2hpNUJRSFhKVTg0SGdHTUd1WDVEcWxCT1ZCSjY3WEtHQ2d3MWQ2RnlRaVZTMXpTelRvcm8zUjloRC1ZOWRRaWNqZmRYSUZ3RXhwNDMzekpvZ0ZTYTRZaWNXX2VidmhOU3FpRTVZa2tRaDlmTlh6MjJGVlJ0YS0tR2g2eDAtQlRfYUtr0gHnAUFVX3lxTE9MeEtHeWpsTUI4cjJTOGQ5VGowSkNWNjdSNUkyYmpCRFN6UHVTOTNXMUw3bXlNcGM3OHh4ckFMdXppV2s3N2wxOGdiTk00Sjlabm8tSDF3T3JRQVRUN1pDLUUzTmlhLVhNOXVCTHBTUkRwQUlnQXhqWFhBYTJpUWxJYlJqYmNFM2lTRVpsMkZ0LTlQVkJDMG80bi1obHJtdzZWaXVyOGNRX2FINlhlb2pGWTd3VW1VSFFvYkJZY2F3ZEhHUElmZF9aUEIwTlFvQllyVGdSUjdpWlJWeVoweHhleW8tZXBTYw?oc=5"
+   "o": "El Confidencial",
+   "t": "Inditex gana casi 5.000 M en lo que va de año: por primera vez en su historia supera los 2.000 M en un trimestre",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3FjTTdkMWpkUkxCZFhNdksyYmY3eGg4UGVBb0RzUnlEOHdmdldWVVpORVdodnBBSGhXbkNxQjJJTWVPaV9wcUJOWEdwcHZDdUM3OC1sTW5aLUxtQVRNbHlWTHBfTFAtUG9GeVV4X2Fla2FSLUtxSFB2VzVjd3dFMDhoV29UNlpaanBrTm5QRHdMN25Yc2dZaXVSR29kV2t0anlWNTYzNFhMYUEyQlhr?oc=5"
   },
   {
    "o": "La Voz de Galicia",
@@ -65,16 +30,51 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPemNQS2JSdFBwRUM3NHZpVXM4OE1MenFMRS1yeW42ZFJibFZ4NXhsaHlrWjZvUTNwVjA4dFNGNk1vTVFyLTc1X0dWcFJQR3p5NHZrUlVaNk56SFRMN0s0c2taenB1TnYyZmQyTUZTSUFHQ0stYzUteWstX2hwQ3pubVFtdnd1MFpQaUFKTkZ3M00zWlNPeWFRNVpPMndNMTNMRllxN3dVSTFlb1NYMHZMTjlfdEp3RGtXOEo4cEZ3M2ROWHRJQjNKQmF0Ym5PUHVWd0hR0gHvAUFVX3lxTE44eHV6SGlCZlVGWGZmQ0RWOThKNmZuRmM1RnZ5dmw0ejgwb1JzY01WRDVIM0RCODRLd29nQ0lVT3pseGRTV1pVSFI3QUl4bURqQXRsaklHX0hrQWdiRXY2Yk5rcnRuVVd6VERWZGFXY0ZpU1NLVjNCNS1lQmV0SG1NcExzRzJKWGo4MGdHMlhCQjZkNUstU1pzREhWN3hhRF9ZaDFJeUlQTTFmZG84TWNGcXRhcGhVYmF0REZtbENQM19lY0hCbWRKV3JsczlDSHNNMFBxczl2eWFjVlExV3RPaUZ4azFVT19KQjFaNmZZ?oc=5"
   },
   {
-   "o": "El Confidencial",
-   "t": "Inditex gana casi 5.000 M en lo que va de año: por primera vez en su historia supera los 2.000 M en un trimestre",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3FjTTdkMWpkUkxCZFhNdksyYmY3eGg4UGVBb0RzUnlEOHdmdldWVVpORVdodnBBSGhXbkNxQjJJTWVPaV9wcUJOWEdwcHZDdUM3OC1sTW5aLUxtQVRNbHlWTHBfTFAtUG9GeVV4X2Fla2FSLUtxSFB2VzVjd3dFMDhoV29UNlpaanBrTm5QRHdMN25Yc2dZaXVSR29kV2t0anlWNTYzNFhMYUEyQlhr?oc=5"
+   "o": "La Razón",
+   "t": "Inditex bate su récord de beneficios al rozar los 5.000 millones de euros de beneficios",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWlEzd0dhNlNHTFZMYWRTcnZNLUZfWGMwN0xiNlNkNFRORG5WbHVlM2tFTGJKV0Y0Nk01ZkZiZEJJODE3V0pEUm9RMDJFZHB3V2hpNUJRSFhKVTg0SGdHTUd1WDVEcWxCT1ZCSjY3WEtHQ2d3MWQ2RnlRaVZTMXpTelRvcm8zUjloRC1ZOWRRaWNqZmRYSUZ3RXhwNDMzekpvZ0ZTYTRZaWNXX2VidmhOU3FpRTVZa2tRaDlmTlh6MjJGVlJ0YS0tR2g2eDAtQlRfYUtr0gHnAUFVX3lxTE9MeEtHeWpsTUI4cjJTOGQ5VGowSkNWNjdSNUkyYmpCRFN6UHVTOTNXMUw3bXlNcGM3OHh4ckFMdXppV2s3N2wxOGdiTk00Sjlabm8tSDF3T3JRQVRUN1pDLUUzTmlhLVhNOXVCTHBTUkRwQUlnQXhqWFhBYTJpUWxJYlJqYmNFM2lTRVpsMkZ0LTlQVkJDMG80bi1obHJtdzZWaXVyOGNRX2FINlhlb2pGWTd3VW1VSFFvYkJZY2F3ZEhHUElmZF9aUEIwTlFvQllyVGdSUjdpWlJWeVoweHhleW8tZXBTYw?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "Inditex, dueña de Zara, registra un sólido arranque de la temporada alta",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeThuZVNzWTRPbzJRYk04Ti1DYm4taHdLTnZoRGVIMk9fVnRvOUlTRXZDdWV3N2l0V0VHSFJhV3VzLUxaT05yZUJka1UzR2xkYUt6YV9sZ01qZi05dXBXY0lsYTNOQnRMLWJSX09KeGlreHdhZWRBZ24wRmdoWEZqNHlIUzZHaWZ1Y2NOYXpZUjJnWkw1d0ZSMHhySnVIek4zaEhab29oaEc0aGg2SVdTa0NwM1dRTzc1YzJBRUowQ05hWV90?oc=5"
+  },
+  {
+   "o": "El Periódico Mediterráneo",
+   "t": "Inditex factura más de 111 millones al día y rebasa por primera vez los 30.000 en nueve meses",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTndBeWREZmZxRVVyR2cxZmxVVVZ2R0V4Z2RZZWpZQnlCNDhWdk9pM0FFRzNzOGZKRkhKcHk3TDlvZERvUXNJdUtvdndWV3lnQ3RCMmRJc0drRU5GX3FTTnY0WHlTelJ3WDJoMUoxajBGREZrbkxZRERneFNUWlJKYmxhSVRsYlpGSFAwdjJkZlR0VDlBanFjNWVNczJwWC1YMFo0VlM1THZxbktIN3hiaURaaktqSnRVZEhycTZuZUNYZVRuU0lteTFsd1rSAdIBQVVfeXFMTnRWaWN4STJPWVM4VWEtUkdyWGNmZDkweG1Ma3Fudk03TENOdE4yd1c2bjVEXzZoSmxSUVBfMUpCWGZYUlMtN3FDSnM3RHkyNy1WVExxOUJHWFdiNDE0c2UtQXVfeTVfcl9kcW5XV0ZGSkRUWjJRU19aSHlHWDNLX1RvZjZ5aDJVbXFNdnNZZVdLUUhfZFY5dlA2T0V5eUdEN2xBdVN3SHFubkhCMjFUQ2gxOTRZT1NsZ3JrZk5tVHJlMUs0WGVTMHpfMkFmLXVtRC1n?oc=5"
+  },
+  {
+   "o": "El Economista",
+   "t": "Inditex supera las previsiones y alcanza un beneficio histórico tras subir un 8,4% sus ventas",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeGh1U04wV2MxRXJhQVQwSjlxNkwybnhOVU5qOUJENEFkbVdiUFRUd1FoRDB6Y2xFNHVZY2lNVGR2TXJTWVNxYlpTSUUtdHl4LWQzV3NFalpTTjdpTHpqLXVNck5Fc3RPLWJRb2M4YlFlMVlaN05rTXIzeTc1QWoyUWc3X29uNlY1d0RueXMxR2U2NFFnM0dwN2lYbzBCUGpjMDNSbEcwc3RuRm92aFllNzQyRkhDenN4dVc0dFJOOG5nY1IwUi1wdDFrQlgtaXZEb3I0cTNaREpxNnUxaXFKRlhpcWo3VkRibXI4SUJnbTlRV2ltSWfSAeABQVVfeXFMT09PaWtIRFV0UndFaEdoNmRFY2NJbHA2UFdRa3FLVHJjU21BMlBKR2o2U3VtSVRJSG84THhITnp1Z0M1bnpfSVJ5S3gzRlFYUC1JcWFMZnVQRkw3Vzk1MVk3T010SVNLbXR0dlpMNUgtcFludV9wX0F1blJEa1d0ZE5LRy1Id0UtWHE1TndsU2lySzFKXzdhaEFsTDBBVmRqNjU4Z3d1NWVwYVJkcHJEMEgybnQ4VnVFRmhvTlZ0VnNxd0FEWVlaUVhzRVhfdHhfX2JsbGV1VTQ4TlExaFhWT2s?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Ventas de Inditex en el tercer trimestre superan previsiones y suben 8% en noviembre",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEV2SUN5MUdxYjZYZ1BBODVXNkdfaUxGWDJmVzZkWlZ6cDBKRzJrT2dpdzF2MHI1MFRFV1JZb3lreUFuaGVnUmo2eWhNQl9rWUQ0V2RVUmJkbVVnNFV0SFdZbWhUSHZLWXcwNmRKbUpGRlNfN1VFMFVaWk1OZUU5bmYxX2VORk0yb2M5UDNGOEUycFB6WF9WazczYVBIVW5kQXl4RUpVbE9nTzJGOXd2azdJOGpzZ0dUWUlkNFYyV3hNcWxzZjNiZC1R?oc=5"
+  },
+  {
+   "o": "Infobae",
+   "t": "Inditex gana récord de 4.982 millones en los primeros 9 meses de ejercicio, un 7,8 % más",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTEVrRE51dEs1M2xPSzBqcF93TzZ6QzJMdy1fOFVJeE5IWVVsMFNHUkRXM0oyX1BIU3g3b05iV3JmRXd4NGptSUZBWEFHRk1NWEFtX2h5QmVxRk1BeFV2OWhKakprcG5UNGtiRHNvbVItbDU4WlIyczkxclVrSHVMWEpRZHo4dkVFY1N1b19ZZHY1OVFUTkdCaVJicDJVVDllWUxrcms2UmVMaDlxWG9mc2dHTE9KNUROOGlmVVhKZGhadUtLOGYzeEJPNUhXUWNI0gHrAUFVX3lxTFBlYWtQYkh5UUkxRzlNVGlidW1jdmxHRDM2SnMtbkRkTlFoYzJPSnI1VVpKMGZhRkZGVVV0VmJmV193djA3Y3l0ZFdpRm9mLW5lVGVQZWpMNkxoNWRRdVQyQWdSenF1MXk2RkdQbkhGZWR4T0FTUkJLWFFVU2pRNnFxdmM0eUNnQkVncXJ3LTFKc09yUHhxbkdteDBCV25MVk5lX2JVa0JVOHBVTGsycTN4eXBJQWZUZVNUeDAzeUljOEpxNlpYd2N0YW84ano0NVl3NHY1TWtqWTFDVjRvaENmaHZ1RDU2VlBwaHM?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "INDITEX : Resultados Consolidados Nueve Meses 2026",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTluNEUyUDRaVXRBV01ONmVPLVhjYlFnQURkeWlGbmp3Mmo1UDBIdFVNOERLRzJGQ1VXcU9GNFZ6aTVJbGl4VFYzNEQ3eUIybzBOWjRZcGdMUGlteHdKUmRxQ3R4R0otWDl2QXRMcHgxT3dLeVBIamFPUE9RUmJDdlVlTUgybjI0UnZPUWNnQWlkcHZ3eFdXTmpBdWJ1bXNQRVVlVTJoZw?oc=5"
+  },
+  {
+   "o": "Columna Digital",
+   "t": "Inditex aumenta ventas y beneficio neto un 8% en nueve meses de 2026",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzNfUkduM29pa042NWhma09kY0U1Q1VxeWg1MWdfeDh2MGtNbk4xeFhSTHh5QmQwcUYwSDQ4TFJ3bmZrUnRrd2l2TnBGYWJUN2VhNU1rWmZBRGYybENaVkFINVJWSmRUYzFGS0E3OFJlYUczOWVkY0Z1WVB1SUc1UUNrcDJ3RHpYSDVOMg?oc=5"
   }
  ],
  "en_espanol": [
   "Inditex eleva más de un 8% sus ventas y roza los 5.000 millones de beneficio hasta octubre",
+  "Inditex gana casi 5.000 M en lo que va de año: por primera vez en su historia supera los 2.000 M en un trimestre",
   "Inditex gana un 7,8 % más hasta octubre y alcanza los 4.982 millones de euros",
-  "Inditex eleva más de un 8% sus ventas y roza los 5.000 millones de beneficio hasta octubre",
-  "Inditex factura más de 111 millones al día y rebasa por primera vez los 30.000 en nueve meses",
+  "Inditex bate su récord de beneficios al rozar los 5.000 millones de euros de beneficios",
   "Inditex, dueña de Zara, registra un sólido arranque de la temporada alta"
  ],
  "investing": [
