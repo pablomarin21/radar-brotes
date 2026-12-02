@@ -1,86 +1,83 @@
 {
- "ts": "2026-12-02T08:57:41+01:00",
+ "ts": "2026-12-02T09:18:20+01:00",
  "fichas": [
-  "inditex"
+  "fed"
  ],
- "medios": 33,
- "normal": 0.5,
- "titular": "Ventas de Inditex en el tercer trimestre superan previsiones y suben 8% en noviembre",
+ "medios": 19,
+ "normal": 3.3,
+ "titular": "Bowman (Fed) señala la próxima finalización de las normas de capital bancario de Basilea III",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEV2SUN5MUdxYjZYZ1BBODVXNkdfaUxGWDJmVzZkWlZ6cDBKRzJrT2dpdzF2MHI1MFRFV1JZb3lreUFuaGVnUmo2eWhNQl9rWUQ0V2RVUmJkbVVnNFV0SFdZbWhUSHZLWXcwNmRKbUpGRlNfN1VFMFVaWk1OZUU5bmYxX2VORk0yb2M5UDNGOEUycFB6WF9WazczYVBIVW5kQXl4RUpVbE9nTzJGOXd2azdJOGpzZ0dUWUlkNFYyV3hNcWxzZjNiZC1R?oc=5",
+ "link": "https://es.investing.com/news/economy-news/bowman-fed-senala-la-proxima-finalizacion-de-las-normas-de-capital-bancario-de-basilea-iii-3947290",
  "titulares": [
   {
-   "o": "Servimedia",
-   "t": "Inditex gana 4.982 millones en los primeros nueve meses del año, un 7,8% más",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNjRocGlfUUFkdkFQV1hERHZxYjBSOC0ydHNVRVI4Unh1blpLVTZmUGNJMHVxb3M2V29TQnpmU3ZFSVluNE1KV2lyZjUyR3lBMTNHWHRJTnMxSWcyZENuT25reGlDckNNajdvSjBKUFZZbkdNa1BvcG8yNkxZekJ2X05vQ2ljcjJBYnE1dFI3akVsRW9hRjFiU1VFVE93ckhzSm9ibnBreEs?oc=5"
+   "o": "NDTV Profit",
+   "t": "Video | Richard Harris On Dollar Strength, Fed Rates And Warren Buffett’s Legacy",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY1V6bUJFRjFxbUtpdlVMSFM0aGVNV3FBS2daeUtaUnRoZnVFMkdTUXp6ZTJLZ3BEMmtqLTJPaVBDUGRsOWpUdjRjTHNYS2tZTjBnaHl3MXE4Tm9nLWtQZlZkUmtJZlloYkoybDVxN05tOUdvaWdHOW5GUU9pYlY2SnNCUjF6VU1JS0ZXUDB4TlFSOTNSenFYQXdWYkt6S2JXZEh5NHRFMGdCVFAyOHBPcXJhMkVtaGhuTWVqT2JzQQ?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "Inditex eleva más de un 8% sus ventas y roza los 5.000 millones de beneficio hasta octubre",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlFUX1R3Z0RUV3VwakhvTXpnWFplVS1mdzBkcC1vN1ZaQ0NmZGJ4eWFiTGlwYmhxZzF6U20tZ3ZYNHZGZlVjZlllT1h6clJ6QlAycTl6RE5ySk5pdEZDYzVsWWwxV0c2UTdMWVBPa2dZU2xyU1cxcWpnOTJMZ0lNb1Z4dW5oMk9SalhsaVY4RnBUXzNWeWcwajVSVXoyenVhQjRPY1YtUEJES1ZnWFdSWWZGYWk1Nm95Z05ZTTZHb3dxanJMZE83M1lUZk1RbERsSWc?oc=5"
+   "o": "Seeking Alpha",
+   "t": "Fed's Standing Repo Operations Is Back At Work With Usage Above USD 23 Billion For 3 Days",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcEg3Sno5WWFaSlJZY1NmMDBSYmw3UWpNVDlxbWQ4SkdEcklyWlVZTk9GXzk5U0dKYUlGZVZTSzFNQ0dVd3Y4bXVzQTI5dURIZkZ2blFMNU9EZERzTkVyQXZnSkxBQmxqTVhtbm1vRmR5ZXlxZUd1MGdkUVRMOGloSVBUXzBjNGpzQzlOUlRuWFhOR2hsZ25WeFFhSWxyRDJNdmZvNGRUZzN5bWl5QmE1ajdfX0doVmg3Y1liZVYyRVFIMlVqa2QtbGRFUEUwMFhJTXpTUG5WdGpnZkpqOXhMQU1YcnU?oc=5"
   },
   {
-   "o": "El Confidencial",
-   "t": "Inditex gana casi 5.000 M en lo que va de año: por primera vez en su historia supera los 2.000 M en un trimestre",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU3FjTTdkMWpkUkxCZFhNdksyYmY3eGg4UGVBb0RzUnlEOHdmdldWVVpORVdodnBBSGhXbkNxQjJJTWVPaV9wcUJOWEdwcHZDdUM3OC1sTW5aLUxtQVRNbHlWTHBfTFAtUG9GeVV4X2Fla2FSLUtxSFB2VzVjd3dFMDhoV29UNlpaanBrTm5QRHdMN25Yc2dZaXVSR29kV2t0anlWNTYzNFhMYUEyQlhr?oc=5"
+   "o": "Moneycontrol.com",
+   "t": "OPINION | Why the reason behind a Fed Rate move matters for Indian markets",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObXcyZU5NNkFPcEVxc09qY2pJY2pyeGktaGsyUDRKSE9tWDJBMndyRjY4a01IYVZaXzdVbjBpclloNFlZZHFNVUFJVjhJT2diRDRsekU4Z19vTzZKbVlYMTBGY0NCUk14bmgwWFRJMFFxNkc1eHFseUVucGN6ZDhrRl94dFJfcUV1S3NqanlneGhnU1BUTUZSdXFWSXZCQUh0ZUVpWXVmSWZnVmZNR0daZG52STFxdG52NlJkctIBwgFBVV95cUxQMk5KenNGSm1CMVFoQ0ZoWU1iekZPbUt3TFRNUUliTjE0WkItNUpLMGhwdEJfVE84LTRoTGlLR3pYWWpKNkVzeGYyX0hDUy1uUkQtR2JPOTZhbEdZZ0xpUThGY2dWdl9pQ2owLVZZNHJydEVoQ0o5UWV5bnZGVTVQbTgySlNxMUtnR05waENRb1ZGNkxsalFFakpMYlh0Q2hIWlBxeENKVTlTaDEzMGZKOElMU25NRDdBLU8yd09UTVh2UQ?oc=5"
   },
   {
-   "o": "La Voz de Galicia",
-   "t": "Inditex gana un 7,8 % más hasta octubre y alcanza los 4.982 millones de euros",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPemNQS2JSdFBwRUM3NHZpVXM4OE1MenFMRS1yeW42ZFJibFZ4NXhsaHlrWjZvUTNwVjA4dFNGNk1vTVFyLTc1X0dWcFJQR3p5NHZrUlVaNk56SFRMN0s0c2taenB1TnYyZmQyTUZTSUFHQ0stYzUteWstX2hwQ3pubVFtdnd1MFpQaUFKTkZ3M00zWlNPeWFRNVpPMndNMTNMRllxN3dVSTFlb1NYMHZMTjlfdEp3RGtXOEo4cEZ3M2ROWHRJQjNKQmF0Ym5PUHVWd0hR0gHvAUFVX3lxTE44eHV6SGlCZlVGWGZmQ0RWOThKNmZuRmM1RnZ5dmw0ejgwb1JzY01WRDVIM0RCODRLd29nQ0lVT3pseGRTV1pVSFI3QUl4bURqQXRsaklHX0hrQWdiRXY2Yk5rcnRuVVd6VERWZGFXY0ZpU1NLVjNCNS1lQmV0SG1NcExzRzJKWGo4MGdHMlhCQjZkNUstU1pzREhWN3hhRF9ZaDFJeUlQTTFmZG84TWNGcXRhcGhVYmF0REZtbENQM19lY0hCbWRKV3JsczlDSHNNMFBxczl2eWFjVlExV3RPaUZ4azFVT19KQjFaNmZZ?oc=5"
+   "o": "Traders Union",
+   "t": "Quinten Francois: Fed provides $99 billion in overnight funding over 3 trading days",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSllNa2VVaW9EaGtRLXpmeXJJWmxOcGF5V0hna0JSM1cyaF9QY2lBNlEzbkw5VzRvdVQ4R2kzMElBVkFxdnFmbVlUcEI0cGduWHEwSmNvdFQ0N1R0Qk81TndPVU9kZ2dDUE5RbFZjUnFBWHd5UmhUOG5tdWhkVXA5YVF0Z18wRG01TzdmNHdiSmZ6Zw?oc=5"
   },
   {
-   "o": "La Razón",
-   "t": "Inditex bate su récord de beneficios al rozar los 5.000 millones de euros de beneficios",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWlEzd0dhNlNHTFZMYWRTcnZNLUZfWGMwN0xiNlNkNFRORG5WbHVlM2tFTGJKV0Y0Nk01ZkZiZEJJODE3V0pEUm9RMDJFZHB3V2hpNUJRSFhKVTg0SGdHTUd1WDVEcWxCT1ZCSjY3WEtHQ2d3MWQ2RnlRaVZTMXpTelRvcm8zUjloRC1ZOWRRaWNqZmRYSUZ3RXhwNDMzekpvZ0ZTYTRZaWNXX2VidmhOU3FpRTVZa2tRaDlmTlh6MjJGVlJ0YS0tR2g2eDAtQlRfYUtr0gHnAUFVX3lxTE9MeEtHeWpsTUI4cjJTOGQ5VGowSkNWNjdSNUkyYmpCRFN6UHVTOTNXMUw3bXlNcGM3OHh4ckFMdXppV2s3N2wxOGdiTk00Sjlabm8tSDF3T3JRQVRUN1pDLUUzTmlhLVhNOXVCTHBTUkRwQUlnQXhqWFhBYTJpUWxJYlJqYmNFM2lTRVpsMkZ0LTlQVkJDMG80bi1obHJtdzZWaXVyOGNRX2FINlhlb2pGWTd3VW1VSFFvYkJZY2F3ZEhHUElmZF9aUEIwTlFvQllyVGdSUjdpWlJWeVoweHhleW8tZXBTYw?oc=5"
+   "o": "TradingView",
+   "t": "Las bolsas se tambalean y el dólar sube ante expectativas restrictivas de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pbGxLMHlQWk1oM2xFQUZfempjNzFKTzNSb25OcXR2M1hRMHZvOVJBRXlrbVQ3SmhxSmU2SjhDcVpPSzZMa01KMml3QVhwTm41NzQtY1FLcnRMRHRmUms1LXM4SjZ6YXpQUTJKYl91X2lGWWwzSmIw?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Inditex, dueña de Zara, registra un sólido arranque de la temporada alta",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeThuZVNzWTRPbzJRYk04Ti1DYm4taHdLTnZoRGVIMk9fVnRvOUlTRXZDdWV3N2l0V0VHSFJhV3VzLUxaT05yZUJka1UzR2xkYUt6YV9sZ01qZi05dXBXY0lsYTNOQnRMLWJSX09KeGlreHdhZWRBZ24wRmdoWEZqNHlIUzZHaWZ1Y2NOYXpZUjJnWkw1d0ZSMHhySnVIek4zaEhab29oaEc0aGg2SVdTa0NwM1dRTzc1YzJBRUowQ05hWV90?oc=5"
+   "o": "The Nation Newspaper",
+   "t": "Fed Govt launches spousal residence permit",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9iakV5NTFJNW0tTDdkWG43TEQ3bjZvVHc2VUM5Sk1PRFgtSEhjQWI3bEw3N2VTdW4tak11S0h6bnF5bDZSLUhKUUw5YmpUOFhhSlRyQUNSR3V6Z3YxdDNKMmdibENlS3BONmRWLXo1SjZJNEJza2NHeXEyRGdWZ9IBgwFBVV95cUxPSktjZmNDTFd3RE9DSG10WTJscmhlQWYxX25hZEtlX1FET0hlYVhRdnlCRTFGa3hKZFNXUlpoQUxmRUE0NmktdnFPX1A5bnJ1U3ZfVXowTWYwWnBXUi1ROU5raml2TXVJVlVHcUVFa1hhb2t5QmRrTkJJSzBQRzVjbk1Fcw?oc=5"
   },
   {
-   "o": "El Periódico Mediterráneo",
-   "t": "Inditex factura más de 111 millones al día y rebasa por primera vez los 30.000 en nueve meses",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTndBeWREZmZxRVVyR2cxZmxVVVZ2R0V4Z2RZZWpZQnlCNDhWdk9pM0FFRzNzOGZKRkhKcHk3TDlvZERvUXNJdUtvdndWV3lnQ3RCMmRJc0drRU5GX3FTTnY0WHlTelJ3WDJoMUoxajBGREZrbkxZRERneFNUWlJKYmxhSVRsYlpGSFAwdjJkZlR0VDlBanFjNWVNczJwWC1YMFo0VlM1THZxbktIN3hiaURaaktqSnRVZEhycTZuZUNYZVRuU0lteTFsd1rSAdIBQVVfeXFMTnRWaWN4STJPWVM4VWEtUkdyWGNmZDkweG1Ma3Fudk03TENOdE4yd1c2bjVEXzZoSmxSUVBfMUpCWGZYUlMtN3FDSnM3RHkyNy1WVExxOUJHWFdiNDE0c2UtQXVfeTVfcl9kcW5XV0ZGSkRUWjJRU19aSHlHWDNLX1RvZjZ5aDJVbXFNdnNZZVdLUUhfZFY5dlA2T0V5eUdEN2xBdVN3SHFubkhCMjFUQ2gxOTRZT1NsZ3JrZk5tVHJlMUs0WGVTMHpfMkFmLXVtRC1n?oc=5"
+   "o": "www.tokenpost.com",
+   "t": "Daniel Lacalle Links Bitcoin, Gold Outlook to Fed Shift Over Six Months",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Wa2I5RHA3Qlh3R1luMFNYbk84MEJpMU9sRDlTVDZNTXhuUGlhVlUtOHpHU0lrYzF5ZlhWTnAzaFFnOGlRUHI2cHc2STVUazA3VlU3RERR?oc=5"
   },
   {
-   "o": "El Economista",
-   "t": "Inditex supera las previsiones y alcanza un beneficio histórico tras subir un 8,4% sus ventas",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNeGh1U04wV2MxRXJhQVQwSjlxNkwybnhOVU5qOUJENEFkbVdiUFRUd1FoRDB6Y2xFNHVZY2lNVGR2TXJTWVNxYlpTSUUtdHl4LWQzV3NFalpTTjdpTHpqLXVNck5Fc3RPLWJRb2M4YlFlMVlaN05rTXIzeTc1QWoyUWc3X29uNlY1d0RueXMxR2U2NFFnM0dwN2lYbzBCUGpjMDNSbEcwc3RuRm92aFllNzQyRkhDenN4dVc0dFJOOG5nY1IwUi1wdDFrQlgtaXZEb3I0cTNaREpxNnUxaXFKRlhpcWo3VkRibXI4SUJnbTlRV2ltSWfSAeABQVVfeXFMT09PaWtIRFV0UndFaEdoNmRFY2NJbHA2UFdRa3FLVHJjU21BMlBKR2o2U3VtSVRJSG84THhITnp1Z0M1bnpfSVJ5S3gzRlFYUC1JcWFMZnVQRkw3Vzk1MVk3T010SVNLbXR0dlpMNUgtcFludV9wX0F1blJEa1d0ZE5LRy1Id0UtWHE1TndsU2lySzFKXzdhaEFsTDBBVmRqNjU4Z3d1NWVwYVJkcHJEMEgybnQ4VnVFRmhvTlZ0VnNxd0FEWVlaUVhzRVhfdHhfX2JsbGV1VTQ4TlExaFhWT2s?oc=5"
+   "o": "WSJ",
+   "t": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Ventas de Inditex en el tercer trimestre superan previsiones y suben 8% en noviembre",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEV2SUN5MUdxYjZYZ1BBODVXNkdfaUxGWDJmVzZkWlZ6cDBKRzJrT2dpdzF2MHI1MFRFV1JZb3lreUFuaGVnUmo2eWhNQl9rWUQ0V2RVUmJkbVVnNFV0SFdZbWhUSHZLWXcwNmRKbUpGRlNfN1VFMFVaWk1OZUU5bmYxX2VORk0yb2M5UDNGOEUycFB6WF9WazczYVBIVW5kQXl4RUpVbE9nTzJGOXd2azdJOGpzZ0dUWUlkNFYyV3hNcWxzZjNiZC1R?oc=5"
+   "o": "Equiti Global",
+   "t": "EUR/USD Forecast: Fed Rates, ECB Inflation and Euro Outlook",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnJQa0hUa3hqQkxIY1FPTDYzV1NncEtOdUZoVzdDSlp2T1VtR2ZNcWNfQUxBck5zaGI4ZEVvSVJYNV9CeEJCbU82X3UzaE5qdkhjd3VEUDBzNkpsdDlILW40OFVQTWdkaDNYMXk5bnpfQURzNEZTQnNwUTNHbnlwRFFBM3Z2ejJGWFBWb0NKV1lkQ2h1UFE?oc=5"
   },
   {
-   "o": "Infobae",
-   "t": "Inditex gana récord de 4.982 millones en los primeros 9 meses de ejercicio, un 7,8 % más",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTEVrRE51dEs1M2xPSzBqcF93TzZ6QzJMdy1fOFVJeE5IWVVsMFNHUkRXM0oyX1BIU3g3b05iV3JmRXd4NGptSUZBWEFHRk1NWEFtX2h5QmVxRk1BeFV2OWhKakprcG5UNGtiRHNvbVItbDU4WlIyczkxclVrSHVMWEpRZHo4dkVFY1N1b19ZZHY1OVFUTkdCaVJicDJVVDllWUxrcms2UmVMaDlxWG9mc2dHTE9KNUROOGlmVVhKZGhadUtLOGYzeEJPNUhXUWNI0gHrAUFVX3lxTFBlYWtQYkh5UUkxRzlNVGlidW1jdmxHRDM2SnMtbkRkTlFoYzJPSnI1VVpKMGZhRkZGVVV0VmJmV193djA3Y3l0ZFdpRm9mLW5lVGVQZWpMNkxoNWRRdVQyQWdSenF1MXk2RkdQbkhGZWR4T0FTUkJLWFFVU2pRNnFxdmM0eUNnQkVncXJ3LTFKc09yUHhxbkdteDBCV25MVk5lX2JVa0JVOHBVTGsycTN4eXBJQWZUZVNUeDAzeUljOEpxNlpYd2N0YW84ano0NVl3NHY1TWtqWTFDVjRvaENmaHZ1RDU2VlBwaHM?oc=5"
+   "o": "TradingPedia",
+   "t": "Sterling Struggles Near 1.30 Support as Fed Bets Lift USD",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTzRMdTJyeGVTQU9mY0ktRHlIRGZwREpLODdEZi0tdEpkUmF5NmRiWGU0aU9jMjlVYl95MzlQcFhBWDFCbDAtbDM2REF0bTdPRkRsV3RWbHhpTC1aakdZRGZYRkQ4dlhwUHJKVDFNOWNfVzhsSG9jeHF2YzFJZnlQd09xMTA5YWhrZE81MU43cThobFQ2T1FNY1ZvMHFkVmM?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "INDITEX : Resultados Consolidados Nueve Meses 2026",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTluNEUyUDRaVXRBV01ONmVPLVhjYlFnQURkeWlGbmp3Mmo1UDBIdFVNOERLRzJGQ1VXcU9GNFZ6aTVJbGl4VFYzNEQ3eUIybzBOWjRZcGdMUGlteHdKUmRxQ3R4R0otWDl2QXRMcHgxT3dLeVBIamFPUE9RUmJDdlVlTUgybjI0UnZPUWNnQWlkcHZ3eFdXTmpBdWJ1bXNQRVVlVTJoZw?oc=5"
+   "o": "Equiti Global",
+   "t": "Gold price outlook: December Fed hike and US jobs data in focus",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTXBoWDA5R2xjZHNmY1VMNUlmYkRaa0dxdXBRbmRscW1GMFh5S3o3emk2cEN3NXQ2TndNVU9nTlZrTG42Yklnb3p4cGpwYUthcjI2VEFEcTRsTTdSU1RXSWV0SWVnR3czNGVHSmVIZHFvU000V05oODE0NHc3UjdyWE9JOWstR3hJQVFXNXpfYUVPdXN6SWQwN0VJNmJKdHVlMF84RXp2Ri1qU1F1RWU4?oc=5"
   },
   {
-   "o": "Columna Digital",
-   "t": "Inditex aumenta ventas y beneficio neto un 8% en nueve meses de 2026",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzNfUkduM29pa042NWhma09kY0U1Q1VxeWg1MWdfeDh2MGtNbk4xeFhSTHh5QmQwcUYwSDQ4TFJ3bmZrUnRrd2l2TnBGYWJUN2VhNU1rWmZBRGYybENaVkFINVJWSmRUYzFGS0E3OFJlYUczOWVkY0Z1WVB1SUc1UUNrcDJ3RHpYSDVOMg?oc=5"
+   "o": "Equiti Global",
+   "t": "EUR/USD forecast: fed and ECB policy divergence pressures the euro",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVW9sTmhtc0VKYmtnUjIwWVZMT3ZQLV85ZmNleVptUFR0RjVJMzVjYVFkZXczRkQ0Mnl3SE9NZ21vcGpTdFJZY3Q2Ylhkek5XYnRVUGNySnZVQ3BDMW03dFJHbUxXa3p0Ymh2b1JkNDZydHgyMERrWTBEa3FWaE5DU09xVWI3aFRzZV9JUXhXaUVCOTFJWXc?oc=5"
   }
  ],
  "en_espanol": [
-  "Inditex eleva más de un 8% sus ventas y roza los 5.000 millones de beneficio hasta octubre",
-  "Inditex gana casi 5.000 M en lo que va de año: por primera vez en su historia supera los 2.000 M en un trimestre",
-  "Inditex gana un 7,8 % más hasta octubre y alcanza los 4.982 millones de euros",
-  "Inditex bate su récord de beneficios al rozar los 5.000 millones de euros de beneficios",
-  "Inditex, dueña de Zara, registra un sólido arranque de la temporada alta"
+  "Las bolsas se tambalean y el dólar sube ante expectativas restrictivas de la Fed",
+  "Bowman (Fed) señala la próxima finalización de las normas de capital bancario de Basilea III"
  ],
  "investing": [
   {
-   "t": "Ventas de Inditex en el tercer trimestre superan previsiones y suben 8% en noviembre",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMEV2SUN5MUdxYjZYZ1BBODVXNkdfaUxGWDJmVzZkWlZ6cDBKRzJrT2dpdzF2MHI1MFRFV1JZb3lreUFuaGVnUmo2eWhNQl9rWUQ0V2RVUmJkbVVnNFV0SFdZbWhUSHZLWXcwNmRKbUpGRlNfN1VFMFVaWk1OZUU5bmYxX2VORk0yb2M5UDNGOEUycFB6WF9WazczYVBIVW5kQXl4RUpVbE9nTzJGOXd2azdJOGpzZ0dUWUlkNFYyV3hNcWxzZjNiZC1R?oc=5"
+   "t": "Bowman (Fed) señala la próxima finalización de las normas de capital bancario de Basilea III",
+   "link": "https://es.investing.com/news/economy-news/bowman-fed-senala-la-proxima-finalizacion-de-las-normas-de-capital-bancario-de-basilea-iii-3947290"
   }
  ]
 }
