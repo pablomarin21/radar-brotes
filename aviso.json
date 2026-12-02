@@ -1,88 +1,73 @@
 {
- "ts": "2026-12-01T10:11:01+01:00",
+ "ts": "2026-12-02T07:19:37+01:00",
  "fichas": [
-  "inflacion",
-  "austria"
+  "petroleo",
+  "trump",
+  "iran"
  ],
- "medios": 12,
+ "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "La tasa de inflación de Austria cae al 3,2% en noviembre",
+ "titular": "El petróleo sube casi un 5% para arrancar diciembre mientras Trump descarta un acuerdo con Irán",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/la-tasa-de-inflacion-de-austria-cae-al-32-en-noviembre-93CH-3947637",
+ "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-caer-un-20-en-noviembre-ante-el-exceso-de-oferta-3947319",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "La tasa de inflación de Austria cae al 3,2% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-tasa-de-inflacion-de-austria-cae-al-32-en-noviembre-93CH-3947637"
+   "t": "El petróleo sube casi un 5% para arrancar diciembre mientras Trump descarta un acuerdo con Irán",
+   "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-caer-un-20-en-noviembre-ante-el-exceso-de-oferta-3947319"
   },
   {
    "o": "Bloomberg",
-   "t": "Bullock Says RBA Must be Agile as Inflation ‘Uncomfortably’ High",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-01/bullock-says-rba-must-be-agile-as-inflation-uncomfortably-high"
+   "t": "Palm Oil Rises as Chinese and Indian Buying Boost Sentiment",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/palm-oil-rises-as-chinese-and-indian-buying-boost-sentiment"
   },
   {
-   "o": "The Officer",
-   "t": "Diciembre decisivo para las bolsas: inflación, tipos y carteras de 2027",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd0FmT3pSVExRcjdyZXp2aXBHbE9GSHpMRGVGN1QyZ25SRGlkYWJDLUZkVXAtSVhwWV9UZG0wdFNibmtlWnBfOVZFU2wwZjlQajRKOUM3c1l6WXc5WGZUbUVfdlIxaFI0N2lIUkh4SW1ScTV3ODQxLUpUWEFFZWcwNDJxYnQtRFRiMEVfQlZGR1FPN2xsU0pz?oc=5"
-  },
-  {
-   "o": "el boletin",
-   "t": "El Ibex 35 arranca diciembre con una subida del 0,84% y supera los 19.500 puntos pendiente de la inflación europea",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTVJ6VGRNSnhSQzU4RjlpNS1jYWhuSnZvRVNyZ1F0cW5SNjhrSTFFekw5YUx1aWFfWE9vNTQ3WHZ4cmszWlN0bkR4YmRTNmU4aFRIMXBHSEk2QUFZR0pIZVcyNFFJRVdKelpMTVZPbUZWc3FoTDNhUmxLSm5HZmQ5QUdmeDUyTXVjRVo4Q3ZmNU5Xa3JPalVCTGF1eDJ1U21iblhFNTFwMGMyLVdxclpNei1jSm1sd09KY3ltYld0R1ZHaE4wdk43aWRVeUpTRjBWcEJXTVhR0gHbAUFVX3lxTFByR3ZXcmpuTE94VWtOVHNVcGpra045RU5PM0NTemltb2otRkpYZWhaUENxRVRUUEdsRnJaN252QzFTa0d2czZ2MlRDRDRjbmNJaDNQRE9pMUFWRF83Ynh6eHJlX21TNHl6cU9QN2dEclNCTnZhdHA0Ui1OTXBNZlZ0OWpKb2JSZVd1UXFsajJzQkVLTDI0cU52U1lKZGl5MW9odzJodGJudkY5RzZGMEFKWWJab2U1cGcwSlphOGhpNWFiRHBWbFlFUFozQ2NlaTFXcjFwYVdsX0FHbw?oc=5"
+   "o": "Bloomberg.com",
+   "t": "Water Has Become as Important as Oil in AI Boom, Veolia CEO Says",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV3Exd0V1dnF6b1I5emVuNDFfV05CNWk4YnpCeHFkZ1oyVjZXVGNiVm12Sjc5RE1uakcwdzZucGphNG8zQzYyZGt3VW14X3pIMDZ2WXRMNUtwc2Z2VTcxLUJybFlFWF85RG1wR0k5Rmt1S0MyWFJQa1g5MUZ0TDBzOGFWOHVCMjRfSFhDRlVLZW92R2hHcjByUk5QWGFQRVdQbmE5VUxsbzF3NTJVa2FtNUJ6X1Y?oc=5"
   },
   {
    "o": "Investing.com España",
-   "t": "La inflación en México se acelera al 3,96% tras el recorte sorpresa de Banxico",
-   "link": "https://es.investing.com/news/world-news/la-inflacion-en-mexico-se-acelera-al-396-tras-el-recorte-sorpresa-de-banxico-3942286"
-  },
-  {
-   "o": "Cinco Días",
-   "t": "Inflación e incertidumbre, un lastre para la campaña navideña",
-   "link": "https://cincodias.elpais.com/opinion/2026-11-28/inflacion-e-incertidumbre-un-lastre-para-la-campana-navidena.html"
-  },
-  {
-   "o": "The Objective",
-   "t": "La Bolsa española abre con ganancias del 0,84% pendiente de la inflación de la eurozona",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DWTAyeFFrQmI5UDlOeE9hTklGR3dCMWR0NDNTQ1lQQUhTSmYwU3plaXgtc2JBZUxvdGxQc3ZjZ2twNDBNc0ZBSkxmV1RPVl9xTXVacHN1M1U3MXpGa081cmZNZDdPcUdUY0VobTN4QkdFVkZQZFVzcTBjVVh3SW_SAYQBQVVfeXFMTnFIR2hLYkRtaEl4VHQ5MThrS0taN3BoYnBGYWRKMEtUZlpSOWN0SC1RSWhjYUJfNk0zTFRuN3JXTFJVUENyS3JhaExZSWE3WGx2WGVqbGpvb0hTdmNvQVhGeGxCZ0ZKcjNhbHFSeUF0R0xQYkVYaENLOXRBU1h3Y0FvaFpF?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "European shares kick off Dec at over one-week highs ahead of CPI",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQclBqRU53X3lhLWM1QTA5OHBqc3B2RDRaWFBuNHlyMlZlOUN6ZVlCN2lveGpwb1lkZmNfWHZxdExvZXJvYXNZc2JxQ1dhV3RGZkhzVndqdDJkRC1fZzNnU1F1RlByX1hIVEdNS2R1WmpKd0pJTm1HWWhUNUxpY1Z6SDEwYmEzRHI3N2dqUW0yajk1ZlFVZ1JiUGFOTFRGR2ZPci0tdU5CalhqU3VILTNqdkZzMEF4ZUFDbnpadHlR?oc=5"
-  },
-  {
-   "o": "ValueWalk",
-   "t": "ECB holds rates as inflation climbs to 4%, Lagarde tells MEPs",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTF81ZnJ1R3VRV0tkbjhCXzh3TGtldm4ySDJmYzJ2a0h1WmxrZDJDdkZ4VkZ0R1BLbU0zZkgxOVM2em5KMjZXWnh6dExUTWNBZWYybllDWkNSWVVEcU1PcUtTUndoSTdVV3pkOEY1NGlaal9LRnpnRHpnSVZYV0pHc3p6Q2p6ekNuSUs1TQ?oc=5"
-  },
-  {
-   "o": "EFE - Agencia de noticias",
-   "t": "La Bolsa española abre con ganancias del 0,84 % pendiente de la inflación de la eurozona - EFE",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DYnVUeS05NFhOU0FPVDRlbDZfWTNIbWhHUFFWNmVWTjB2Mi1YVUFRMENCaERKMFJEQ2NaeGpEazJ1bEd2R0JrVlBFVEd1ZjhHV2o3c25ZWDJVVXBwVHFRN0RDNm81NkpkOGJtWjRhR3M?oc=5"
-  },
-  {
-   "o": "Renta 4 Banco",
-   "t": "IPC europeo y comparecencia de Huang (Nvidia), focos de atención hoy",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2U5X3lPakJ5ZnZXZlhfdGlYSXpWYVNWVkNBaWlzNENXNVd0dlFtZFpBWEx6X3F1b1p4UUVGNWE0SURTcG96OFpJWnBBWFozem83QnNIOWdLRVZpSWJkUXdRanRrb1ZHR2RYdFlWal9vVGNOOVNCNExVamdWeFpwcE9zTGZLMGp6cXUyMHRlalJubmxCQUkwMkVPMGpvaWdmUjU5S1ZFc1NjRkRfbVhfX2lIWW5qZjhXN0R4dGg0a3hjUk84?oc=5"
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, Lagarde, petróleo y datos macro",
+   "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-lagarde-petroleo-y-datos-macro-3949297"
   },
   {
    "o": "Investing.com España",
-   "t": "Las acciones europeas inician diciembre en máximos de más de una semana antes del IPC",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-europeas-inician-diciembre-en-maximos-de-mas-de-una-semana-antes-del-ipc-3947568"
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, Lagarde, petróleo y datos macro",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcDhXLVFFeXlWZjFsb2ZsNFlEckxzRTJvV0pFNjVCc3lZZkxwMDFaSlk1SjBqcjhRZDBTdTU0UWlYR2pBcnpKTDJyNFJFaDJiUmFZRkp5SVp4MUtIdllRWjN2ZV8yTlExREtzanB4VE1qVk8yRnNrRWxqUmdJa1dqSjhLVTdkUU92N2dwM0xhcnF6c0hwb21hdDQ5OE5GYm51aWUxM0xubjlEMmZkYUp5aHBORXRaTVBDekE?oc=5"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "Japan bond yields jump as Fed hike expectations, oil prices rise",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcHlOSm1jZG1oejBMMHRyMXoyeHVrdnJWUUtzNUZHOHpWZ0FhQWhIQW5abzZhMlo1d2FqNEdoMUZNM1FrTlVMeG5UOXJ2OGVEMkp1eXczZ1huTGJJVUNFSU5QYjdFV2FOZkZnYzc1cm5Fd2RfQ3pUMTQxN3RjaFdZYkgyV0lUWW55bjlXaEFGYU5sbEpKRFJaNTlsdXpTUUxQQ3NOR0JUM285QnV0WjVINUhhLWtEMjg?oc=5"
+  },
+  {
+   "o": "TradingView",
+   "t": "Japan bond yields jump as Fed hike expectations, oil prices rise",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUjAtYmVCYlE5ZE9JQTYwN204SThscG1OVm05QlEwRXFvQl91Qk5OZVAxcTZ2aTJmT3ZxRWVUNWFpcDY3aXE3eW9sSVp4V0xDYms2UWZ1LURPcWZ0bjd5dlA1cHp6bC0yd2J4dGllbnVuQWY2RXJSNmNMa2NFY0lKd1FBNjFnVU1HMjhfRXFPQjF6Z2VzaUJUdFBnZ0d3WmhRRl82SllrQXlMSy1HUXJEZGttQWFNckZkRXR2VERfdHlWVDZfdzZvOWI2c0M3QQ?oc=5"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "Indian shares drop as high crude, US yields dampen sentiment",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkhZeDdienZ2aGJCX2NrdHE4bTE5UFZpd3hjNmdZLTFEeGJlRG9fLXhpaDJpb1hmekhicUlWX3lUYWVuNE9OcnlVN1BwckE1Z1pRSTZMekhpV2dHbkpBUU81SjlaYmZJMEtRTkg1VFpEb2RGTTNnclNBN1lRYkkxSWthV1k1Q1pTZWxWSXFwUXQ5Z3N1NTk0bkZJcEFWZTZXLVNBZEVtdElfN2wzYXh0SjhR?oc=5"
+  },
+  {
+   "o": "Vietnam.vn",
+   "t": "Las bolsas y los precios mundiales del petróleo crudo se dispararon, mientras que el oro cayó.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaVc2VE5fNWl4RzU4UmR3dUVWeWk3NWNQcTZjN2RzQ2Q1VzNpMDJCdGJZM0dRWTNjd3hiOXEzcG5EUlFMT3J3MUttc0R5T09BT0dGT1NweDBibTR0c0hnLUZCd1NtN0Y5VDU4MkdqcS01Y0l3MmN4RW50c0xEOUNIRkxYLXFwYjA?oc=5"
   }
  ],
  "en_espanol": [
-  "La tasa de inflación de Austria cae al 3,2% en noviembre",
-  "Diciembre decisivo para las bolsas: inflación, tipos y carteras de 2027",
-  "El Ibex 35 arranca diciembre con una subida del 0,84% y supera los 19.500 puntos pendiente de la inflación europea",
-  "La inflación en México se acelera al 3,96% tras el recorte sorpresa de Banxico",
-  "Inflación e incertidumbre, un lastre para la campaña navideña"
+  "El petróleo sube casi un 5% para arrancar diciembre mientras Trump descarta un acuerdo con Irán",
+  "La bolsa hoy: IBEX 35, Euro Dólar, Lagarde, petróleo y datos macro",
+  "La bolsa hoy: IBEX 35, Euro Dólar, Lagarde, petróleo y datos macro",
+  "Las bolsas y los precios mundiales del petróleo crudo se dispararon, mientras que el oro cayó."
  ],
  "investing": [
   {
-   "t": "La tasa de inflación de Austria cae al 3,2% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-tasa-de-inflacion-de-austria-cae-al-32-en-noviembre-93CH-3947637"
+   "t": "El petróleo sube casi un 5% para arrancar diciembre mientras Trump descarta un acuerdo con Irán",
+   "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-caer-un-20-en-noviembre-ante-el-exceso-de-oferta-3947319"
   }
  ]
 }
