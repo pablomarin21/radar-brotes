@@ -1,86 +1,94 @@
 {
- "ts": "2026-12-02T13:22:50+01:00",
+ "ts": "2026-12-03T00:02:27+01:00",
  "fichas": [
-  "anthropic",
-  "bitcoin"
+  "salesforce"
  ],
- "medios": 20,
- "normal": 0,
- "red": "investing",
- "titular": "Bitcoin supera los 60.000 dólares tras caída por temores criptográficos de Anthropic",
+ "medios": 34,
+ "normal": 1.0,
+ "titular": "Las acciones de Salesforce caen tras una previsión del Q4 decepcionante",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-60000-dolares-tras-caida-por-temores-criptograficos-de-anthropic-3947444",
+ "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnhLd05pU3FLN3lPSmhnY2pNSWZmYXFlbFZQLXVGZEtOZFBaUHJaSTZRSmpuVXNHQzhiWi0ya1RmcGRrUTNEaS1hMUZ1Q3dId2hUcnFldlk0c1JxXzB3RDFScTVZVmdnZ0VjSDBGcU1ub1BlSkswdXJfN0M3bXBkNXg0V2dZYVRMMk03UmQyaWNkUFZ0YmMtOXhJYVhqUV9kX1gwSUZuVzllUjJqX2I2UUlDc2pfZnhtT3c?oc=5",
  "titulares": [
   {
+   "o": "www.cio.com",
+   "t": "Exclusive: OpenAI, Salesforce partner to deliver ChatGPTforce",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXJLUnM0S2IzRnRhazUxelhRYlVtUjJxSWVMUmhFOWVVMWUzVTRmMTZJTTJadnNpZUVwY2RfZDI5V2dfdU4zX2k3aTc3d3VHcUhOZzc2Mmh3S2dYR3VlMmFwNWFkTkJubWRKSFhWN0xvd3lZc1JPak0tY0ZNWHZNdXVoN0JpQ2pzSW5mSEpGR3hMTFYtallhbmc1cF9uZXVMaFE?oc=5"
+  },
+  {
+   "o": "CNBC",
+   "t": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLTUzR01IcmZ2eVJQSEpzRFZta0xkZGtHTEVmMXFmNThkcnVtVWFyV1BmRWlPTE9KbkNuY2xfbEhfMlBlcGFaMFZQN1ZKRVBoaGF1Z3ZLdEJrZ0VhMkFTamc4TFpVa1JkUmh3RmZ1ZUNoZTJyOXVIcFMwVC1mYzMxNdIBhgFBVV95cUxObENDTTgxSDlmNVo4cFVzWnF5bVBhd0NzeW1XQ3JvN3pBMzViZjg3ZnNqLTZibl91aTl5cS1PY2xWYjd1bF9NZTJ2REEwelVmS3BTX0cwa29lMk9sUnBWOC0weDJoZ0NWOTJHZzRxSkJ3U2JSWno5NTRmYm9sUmFVZ1FwRm9CQQ?oc=5"
+  },
+  {
+   "o": "Bloomberg",
+   "t": "Salesforce Gives Outlook That Misses Estimates, Fueling Malaise",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "Earnings Flash (CRM) Salesforce, Inc. Reports Q3 Revenue $11.63B, vs. FactSet Est of $11.46B",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdjRpVVI1Mkd0Q2lVQ1g5WnpSeDBtSWdlVVJ4U1dGZjFyMEJaVXNsMEh3YnZHUFd1RU5vb0pXSXhQMzlIQ2RZVXp5VGNvb0lxUGNyZFYyazhYbGVZUnlsZWwyb3Q1Y2dWMXRGVlY2bnhQcFdLOVBtZVM2WnJraVZDWjlkT3dTUEpQdVh4cm45VFV3cVdQZ2lXdkZhRWE2M2ZNNWdPb0YtcFg5RGYyQ25BVjJISWNNX2FxaDMtY0hqMWpzTE82eW1HOFRkV2ZuVV93RDNJ?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "Flash de resultados (CRM): Salesforce, Inc. registra unos ingresos de 11.630 millones USD en el tercer trimestre, frente a los 11.460 millones previstos por FactSet",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPc0ozVjM1OTZhcF8weS0wZHRacWktVHktMDFBWWFqZGQ5ajVQa2xTb2Izc3N3Q1FpMEJCLW5xZlkzUGMtaGd1UWVyekVBMjBBUFlWS21yQUsyaE9MeDd4dVhCcUs4SmxvOTJzXzFISkR6c1dnNWt0YjZ0WTR2VTNldXZmQ2tpWXpNbXoteV9SSV9pVFB3T2FoTlZmMGl4ckZVYVpaWnBMaTVIZXFBWWxoNnRxb3hPYUtVMG5lX2tlMEtHVVRtREtLZGtzd2VuUTgwU2hXdlN5NTRDRnRnMEpLTWtTYURCUQ?oc=5"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "Earnings Flash (CRM) Salesforce, Inc. Posts Q3 Adjusted EPS $4.14 per Share, vs. FactSet Est of $3.45",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMzU2YTZQRGIyTHhWcGtqU0dFbW9tVERUamdadkxETFoxWm9ZNE1qUmM1VDN3akdUQnllN0NXcGF3UzY1R1p3Z0hQTEpsWXhOLXl2SGtHek1ZbkZ5bzlSVVJuOFBoY2w4U0ZDeWhkeVZqRjBETW9OdXRiUFhua05XTHJ2Q3Q2aWE1YXYxYzZkZVNfRDMwbDBWcmp0SW9wNjFMZ2UtbWFlblJyWlZLdzU5Z3QwcWF0WFJMU3ZGdWQwVThQWFZhSktwSG1PUHI3bzlvdG5laUM3MWpDdmtHUmc?oc=5"
+  },
+  {
    "o": "Investing.com España",
-   "t": "Bitcoin supera los 60.000 dólares tras caída por temores criptográficos de Anthropic",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-60000-dolares-tras-caida-por-temores-criptograficos-de-anthropic-3947444"
+   "t": "Las acciones de Salesforce caen tras una previsión del Q4 decepcionante",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnhLd05pU3FLN3lPSmhnY2pNSWZmYXFlbFZQLXVGZEtOZFBaUHJaSTZRSmpuVXNHQzhiWi0ya1RmcGRrUTNEaS1hMUZ1Q3dId2hUcnFldlk0c1JxXzB3RDFScTVZVmdnZ0VjSDBGcU1ub1BlSkswdXJfN0M3bXBkNXg0V2dZYVRMMk03UmQyaWNkUFZ0YmMtOXhJYVhqUV9kX1gwSUZuVzllUjJqX2I2UUlDc2pfZnhtT3c?oc=5"
   },
   {
-   "o": "IT Pro",
-   "t": "Anthropic research does not threaten post-quantum cryptography, says NCSC",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZENSdm5iZU1VWk9BSmdhcFVyZ1RONHByTnV6WGJUTUw0SFI2NXBpMWVpczd2SUhjdVBmakZHNWNBczdKLWxFcTIzYUduSUYxWk1vTGNCV2YwYjB1YUhELWZJY3VFMEE0Q0hiU1pzbENsODhaUkhfejJLNW9aS2ZudXBadE1qbTFILWp5dkdyMHBFWUFBZ1BMemVGeGJqX2IydkozcG9qWVZ2QV9kVFl6eHhuTTFnNHJqOVE0?oc=5"
+   "o": "Investing.com",
+   "t": "Salesforce shares drop as Q4 outlook misses estimates, Q3 beats",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOVhMMmRmU0FCYmJ0WmNGRzhYX0llU01nWDFnU1VBb0p5S2tjUHVUb0tEcFl0eGFXcVQtS2Q1QzdNTy0zeWVPSlpLZ25USFJMd0V5VU0wVXJKRV9pNm1YOWY5T2NKSGp2LUkwLXRIUnpmU21ENC1kVkpXTXN2ak95VFRnWnp3ZHBxQlB0RExiWGtTZTdpTF9ab01RVjlIWWY1T1hjUWdyMXNoa01JalRF?oc=5"
   },
   {
-   "o": "TIKR.com",
-   "t": "Axios: Anthropic Staff Doubt New Models Can Be “Safely Released.” That’s a Growth Problem for Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOQU5ERDcyTUlGbHlxYm91TVluSncyc2k2aVR0am8ySldpRVVScDFpa3F6eVpobFVUMXVGZnZBRjRjdFBIQnpNZDB2TUt3Y1JicGw2QlYzcGw0MTREanZfSC1XVUdORjFHS01fbm11cWtGUTJmQVJIV3YxWWxhcF9mVXFhUTY3TVFrcWpWMXh0RGhjOHdRYkRpdmd1UkFTSWpHTnpxNHNPTzhLNzZ0WXNnem1FcmxFaXJId1NtYkVWakx2X3pwV1FmZFBBekI0Nmwzb1FQZ0t1dzVVT1NvbXo2RkxxbERrMkZQR2VDSG1KVTBMRXhpQjhNWQ?oc=5"
+   "o": "StreetInsider",
+   "t": "Salesforce and OpenAI launch ChatGPTforce integration",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObTNqRjIwTUVzcEV3eVVuRC05cXN5RDRpWXAxZ3gwaUVDTzZQUFpJZUIzOHB3TndhaUI4RkxhakYtWkdZN1o4M2ppeVlva2JJV2lmT0pnUHY3Nk16eUVVSm14X1p1NGFpV202ekxWbWZuWWIzTWhVM09vQmZpS1BWcmdjTGtGTWlnX0VCWEc0Q3dqajktUlozMDd4UHZzYWNKNGhQdDNBSHJ3RmxDZEZ2YlNn?oc=5"
   },
   {
-   "o": "CSO Online",
-   "t": "Docker flaw lets Anthropic, OpenAI, GitHub keys slip past sandboxes",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRFdHeW1lWEpnRVFCdk5PRFp3endOMF9wNnMxZ1Ewdl9SdUFvOVVOWjdPYmpZeDRYT25LbW44VUthcDFnLXM5RTZVWlpUWGdXT3A3Q0ZlbW8tZFZYRTZIS2RXYjlzQ1V5bzBINGVTS0hPUEJjLU5WcDhOUDRxSlZheGZfT25fUjRnUnBYczBSS3FYa28yOG1tdmtRNkl1M2dBTmszOE5yUWJXNW5mODVMV2pB?oc=5"
+   "o": "KTVB",
+   "t": "Salesforce: Fiscal Q3 Earnings Snapshot",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWhXTzBfLURzcUl2MWhUa1FXaTZjN205NlRSVkhSdGRnZEp5bmE2WnZFSGJDMUFzbnpwdnRsOF91SDdBRGpLY2NSNU9UR3NvMDRFdFFOT0U5cXF6d01xelk2cndyeUNRdF9DaUdqaEpROHBBUmlSNVpWUEFjdWI2Zk9GM1dCbDhrcmZ0eHJISUNlQ1lvX1FZRk5GWm9wT19PUWdPUFBPRG5XSHRyNnQ5ZHg4d1dEV3hBYWNLWDhsUTZqd3RWWDVDUllXMjNqYzNZU1E?oc=5"
   },
   {
-   "o": "El Ecosistema Startup",
-   "t": "Anthropic: el miedo a Claude como estrategia de negocio",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlNPcVozY1F0dHdlcjZzRXNsdEx1RVk4YmgwdUpCUk5JUjBnMHpjQVFGM2NkSFY3ZnU2cjdMbm54NWhydVdMOG1XZ3U4c3VOTVBMMW91c29kanJ4aC1SUDRaVzg0djBqT0hPTGpWQzJRNWlLYjIzQ3pnbUZpc0wta3N0V1dUeGVSeWZqOEN3?oc=5"
+   "o": "WSJ",
+   "t": "Salesforce Lifts Guidance, Logs Higher Revenue as AI Product Adoption Accelerates",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdDA3TC10cGdOb3VzOVdOc2szc2l0RlMzYVpvNHdKQ3RyaDlvMHcxZm5xejJOWjZEYXd4b3RNS0xQVktxcHAzZzRRMkxVYklTaXRUdkFmYlVZM1dFS1NvNkJUUE92RnhONUhvdE5fdWhEZ1RhanM5eVMwakRYS1Q3YXowaHdUTzZ4bFpHVW9YRGRZa1ZRalZGa015bHNtV3lmNGVtLThmSEMtYjFkdWJSVUQ4bWFndVJLV2RxakFSN2pGZjlGQkE?oc=5"
   },
   {
-   "o": "MLQ.ai",
-   "t": "Korean police search home after Anthropic flags Claude bomb threat to FBI",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTmpOOGxfeG5ybUsxZDVqeWFBYmRteDY1aUtIYUJXNzJVaVN4aGFpZHg5eGZfTms3Y0ZMVGJYcFU0bGZyVmpqZ3FCMEhSUWNSX0JyQVcycTNGV21tUGoyU1h4ekJ3VEdLS2V6TVRJVm1NeWpSRDFKaWVIaW9ORl9Mamg4SElfbC1RLXU2cUFsVFpUY2ZnNmdVbXhn?oc=5"
-  },
-  {
-   "o": "Yahoo Finance Australia",
-   "t": "Anthropic, PBC (ANT) stock price, news, quote and history",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZNDJHdklDUkJzQzYxTWNxTHBSY2JsM0FmM2JYNlFmQVBDSDBPelJPc3A4eWU3LTgwcG16Nll3NDlHTWN3LUlEM2YtUlZhUUw0?oc=5"
-  },
-  {
-   "o": "Yahoo Finance",
-   "t": "Jim Cramer: “Anthropic Is Very Much the Key, Not Nvidia.” Its Stock Is Back Above $100",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXlaVWZRaW9NSDJ5bWNkWG9WUTIySTNIaHQyWTk0bzdKYTlYd0FsVUx2dW1mRHJCb2VqVFZuSGwtXzVZRHRyUEg2d0ZNQXN1Q2dRYVpiT044VkUyM0NrbDVyMWRIbm5rV2ZIclVWbHBNLUpIcjgzNTZHVWxUSGx1Y3RuWXFVZjNXNGhrSHlaZGlhYnZXMF91Q2NiTQ?oc=5"
-  },
-  {
-   "o": "El blog del Euríbor",
-   "t": "Anthropic retrasa seis semanas su modelo frontera por seguridad",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1hITDhDcjBLcFc4UkdCTWxkZ0o3VnE5RjZWV0EyaGwyaWRUcVI5ajVEMGdxVWJhNy1XdDRpVFFMdjBFRUpqbVM5eUR1aldpeHBnbERFc0kwZUZhREFQa0xDeDU5VlhyZlkyRGJvZjBQbk8tWTBCYTN5d1BORHhvTXl5WEFIdnVleEdiaTBla2NWX0NOaDhSbDJSLVpRWklKRjVYQw?oc=5"
-  },
-  {
-   "o": "Xataka",
-   "t": "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcW55dU15QXVpbGRLRkZacG5KUWtoVElkaF8wTUZ5QnBsZ1VDSFc2NS1IdjFvaGJvTW9WMlRpMDd6eHQtUlhpbWtIaUYzbXZIalVscTRjakc0cmhNYVlJTUdGUVdhREZlZzlmT1M5aXRXU0tBTGxNWlkxblV3MHZrNlJlZ3IwT2hSd0owM3JQQzd2MEl3NDBpYVFKal9hb2xpUUhzSdIBqgFBVV95cUxOOUo5dk1ETDFVLW1EQzJjZWM5ZkZ6R0EySy1BN1NnOEtBUkNoeF9qOUx2VFFCMktaY3Y3cUtfbUdUOW1sak9JdHAtUkpXZHVScUZGcUZJMmE3eFhtZlZMQTlKUm9IbkpSRlVwQ09TNDV3MFotNVN4Q0VlUHVFZkNHNVBTOWx0SGZFdGlZR2V1TVBnSTBZbmRveGF5bDVWMkZZRE9ZSFFaNmkwZw?oc=5"
-  },
-  {
-   "o": "CoinDesk",
-   "t": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1NEXzRQcmU1YmhnRmRudEJqamhWS2ZzQVI2anpWalExdW9VT1ZGQ2VKS0tGeWhsQmRLeWNRcWRhRVEtS3BVd1pYZEpISVhwTkdlc29taXFYd25XeVdxZVZSSVlIYjFiU0dtWEg3MzluZW1ZclVNUGhielNJRWlDTk13LWNpUlRQWGtiUXhFM2htdXZ4S1VCQXFuYmxSS3ZiR2M3Tk96b1E2RURiZnF5Rk5mRGFmMnIwY2lRUGtTY2dzODZJTlE?oc=5"
-  },
-  {
-   "o": "Disruption Banking",
-   "t": "Has Anthropic Stock Finally Recovered Its IPO Opening Price?",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcEdjZGdwSTVqNUZhRC1PUDdQMy1YdjZoeEJYLTRqa2Q5NVBaUnQxNzQtV0xnY1ZoUEh3aG9vUDBUNVJMblRHaGNJTTQ5TlRwaFZmTVNFWHRIYUJ0RmIxMWRlTUl6Y1J6a3hzRDJjZ3R3dlhMaE9UNEdoTDE3TnQwR01aTFVVY3l1eUtSY00yY3o1LTBBUmVYM05wYkJUa1YycFE0MV93OE0?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Acciones de Salesforce caen 9% por débil perspectiva del Q4 - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1Rta1V1aFZHLTJ0S1B6M0hKRUNxWV9Rbk43U3haTHNpS0VOdnFTd3FhT1NNeERSakxZTnJCTmNULTZwSW5VV0daYzhzRjY4b3NzSnJfZ2FCRGFiTm5xT0I4Z05zMzVsM0kzbUt1UHRXWnBraDQzZEc0TWFfcjc4RjdUeFQ1QS1VSlNGRmtLYVM3c3B4cGljNXVEM2ZQdDlyNXdISGxJd3A?oc=5"
   }
  ],
  "en_espanol": [
-  "Bitcoin supera los 60.000 dólares tras caída por temores criptográficos de Anthropic",
-  "Anthropic: el miedo a Claude como estrategia de negocio",
-  "Anthropic no quiere que frenemos la IA: quiere que le tengamos miedo a la suya"
+  "Flash de resultados (CRM): Salesforce, Inc. registra unos ingresos de 11.630 millones USD en el tercer trimestre, frente a los 11.460 millones previstos por FactSet",
+  "Las acciones de Salesforce caen tras una previsión del Q4 decepcionante",
+  "Acciones de Salesforce caen 9% por débil perspectiva del Q4 - Investing.com México",
+  "Resultados de Salesforce del 3T del año fiscal 2027: los ingresos crecen un 13% mientras cae el flujo de caja",
+  "Salesforce y OpenAI amplían su asociación en CRM y ChatGPT"
  ],
  "investing": [
   {
-   "t": "Bitcoin supera los 60.000 dólares tras caída por temores criptográficos de Anthropic",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-60000-dolares-tras-caida-por-temores-criptograficos-de-anthropic-3947444"
+   "t": "Las acciones de Salesforce caen tras una previsión del Q4 decepcionante",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnhLd05pU3FLN3lPSmhnY2pNSWZmYXFlbFZQLXVGZEtOZFBaUHJaSTZRSmpuVXNHQzhiWi0ya1RmcGRrUTNEaS1hMUZ1Q3dId2hUcnFldlk0c1JxXzB3RDFScTVZVmdnZ0VjSDBGcU1ub1BlSkswdXJfN0M3bXBkNXg0V2dZYVRMMk03UmQyaWNkUFZ0YmMtOXhJYVhqUV9kX1gwSUZuVzllUjJqX2I2UUlDc2pfZnhtT3c?oc=5"
+  },
+  {
+   "t": "Salesforce y OpenAI amplían su asociación en CRM y ChatGPT",
+   "link": "https://es.investing.com/news/company-news/salesforce-y-openai-amplian-su-asociacion-en-crm-y-chatgpt-93CH-3950970"
+  },
+  {
+   "t": "Salesforce y OpenAI amplían su asociación en CRM y ChatGPT",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb2hkdXpuXzlkWUlFVVM1eUJuNFpUNWs5MjFmdERYOHhKX0F4TlZzU1JwanIxWGtEZ3lWa0RwUUNhTS1rNGQ5UDN4U0MwR19ya190cmlNNmp3dXlyVXNDS1JuN0pNYWZXcG9mV2p4Q3Q2cXNYU1JzUENDdXh5bHM3MnZXWjllRi1oa1JIQWNqSWQ0QjZXVmZkOV9jVDQ0UGJJV2V0bm9KVzA1Z2lYeXpvQjkzNGY?oc=5"
   }
  ]
 }
