@@ -1,81 +1,88 @@
 {
- "ts": "2026-12-03T11:50:55+01:00",
+ "ts": "2026-12-03T13:26:55+01:00",
  "fichas": [
-  "bce",
-  "stournaras",
-  "december"
+  "nvidia",
+  "senado",
+  "huang"
  ],
- "medios": 14,
- "normal": 4.7,
- "titular": "ECB's Stournaras: High probability for December ECB hike",
- "medio": "Forex Factory",
- "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDlibU90YXVyb3prNkFMc2kwc0lMYVRlM2NIQjZENWwxd0V5WW5JQ1o5WTI0Q2RteUZqd2d5Q2VRemk2X0Q1OXN1LWdpNDVmMkdHYlhmUUt3b3FTZmZpcEtvWlpHbHprNm1oaEV6TTBKQnoxcjhqelRmUS1XQ2pwYzlDVzlaZ091cXBmWUQ5aEdnam8tNC1HcjdaeC3SAaIBQVVfeXFMT2pjMExvYTA3eUVOV0Y5NVhfV0RhSnBWX01saHJ2WE1tbUVzaFoxaGVYVkhveG5IMFRRS1l1eW9MUnlTRngyLXNsV1FVa0JCODd0UmJuZlVYQjY5SWFRT2FUZ1ViY3MwYnV4UkJqUWRNRElaenJHTWNlbHE2MDNMLTEyNFdBR3FHbmkxZXVITEgwbXE3MjhSZEJFR1BsMlVmTU13?oc=5",
+ "medios": 116,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las acciones de Nvidia caen antes de la comparecencia de Huang ante el Senado",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzVuWFlBT2hDNFFjZlp6ZmVoaG8tam5ldVlRNWZjdnpXV2lpYVZYZGdaS3dwZ3pOcmlNaWVZWmhPTWxVdjltd09CVmg0TlZ3WERHSW51RnJLMk03eHFlbkVVWEdoM0ppelZidXFtZ2ZYSjJ3Q3JlU29BZjJKV0ZPX255b21LVURIcW1BSEtWWVk1X0lIMkNDMzVfd09GWXM1U2V2bkliSk1veHdrb1BhNXk1WDdiSS1vcndJU3RJWUZyODVsdXNoQmdSUGc2QQ?oc=5",
  "titulares": [
   {
-   "o": "Bloomberg.com",
-   "t": "Incoming ECB Leaders Pledge to Tackle Gender Imbalance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWRxM3h4NktmVHU5cnB5WS1OS0V4by1iV3RaUWdZTVdDbEQ4eHhRLTBUS0RtRG9IM2dlNC1sZEtTQVZVV3gxdWlpbzhId3k4c08zSURxTWVKNzhjM2xhQVhMY2d4VDRjWlBMTzEwWG5XRjBQSzFPaDB1ek5LUDMtQll2M1kzeVJ1TVAzc0J4N1ZBb1lrVDMzXzRtMGJ5ZlctR3l1WDJubmU?oc=5"
+   "o": "Investing.com España",
+   "t": "Las acciones de Nvidia caen antes de la comparecencia de Huang ante el Senado",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzVuWFlBT2hDNFFjZlp6ZmVoaG8tam5ldVlRNWZjdnpXV2lpYVZYZGdaS3dwZ3pOcmlNaWVZWmhPTWxVdjltd09CVmg0TlZ3WERHSW51RnJLMk03eHFlbkVVWEdoM0ppelZidXFtZ2ZYSjJ3Q3JlU29BZjJKV0ZPX255b21LVURIcW1BSEtWWVk1X0lIMkNDMzVfd09GWXM1U2V2bkliSk1veHdrb1BhNXk1WDdiSS1vcndJU3RJWUZyODVsdXNoQmdSUGc2QQ?oc=5"
   },
   {
-   "o": "Diariocrítico.com",
-   "t": "El BCE prepara otra subida",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QNHI1YnpuZV92WFQ1V0ZndW1qaWpBY0tSNDgxWjB6WXliamZsX3g1N21vdGhTaUVNZDl1NHJnS1RtLUVnYjhZMm1wUkVwRGQzUmE5X3NmMTRmSGRuTG11RWRVYkRTc1kxem1MaXpxQjlfLUk?oc=5"
+   "o": "Alabama Daily News",
+   "t": "Jensen Huang to testify publicly on Nvidia scandal; Britt to participate in questioning",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeTV4amZBVm5nMkNkSEVsUE4tSW1QbzBrZmJHaG54aU1JNEZsa1NvdlI5eGp4dVVTQk9NMVdNXzh1alpGZmFHV1BndVphMXh3bVVxQ3NwOHJEdVlSbzZFeDl6LUlVNEpySVhiSjJ1MUdkVFlab0FIUXFOcHR1cmVJNUw4S2RMS3pzSWZFQmNhLWN3ZWJBRjNHUlFfbzA1NTZqeXc?oc=5"
   },
   {
-   "o": "TaxGuru",
-   "t": "ITAT Grants Vodafone Relief on Telecom Depreciation, Roaming Charges, Section 80-IA Deduction and ECB Transfer Pricing",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMG1aWWtTNTUwWXM0UWVQclJ0ZDdmOExkYi1pVlhBb3dUeTVGanlIUmpYZXhQbkt3TWlQNUcyMExNUnlWSTR1YmJCc3VvTnlpX2dRMDVYVzBmeHkxeTVPWXMzaGstM3ZwRzF6d0dSWUh4NE9BREppSlJzd3V1NDdHX3B3Wmw4SWoxRDhOb0ZsQzM3OVJEWnVPd1lQUlVqX0F5UUhrRjVKeGN4N3NveGpuMkFrazRyRW4yV3RuWHN2dWdaRlc1QXBzUGdqT2NlYVJqOWRhZzFqY0w5MGZ4?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Acciones de Nvidia caen antes de testimonio de Huang en el Senado - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR2pZdTdTMGd5NFl2aldmZERvT04zNHJkcno3V0U3SzNtLTNWYXQtcFNQTU1sSHVuY3JjUnNkbDlIQkw3MFdLakNYbjcyOE1tNk9FOHA0RENUaHpkalA5RlBBMzdpaTktMXRhelVYOXB3VGgzdDNnNTFkOWI2UW1BNjRZRjBVRDZ6UEREMk5SSEtxdWZ2TXZFX0JkYVo2dmphcUJUc2xEUGdRNk5kcldDYXBNdG9faFZVWVY5S0VR?oc=5"
   },
   {
-   "o": "Merca2.es",
-   "t": "BCE subida de tipos: Lane la pide el 17 de diciembre y De Cos respalda las dos alzas de Irán",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vLUtpRUg4MkxnSFFMa28tTVY1WmgwVjFSdE1WdFZwQ1oyaEphUDV4dThRR28yUDJmemRaQUJMZVdFYUlaRXRIYU42VGNqMXdDWnlkeHNJX1RzNTRvUk1aYTNlelVKNkJEaHVJY3RHRkliSGNoSnkybEFaYw?oc=5"
+   "o": "es.qz.com",
+   "t": "Jensen Huang enfrenta su primera audiencia pública en el Senado sobre exportaciones de chips a China.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90N2dyd1ZnSVg3VVM2TFk4RlNVbWppcFZsOTNSbGlXdmJua0I4b2tObDhRSnFlbWFaaUg5VkxDbzZxMGVXRUpvbGh4N1JlVUt3SFI4dUxkYTNqNF96d0Y0YWgyWlRLWVgyT2RjR19RZDRnRDVTNXVNeUhDNA?oc=5"
   },
   {
-   "o": "The Edge Malaysia",
-   "t": "Incoming ECB leaders pledge to tackle gender imbalance",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BQURNcEJCTUNzeXBjbVozOWMzUVdGcFZqb0E1bzlWamNqZ0UzRFFoaXNWLVlQZjJ2MEVEVUlPRGZvUGJod0V5aFdKeU9saWE0?oc=5"
+   "o": "Investing.com",
+   "t": "Nvidia shares slip ahead of Huang appearance before Senate committee",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0E4aDdINHY4dDU3TnFYdjlKbUZNUVJNQ3Z5UUxtQTc1akkxejZBalVSb1dGcVZXVEFsQVB2WkMxZEQybV92RnY4YmhUYm1BWS14b3Z1YlZzamNnVjVnbXdMX05jeUc1OWpGeXVZT3AxbkR4Njk4UmFBVC0zUTlRWk5JR216bGhjX3ZFODF6bndiQ1VUcVFaeWN1eHBpOU1LZVdsdE9PbjREWkhyWk1KYjE3WnM0S1VSOVVQSmJvT1B5N1k?oc=5"
   },
   {
-   "o": "Euribor.com.es",
-   "t": "El BCE prepara su tercera subida de tipos en seis meses y el euríbor ya la descuenta",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Cblg5UDlXdVNjbldCbGd5ZWY0d1p2ZkYwYTI3Vmk4X2dwa2kyRFJWd0lyZGI2SWZqZmZhY0tBaTByTzF1Mzg2cHBxaWpGSWV3Mkt1UXI4UVk4RGNBbWpnMzliWXJ0R28?oc=5"
+   "o": "Crypto Briefing",
+   "t": "Nvidia shares extend premarket losses, down 3.5% as governance concerns weigh on stock",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVpiOEpkX0Fkc3NVSTJENi1MVjV3THdGUXRnUkcyM2NkX0dzS3ZwdTVLaWJkcmZvaEtnSHJUVlRUSnp6TVVDY3ZPd0xvcTFGRnl2TVdFS1VwZm9YbDY5VjRkMy1NS0NGd19Oa1hUMmpuVF9jMVVya2dKcWFTc0FkUw?oc=5"
   },
   {
-   "o": "Forex Factory",
-   "t": "ECB's Stournaras: High probability for December ECB hike",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDlibU90YXVyb3prNkFMc2kwc0lMYVRlM2NIQjZENWwxd0V5WW5JQ1o5WTI0Q2RteUZqd2d5Q2VRemk2X0Q1OXN1LWdpNDVmMkdHYlhmUUt3b3FTZmZpcEtvWlpHbHprNm1oaEV6TTBKQnoxcjhqelRmUS1XQ2pwYzlDVzlaZ091cXBmWUQ5aEdnam8tNC1HcjdaeC3SAaIBQVVfeXFMT2pjMExvYTA3eUVOV0Y5NVhfV0RhSnBWX01saHJ2WE1tbUVzaFoxaGVYVkhveG5IMFRRS1l1eW9MUnlTRngyLXNsV1FVa0JCODd0UmJuZlVYQjY5SWFRT2FUZ1ViY3MwYnV4UkJqUWRNRElaenJHTWNlbHE2MDNMLTEyNFdBR3FHbmkxZXVITEgwbXE3MjhSZEJFR1BsMlVmTU13?oc=5"
+   "o": "Reuters",
+   "t": "'More pain for Nvidia share price ahead' if China sales restricted | Market Talk",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OLVlublVCUGRkSlB3Y0ZyNlJCd0dXYVZGdjdvNzluOWxCUG9nemtvcXdyLW1DcVFfRDA5LTRuUXF2bHFHQm1rRmozaENBd2hjVWZIYWtVVGRCb0NxR2pXNks4aFBpUGM?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Europe needs more joint spending, Lagarde says",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXZrZUNPTEpRekprR3RrV0R3MXZlalAyRi1pR0RKbWgtQXM5dko0T2ZiaElkdnA3bzV6NzZSN2hqdjQyUnQwWkU5WG9nd3BweW9lcXBhOWJrelFGWVJzUU9kYm0yYUxWZGVRNkt2dzB3cDBLTm0tNDRQYkduWU9qNGd4VUZWczhTd0tYSmo3dHNMaHZndmVfVkxVR2VfZ3ViV0V0dGRRaTA4S1pPZnRTZXFlR0tUZw?oc=5"
+   "o": "myMotherLode.com",
+   "t": "World stocks are mostly higher as the Nvidia inquiry widens in the US",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdlp0TktEZUwwenJoSmdnMTN2dFRNeFhwQ2dCbE1lV3hRUU9tY0NadVZPSWJ5Sm1xM1NLOGo2UDBjT0tXYzJIblRTM293N2t0dUFBVFlpVEk0NW8xcGFCWWpYQ2RmR3dhcjRKSXRLUjFObnJRREpOS3E2enFod2FhaGNBU1duVlh5dVVmeXlPYUcxUS1GWU8yLVlDZS11Qk9pS0RrQUhpaHd4OFppWTBjTVZJWnRST3VqRFdaVkJMY9IBxAFBVV95cUxPM2hEMHI3N2ZmM21PYXRKTmYtR29MTEM5WWRYaE44SGRhYTVhWUJZNUxpR1RmMnhTZkhfOEY4NmxfQjhEV0lGT0l3aE9KR2IzQ3pTWUNCMDZ1eDZWYS1aSEpyanRydnZtWlN1dDJlRmZKRnFrd3ZzbV96aXJfbGgwVGw0bEJDaWczRWJDYkg0WWpGYjBLMzdUQ2VvWmdrTWw1X2pvNTNNVW0wejhqZ09zVjVWYjY3V0c3dkh5YnZIUjFPMlBB?oc=5"
   },
   {
-   "o": "Bloomberg.com",
-   "t": "ECB’s Stournaras Says December Hike Likely, 2027 Path Unsure",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcFV6enVpR19yLU9PSnBtZzlOekhQRC04MWVSdkcteUN4VVIxcGhXSUtOMXEweDJDZm96SEZFa1c4cUV2SnoyQ25pV0hZLWlhcW5rR0FROW1adU95RDFMR0ZUZzlUenp1UnQzLVozUjh0dk5sak9qSlhRRHFEN3Mya3hMb0RQVEtrYzI4enVvLWFoVkIwdm5zT1VpcXpkckY5MlJSaml3b29kMHpMeUZz?oc=5"
+   "o": "AOL.com",
+   "t": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmhKZ01Ha1NRV29RN2EtVDdZMkgzSXB2am05TmxGWWNtMU9mc3d4ZDUxUDB0SVczbzZTR2FydjhJWlpuSjlEdVRfRzI2VEtnSmN1amZTMHhxbzZjLXp3OGZIT01PZEdldjFVTXJNN1ZuLWxTY0p3MW1XTWN2aTlLNS1Hako?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Europe needs more joint spending, Lagarde says",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDdRM2tINWtXNS1oNmlMU1pXU2s5YzBreWtCdUREUG1zNDJaM0ZkVVRZY0pzeld2S0hTQlFTSFBianByYVlFaDVOZ1ExMEpLT2FnVUtTVml0eXg1Vkg3QXFPUVlCbHcyMG1wNEd5eDc1Z0RqX1N0V3ZnQ0VqSEdJdDlYOVV4UW8yNWh2QlhRanR0Um9ScVZhNUZjUVFveFE?oc=5"
+   "o": "BitFinanzas",
+   "t": "Mercado hoy: bolsas globales suben mientras avanza caso Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16cVJSLWFHS2xnYVZWeFNOdGFIUW5qamtoSm1UM19GZjh6TkJTZDN4S2JXMlF2TG4xUXFHTU1UU2hDYmx4Zm5PbURVelVHU05qcnRBS1pzUlAtcGNLMF9UZXJvdDhLMHFucXQzaFk4aGNjSEIyb1VfZDJn?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "ECB's Stournaras says a December rate hike is likely but the path for 2027 is uncertain, according to Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb1dxZFg4ZXRDOU9tV2x0OU5VOV9HMkM3QWx6MEhCeGdSbEVMMWVDNzRRQ1FScEFFbEZJUkY1YlB1MGV4cWdnY01mX09LQ3plN3dxVms0T1NsaU5Fa3ZqcjU0a1pxSFBTampkQ1dnMm5mcG9vRV9GcEJzaEJ1Ui1oa1FIR3ROYUlfNmRkZ3I3aGFBWGdvSTB0T0huMFV6YlhTTVlOWndvbE8yRDFFalFId2FwNUota3lrZy1rRnhzUXNUR2h6alIzMHdTdlkydFFzd1RzUFpna2Njbm1ILUFvWUtEaU5BbGc?oc=5"
+   "o": "CBS News",
+   "t": "Nvidia CEO Jensen Huang to testify publicly on Capitol Hill",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2V4OHZaZmtmZVhVVHlkanJIUkt4WTJvS21ZSGFNRzVzZmlQRmJMeEJSSll5X2d3MGNhUllUMm5zNkpSd005VVlRTFVwREZIZld3cWwyRFNRbkdZemhQU1lTTTRyN3lrNDFHbF9kRDVVazl6d0k5bmRXX1F6a0hmRHNTOEtlRHp6ckg1LVhxVmpMb3l3UnFoXzZMaGR4bTRXUmJnVkN3?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Stournaras (BCE) ve probable una subida de tipos en diciembre, pero la senda para 2027 es incierta, según Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeUowYmhyM2hXeURQdjNGc1JsVmtTaWhvZ2liR2Q3RldReWVkRVRNUzV1eEw4M1g3TWY2ODlKckpzRHo0eTRBUmJHVHNNQmliQWVhVUFSNzM2WnRRTjFHa0pTWndTZ1dYaWVSTVJRT20tMjVlOXJPemhSclVzQXVlSTFpNTBuaUM5LU9Hc1dJU2U4dVdfWElmOVVlUHMzWmRWeHU5QWFzN3ZUNkVCMlpoelJKR0dkdVd0YkdxcFI5SVNUamQ1cXlJZE9TdV9SZmh2M0UzUkg3cU5OZV9xNWhJNTBsQ0hYUQ?oc=5"
+   "o": "Revista ADVFN",
+   "t": "¿Por qué caen las acciones de NVIDIA hoy?",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUJmaGEyZFZrVzJMRVpxWk5sRjNvSE1qZS1kY3NTRHB4NVhiN2JOdVFad2dsSW5ubGJSa2xXb3RxdXRuREtxdU5Vb0hjZWU2alM4ZFNITkVBWUpFMHRhZTRaVjctTV9xQlRCbFBIT3Q4cm9wVFpDVGVLRHpYMm1YMzdsNWx5dnI3NkJXOTUya0NYaVdCc29YMVB3?oc=5"
   }
  ],
  "en_espanol": [
-  "BCE subida de tipos: Lane la pide el 17 de diciembre y De Cos respalda las dos alzas de Irán",
-  "El BCE prepara su tercera subida de tipos en seis meses y el euríbor ya la descuenta",
-  "Stournaras (BCE) ve probable una subida de tipos en diciembre, pero la senda para 2027 es incierta, según Bloomberg"
+  "Las acciones de Nvidia caen antes de la comparecencia de Huang ante el Senado",
+  "Acciones de Nvidia caen antes de testimonio de Huang en el Senado - Investing.com México",
+  "Jensen Huang enfrenta su primera audiencia pública en el Senado sobre exportaciones de chips a China.",
+  "¿Por qué caen las acciones de NVIDIA hoy?"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Las acciones de Nvidia caen antes de la comparecencia de Huang ante el Senado",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzVuWFlBT2hDNFFjZlp6ZmVoaG8tam5ldVlRNWZjdnpXV2lpYVZYZGdaS3dwZ3pOcmlNaWVZWmhPTWxVdjltd09CVmg0TlZ3WERHSW51RnJLMk03eHFlbkVVWEdoM0ppelZidXFtZ2ZYSjJ3Q3JlU29BZjJKV0ZPX255b21LVURIcW1BSEtWWVk1X0lIMkNDMzVfd09GWXM1U2V2bkliSk1veHdrb1BhNXk1WDdiSS1vcndJU3RJWUZyODVsdXNoQmdSUGc2QQ?oc=5"
+  }
+ ]
 }
