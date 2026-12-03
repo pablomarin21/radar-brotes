@@ -1,87 +1,81 @@
 {
- "ts": "2026-12-03T05:32:41+01:00",
+ "ts": "2026-12-03T11:50:55+01:00",
  "fichas": [
-  "nvidia",
-  "ia"
+  "bce",
+  "stournaras",
+  "december"
  ],
- "medios": 124,
- "normal": 0,
- "red": "investing",
- "titular": "Las bolsas asiáticas suben; la investigación sobre Nvidia nubla el sector IA",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-la-investigacion-sobre-nvidia-nubla-el-sector-ia-3951237",
+ "medios": 14,
+ "normal": 4.7,
+ "titular": "ECB's Stournaras: High probability for December ECB hike",
+ "medio": "Forex Factory",
+ "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDlibU90YXVyb3prNkFMc2kwc0lMYVRlM2NIQjZENWwxd0V5WW5JQ1o5WTI0Q2RteUZqd2d5Q2VRemk2X0Q1OXN1LWdpNDVmMkdHYlhmUUt3b3FTZmZpcEtvWlpHbHprNm1oaEV6TTBKQnoxcjhqelRmUS1XQ2pwYzlDVzlaZ091cXBmWUQ5aEdnam8tNC1HcjdaeC3SAaIBQVVfeXFMT2pjMExvYTA3eUVOV0Y5NVhfV0RhSnBWX01saHJ2WE1tbUVzaFoxaGVYVkhveG5IMFRRS1l1eW9MUnlTRngyLXNsV1FVa0JCODd0UmJuZlVYQjY5SWFRT2FUZ1ViY3MwYnV4UkJqUWRNRElaenJHTWNlbHE2MDNMLTEyNFdBR3FHbmkxZXVITEgwbXE3MjhSZEJFR1BsMlVmTU13?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Las bolsas asiáticas suben; la investigación sobre Nvidia nubla el sector IA",
-   "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-la-investigacion-sobre-nvidia-nubla-el-sector-ia-3951237"
+   "o": "Bloomberg.com",
+   "t": "Incoming ECB Leaders Pledge to Tackle Gender Imbalance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbWRxM3h4NktmVHU5cnB5WS1OS0V4by1iV3RaUWdZTVdDbEQ4eHhRLTBUS0RtRG9IM2dlNC1sZEtTQVZVV3gxdWlpbzhId3k4c08zSURxTWVKNzhjM2xhQVhMY2d4VDRjWlBMTzEwWG5XRjBQSzFPaDB1ek5LUDMtQll2M1kzeVJ1TVAzc0J4N1ZBb1lrVDMzXzRtMGJ5ZlctR3l1WDJubmU?oc=5"
   },
   {
-   "o": "shattered.io",
-   "t": "Nvidia Export Controls: 3 Questions for AI Teams",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFNGTjk2RUY5Q0FfUFpXRWwzTW13cmFwMkVWTEcwRjhyV2wwNHZpWFpDUEI4VXUweldNN3NzZmxjbF9uTFA0cS0xdVdzcGxhWjJGYzBRX1d4S3N5dlBicTg4eEZQa2JiZVYyWGhhcTFDQmFfSF90VFlTQzFxcy1uUmVnREtDM3p4OUZXSU0xYkstYmpGYUlVNjVsS1Fkekk?oc=5"
+   "o": "Diariocrítico.com",
+   "t": "El BCE prepara otra subida",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QNHI1YnpuZV92WFQ1V0ZndW1qaWpBY0tSNDgxWjB6WXliamZsX3g1N21vdGhTaUVNZDl1NHJnS1RtLUVnYjhZMm1wUkVwRGQzUmE5X3NmMTRmSGRuTG11RWRVYkRTc1kxem1MaXpxQjlfLUk?oc=5"
   },
   {
-   "o": "New York Post",
-   "t": "Dem Rep. Ro Khanna falsely claimed family trusts that traded Nvidia stock were created before he was in Congress",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbWh0WS1JZUswRmxwajhVMXF1NGpHaUhVOW5ESENSOU1rdGZzUGlvd1JKdzlrNWgySjE1d0xTWWVsRGdOY0ZfTndIR1NYUE1tTzFaU1JiOGVSREZhWmpEeld6MzZvREpZTTR4bDN1clgwanBxcjhBeF9HMGxEaHIxUUlrbXdVTG1YSEJWdDRMaVowcXBscTJ1MzZldHEyUDhGbUVRdW9TZ2UyS1ZmeTJCMnhHSEpMVWlBdndxTklDbW5iVG1KcFUzU1BkbmxjYm05Q012N2lmWFoxdFJmWFF6MUtVM1o?oc=5"
+   "o": "TaxGuru",
+   "t": "ITAT Grants Vodafone Relief on Telecom Depreciation, Roaming Charges, Section 80-IA Deduction and ECB Transfer Pricing",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMG1aWWtTNTUwWXM0UWVQclJ0ZDdmOExkYi1pVlhBb3dUeTVGanlIUmpYZXhQbkt3TWlQNUcyMExNUnlWSTR1YmJCc3VvTnlpX2dRMDVYVzBmeHkxeTVPWXMzaGstM3ZwRzF6d0dSWUh4NE9BREppSlJzd3V1NDdHX3B3Wmw4SWoxRDhOb0ZsQzM3OVJEWnVPd1lQUlVqX0F5UUhrRjVKeGN4N3NveGpuMkFrazRyRW4yV3RuWHN2dWdaRlc1QXBzUGdqT2NlYVJqOWRhZzFqY0w5MGZ4?oc=5"
   },
   {
-   "o": "The Straits Times",
-   "t": "Nvidia’s Jensen Huang vows to ‘get to the bottom’ of chip diversion",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ1FfdkdnNGo4YUs5dHRLWDhSQXJqSFNRUHJJVHU3WHZvMk9uYk1yXy14aE9Xc2tlODZTMGZOOHgtX2diUWEySDUwVk1kY2QtSXNGMi02UE1TdFg5VUFsaUNkaS02Q0haQWVhTVMxX0hkSW5TYVlkS1c5M1RSMVdzR2V4MWl1SXdGMWJNTE05ckNIWE1BeG1iQ0gzVTMwc3hKZXhNbGV0cU9yWGY1d1U5SjdrazRpVlRlSEdRVUF6NE8yOXNJSE9NY1NUZXhuVFU?oc=5"
+   "o": "Merca2.es",
+   "t": "BCE subida de tipos: Lane la pide el 17 de diciembre y De Cos respalda las dos alzas de Irán",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vLUtpRUg4MkxnSFFMa28tTVY1WmgwVjFSdE1WdFZwQ1oyaEphUDV4dThRR28yUDJmemRaQUJMZVdFYUlaRXRIYU42VGNqMXdDWnlkeHNJX1RzNTRvUk1aYTNlelVKNkJEaHVJY3RHRkliSGNoSnkybEFaYw?oc=5"
   },
   {
-   "o": "The Straits Times",
-   "t": "Nvidia’s Jensen Huang vows to ‘get to the bottom’ of chip diversion",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ1EyOGpJMGRiMUxJSkR6Nl9VSzU4aG55blZEQVJIbGR0Y2QyN3ZNTDFyZzVQYUZENHhEc3ZlbnREakMwSkppcjJKWDl6c2l5VmtTMEtlQkVwUHV6UlM5V0lndUZYYWhYeFhQc1RfXy1Vak1DRWFNY2FYSzZ5Q0l5bTZPNFh1UmhHQV9pSE40d09jc3pKNmZ1OTAxX1JmWTdWOTRQNWxkSVV4Y3VMTmFlTXhISQ?oc=5"
+   "o": "The Edge Malaysia",
+   "t": "Incoming ECB leaders pledge to tackle gender imbalance",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BQURNcEJCTUNzeXBjbVozOWMzUVdGcFZqb0E1bzlWamNqZ0UzRFFoaXNWLVlQZjJ2MEVEVUlPRGZvUGJod0V5aFdKeU9saWE0?oc=5"
   },
   {
-   "o": "López-Dóriga Digital",
-   "t": "El abogado de Nvidia contradice a Huang ante el Congreso, según legisladores - López-Dóriga Digital",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDZrWHB0VVFrblhCT0lGUnF4bzU1UGt5d3ZIYjFKNmpKcTNOcHROakdZSnN4eWw5Qno5enRkbVJubDVfdS1sYlhKeURiejlyRDZSd1R1ZDZGOTk5eVpWVUMwcTRQVW9kbGt2OGdLSHFLNGQwa2hpLUpSYzFZaHFKb2FEeUVYaDNONTJHQkY2ZEctdlBDMkVoN1ZsWThhbFRtd080VHBOTWZrZnd4UHZhRHlnU1A?oc=5"
+   "o": "Euribor.com.es",
+   "t": "El BCE prepara su tercera subida de tipos en seis meses y el euríbor ya la descuenta",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Cblg5UDlXdVNjbldCbGd5ZWY0d1p2ZkYwYTI3Vmk4X2dwa2kyRFJWd0lyZGI2SWZqZmZhY0tBaTByTzF1Mzg2cHBxaWpGSWV3Mkt1UXI4UVk4RGNBbWpnMzliWXJ0R28?oc=5"
   },
   {
-   "o": "CNN",
-   "t": "Coldplay ‘kiss cam’ exec: Nvidia CEO ‘should have left’ over workplace affairs | CNN Business",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0hNMS04Sk5PRTR1WWR5VnY0MTZZYWdWd19YM1RyTWRVUmtNQWRUZHBxd040ZVhJaXlBQkZZSWVFLWZrZk1PcW5jVGwzdzB1RHctZ3dPMU45WTk5NVdBYnlkalNxTTdaSHJORjRiUTlLeW1lRDEwVjJhX184U1E0eUFUY1ZjTTNH?oc=5"
+   "o": "Forex Factory",
+   "t": "ECB's Stournaras: High probability for December ECB hike",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDlibU90YXVyb3prNkFMc2kwc0lMYVRlM2NIQjZENWwxd0V5WW5JQ1o5WTI0Q2RteUZqd2d5Q2VRemk2X0Q1OXN1LWdpNDVmMkdHYlhmUUt3b3FTZmZpcEtvWlpHbHprNm1oaEV6TTBKQnoxcjhqelRmUS1XQ2pwYzlDVzlaZ091cXBmWUQ5aEdnam8tNC1HcjdaeC3SAaIBQVVfeXFMT2pjMExvYTA3eUVOV0Y5NVhfV0RhSnBWX01saHJ2WE1tbUVzaFoxaGVYVkhveG5IMFRRS1l1eW9MUnlTRngyLXNsV1FVa0JCODd0UmJuZlVYQjY5SWFRT2FUZ1ViY3MwYnV4UkJqUWRNRElaenJHTWNlbHE2MDNMLTEyNFdBR3FHbmkxZXVITEgwbXE3MjhSZEJFR1BsMlVmTU13?oc=5"
   },
   {
-   "o": "CNN",
-   "t": "Coldplay ‘kiss cam’ exec: Nvidia CEO ‘should have left’ over workplace affairs | CNN Business",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVWRaZjJEN0twOF9VUEs2V2Zsd1h6ZTlQYkxDY3NvVllUUXpncVhXamRKbHBRc0hCaU9iTm5WVGlLUm5QNXR6ZTRRVjlqRWw4b2hEWmpmTGluN25MamNRMmN6Nnh0V1A4c0FKLVJCb2hNUjVyQ0Q4N0tyUHJxNmxyU2l2RQ?oc=5"
+   "o": "TradingView",
+   "t": "Europe needs more joint spending, Lagarde says",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYXZrZUNPTEpRekprR3RrV0R3MXZlalAyRi1pR0RKbWgtQXM5dko0T2ZiaElkdnA3bzV6NzZSN2hqdjQyUnQwWkU5WG9nd3BweW9lcXBhOWJrelFGWVJzUU9kYm0yYUxWZGVRNkt2dzB3cDBLTm0tNDRQYkduWU9qNGd4VUZWczhTd0tYSmo3dHNMaHZndmVfVkxVR2VfZ3ViV0V0dGRRaTA4S1pPZnRTZXFlR0tUZw?oc=5"
   },
   {
-   "o": "N+",
-   "t": "Sigue Escrutinio por Escándalo de Empresa Tecnológica Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVi1YYUlDMlVQTEt5R1pteXk5VWJEeGJiQnhVaWh0UmhHdm5RdXVJRFhkRDd2TUlLMURRSzlRcmZmSEdrY25hRmYtUUl4WXhnMENUT3FSOWdsSXphNHFQMG1PRTQ2NnlBdFRpSXRDOFc1VDZMX1lPT2JSMkw5WkdQZjJpVVZjNmpCZmVVazNvelhBZ3dpVUZCdmVYeENnN3B4MTVtVFhUbkM0d2h1aWxfSmZiSGRIdE5PMXc?oc=5"
+   "o": "Bloomberg.com",
+   "t": "ECB’s Stournaras Says December Hike Likely, 2027 Path Unsure",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcFV6enVpR19yLU9PSnBtZzlOekhQRC04MWVSdkcteUN4VVIxcGhXSUtOMXEweDJDZm96SEZFa1c4cUV2SnoyQ25pV0hZLWlhcW5rR0FROW1adU95RDFMR0ZUZzlUenp1UnQzLVozUjh0dk5sak9qSlhRRHFEN3Mya3hMb0RQVEtrYzI4enVvLWFoVkIwdm5zT1VpcXpkckY5MlJSaml3b29kMHpMeUZz?oc=5"
   },
   {
-   "o": "Yahoo",
-   "t": "Lawmakers Fault Nvidia CEO After 11-Hour Capitol Hill Grilling",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkFoaW5jUnpVWnFyYmxhUDFDaTA4UjJfSW5FUzRubGRiS25RRWJjQ0p1Z19neEtuNGt0Z2Jyc2E4OUl1WlRYSk9Yd1haR0VUcXdaUWpZQ2FCbFBmdDI3MlNpbkVyX3JaZ3QzWVNwbW1IS2d3S3dSejJSOEV3SlpVSWpmeG1QaFpwN0U1TzRIZmV1THc?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Europe needs more joint spending, Lagarde says",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcDdRM2tINWtXNS1oNmlMU1pXU2s5YzBreWtCdUREUG1zNDJaM0ZkVVRZY0pzeld2S0hTQlFTSFBianByYVlFaDVOZ1ExMEpLT2FnVUtTVml0eXg1Vkg3QXFPUVlCbHcyMG1wNEd5eDc1Z0RqX1N0V3ZnQ0VqSEdJdDlYOVV4UW8yNWh2QlhRanR0Um9ScVZhNUZjUVFveFE?oc=5"
   },
   {
-   "o": "Investing.com Nigeria",
-   "t": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGtRUTJHUkREVjBzS1BZQ3YzbzVaNEdNOHBoUmVndU1qZ3Mxak4wdU1aMG9nUng1OVdrUXI0cGRBVnRwNU0zSVNUay1peFkzRFFzMFhYU2dkeWZLUXRCNDExX1ZPV2J2MU9YOUhJdFNLXzE5QWpfQ0Nwd1lBcWcyT0tRZ0h1SDAyMXZSckF6NHFCS3BBbGZaemtENzl2UEFmZmRTN1ZwZkptRFBTaFhVWHlLcjFrMkpNOWExeld5RTA3Zw?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "ECB's Stournaras says a December rate hike is likely but the path for 2027 is uncertain, according to Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb1dxZFg4ZXRDOU9tV2x0OU5VOV9HMkM3QWx6MEhCeGdSbEVMMWVDNzRRQ1FScEFFbEZJUkY1YlB1MGV4cWdnY01mX09LQ3plN3dxVms0T1NsaU5Fa3ZqcjU0a1pxSFBTampkQ1dnMm5mcG9vRV9GcEJzaEJ1Ui1oa1FIR3ROYUlfNmRkZ3I3aGFBWGdvSTB0T0huMFV6YlhTTVlOWndvbE8yRDFFalFId2FwNUota3lrZy1rRnhzUXNUR2h6alIzMHdTdlkydFFzd1RzUFpna2Njbm1ILUFvWUtEaU5BbGc?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones asiáticas suben; sonda a Nvidia nubla el comercio de IA - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNXo5UXNiVElkcV9XYlowZ3NkMjQ2WHdpazlzN0pzeVdpV2F2TE5zcG9oWXg5a01NdXJCT0dMeHZRY3g3OUR0ekN3ekFNU3N6V2RIVUtjVmtHcHVTeUFhaEdaU1dhc3ZVbk53ZUtTTEZnZm1Kb3dCajE4MExaTUJfWThoRHN2dUpJT3gtU0ZwUXlUQ2dDTlZZa095UUJUVGZraGgwZ0tSdnRvSkhTajhvOEZZNXdTeEpwWXdz?oc=5"
+   "o": "MarketScreener España",
+   "t": "Stournaras (BCE) ve probable una subida de tipos en diciembre, pero la senda para 2027 es incierta, según Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeUowYmhyM2hXeURQdjNGc1JsVmtTaWhvZ2liR2Q3RldReWVkRVRNUzV1eEw4M1g3TWY2ODlKckpzRHo0eTRBUmJHVHNNQmliQWVhVUFSNzM2WnRRTjFHa0pTWndTZ1dYaWVSTVJRT20tMjVlOXJPemhSclVzQXVlSTFpNTBuaUM5LU9Hc1dJU2U4dVdfWElmOVVlUHMzWmRWeHU5QWFzN3ZUNkVCMlpoelJKR0dkdVd0YkdxcFI5SVNUamQ1cXlJZE9TdV9SZmh2M0UzUkg3cU5OZV9xNWhJNTBsQ0hYUQ?oc=5"
   }
  ],
  "en_espanol": [
-  "Las bolsas asiáticas suben; la investigación sobre Nvidia nubla el sector IA",
-  "El abogado de Nvidia contradice a Huang ante el Congreso, según legisladores - López-Dóriga Digital",
-  "Sigue Escrutinio por Escándalo de Empresa Tecnológica Nvidia",
-  "Acciones asiáticas suben; sonda a Nvidia nubla el comercio de IA - Investing.com México"
+  "BCE subida de tipos: Lane la pide el 17 de diciembre y De Cos respalda las dos alzas de Irán",
+  "El BCE prepara su tercera subida de tipos en seis meses y el euríbor ya la descuenta",
+  "Stournaras (BCE) ve probable una subida de tipos en diciembre, pero la senda para 2027 es incierta, según Bloomberg"
  ],
- "investing": [
-  {
-   "t": "Las bolsas asiáticas suben; la investigación sobre Nvidia nubla el sector IA",
-   "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-la-investigacion-sobre-nvidia-nubla-el-sector-ia-3951237"
-  }
- ]
+ "investing": []
 }
