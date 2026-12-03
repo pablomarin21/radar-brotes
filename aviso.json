@@ -1,84 +1,87 @@
 {
- "ts": "2026-12-03T00:23:27+01:00",
+ "ts": "2026-12-03T05:32:41+01:00",
  "fichas": [
-  "dow",
-  "wallstreet",
   "nvidia",
-  "jones"
+  "ia"
  ],
- "medios": 18,
- "normal": 5.3,
- "titular": "El Dow Jones se dispara mientras Nvidia vuelve a lastrar Wall Street",
- "medio": "Negocios.com",
- "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUVVbXF4c0FzeFlWX2RreDlZNXZBWjJxZUw1eEI0dEYwcWJYOWpBa1lZY0dkWEVBUlVrbDR4aUxuOEs2NDh5X2VfWGh1eVdwWXZmeGp3RnFLdEM4d1JxVlhiZmxxY1BsZlhTOGJSYV9GTTlVZURhVWhkNHlTN0ZTSkNOTFVDVnV6UGpuNDZaZmJpRm5OVDctMFhoTDZtSzRLV1NUTnUydTdVTnVaTGxNT2Z0a09BT3RBT3JDTtIBwgFBVV95cUxQbVE2NmlCS3ZrWDZ0Xy0xVV8tTzZNY01YSHJZNm04am1UdEVqX0FTNWUtalNuVHdpMEd6XzBFMzIzV2FmMzdRRGxSVV92WE9SQjFfa2JRTGtWTFd5M1N1b0l4ZmV4X2FRYVIwUXNKaEJ0WklQeUNzRE03V2l5NjNCb0EzZC1JSmlhWUNFMWRYbEY1VzI4NzJpWk0xcG9RVUFIOGpCbFk2MkxOby11WGF0cXBoVEVod1l6WmV5RDJzeTV4QQ?oc=5",
+ "medios": 124,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las bolsas asiáticas suben; la investigación sobre Nvidia nubla el sector IA",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-la-investigacion-sobre-nvidia-nubla-el-sector-ia-3951237",
  "titulares": [
   {
-   "o": "Alto Nivel",
-   "t": "Dow Jones suma 321 puntos y el Nasdaq retrocede 0.45% tras caídas en la IA",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNakVuYkJiQU5VR1NRZHZjbDR2eWFLQlFqWnZ2YjM3d2Y5TEtNbmpKNHdwSTBHbk5mNTN2dy1Ra2tjclhaYlBrT3h1aWxNcjV4anhaR2tiSXY0TVZZR01yLXd5LWpFd3JHTzZ6UlJ3LUlQUTJqSjlfQTNZT2pHMlp1M1FMV2ZVcXRPZ2JRUUxqTVVubEM1Y3lvZXdXc0t1ZFI2RjBHVnpB?oc=5"
+   "o": "Investing.com España",
+   "t": "Las bolsas asiáticas suben; la investigación sobre Nvidia nubla el sector IA",
+   "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-la-investigacion-sobre-nvidia-nubla-el-sector-ia-3951237"
   },
   {
-   "o": "TradingKey",
-   "t": "El Dow sube 300 puntos, el Nasdaq pone fin a una racha alcista de tres días; las acciones tecnológicas bajo presión, Nvidia cae un 3%",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUnJnTS1YdkxUeUd2X2hpYUVWaVEzWW9wbVgta2lfdmtSM2ctaXVkbGs4Z0lLZFdTYXVjMWhidHFhNDhqZmVMeEM5UWdGOTRvdzV5ZWNGT3MtVWVtQXdxZm1kdkIxeDZHWTJiaUhzQ3RYN2FlNkJ1by13RnRTRDdLWDhFSVpXd1Y3VFdqSmJMWVFuNElEdHFkNU9mNnhaREVwZmllWVptMWoybFZ2TXNLazZpTk5hYVJlNkotdnZqX1ViVFpSUUlUZ0E1N2Q5QnN2OFFJ?oc=5"
+   "o": "shattered.io",
+   "t": "Nvidia Export Controls: 3 Questions for AI Teams",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeFNGTjk2RUY5Q0FfUFpXRWwzTW13cmFwMkVWTEcwRjhyV2wwNHZpWFpDUEI4VXUweldNN3NzZmxjbF9uTFA0cS0xdVdzcGxhWjJGYzBRX1d4S3N5dlBicTg4eEZQa2JiZVYyWGhhcTFDQmFfSF90VFlTQzFxcy1uUmVnREtDM3p4OUZXSU0xYkstYmpGYUlVNjVsS1Fkekk?oc=5"
   },
   {
-   "o": "Comercio TV",
-   "t": "Wall Street cierra mixto: Dow sube y Nasdaq cae por Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54MUhwams5bUNpWVd1MkNvb2VPcWNfVmRPM09lbVBvbnB6UmZWQmEzalBTTXVIb1pfZmhSZjktYUhfMDNZMnJvTTctd3VaWDVLQ2ZCSnZHdnRwcEtYdUVjQ2N1OFhuVGsxcW84cEhyanZkNE1FcVJtVHhR?oc=5"
+   "o": "New York Post",
+   "t": "Dem Rep. Ro Khanna falsely claimed family trusts that traded Nvidia stock were created before he was in Congress",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbWh0WS1JZUswRmxwajhVMXF1NGpHaUhVOW5ESENSOU1rdGZzUGlvd1JKdzlrNWgySjE1d0xTWWVsRGdOY0ZfTndIR1NYUE1tTzFaU1JiOGVSREZhWmpEeld6MzZvREpZTTR4bDN1clgwanBxcjhBeF9HMGxEaHIxUUlrbXdVTG1YSEJWdDRMaVowcXBscTJ1MzZldHEyUDhGbUVRdW9TZ2UyS1ZmeTJCMnhHSEpMVWlBdndxTklDbW5iVG1KcFUzU1BkbmxjYm05Q012N2lmWFoxdFJmWFF6MUtVM1o?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "El Nasdaq cae mientras Nvidia baja 3% y el Dow extiende su racha a siete días",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb05NTnYtSTNjVTRXejJOUlVRTF9RNlpZaHBrNVIwQUNkUDBpaHpMV3BKUURoQnlEYXppNjNrYXZCRHhGRnVadUJFRUl6X2wySVhRRzlpclFCaE0zSlRTWTgwaDdsR0hiV0tlUW5PVWJfdmJFOG5UeVBVd1N3cHVjY2h4Y1VFQWI0cWdKRTV0ejJMMnJnbndwMGtEb3pySzFmZlo2U3pTYzdOaGVidmpZOElhWG9IZ0lmelo0NktNZndWMVph?oc=5"
+   "o": "The Straits Times",
+   "t": "Nvidia’s Jensen Huang vows to ‘get to the bottom’ of chip diversion",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ1FfdkdnNGo4YUs5dHRLWDhSQXJqSFNRUHJJVHU3WHZvMk9uYk1yXy14aE9Xc2tlODZTMGZOOHgtX2diUWEySDUwVk1kY2QtSXNGMi02UE1TdFg5VUFsaUNkaS02Q0haQWVhTVMxX0hkSW5TYVlkS1c5M1RSMVdzR2V4MWl1SXdGMWJNTE05ckNIWE1BeG1iQ0gzVTMwc3hKZXhNbGV0cU9yWGY1d1U5SjdrazRpVlRlSEdRVUF6NE8yOXNJSE9NY1NUZXhuVFU?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Nasdaq Snaps 3-Day Rally as Nvidia Retreats; Dow Extends Winning Streak",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUmtfcmFNLXIyMy1MQXNENjFpZ0ltc2xuMlJfbUl4Ullob3lTQ3Jtd0tlS0g5RlpHOXRUODFndjZ0RThQWWkxVTluTFp1QmtQbmRmbjZUYURtMkxxWlYxdVBaNThaaEdYM3c2eDBEbkRIR3VkSWhrcHF0cGZTUWVKbEdNTkxJdlk5amFNV01EcVJmdVdRRmlvMWFyUHVhTFE2M05DRnhVNlpoWmRQZTJWVTEyMnhMeUlESkJCOUZfSEc?oc=5"
+   "o": "The Straits Times",
+   "t": "Nvidia’s Jensen Huang vows to ‘get to the bottom’ of chip diversion",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ1EyOGpJMGRiMUxJSkR6Nl9VSzU4aG55blZEQVJIbGR0Y2QyN3ZNTDFyZzVQYUZENHhEc3ZlbnREakMwSkppcjJKWDl6c2l5VmtTMEtlQkVwUHV6UlM5V0lndUZYYWhYeFhQc1RfXy1Vak1DRWFNY2FYSzZ5Q0l5bTZPNFh1UmhHQV9pSE40d09jc3pKNmZ1OTAxX1JmWTdWOTRQNWxkSVV4Y3VMTmFlTXhISQ?oc=5"
   },
   {
-   "o": "Negocios.com",
-   "t": "El Dow Jones se dispara mientras Nvidia vuelve a lastrar Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUVVbXF4c0FzeFlWX2RreDlZNXZBWjJxZUw1eEI0dEYwcWJYOWpBa1lZY0dkWEVBUlVrbDR4aUxuOEs2NDh5X2VfWGh1eVdwWXZmeGp3RnFLdEM4d1JxVlhiZmxxY1BsZlhTOGJSYV9GTTlVZURhVWhkNHlTN0ZTSkNOTFVDVnV6UGpuNDZaZmJpRm5OVDctMFhoTDZtSzRLV1NUTnUydTdVTnVaTGxNT2Z0a09BT3RBT3JDTtIBwgFBVV95cUxQbVE2NmlCS3ZrWDZ0Xy0xVV8tTzZNY01YSHJZNm04am1UdEVqX0FTNWUtalNuVHdpMEd6XzBFMzIzV2FmMzdRRGxSVV92WE9SQjFfa2JRTGtWTFd5M1N1b0l4ZmV4X2FRYVIwUXNKaEJ0WklQeUNzRE03V2l5NjNCb0EzZC1JSmlhWUNFMWRYbEY1VzI4NzJpWk0xcG9RVUFIOGpCbFk2MkxOby11WGF0cXBoVEVod1l6WmV5RDJzeTV4QQ?oc=5"
+   "o": "López-Dóriga Digital",
+   "t": "El abogado de Nvidia contradice a Huang ante el Congreso, según legisladores - López-Dóriga Digital",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDZrWHB0VVFrblhCT0lGUnF4bzU1UGt5d3ZIYjFKNmpKcTNOcHROakdZSnN4eWw5Qno5enRkbVJubDVfdS1sYlhKeURiejlyRDZSd1R1ZDZGOTk5eVpWVUMwcTRQVW9kbGt2OGdLSHFLNGQwa2hpLUpSYzFZaHFKb2FEeUVYaDNONTJHQkY2ZEctdlBDMkVoN1ZsWThhbFRtd080VHBOTWZrZnd4UHZhRHlnU1A?oc=5"
   },
   {
-   "o": "AlbertoNews",
-   "t": "Wall Street cierra mixto y el Dow Jones sube un 0,63 %, con caídas de Nvidia y Macy’s",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONFRCYUszd0VLZVI1clpiYzBnbUsxNjZGYXJXeFZaOEhSWXVrV08wT21rTUMybHlTMlV3Y3lNeWhHUWw1ZTk4XzVQSGtqaFUyOG4tQVNNWDZGcTN3NzRhSUh0ZEZGLXBMS3N4S2daVVk1SEZubjNaODhHSktHUTNsSDNNbVc3bVo3Z0FCQ0kyWEQxSkhRMFlWUXpJemFoM1ZsX21SRzZxeU16Zk9xWW5GazJleUlTRXpYVkxwcTBR?oc=5"
+   "o": "CNN",
+   "t": "Coldplay ‘kiss cam’ exec: Nvidia CEO ‘should have left’ over workplace affairs | CNN Business",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb0hNMS04Sk5PRTR1WWR5VnY0MTZZYWdWd19YM1RyTWRVUmtNQWRUZHBxd040ZVhJaXlBQkZZSWVFLWZrZk1PcW5jVGwzdzB1RHctZ3dPMU45WTk5NVdBYnlkalNxTTdaSHJORjRiUTlLeW1lRDEwVjJhX184U1E0eUFUY1ZjTTNH?oc=5"
   },
   {
-   "o": "El Comentario",
-   "t": "Cierra Wall Street mixto y el Dow Jones sube un 0.63%, con caídas de Nvidia y Macy’s",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00azY5OUZyRGJLRlpkMmhRX0FMbldWMy04ZHdvYnVDN1dIbGNsUXZDVDFWdnRmNVI3b3VOVTlzLWk4T3VFV294NlJRNmYtY2c?oc=5"
+   "o": "CNN",
+   "t": "Coldplay ‘kiss cam’ exec: Nvidia CEO ‘should have left’ over workplace affairs | CNN Business",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVWRaZjJEN0twOF9VUEs2V2Zsd1h6ZTlQYkxDY3NvVllUUXpncVhXamRKbHBRc0hCaU9iTm5WVGlLUm5QNXR6ZTRRVjlqRWw4b2hEWmpmTGluN25MamNRMmN6Nnh0V1A4c0FKLVJCb2hNUjVyQ0Q4N0tyUHJxNmxyU2l2RQ?oc=5"
   },
   {
-   "o": "FXStreet",
-   "t": "Dow Jones Industrial Average rises a seventh session as Nvidia falls",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM21ManNXNHdvR3ZMbzBNRnRGNktxX1dGblNRRGRzcVZHaTRtSXB6MG1FWG9leWRnVUlSQUtXQzcyYjZkVlJqdTJnWURnM1l5MmFrUjJGV0JONkZwS3JFUE5JM0U4QUxKUVlWMEdFUGl2V2J5ZnRTbXRxQUp3VkNTQ3pKSFNEZUlISVVuV1NveERfdVlTVWM1X0RLbmpaZFQ0RVkxVGU2a3MtaEg3TjlFNQ?oc=5"
+   "o": "N+",
+   "t": "Sigue Escrutinio por Escándalo de Empresa Tecnológica Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVi1YYUlDMlVQTEt5R1pteXk5VWJEeGJiQnhVaWh0UmhHdm5RdXVJRFhkRDd2TUlLMURRSzlRcmZmSEdrY25hRmYtUUl4WXhnMENUT3FSOWdsSXphNHFQMG1PRTQ2NnlBdFRpSXRDOFc1VDZMX1lPT2JSMkw5WkdQZjJpVVZjNmpCZmVVazNvelhBZ3dpVUZCdmVYeENnN3B4MTVtVFhUbkM0d2h1aWxfSmZiSGRIdE5PMXc?oc=5"
   },
   {
-   "o": "FXStreet",
-   "t": "El Promedio Industrial Dow Jones sube por séptima sesión mientras Nvidia cae",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeGstbklGc3I1Zm1JRER0Zi13S2NUSElFSFZST0Vwak1HaThuOUU4ZkhEd2NwWFRzek5yeDgzbEpGWVpkR00zS3RMeS1TWXdpUmNMZktGRG1jTENSVkMxV3drb0FpQXJVS3ZaRGhNN0tLY3pxbHJDSF8xX3dTcnllTkdaY0dXa0xmTktnTHlRd0ZoSkZ1MXlFTEtrME9nNFNUeHI0S1RVX20zU1FYbTFXdzluVDhyNHhDcHc?oc=5"
+   "o": "Yahoo",
+   "t": "Lawmakers Fault Nvidia CEO After 11-Hour Capitol Hill Grilling",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZkFoaW5jUnpVWnFyYmxhUDFDaTA4UjJfSW5FUzRubGRiS25RRWJjQ0p1Z19neEtuNGt0Z2Jyc2E4OUl1WlRYSk9Yd1haR0VUcXdaUWpZQ2FCbFBmdDI3MlNpbkVyX3JaZ3QzWVNwbW1IS2d3S3dSejJSOEV3SlpVSWpmeG1QaFpwN0U1TzRIZmV1THc?oc=5"
   },
   {
-   "o": "The Motley Fool",
-   "t": "Stock Market Today, Dec. 2: Dow Jumps More Than 300 Points as Tech Stocks Slide. Is Wall Street Rotating Away From AI?",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQcHB4Sm5rdGRJYU9iRWY0Z01GOTd0dmptckNtTXpxUERQVDFTeVh4ai1ZV3hYLUw4eXZVcHpJZlVQTG04V2FKeUhrRURqZEQ2MVdjUG94Qi01OHNMRm90bkhIXzJQZDNNZnVCRGlZOF82dmVQWFpwUC1hM2oxVmZJNkhRNGVxRkFKNDBTV194b0FaRzBBVDh6R1M2enJBR3VvS3MyQllPQURWTVo5SHJldmN6SDdObUVnbmlPRnUwSjQ4M3V3dDhPMl9RU1V4WXZHOVQ0WGV0YUJFSXNOaG02V0sxdjZ3dnI5WnlxbTVoSHlOMnFmcFpxUkM0Vi1PUVlCQ1ZweA?oc=5"
+   "o": "Investing.com Nigeria",
+   "t": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGtRUTJHUkREVjBzS1BZQ3YzbzVaNEdNOHBoUmVndU1qZ3Mxak4wdU1aMG9nUng1OVdrUXI0cGRBVnRwNU0zSVNUay1peFkzRFFzMFhYU2dkeWZLUXRCNDExX1ZPV2J2MU9YOUhJdFNLXzE5QWpfQ0Nwd1lBcWcyT0tRZ0h1SDAyMXZSckF6NHFCS3BBbGZaemtENzl2UEFmZmRTN1ZwZkptRFBTaFhVWHlLcjFrMkpNOWExeld5RTA3Zw?oc=5"
   },
   {
-   "o": "EFE - Agencia de noticias",
-   "t": "Wall Street cierra mixto y el Dow Jones sube un 0,63 %, con caídas de Nvidia y Macy’s - EFE",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TNW5DRjhhQlY4U3BQMDBDc09HUTZQV3hqQ0VWTFdVbVItNHZrTVV3SHBuV2lfY2RIVlljN1BnVS1JalJyVVJOTVJMU3lwY204QTFFX3Y5R0hla3lhV0ZmUEZMUS1XR1VWN05tVldEU2FtNUJsZUlpZzZuOTQzZ1E?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Acciones asiáticas suben; sonda a Nvidia nubla el comercio de IA - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNXo5UXNiVElkcV9XYlowZ3NkMjQ2WHdpazlzN0pzeVdpV2F2TE5zcG9oWXg5a01NdXJCT0dMeHZRY3g3OUR0ekN3ekFNU3N6V2RIVUtjVmtHcHVTeUFhaEdaU1dhc3ZVbk53ZUtTTEZnZm1Kb3dCajE4MExaTUJfWThoRHN2dUpJT3gtU0ZwUXlUQ2dDTlZZa095UUJUVGZraGgwZ0tSdnRvSkhTajhvOEZZNXdTeEpwWXdz?oc=5"
   }
  ],
  "en_espanol": [
-  "El Dow sube 300 puntos, el Nasdaq pone fin a una racha alcista de tres días; las acciones tecnológicas bajo presión, Nvidia cae un 3%",
-  "El Nasdaq cae mientras Nvidia baja 3% y el Dow extiende su racha a siete días",
-  "Wall Street cierra mixto y el Dow Jones sube un 0,63 %, con caídas de Nvidia y Macy’s",
-  "Cierra Wall Street mixto y el Dow Jones sube un 0.63%, con caídas de Nvidia y Macy’s",
-  "Wall Street cierra mixto y el Dow Jones sube un 0,63 %, con caídas de Nvidia y Macy’s - EFE"
+  "Las bolsas asiáticas suben; la investigación sobre Nvidia nubla el sector IA",
+  "El abogado de Nvidia contradice a Huang ante el Congreso, según legisladores - López-Dóriga Digital",
+  "Sigue Escrutinio por Escándalo de Empresa Tecnológica Nvidia",
+  "Acciones asiáticas suben; sonda a Nvidia nubla el comercio de IA - Investing.com México"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Las bolsas asiáticas suben; la investigación sobre Nvidia nubla el sector IA",
+   "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-suben-la-investigacion-sobre-nvidia-nubla-el-sector-ia-3951237"
+  }
+ ]
 }
