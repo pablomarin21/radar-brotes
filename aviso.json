@@ -1,88 +1,83 @@
 {
- "ts": "2026-12-03T13:26:55+01:00",
+ "ts": "2026-12-03T14:14:55+01:00",
  "fichas": [
-  "nvidia",
-  "senado",
-  "huang"
+  "gobierno",
+  "bbva",
+  "research"
  ],
- "medios": 116,
- "normal": 0,
- "red": "investing",
- "titular": "Las acciones de Nvidia caen antes de la comparecencia de Huang ante el Senado",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzVuWFlBT2hDNFFjZlp6ZmVoaG8tam5ldVlRNWZjdnpXV2lpYVZYZGdaS3dwZ3pOcmlNaWVZWmhPTWxVdjltd09CVmg0TlZ3WERHSW51RnJLMk03eHFlbkVVWEdoM0ppelZidXFtZ2ZYSjJ3Q3JlU29BZjJKV0ZPX255b21LVURIcW1BSEtWWVk1X0lIMkNDMzVfd09GWXM1U2V2bkliSk1veHdrb1BhNXk1WDdiSS1vcndJU3RJWUZyODVsdXNoQmdSUGc2QQ?oc=5",
+ "medios": 12,
+ "normal": 3.7,
+ "titular": "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
+ "medio": "Europa Press",
+ "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZThKWmV5SVdYbDlISi0zVjlJU0s2REZuRy1VaDVPTk1UR1FwWWhxX2tlYVdDeXVkYTBKY0U0ZUdRR2FsdUZMaWxtenprOEVuN01jVUdiQVdvNVJ2aVBfTEVzV1Q3ZUY2YjNIb0FQSlc2QWhxaUh0cEU4Y1FiUkJuYW1ZSWo5U09QdzJDenVYci12eGtBNG00LURLeF9wOXlJTmVLSmp5Y1hPdUpEeWtZTnpoRl9oX2ozblpOVUt3dGJsZmdBSE0tMG4xUGdGTHlRazVSczVSOWMtQmxUZkN6WEpKeG4yOUZJV3NlVndnWnp4UExsUzVBOXZ6SV94RE0?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de Nvidia caen antes de la comparecencia de Huang ante el Senado",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzVuWFlBT2hDNFFjZlp6ZmVoaG8tam5ldVlRNWZjdnpXV2lpYVZYZGdaS3dwZ3pOcmlNaWVZWmhPTWxVdjltd09CVmg0TlZ3WERHSW51RnJLMk03eHFlbkVVWEdoM0ppelZidXFtZ2ZYSjJ3Q3JlU29BZjJKV0ZPX255b21LVURIcW1BSEtWWVk1X0lIMkNDMzVfd09GWXM1U2V2bkliSk1veHdrb1BhNXk1WDdiSS1vcndJU3RJWUZyODVsdXNoQmdSUGc2QQ?oc=5"
+   "o": "El Periódico",
+   "t": "Adrián Barbón: \"Al nuevo Gobierno de Feijóo le ofreceré diálogo; tuve diferencias con él, pero también puntos de acuerdo\"",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ3RTMnEzcHIxNVhnbVJkTFE3X0tCNGY0MmFRa3NYaWVZSURNUTNOWmNqeHN0SUdCLVZDN01TeUNpbVlOUzIzSy1iR1Z4cUVhVVRLNU9HM2JIQ252TWZlcFFKb25qcDNzQ2tUSkRvQ1hRNzFtamlsT3p6SnZKMzVnc2hXQWpjTHZMNUd2dFpqQUNHbUt4b1JJNWN30gGaAUFVX3lxTE5DdFMycTNwcjE1WGdtUmRMUTdfS0I0ZjQyYVFrc1hpZVlJRE1RM05aY2p4c3RJR0ItVkM3TVN5Q2ltWU5TMjNLLWJHVnhxRWFVVEs1T0czYkhDbnZNZmVwUUpvbmpwM3NDa1RKRG9DWFE3MW1qaWxPenpKdkozNWdzaFdBamNMdkw1R3Z0WmpBQ0dtS3hvUkk1Y3c?oc=5"
   },
   {
-   "o": "Alabama Daily News",
-   "t": "Jensen Huang to testify publicly on Nvidia scandal; Britt to participate in questioning",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeTV4amZBVm5nMkNkSEVsUE4tSW1QbzBrZmJHaG54aU1JNEZsa1NvdlI5eGp4dVVTQk9NMVdNXzh1alpGZmFHV1BndVphMXh3bVVxQ3NwOHJEdVlSbzZFeDl6LUlVNEpySVhiSjJ1MUdkVFlab0FIUXFOcHR1cmVJNUw4S2RMS3pzSWZFQmNhLWN3ZWJBRjNHUlFfbzA1NTZqeXc?oc=5"
+   "o": "LaRepublica.co",
+   "t": "Empresas chinas dieron opiniones a Gobierno EE.UU. sobre salvaguardas para venta de chips",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX21WdzlPQlhtWVZCMUVIRmZxQllVRFNOVGdlVV9ucHdfY1loelJYbmYxSXUyVjhIaEVySENOTUY4cVp2aGlfU05MWjZtRVlsMm80U0ZWdF9PbHZVVVlKZG4zRFdXa0JBbnhHeUZuLV9IeFhHVkU3QjNzV19jSzY5S2E5SzBRWFE1NWlBUFZHV251Vm5RejM0R21nNkpBSDRwMVBLUDctWE1EYlIzcWFCTmx6d0lTcENFMktjbUVGMEVwZkFvNGg4cGNNNlpQR1o3TWtv0gHTAUFVX3lxTE9td2w0TzFUX2c3YjlSQWFGVkNBZllKVlA1X1YxMm1PREdEWG9fbjV2OGh6Zi1LbkN6MlFTTDNaSlQ3aW5OTGhtVUJrcm4tTFBwbXVteXEtMmlnZXkzT2djRk92cktVNlNzQThhMVBVTWJhSklTOEFpTzJMcTUxV1BfNWxnMm5xU1ZHRnE4eFo2U0llemlNdGxyMFVWSmY2dVpiYmlKUTV0cDlnZDNSUHAwT0tDYUhlWXZEbEQzazFzVDNMa0c1T0MxaFVoNXlqclVrNnc?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones de Nvidia caen antes de testimonio de Huang en el Senado - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR2pZdTdTMGd5NFl2aldmZERvT04zNHJkcno3V0U3SzNtLTNWYXQtcFNQTU1sSHVuY3JjUnNkbDlIQkw3MFdLakNYbjcyOE1tNk9FOHA0RENUaHpkalA5RlBBMzdpaTktMXRhelVYOXB3VGgzdDNnNTFkOWI2UW1BNjRZRjBVRDZ6UEREMk5SSEtxdWZ2TXZFX0JkYVo2dmphcUJUc2xEUGdRNk5kcldDYXBNdG9faFZVWVY5S0VR?oc=5"
+   "o": "Revista Semana",
+   "t": "Petro niega las fiestas en casas del Gobierno y se defiende de los ‘sexocontratos’: anuncia acciones penales contra Carlos Ríos",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYk0xTXZjbEVMM1Q2MmxzTWN1T2N1eEpITzd6VXNHaVVaRmVVY3V6R3dORXJCUUFERXUwNzVtMmF6Smh1ZlJUdWZhRk5Sd19MeUFEQURneFJaYnItUHBaR0t3R3BZN2h0V3dlWGRQWDBQaFk2REVubEV6UzZGVFk3dGhqellMeXhsZWRLNE1ibkZzZUpiYmRJb2g1dGM3T3NiY0d2YzRiT3pCeGMxQV9KV1JuV2QxRXF6RDYtUHg4RlNiQ2VDZGdldU9VZlEyamt3VTljZndDTnAzRS1ZVDZwRkN1V3ZuaTRINmY1SG1JQ2h6ZnhPb3RrRnE2anJLNGVSWExF0gGIAkFVX3lxTE9RZHEtcEhlOFk1d1dOeUNlcHNZazZfRDVmMmFoUGpkdUZlYzRTaFJsRk9pM0VrUG1nclc4dC1zQnJKbXFYdnZ5UlZiUHd3endiRlhFcGItWGozUTE2alFVRktualNKTkJRRGwwM09hS2t2SE1yNElKSjNMSnJRd2p4WWR2c25FNzBKRnpTWFEzaWRPYk9VcjQxT0VyaGIxaTBqY01DaERLWV94SVROTFVkdEczSnVfWjdzV211Z0N3bFRCejFOcW5ERjljVkw3Q2gteE9xV2x2YXRRQ3lkS1dzQWJBNHo4UkxsN1VZRHdQcTdweDNXbFgwZHVrV3REeUVBWXdPZTI5OQ?oc=5"
   },
   {
-   "o": "es.qz.com",
-   "t": "Jensen Huang enfrenta su primera audiencia pública en el Senado sobre exportaciones de chips a China.",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90N2dyd1ZnSVg3VVM2TFk4RlNVbWppcFZsOTNSbGlXdmJua0I4b2tObDhRSnFlbWFaaUg5VkxDbzZxMGVXRUpvbGh4N1JlVUt3SFI4dUxkYTNqNF96d0Y0YWgyWlRLWVgyT2RjR19RZDRnRDVTNXVNeUhDNA?oc=5"
+   "o": "El Español",
+   "t": "El Círculo de Empresarios pide una ley que garantice la inversión en Defensa más allá de los cambios de Gobierno",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOXzUwZEZEZU1CRENCUEM4RF9FQzAwWk44dWJnNW5vMXhJNnh4R2hFSmFsT0RncmtiUzlUTVpvdG5vMkFTYXBmSXJIWlNSVmozQkJCVlhJcDBNRTVITV9pZjdBLVc3SHF5blEzZU4tMTUtMC1tQ1YyNGlESzVIMlhxOENFR3l0ZG5aQlp6YXA1OGdoSzhUanNfakZRa013U2tKcmxWdkw1V3RRYTI0Y3hEWVFDT2N0UWhaM0FBN2JiajNBVnFsWThselNnVFdFdi1uMXAwVlA2cENPLXlhbDV4SmFacEpjendiRnNuWHV5ZTfSAfABQVVfeXFMTl81MGRGRGVNQkRDQlBDOERfRUMwMFpOOHViZzVubzF4STZ4eEdoRUphbE9EZ3JrYlM5VE1ab3RubzJBU2FwZklySFpTUlZqM0JCQlZYSXAwTUU1SE1faWY3QS1XN0hxeW5RM2VOLTE1LTAtbUNWMjRpREs1SDJYcThDRUd5dGRuWkJaemFwNThnaEs4VGpzX2pGUWtNd1NrSnJsVnZMNVd0UWEyNGN4RFlRQ09jdFFoWjNBQTdiYmozQVZxbFk4bHpTZ1RXRXYtbjFwMFZQNnBDTy15YWw1eEphWnBKY3p3YkZzblh1eWU3?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Nvidia shares slip ahead of Huang appearance before Senate committee",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd0E4aDdINHY4dDU3TnFYdjlKbUZNUVJNQ3Z5UUxtQTc1akkxejZBalVSb1dGcVZXVEFsQVB2WkMxZEQybV92RnY4YmhUYm1BWS14b3Z1YlZzamNnVjVnbXdMX05jeUc1OWpGeXVZT3AxbkR4Njk4UmFBVC0zUTlRWk5JR216bGhjX3ZFODF6bndiQ1VUcVFaeWN1eHBpOU1LZVdsdE9PbjREWkhyWk1KYjE3WnM0S1VSOVVQSmJvT1B5N1k?oc=5"
+   "o": "Europa Press",
+   "t": "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZThKWmV5SVdYbDlISi0zVjlJU0s2REZuRy1VaDVPTk1UR1FwWWhxX2tlYVdDeXVkYTBKY0U0ZUdRR2FsdUZMaWxtenprOEVuN01jVUdiQVdvNVJ2aVBfTEVzV1Q3ZUY2YjNIb0FQSlc2QWhxaUh0cEU4Y1FiUkJuYW1ZSWo5U09QdzJDenVYci12eGtBNG00LURLeF9wOXlJTmVLSmp5Y1hPdUpEeWtZTnpoRl9oX2ozblpOVUt3dGJsZmdBSE0tMG4xUGdGTHlRazVSczVSOWMtQmxUZkN6WEpKeG4yOUZJV3NlVndnWnp4UExsUzVBOXZ6SV94RE0?oc=5"
   },
   {
-   "o": "Crypto Briefing",
-   "t": "Nvidia shares extend premarket losses, down 3.5% as governance concerns weigh on stock",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVpiOEpkX0Fkc3NVSTJENi1MVjV3THdGUXRnUkcyM2NkX0dzS3ZwdTVLaWJkcmZvaEtnSHJUVlRUSnp6TVVDY3ZPd0xvcTFGRnl2TVdFS1VwZm9YbDY5VjRkMy1NS0NGd19Oa1hUMmpuVF9jMVVya2dKcWFTc0FkUw?oc=5"
+   "o": "Europa Press",
+   "t": "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
+   "link": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bbva-research-pide-proximo-gobierno-abordar-pensiones-facilitar-alquiler-opcion-compra-20261203131429.html"
   },
   {
-   "o": "Reuters",
-   "t": "'More pain for Nvidia share price ahead' if China sales restricted | Market Talk",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OLVlublVCUGRkSlB3Y0ZyNlJCd0dXYVZGdjdvNzluOWxCUG9nemtvcXdyLW1DcVFfRDA5LTRuUXF2bHFHQm1rRmozaENBd2hjVWZIYWtVVGRCb0NxR2pXNks4aFBpUGM?oc=5"
+   "o": "Forbes España",
+   "t": "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSU9OR3hJcGc5MlJQWWR1RHNCSjdNZ0E0N0kzM2ZjbGo3cDhhM0pvX0RXdEh1eHpxb2tFTTlZSmM4TGJJUzlkLUQxNG5CV1VXYWhtQXkxN3hRS01CN2hFUmFzc3dNeHZfWEo4RE5mbVI3UUc4OG1LN29PWEpDNGFKSTNWQUxYSFVKVXJvMlNUZFprdEdWMll1ZlFqbzdzZ0Y3ZjVHb0FhQUV0bW5RV0lSMVUwM1BvdC1pRnBwZ0Z0TDFUY3NsSU9LcFBORF9hblUxY2ZzNlZBYWhNNDg?oc=5"
   },
   {
-   "o": "myMotherLode.com",
-   "t": "World stocks are mostly higher as the Nvidia inquiry widens in the US",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdlp0TktEZUwwenJoSmdnMTN2dFRNeFhwQ2dCbE1lV3hRUU9tY0NadVZPSWJ5Sm1xM1NLOGo2UDBjT0tXYzJIblRTM293N2t0dUFBVFlpVEk0NW8xcGFCWWpYQ2RmR3dhcjRKSXRLUjFObnJRREpOS3E2enFod2FhaGNBU1duVlh5dVVmeXlPYUcxUS1GWU8yLVlDZS11Qk9pS0RrQUhpaHd4OFppWTBjTVZJWnRST3VqRFdaVkJMY9IBxAFBVV95cUxPM2hEMHI3N2ZmM21PYXRKTmYtR29MTEM5WWRYaE44SGRhYTVhWUJZNUxpR1RmMnhTZkhfOEY4NmxfQjhEV0lGT0l3aE9KR2IzQ3pTWUNCMDZ1eDZWYS1aSEpyanRydnZtWlN1dDJlRmZKRnFrd3ZzbV96aXJfbGgwVGw0bEJDaWczRWJDYkg0WWpGYjBLMzdUQ2VvWmdrTWw1X2pvNTNNVW0wejhqZ09zVjVWYjY3V0c3dkh5YnZIUjFPMlBB?oc=5"
+   "o": "Demócrata",
+   "t": "BBVA Research urge al próximo Gobierno a reformar las pensiones y potenciar el alquiler con opción a compra",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZNRmRuR0FneFJ2UlpQdk1veE52cmhDOWZ6NkZTMnZyTGtZMk5CVjd0d1FVME5RM0NYZThCMVVHcVR5a3F3TWNKQlppNHNsWUttaGJzOFNXdUFaVVp6SGdHOVozeUU5MEppTUw2LUs1RmlUR29BMG5hOWYySloyb0praGFMTGpJZFJjS0c1WDRxcnQ0Z1BOVlFTTXd5b0RSa0ZUNVBSUTdYTzNpNGY0UmVPcUdMZlFUS19NNDRjb0VqTkRkQnpMQ0R2NVRwaG84ZGRwYmxCbWNNZ9IB3wFBVV95cUxNZ3R3S1N0akdCTjJiQnhXZDJTeTN4M1hOaE0xQTlpSlMyOUlhdEhJVm94UFpFbzdkbjNLSGNuNlpMbmYwUjZfUXl6U1c0bXBGbEU5UnJUbVFxSjB0Uks1eGZjLTBYUE1MdVZCc3E1VUNSMTFYZGk4TU9BamIzSE5yVGV4TDRHMUgxcmV3dW1CVVpkN1RNUlF1bkFwaU93WnlBWUQybDFFV0pQZnlHbXNwdm4yNUYxbi1EOFpSWE50Y1hSc29vUUthV1hrVHhLZFl3RDVwWVU3MndpQWROR1hV?oc=5"
   },
   {
-   "o": "AOL.com",
-   "t": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSmhKZ01Ha1NRV29RN2EtVDdZMkgzSXB2am05TmxGWWNtMU9mc3d4ZDUxUDB0SVczbzZTR2FydjhJWlpuSjlEdVRfRzI2VEtnSmN1amZTMHhxbzZjLXp3OGZIT01PZEdldjFVTXJNN1ZuLWxTY0p3MW1XTWN2aTlLNS1Hako?oc=5"
+   "o": "El Economista",
+   "t": "BBVA Research sitúa la productividad, el paro y las pensiones entre los retos para el próximo Gobierno",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbXNzQzRGd25Vb3EtNFpZS3ZEUFNGS2NiWm4tcWtuYTltaWw0Z0VUaGhqd19ZcUhnb2tGbFFiMmJDbnB1ZktzaDZtTkhKTHBZUndodl9IcEhMNDUzRlFhN3lsM1EtY0RGa2liVHNPQS1MQWVEdm9rZkV2allMaFlQcUswX2ZxZXFjQ1ZjRXpLd0IwdmZOWVJLVHp5MnBsOW1wVnFIVWljTUtmeENlcjRUWEh6bXlIZ1V6Z2xySG9xRjItTFFLZzluWTdXSTB2YmpWUHBLVnRIcmJuT1EyUjJQZU9RZlZ6TnBZNml4RFdKY1B2cEFZRmNIOVkyQQ?oc=5"
   },
   {
-   "o": "BitFinanzas",
-   "t": "Mercado hoy: bolsas globales suben mientras avanza caso Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16cVJSLWFHS2xnYVZWeFNOdGFIUW5qamtoSm1UM19GZjh6TkJTZDN4S2JXMlF2TG4xUXFHTU1UU2hDYmx4Zm5PbURVelVHU05qcnRBS1pzUlAtcGNLMF9UZXJvdDhLMHFucXQzaFk4aGNjSEIyb1VfZDJn?oc=5"
+   "o": "El Debate",
+   "t": "BBVA Research avisa de problemas con las pensiones e invita al próximo Gobierno a abordarlos",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc04ySVNxQUpNc0lYbDVwcEQxaS1xalAwUlI3RjBBSllYLTR5U2l4aVB6Y2RickliMWM5RXptRmg3TkhtV2ZiREY5OFJLdmhTOUdicFlBV0JGa0lvTnZBX0k3RXplSHlrV3N1dnNHMVhwYkRESHotU0N6TDgyY2FyYWs0UDh3NVI0VjZKZlNXM0ItN3JVZFdxcVlHLS1ZUkREdmJFcFpiT1FBZlM1cWctMHQ3WGpDd19DYlAtZ0Fjb3N3c2xBUUx6TzB2Z9IB0AFBVV95cUxNMUh4aVJOZEpwRWlEbFFSMXAwaU8tQXJzX29MSENPWjA5ODBuZGdJLVdIVkxFbHdGTE1fWHpoeDl0UlVUSHpNYXRwaFNKMnJNeHJEYXVISkE1cjZJRFBTMFY0OVVqemdZbEwtcnY3bVBrckYyOUNLeGE1RGQ5bUdWQWxDTkpWajNYeDVLSGRpRDM5SWkzT2tlYXdOY2lBQ21Td0pSZ3BMU21Db3RBLXNkR2xDRlVYTEMwenRtOG9SOTlmcjI3WEhVZUVyM1RHOVln?oc=5"
   },
   {
-   "o": "CBS News",
-   "t": "Nvidia CEO Jensen Huang to testify publicly on Capitol Hill",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2V4OHZaZmtmZVhVVHlkanJIUkt4WTJvS21ZSGFNRzVzZmlQRmJMeEJSSll5X2d3MGNhUllUMm5zNkpSd005VVlRTFVwREZIZld3cWwyRFNRbkdZemhQU1lTTTRyN3lrNDFHbF9kRDVVazl6d0k5bmRXX1F6a0hmRHNTOEtlRHp6ckg1LVhxVmpMb3l3UnFoXzZMaGR4bTRXUmJnVkN3?oc=5"
+   "o": "PressDigital",
+   "t": "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMDQtQm5aSlBqb0M0TkVlazlsckFJX3JKSHdTSWJRUE9uWGZBSUVCVGtGcC1OaTZ1WDFoZWx1WU4yYnZ3Z1pNUHZXZUZ2TE5JUnlKd2ZzRWdzejhRamlhMnkzQUhjajFHWWo5Q3F1V2tqR0ZUUkI5R1BGUVZxbk1qVUFUeHZhMzNIRm1wdHhVWTh5UHJoME02NmRPTTAzOGNpd1BCRkpqMkZMTGdZR25Mcnl6Skk4ZzFKYnN3RDRpRldhdTZHbW82WEZVdk10RFdlVjBXa1ktUHVYdENuejdtaFYwWnIxZw?oc=5"
   },
   {
-   "o": "Revista ADVFN",
-   "t": "¿Por qué caen las acciones de NVIDIA hoy?",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUJmaGEyZFZrVzJMRVpxWk5sRjNvSE1qZS1kY3NTRHB4NVhiN2JOdVFad2dsSW5ubGJSa2xXb3RxdXRuREtxdU5Vb0hjZWU2alM4ZFNITkVBWUpFMHRhZTRaVjctTV9xQlRCbFBIT3Q4cm9wVFpDVGVLRHpYMm1YMzdsNWx5dnI3NkJXOTUya0NYaVdCc29YMVB3?oc=5"
+   "o": "Expansión",
+   "t": "El futuro Gobierno de PP y Vox favorece las alzas en la Bolsa española",
+   "link": "https://www.expansion.com/mercados/2026/12/01/futuro-gobierno-pp-vox-favorece-alzas-bolsa-espanola.html"
   }
  ],
  "en_espanol": [
-  "Las acciones de Nvidia caen antes de la comparecencia de Huang ante el Senado",
-  "Acciones de Nvidia caen antes de testimonio de Huang en el Senado - Investing.com México",
-  "Jensen Huang enfrenta su primera audiencia pública en el Senado sobre exportaciones de chips a China.",
-  "¿Por qué caen las acciones de NVIDIA hoy?"
+  "Petro niega las fiestas en casas del Gobierno y se defiende de los ‘sexocontratos’: anuncia acciones penales contra Carlos Ríos",
+  "Adrián Barbón: \"Al nuevo Gobierno de Feijóo le ofreceré diálogo; tuve diferencias con él, pero también puntos de acuerdo\"",
+  "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
+  "BBVA Research sitúa la productividad, el paro y las pensiones entre los retos para el próximo Gobierno",
+  "BBVA Research urge al próximo Gobierno a reformar las pensiones y potenciar el alquiler con opción a compra"
  ],
- "investing": [
-  {
-   "t": "Las acciones de Nvidia caen antes de la comparecencia de Huang ante el Senado",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzVuWFlBT2hDNFFjZlp6ZmVoaG8tam5ldVlRNWZjdnpXV2lpYVZYZGdaS3dwZ3pOcmlNaWVZWmhPTWxVdjltd09CVmg0TlZ3WERHSW51RnJLMk03eHFlbkVVWEdoM0ppelZidXFtZ2ZYSjJ3Q3JlU29BZjJKV0ZPX255b21LVURIcW1BSEtWWVk1X0lIMkNDMzVfd09GWXM1U2V2bkliSk1veHdrb1BhNXk1WDdiSS1vcndJU3RJWUZyODVsdXNoQmdSUGc2QQ?oc=5"
-  }
- ]
+ "investing": []
 }
