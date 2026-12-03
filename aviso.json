@@ -1,83 +1,89 @@
 {
- "ts": "2026-12-03T14:14:55+01:00",
+ "ts": "2026-12-03T15:56:31+01:00",
  "fichas": [
-  "gobierno",
-  "bbva",
-  "research"
+  "anthropic",
+  "nasdaq-100",
+  "wallstreet"
  ],
- "medios": 12,
- "normal": 3.7,
- "titular": "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
- "medio": "Europa Press",
- "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZThKWmV5SVdYbDlISi0zVjlJU0s2REZuRy1VaDVPTk1UR1FwWWhxX2tlYVdDeXVkYTBKY0U0ZUdRR2FsdUZMaWxtenprOEVuN01jVUdiQVdvNVJ2aVBfTEVzV1Q3ZUY2YjNIb0FQSlc2QWhxaUh0cEU4Y1FiUkJuYW1ZSWo5U09QdzJDenVYci12eGtBNG00LURLeF9wOXlJTmVLSmp5Y1hPdUpEeWtZTnpoRl9oX2ozblpOVUt3dGJsZmdBSE0tMG4xUGdGTHlRazVSczVSOWMtQmxUZkN6WEpKeG4yOUZJV3NlVndnWnp4UExsUzVBOXZ6SV94RE0?oc=5",
+ "medios": 41,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Anthropic sube un 7% impulsada por el cifrado poscuántico y el Nasdaq-100",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVhJUDNiOXpCcWVIY3VSRWZtS3R4R2VsZDFjZU1Qeng4NVJBNDdDZ24xX2REVGNnTHhobDVTamJRVEZ2MDNaVTB0Y0FRYXJzN2QxMTRGemNnUUt5MVNCLWFobkphandjMzNPbnhtMzlheVN3MzFkNXR5R3JPU0pfZ1hKRWk2bVhNT0hzNVoyLWtCOXU0aV96bnRHd0VzbVZpMS03ZGRnUnhaOFAzZlZseXdybVEtdEp1eE9mZm50elJENlFpYlE?oc=5",
  "titulares": [
   {
-   "o": "El Periódico",
-   "t": "Adrián Barbón: \"Al nuevo Gobierno de Feijóo le ofreceré diálogo; tuve diferencias con él, pero también puntos de acuerdo\"",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ3RTMnEzcHIxNVhnbVJkTFE3X0tCNGY0MmFRa3NYaWVZSURNUTNOWmNqeHN0SUdCLVZDN01TeUNpbVlOUzIzSy1iR1Z4cUVhVVRLNU9HM2JIQ252TWZlcFFKb25qcDNzQ2tUSkRvQ1hRNzFtamlsT3p6SnZKMzVnc2hXQWpjTHZMNUd2dFpqQUNHbUt4b1JJNWN30gGaAUFVX3lxTE5DdFMycTNwcjE1WGdtUmRMUTdfS0I0ZjQyYVFrc1hpZVlJRE1RM05aY2p4c3RJR0ItVkM3TVN5Q2ltWU5TMjNLLWJHVnhxRWFVVEs1T0czYkhDbnZNZmVwUUpvbmpwM3NDa1RKRG9DWFE3MW1qaWxPenpKdkozNWdzaFdBamNMdkw1R3Z0WmpBQ0dtS3hvUkk1Y3c?oc=5"
+   "o": "Investing.com España",
+   "t": "Anthropic sube un 7% impulsada por el cifrado poscuántico y el Nasdaq-100",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVhJUDNiOXpCcWVIY3VSRWZtS3R4R2VsZDFjZU1Qeng4NVJBNDdDZ24xX2REVGNnTHhobDVTamJRVEZ2MDNaVTB0Y0FRYXJzN2QxMTRGemNnUUt5MVNCLWFobkphandjMzNPbnhtMzlheVN3MzFkNXR5R3JPU0pfZ1hKRWk2bVhNT0hzNVoyLWtCOXU0aV96bnRHd0VzbVZpMS03ZGRnUnhaOFAzZlZseXdybVEtdEp1eE9mZm50elJENlFpYlE?oc=5"
   },
   {
-   "o": "LaRepublica.co",
-   "t": "Empresas chinas dieron opiniones a Gobierno EE.UU. sobre salvaguardas para venta de chips",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX21WdzlPQlhtWVZCMUVIRmZxQllVRFNOVGdlVV9ucHdfY1loelJYbmYxSXUyVjhIaEVySENOTUY4cVp2aGlfU05MWjZtRVlsMm80U0ZWdF9PbHZVVVlKZG4zRFdXa0JBbnhHeUZuLV9IeFhHVkU3QjNzV19jSzY5S2E5SzBRWFE1NWlBUFZHV251Vm5RejM0R21nNkpBSDRwMVBLUDctWE1EYlIzcWFCTmx6d0lTcENFMktjbUVGMEVwZkFvNGg4cGNNNlpQR1o3TWtv0gHTAUFVX3lxTE9td2w0TzFUX2c3YjlSQWFGVkNBZllKVlA1X1YxMm1PREdEWG9fbjV2OGh6Zi1LbkN6MlFTTDNaSlQ3aW5OTGhtVUJrcm4tTFBwbXVteXEtMmlnZXkzT2djRk92cktVNlNzQThhMVBVTWJhSklTOEFpTzJMcTUxV1BfNWxnMm5xU1ZHRnE4eFo2U0llemlNdGxyMFVWSmY2dVpiYmlKUTV0cDlnZDNSUHAwT0tDYUhlWXZEbEQzazFzVDNMa0c1T0MxaFVoNXlqclVrNnc?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Anthropic sube 7% por cifrado poscuántico y posible entrada al NASDAQ-100 - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY2ZlaXVoeUJJQnlNbl8zU0IwT0JVR3F5dU1tQW9wRWF4cXF2TnYzeVN6ajFlMElGSER2cjJTYTZyRUJwQlBEUDFLTktaeEFQaTA1bTE2TkRPb0FyM2VsWUczc1F6TkFRemtZeGR1WVFkQzZIM2dYU3UxMFFSWk1DZ19jNndzbjhGamZUdmJ0b2xvZ1BVUGdLekViS0FaT0ZkQmJvMXk5Mzh3Z0pHWDctX3FXczZGQ2VtLUI5MXBjdGhFck5yZ1E?oc=5"
   },
   {
-   "o": "Revista Semana",
-   "t": "Petro niega las fiestas en casas del Gobierno y se defiende de los ‘sexocontratos’: anuncia acciones penales contra Carlos Ríos",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOYk0xTXZjbEVMM1Q2MmxzTWN1T2N1eEpITzd6VXNHaVVaRmVVY3V6R3dORXJCUUFERXUwNzVtMmF6Smh1ZlJUdWZhRk5Sd19MeUFEQURneFJaYnItUHBaR0t3R3BZN2h0V3dlWGRQWDBQaFk2REVubEV6UzZGVFk3dGhqellMeXhsZWRLNE1ibkZzZUpiYmRJb2g1dGM3T3NiY0d2YzRiT3pCeGMxQV9KV1JuV2QxRXF6RDYtUHg4RlNiQ2VDZGdldU9VZlEyamt3VTljZndDTnAzRS1ZVDZwRkN1V3ZuaTRINmY1SG1JQ2h6ZnhPb3RrRnE2anJLNGVSWExF0gGIAkFVX3lxTE9RZHEtcEhlOFk1d1dOeUNlcHNZazZfRDVmMmFoUGpkdUZlYzRTaFJsRk9pM0VrUG1nclc4dC1zQnJKbXFYdnZ5UlZiUHd3endiRlhFcGItWGozUTE2alFVRktualNKTkJRRGwwM09hS2t2SE1yNElKSjNMSnJRd2p4WWR2c25FNzBKRnpTWFEzaWRPYk9VcjQxT0VyaGIxaTBqY01DaERLWV94SVROTFVkdEczSnVfWjdzV211Z0N3bFRCejFOcW5ERjljVkw3Q2gteE9xV2x2YXRRQ3lkS1dzQWJBNHo4UkxsN1VZRHdQcTdweDNXbFgwZHVrV3REeUVBWXdPZTI5OQ?oc=5"
+   "o": "Investing.com",
+   "t": "Anthropic jumps 7% as post-quantum encryption push, Nasdaq-100 hopes lift shares",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWV9KblctNHBaZVVyLVk3akc2REdDQWZYd3djWU11ZUxCamtQSE5SbXQ5RjJ4WmhlLXVJZXJvZEE0SWV6aC1vWHNIWm53MktVLTNlX1k4VHlkTy1jSklUMGY1SzNWbjZNVUxhUUNqbkk5WFZPc2VLaHplblZjaVF1dFlvLVZjNThydFl5clNVdHNUMmNPVFBzS042cTRWbG5Ic2YyUGN4S0cxZHExUVcycERFQ0tEWnZSdHZRYUhqem40LWoyTTB1dHgwVDhBdw?oc=5"
   },
   {
-   "o": "El Español",
-   "t": "El Círculo de Empresarios pide una ley que garantice la inversión en Defensa más allá de los cambios de Gobierno",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOXzUwZEZEZU1CRENCUEM4RF9FQzAwWk44dWJnNW5vMXhJNnh4R2hFSmFsT0RncmtiUzlUTVpvdG5vMkFTYXBmSXJIWlNSVmozQkJCVlhJcDBNRTVITV9pZjdBLVc3SHF5blEzZU4tMTUtMC1tQ1YyNGlESzVIMlhxOENFR3l0ZG5aQlp6YXA1OGdoSzhUanNfakZRa013U2tKcmxWdkw1V3RRYTI0Y3hEWVFDT2N0UWhaM0FBN2JiajNBVnFsWThselNnVFdFdi1uMXAwVlA2cENPLXlhbDV4SmFacEpjendiRnNuWHV5ZTfSAfABQVVfeXFMTl81MGRGRGVNQkRDQlBDOERfRUMwMFpOOHViZzVubzF4STZ4eEdoRUphbE9EZ3JrYlM5VE1ab3RubzJBU2FwZklySFpTUlZqM0JCQlZYSXAwTUU1SE1faWY3QS1XN0hxeW5RM2VOLTE1LTAtbUNWMjRpREs1SDJYcThDRUd5dGRuWkJaemFwNThnaEs4VGpzX2pGUWtNd1NrSnJsVnZMNVd0UWEyNGN4RFlRQ09jdFFoWjNBQTdiYmozQVZxbFk4bHpTZ1RXRXYtbjFwMFZQNnBDTy15YWw1eEphWnBKY3p3YkZzblh1eWU3?oc=5"
+   "o": "Seeking Alpha",
+   "t": "Anthropic plans to open new applied AI lab in India",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1g5WWtTYTFKMWxMRUNXSlRrbVA1dDNJWHJpVmpsVFRMLW9nOGYyeTIwLUctY204RmdqQTI2Rm5pZGVUSDRqQzVpQ196Y1lOU0RlRUpfcTh5NXdjMEtzVUZYMDIxLTFwWm8wc281M2QzSDNPWjRuc0hCWmoxZmE0dXhiWFRBYW9MZEdYeHNPVm10cUU?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNZThKWmV5SVdYbDlISi0zVjlJU0s2REZuRy1VaDVPTk1UR1FwWWhxX2tlYVdDeXVkYTBKY0U0ZUdRR2FsdUZMaWxtenprOEVuN01jVUdiQVdvNVJ2aVBfTEVzV1Q3ZUY2YjNIb0FQSlc2QWhxaUh0cEU4Y1FiUkJuYW1ZSWo5U09QdzJDenVYci12eGtBNG00LURLeF9wOXlJTmVLSmp5Y1hPdUpEeWtZTnpoRl9oX2ozblpOVUt3dGJsZmdBSE0tMG4xUGdGTHlRazVSczVSOWMtQmxUZkN6WEpKeG4yOUZJV3NlVndnWnp4UExsUzVBOXZ6SV94RE0?oc=5"
+   "o": "The New Stack",
+   "t": "What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CSlQ0U3RYbzRwSFh3WWY0bEtmdk9ONDZOc3Q0RE1IS2lwXzVXLWVUZWtzcVl4d2VPRlpDZ2kxU0dydzcxRDhaZ0N3T3Q2VnhUOUZYN2xlS2xVMnR2MVE?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
-   "link": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bbva-research-pide-proximo-gobierno-abordar-pensiones-facilitar-alquiler-opcion-compra-20261203131429.html"
+   "o": "mobidevices.com",
+   "t": "Claude entregó datos de un usuario al FBI tras una amenaza de hacer estallar la oficina de Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTZmdRMU5yMXR2bDB3T1k0X3Q0QUlub1RZcGVnQW1hZ2g0TVBHT1ZZSEEwZzF3N0xXZnNFcXUtaDV4LVFWdnFQYmNaX1J1OGhicjR5V245RUNJTkZ3b1JLcTM3R0ozc3Y4?oc=5"
   },
   {
-   "o": "Forbes España",
-   "t": "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSU9OR3hJcGc5MlJQWWR1RHNCSjdNZ0E0N0kzM2ZjbGo3cDhhM0pvX0RXdEh1eHpxb2tFTTlZSmM4TGJJUzlkLUQxNG5CV1VXYWhtQXkxN3hRS01CN2hFUmFzc3dNeHZfWEo4RE5mbVI3UUc4OG1LN29PWEpDNGFKSTNWQUxYSFVKVXJvMlNUZFprdEdWMll1ZlFqbzdzZ0Y3ZjVHb0FhQUV0bW5RV0lSMVUwM1BvdC1pRnBwZ0Z0TDFUY3NsSU9LcFBORF9hblUxY2ZzNlZBYWhNNDg?oc=5"
+   "o": "NVI Noticias",
+   "t": "Descubre Anthropic nuevo riesgo para la seguridad digital de la era cuántica",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSnR5YlZGV2JjVFZadGpPZUJrN29UeGxaaWVXdXd0WWp5WWdaR2FGLTdxakswN21ab0pTV3hJN3pZNUp5dV9zWEhzYzJ0MXZ4VVRqVzRtREZ6dHdJQlZ0WkMxdkRtQWdhenY2ZE1HYmo1RXRkdG5CVEJlVFJ1TzJhWFl1b0dDMHJ5RDVPX1R5RzZLZU5mWldlOXFFOEt3bzFRWEF4WG9Ec0dGZDMzamY0bGtCWHk0Ym5Xd0RCS2hTLURiV0k?oc=5"
   },
   {
-   "o": "Demócrata",
-   "t": "BBVA Research urge al próximo Gobierno a reformar las pensiones y potenciar el alquiler con opción a compra",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZNRmRuR0FneFJ2UlpQdk1veE52cmhDOWZ6NkZTMnZyTGtZMk5CVjd0d1FVME5RM0NYZThCMVVHcVR5a3F3TWNKQlppNHNsWUttaGJzOFNXdUFaVVp6SGdHOVozeUU5MEppTUw2LUs1RmlUR29BMG5hOWYySloyb0praGFMTGpJZFJjS0c1WDRxcnQ0Z1BOVlFTTXd5b0RSa0ZUNVBSUTdYTzNpNGY0UmVPcUdMZlFUS19NNDRjb0VqTkRkQnpMQ0R2NVRwaG84ZGRwYmxCbWNNZ9IB3wFBVV95cUxNZ3R3S1N0akdCTjJiQnhXZDJTeTN4M1hOaE0xQTlpSlMyOUlhdEhJVm94UFpFbzdkbjNLSGNuNlpMbmYwUjZfUXl6U1c0bXBGbEU5UnJUbVFxSjB0Uks1eGZjLTBYUE1MdVZCc3E1VUNSMTFYZGk4TU9BamIzSE5yVGV4TDRHMUgxcmV3dW1CVVpkN1RNUlF1bkFwaU93WnlBWUQybDFFV0pQZnlHbXNwdm4yNUYxbi1EOFpSWE50Y1hSc29vUUthV1hrVHhLZFl3RDVwWVU3MndpQWROR1hV?oc=5"
+   "o": "La Veu Lliure",
+   "t": "Estados Unidos, OpenAI y Anthropic alertan de que los sistemas de protección de internet están en peligro",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNUhVTVRVajhiak1SWDU3bUNlbDgxb2dsdWp0bG5YeFZtbkZuMV93UlJhbkp0Z3FMSWY4MlZZSU5SZ0N1eEkwZHBVa00yZ0lVVmh5LWJ3T2RoZ0xPT0dtZDB2aE13TnZYM1FjTkVKZlRuc3RUZmppRU1PRTBvbDRPSGdwZzNYdlY3UU45Q21xZmFyVjhEbllLOXJWUkYwbGJLZC1XZzF5dGV5RVk?oc=5"
   },
   {
-   "o": "El Economista",
-   "t": "BBVA Research sitúa la productividad, el paro y las pensiones entre los retos para el próximo Gobierno",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbXNzQzRGd25Vb3EtNFpZS3ZEUFNGS2NiWm4tcWtuYTltaWw0Z0VUaGhqd19ZcUhnb2tGbFFiMmJDbnB1ZktzaDZtTkhKTHBZUndodl9IcEhMNDUzRlFhN3lsM1EtY0RGa2liVHNPQS1MQWVEdm9rZkV2allMaFlQcUswX2ZxZXFjQ1ZjRXpLd0IwdmZOWVJLVHp5MnBsOW1wVnFIVWljTUtmeENlcjRUWEh6bXlIZ1V6Z2xySG9xRjItTFFLZzluWTdXSTB2YmpWUHBLVnRIcmJuT1EyUjJQZU9RZlZ6TnBZNml4RFdKY1B2cEFZRmNIOVkyQQ?oc=5"
+   "o": "SRN News",
+   "t": "Anthropic to launch applied frontier AI lab in India in early 2027",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbHhDV1FBV2ZzRWM4LUMwMVdmb2dMMnVrNDlCSnZrRkgzUnZWRTNKaUlsSkFtemk5YnRBcm5nOFpHVGJTOUEtMFUtaVVUNWo4ZXczNFdWb1JOOGlhSHdCVVljTE4yTlhJbVVodEM3WWlxYWs1b1c4b0h2QXd1aV9ZTGw1LXZuaDBoOFRzQnN5THA?oc=5"
   },
   {
-   "o": "El Debate",
-   "t": "BBVA Research avisa de problemas con las pensiones e invita al próximo Gobierno a abordarlos",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc04ySVNxQUpNc0lYbDVwcEQxaS1xalAwUlI3RjBBSllYLTR5U2l4aVB6Y2RickliMWM5RXptRmg3TkhtV2ZiREY5OFJLdmhTOUdicFlBV0JGa0lvTnZBX0k3RXplSHlrV3N1dnNHMVhwYkRESHotU0N6TDgyY2FyYWs0UDh3NVI0VjZKZlNXM0ItN3JVZFdxcVlHLS1ZUkREdmJFcFpiT1FBZlM1cWctMHQ3WGpDd19DYlAtZ0Fjb3N3c2xBUUx6TzB2Z9IB0AFBVV95cUxNMUh4aVJOZEpwRWlEbFFSMXAwaU8tQXJzX29MSENPWjA5ODBuZGdJLVdIVkxFbHdGTE1fWHpoeDl0UlVUSHpNYXRwaFNKMnJNeHJEYXVISkE1cjZJRFBTMFY0OVVqemdZbEwtcnY3bVBrckYyOUNLeGE1RGQ5bUdWQWxDTkpWajNYeDVLSGRpRDM5SWkzT2tlYXdOY2lBQ21Td0pSZ3BMU21Db3RBLXNkR2xDRlVYTEMwenRtOG9SOTlmcjI3WEhVZUVyM1RHOVln?oc=5"
+   "o": "Récord",
+   "t": "Google, Apple, Amazon, OpenAI y Anthropic alertan por la IA: piden acelerar el nuevo cifrado que protegerá internet",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVnJlZEVTQ0ZhckVxRXlUdkx4bXowT2tMZlU0dWhBcVkxb09wMEJLU29WdGV5LTVIMGpZT2tJYnFaQnNoaS02ZkQwRFhoa2RqUk5sb1VfVnJVY3BIRG55U2NuUjRfS2EyN01ROVY1QmFhWmxXVHUwLWNqX0xnclVKNUhkYjhCQi1DLUFCdUFHM0FOZUZqYVVMWDR4eTRPR3lKNW56azVnSVNFOGRTaFI5X2pfZ2NIVDBGWEF0UHBoMmlzZmFyU3VseWdFOWN6NGJHQjg2ajFrNDdOeTNLQ1Boa3otV3Vzak15VnZqTFBMOUVfOE5sTThodGVB?oc=5"
   },
   {
-   "o": "PressDigital",
-   "t": "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMDQtQm5aSlBqb0M0TkVlazlsckFJX3JKSHdTSWJRUE9uWGZBSUVCVGtGcC1OaTZ1WDFoZWx1WU4yYnZ3Z1pNUHZXZUZ2TE5JUnlKd2ZzRWdzejhRamlhMnkzQUhjajFHWWo5Q3F1V2tqR0ZUUkI5R1BGUVZxbk1qVUFUeHZhMzNIRm1wdHhVWTh5UHJoME02NmRPTTAzOGNpd1BCRkpqMkZMTGdZR25Mcnl6Skk4ZzFKYnN3RDRpRldhdTZHbW82WEZVdk10RFdlVjBXa1ktUHVYdENuejdtaFYwWnIxZw?oc=5"
+   "o": "9to5Google",
+   "t": "Google, Anthropic, OpenAI, more back joint statement in a harrowing push for upgraded encryption",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWi1RM3I2UVpHdW1MTm1lbUM3VGFsNjMzOVFtcHdmdDlhOFJubGdVS0ZGeUFEUTVlTWxTY2FNMWtLM2dkUUFpbDdEZWRsVkFSYW5rWUhva08yemtOT3FybXQ2X0swdXNCaWJwckpkWHZZb21YRnZtMUxvMVFsdHdCOW42Ujg0REZ3X0FF?oc=5"
   },
   {
-   "o": "Expansión",
-   "t": "El futuro Gobierno de PP y Vox favorece las alzas en la Bolsa española",
-   "link": "https://www.expansion.com/mercados/2026/12/01/futuro-gobierno-pp-vox-favorece-alzas-bolsa-espanola.html"
+   "o": "Investing.com",
+   "t": "Anthropic to launch applied frontier AI lab in India in early 2027 By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3UzMGl2SDlDNENKdkUtcU1iWXNGZk83Yng2UGZEVGpVaEVBZXgwNEs0QmNCM3hhMy03UmhaX3NKRXNGVWdoLTVoTTRzYWpkblpnTDd2bENPVWp2QUZUSk1vWjktNmEzY2xCNUYwR0RKa0NRelBwcmtBS3hHQl9JSXJKT3FDclJCUXdxLXBpbERhNzM3bWxydnVVazFjR2lFaDJGVk1oQXpMWnZzSUZmSFdDQ2tCNUI5VU94U3BEWk8?oc=5"
   }
  ],
  "en_espanol": [
-  "Petro niega las fiestas en casas del Gobierno y se defiende de los ‘sexocontratos’: anuncia acciones penales contra Carlos Ríos",
-  "Adrián Barbón: \"Al nuevo Gobierno de Feijóo le ofreceré diálogo; tuve diferencias con él, pero también puntos de acuerdo\"",
-  "BBVA Research pide al próximo Gobierno abordar las pensiones y facilitar el alquiler con opción a compra",
-  "BBVA Research sitúa la productividad, el paro y las pensiones entre los retos para el próximo Gobierno",
-  "BBVA Research urge al próximo Gobierno a reformar las pensiones y potenciar el alquiler con opción a compra"
+  "Anthropic sube un 7% impulsada por el cifrado poscuántico y el Nasdaq-100",
+  "Anthropic sube 7% por cifrado poscuántico y posible entrada al NASDAQ-100 - Investing.com México",
+  "Claude entregó datos de un usuario al FBI tras una amenaza de hacer estallar la oficina de Anthropic",
+  "Descubre Anthropic nuevo riesgo para la seguridad digital de la era cuántica",
+  "Estados Unidos, OpenAI y Anthropic alertan de que los sistemas de protección de internet están en peligro"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Anthropic sube un 7% impulsada por el cifrado poscuántico y el Nasdaq-100",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVhJUDNiOXpCcWVIY3VSRWZtS3R4R2VsZDFjZU1Qeng4NVJBNDdDZ24xX2REVGNnTHhobDVTamJRVEZ2MDNaVTB0Y0FRYXJzN2QxMTRGemNnUUt5MVNCLWFobkphandjMzNPbnhtMzlheVN3MzFkNXR5R3JPU0pfZ1hKRWk2bVhNT0hzNVoyLWtCOXU0aV96bnRHd0VzbVZpMS03ZGRnUnhaOFAzZlZseXdybVEtdEp1eE9mZm50elJENlFpYlE?oc=5"
+  }
+ ]
 }
