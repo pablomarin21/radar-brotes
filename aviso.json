@@ -1,60 +1,74 @@
 {
- "ts": "2026-12-04T05:25:15+01:00",
+ "ts": "2026-12-04T04:30:06+01:00",
  "fichas": [
-  "empleo",
+  "openai",
   "ia"
  ],
- "medios": 7,
- "normal": 0,
- "red": "investing",
- "titular": "+107% desde su selección: la apuesta de IA en servicios tecnológicos se duplica antes del informe de empleo",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/107-desde-su-seleccion-la-apuesta-de-ia-en-servicios-tecnologicos-se-duplica-antes-del-informe-de-empleo-3953010",
+ "medios": 10,
+ "normal": 1.4,
+ "titular": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
+ "medio": "Investor's Business Daily",
+ "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "+107% desde su selección: la apuesta de IA en servicios tecnológicos se duplica antes del informe de empleo",
-   "link": "https://es.investing.com/news/stock-market-news/107-desde-su-seleccion-la-apuesta-de-ia-en-servicios-tecnologicos-se-duplica-antes-del-informe-de-empleo-3953010"
-  },
-  {
-   "o": "Business Recorder",
-   "t": "Gold eases as dollar firms ahead of US payrolls data",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtfOTk1LVdqdkk4U3pHMjZUWTFlZkxHLWZyWHJITFk5cTV6b28yN1lobWJXS3BhMzBRbWlDWHFhMVhJMjhfUVdvTXJvSGM5YUd2MGp3X2ZoMTg0Z1JtbWtzeXlMemE2dW5nNlRXUmFGZ1JSUFFWSmpTcEFBUHJyaWMyakktRVU4dU9FdjdHbHJPVU9kTVp30gFWQVVfeXFMT3ZhS09DTGxWLVVKRXdCZmJxeW81NHFCRTVYQkxiQUVfSHdQN2xJaS0wVDlhM1I0UGhIcnpZTkZtNVhWcEhDNkZobmR6NW9RVUthUm1KSlE?oc=5"
-  },
-  {
-   "o": "BitFinanzas",
-   "t": "Informe empleo EE. UU.: qué espera el mercado y riesgos",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb0dwaW5mSDdVSTMtNGdvN3YxZGlCVnRVYWx6SlpUamtjOGlGeHFlemJ6c1VwTV9rSE5mZ01TN25HRU52NHZNVGI2VVVadHNPTWZGMlF0a3dsdlJVUDdIOE8wdWhVQndheWsxOFB5aGNabEtSRTRMek9WdTd1TmF0eg?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "Gold Price Forecast: Can Nonfarm Payrolls confirm bullish reversal?",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0FUcWUtdGk2Nm95YnNfZ24xUkVBMG1DaVFRVzkwZ01zUl8tcG92LUo4X3BkVGZsUENZMnZ3RkJNWUJ1Snd1Y0VaTmVEc0hCR3BTeGRlUW9UM1RYbzdXQnVmelo5NWJOZEF2VExIeUNad1JPT2ZxRk51SlpWM09ia2xVZS1xMU5uM1lGV25idC1nWldvdnBJRnJ1bHh5YzBJWXF0MnE2d0piTGt6UXVWX1ln?oc=5"
-  },
-  {
-   "o": "Vietnam.vn",
-   "t": "Unemployment claims hit a 57-year low, giving the Fed more reason to raise interest rates?",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQzBhUmp1RzBaOFhDUkplQTBvUmFlbzVId1kxRlNLYkdab1NmdHdOSS1JQ0prTEdEdklBQ0haSG1PWUFIRFBZbWNkUkM2UGFILTcxNHZuZUlUQjBrd05VVjNNcFNnREVaeFFIVUJXSWZvdmR3SHBoRktaRHg1OWdxcDF6ZWF0WXN5bTAyTzFkbnhmVDlUeXlmUnA1UFZ0MmlkemIxNFd3?oc=5"
-  },
-  {
-   "o": "Bloomberg",
-   "t": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/yen-risks-further-slide-as-payrolls-loom-after-us-japan-talks"
+   "o": "Investor's Business Daily",
+   "t": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5"
   },
   {
    "o": "Bloomberg.com",
-   "t": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnlteWlFcTdDZXpFZXZGc2lZSE5tOGRNbjBkcWVHU0VweDdxdEVDLUZnTnRaYTNTYzhCN0dMLTZrbWlBTGk5NTVJT2dWRUQwRG14VWlBdVJhQnZXQ2duQ1A1dGgwc1hKMkJONE9mMm43U0RSTVo5TTVSb085bDdqZi1UQVJ1eXRPNkxmWkdBOFN5dC0wc1dyVnY2eHV3bXg0bUNYbkJldERFVGNoU29seFl3?oc=5"
+   "t": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeml4NDJ3RE1PX0tTcExOcW5Ia2g4TXphNFpIMjhmelByY1E1Zm9IcEV0UEJzR3IxekVuOVBvVk5Uc05aMjE2aXVmZktZd1dfZ0I5UlA3YlBBNzFGNnVCRzZYMkp6VENnLXQwZjg2QjUzQjdwWUNVbzAzRkNob1dpWmM5REMtZzlxenpkaDFkRTRpQzZoMlB1TW11NHNGeEllTHVjLUJXamtXT09McjVDbDV1Zw?oc=5"
+  },
+  {
+   "o": "Fair Play Talks",
+   "t": "OpenAI Faces UN Human Rights Complaint Over AI’s Climate Impact",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdUxzRjA1aXJ0ZXhYTm1YS1g2ZlN4RjBVMlY4bDFwLXdsOF9QRWd5N1dXVmxMRnJMVERQclpKYjdGUUR3ZHFBcVJLMlB6MzlaLWhtNmdLWnJDTnhHdEVwUFpOc1IyTWdWMUEzVVNZajc2T2ljNVVBaUxiYTdXNTdfMGNYU1lLbzZsTGxTV253ZGJrUHVEM25GNkkzQ1ppSmc4OUN3SHJEcw?oc=5"
+  },
+  {
+   "o": "PCMag Middle East",
+   "t": "ChatGPT's AI Agents Are Now Ready to Help Plus Subscribers",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY0h6RVhnOW1nQjkwYjR5MTlWZ1NTLXFJY2h2QjdZLVF0ZGJuY2M5NkpVREFzRVJ4b0hkQXl5dDBEbjIxRGV6MG9YTUVuTllHeHhlTEl4bUNNOW5TR1BIaWlVa0diTjZidXFqNUVhNW51b3pfOS1JamlQRVpwalJWdG1oYk5OVWRFdlV3ckZwLXgxYlU?oc=5"
+  },
+  {
+   "o": "Investing.com UK",
+   "t": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQajFoWlllb3d6MnYxdTZwV2g5Y3pxWVp6a3pHN2tRdUxxYS1jd1lHaFZZZUo3TnQwUzlhYXJLTjdIVWhNazRMSHdMVWZqdXhiVFV4OU5wV2lEV0RfdnE0MmZhTElsSDVxX3J6MGtpOWdPVlREMHY3UDJUZ3VOWU5JMXpwZ19QWFNmZnNWYnJPRGJDQldJYklFR3RtQVVyT0c3OGtidWM4UXV6c3JUcXpqNFExWnRERi11UVpKbGFTdmVPUzlHbVI3NHJ3?oc=5"
+  },
+  {
+   "o": "MLQ.ai",
+   "t": "OpenAI's annualized revenue stalls at $50 billion, nearly 20% below its goal",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3NhM0JxTWJlcWJheFV1YVhfM0lJQm9hTjlLcl9Ea0N2cDluazQ3VTJPa3RCbmVJVkZFemZJUDE1bm5BYkpTcHVzd3YtbEMwcU9yWTFtb1k4djdreUZYTTE1d05fRnVtcHpudWpCV0lfdWhRTVpRRGd4MVI0cjl3TXg1VmVLeHJWWExua2ozbk9uNkplNDNfcTJoRGRPSEhNallkSlZ6RmZwdmJGVGRLdXRB?oc=5"
+  },
+  {
+   "o": "DiarioBitcoin",
+   "t": "OpenAI queda casi 20% bajo su meta de ingresos y aplaza su salida a bolsa hasta 2027",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXdqY3JDTENvbWVxVlJFVHBqXzIxTWxrSGtVLU9HSkd4eFdDTjZ2TG1Fb2wtMjhJbl9TeDhZTWRCci16TXRodnpVX3p5OHozV0dDUUZEVjAxeXhYX2tOcWdLZlhJOVU1QkxySUdiLXJvdVBVMVg2N2x0ejN3MmpqaHhZV3VuSWg0ekdFbUpScGJIT2RXbWZ2N1UwVlQtN195cjVsM3FlazdyTHRWelJBc3U3bnJlN1hUUVpNdTI5U0t5N0dhYVVrQnlYbTBFbjBvUzdfQzNMRGlHa1VSYmpR?oc=5"
+  },
+  {
+   "o": "Iberoeconomía",
+   "t": "Amazon, Apple, Google, Microsoft y OpenAI lanzan una advertencia: la inteligencia artificial podría poner en jaque el cifrado que protege Internet",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQdWZpc1VaWF9NRHpiMGUyNUdzU0l5QndGRFNvMEZsYlVjYjJDWFJLcnh5TDFlSEV4NUZxMmswOXBlY3cwZEFjcFVnSHZ6aWM3ZXMtS05LZVppTGJ2WF8xamxEZUdJejlmZHpCZDNmbE5rRG9JS2NWTzRZQi1lWW8zNTE5WE1ibElCQk5XR2J3TGFDTDZlZlN5ZW13VXF5V0J1UXFvcGpYUV9IOTRkY0JhOVRhcTRDZTQ3aXJVeXVuZWxwRXB1MnVvX3NVSUpaajFKTFJBT3N4Q3BTbzRKdTlReTM0Tm1YOWxzb294Nm5zazVXX0UwVm9TYzI1aDhiMzVGd1JPT0RLTkRKZjNnN0E?oc=5"
+  },
+  {
+   "o": "El Canal de las Noticias",
+   "t": "Capacidades de OpenAI en ciberataques generan preocupación entre expertos",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGx2NTc2OEJmU3N4R003Y3hzWEJERXYtOTdacGNPZEhLd181dG5yUHpieUxrOFAtU0JCUW03eThlY3dYendFNzZiYk9kcVQ1YTlKcUpReXhwbWlhUEgtV2NGXzNVcTZVWVRYeXFTeUZMNG5XbkRDTVlfS3RxTDVSQ1BzVWx5Rmc0bW1n?oc=5"
+  },
+  {
+   "o": "Bloomberg",
+   "t": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry"
+  },
+  {
+   "o": "Bloomberg",
+   "t": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
   }
  ],
  "en_espanol": [
-  "+107% desde su selección: la apuesta de IA en servicios tecnológicos se duplica antes del informe de empleo",
-  "Informe empleo EE. UU.: qué espera el mercado y riesgos"
+  "Amazon, Apple, Google, Microsoft y OpenAI lanzan una advertencia: la inteligencia artificial podría poner en jaque el cifrado que protege Internet",
+  "Capacidades de OpenAI en ciberataques generan preocupación entre expertos"
  ],
- "investing": [
-  {
-   "t": "+107% desde su selección: la apuesta de IA en servicios tecnológicos se duplica antes del informe de empleo",
-   "link": "https://es.investing.com/news/stock-market-news/107-desde-su-seleccion-la-apuesta-de-ia-en-servicios-tecnologicos-se-duplica-antes-del-informe-de-empleo-3953010"
-  }
- ]
+ "investing": []
 }
