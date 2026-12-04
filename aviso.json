@@ -1,87 +1,68 @@
 {
- "ts": "2026-12-04T07:16:15+01:00",
+ "ts": "2026-12-04T08:13:26+01:00",
  "fichas": [
-  "bitcoin",
-  "empleo",
-  "dolar",
-  "euro"
+  "santander",
+  "webster"
  ],
- "medios": 32,
+ "medios": 8,
  "normal": 0,
  "red": "investing",
- "titular": "La bolsa hoy: IBEX 35, Euro Dólar, empleo EEUU, cripto-crash y datos macro",
+ "titular": "Santander comunica cambios en su reporte en EE.UU. tras la adquisición de Webster",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckFEVjZCTnJrWHpyZ2dTdURRaFA1MGdYUzdqa2drX1JUZUpMeHFIQ3hPVmNqS0JhQXZqNHMtaXJ0Tk42SXRnbXB6NHM0N0dReFpnNTVkSU1SU0pjb1dURllwVTFDQW9pdUYzYnpnRHdCakpvaFJBRXBiTloxVUFJSjViYV9WdTRVNzdJdzZxdGlueWVoY1YyVXFrNzJKeDd3eFJpaGdhUHQ0bEtvV3djNVNQSkNNaVBKLUV3TG5OSUpRVEk?oc=5",
+ "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTndPWVNKU19QQWFWS2hCd2I4NFZ2Zjl3V3c3eWl6SnB2X0lQUWlscGh3RXlIUFU5S2lsUDZfREZadkhhUzJMLVJiNGhuZW5kazB6MG5fcHJVbGoxX2xpSzJmSXpOSE0xdlF4OHUtTXJjQThQSUJwSE4tQm04VWF5Qk16cmVFQTRHeXJIdWRkODdPemdlYXF1WFJQRDFvQUNTVjNrd2Jmc3JDcjBMWjBGN2Q1Y2FHcVhzYmdIWWpQc1UtR2s0SWo0anBXdVJvWkhpdm9F?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, empleo EEUU, cripto-crash y datos macro",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckFEVjZCTnJrWHpyZ2dTdURRaFA1MGdYUzdqa2drX1JUZUpMeHFIQ3hPVmNqS0JhQXZqNHMtaXJ0Tk42SXRnbXB6NHM0N0dReFpnNTVkSU1SU0pjb1dURllwVTFDQW9pdUYzYnpnRHdCakpvaFJBRXBiTloxVUFJSjViYV9WdTRVNzdJdzZxdGlueWVoY1YyVXFrNzJKeDd3eFJpaGdhUHQ0bEtvV3djNVNQSkNNaVBKLUV3TG5OSUpRVEk?oc=5"
+   "t": "Santander comunica cambios en su reporte en EE.UU. tras la adquisición de Webster",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTndPWVNKU19QQWFWS2hCd2I4NFZ2Zjl3V3c3eWl6SnB2X0lQUWlscGh3RXlIUFU5S2lsUDZfREZadkhhUzJMLVJiNGhuZW5kazB6MG5fcHJVbGoxX2xpSzJmSXpOSE0xdlF4OHUtTXJjQThQSUJwSE4tQm04VWF5Qk16cmVFQTRHeXJIdWRkODdPemdlYXF1WFJQRDFvQUNTVjNrd2Jmc3JDcjBMWjBGN2Q1Y2FHcVhzYmdIWWpQc1UtR2s0SWo0anBXdVJvWkhpdm9F?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Las acciones caen ante el resurgimiento de la inquietud por la IA, mientras que el bitcóin amplía su caída por el temor a la encriptación",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sTTVPMkthNU9fazlkOVptd3BwT29PT3pEN2JOWDFCN2pmZEJQaEhUQzlRUVg3aHp3REVkdWdySXpka1pyUkdqU0ZtOFRKRUktRnhjWHZsWWZEYVBza0hjc3B3c1M2dndGQVN1NzEybkNMQUFOTHhR?oc=5"
+   "o": "Infopuertos",
+   "t": "El Puerto de Santander gana 3.741 metros cuadrados tras demoler cinco tinglados en Wissocq",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03RnJVVWtyMnEwWDdQOUdHdlRGODJtWWYzMzdzM0k2Qy00TjZHUEo1QUZpZFI1SzFUcXRBelVYeXM0TTVXX1d2Y3FtU1FRTHZIbjZiX09nYnpIR0dkamtDOFhPc1htdWNKczNUX1RhTGk2SGYwUXR5dnBn?oc=5"
   },
   {
-   "o": "The Mighty 790 KFGO",
-   "t": "Morning Bid: From AI jitters to crypto nerves",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yVWI4VU05WjNlWkdDWjBfbzlRYjdtRDA1amVfVWxGTkI4SEhtR0VRNlZsWjFfXy1iQXVJX2Z4VU91a2hUY0t0MmxBRnMyemE4aWVHUjFRRkpUWHRSZ0IwUjRncjhBRHZsNDY0M1RrN1hMc3d0aE5Pb2xpOTJCZw?oc=5"
+   "o": "Riazor.org",
+   "t": "Racing de Santander - Deportivo: dónde ver por TV el partido de la jornada 15 de LaLiga EA Sports",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqb2RlektONDlLaERfQk1pclBZeUdHSXFyQy1RSVZ1UDlVbHVMbzNtbUFSd2NxQk13UjhZakZfR0pybG9CMzdWdndRNkNXMXJKNEhtSVBSNHpSbWtBYWIwN2szb2lCWnRSdGhZTEtUZzFaSTFYZi1SMDd5WQ?oc=5"
   },
   {
-   "o": "Houston Chronicle",
-   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ051dHFRTHZmMEw2R3BwcGMxekJ0dnBseG5fbURUUDg5NF8zVlhmelp5enpKeEZ1eElpRnJLNjEwT2VXUkhtSHFub1dxUms5aFBicjRicjQwTDZUWTVzcjIwUHdBMVFINHk5d3V1Z3puSUhMbjk0a1hhOWxqYUFjV2p6LWVva2lRX1JzUjdCd2t3RjNxTDc4Tk41aEFKSFo0WmkxbFllZDV0dmd0bDlwOQ?oc=5"
+   "o": "Cantabria Liberal",
+   "t": "Santander y Torrelavega darán la bienvenida a la Navidad este viernes con el encendido de las luces",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQejdNOG9iRTlFNWV0eTJvSkhxWm1tZHVMXzVYbzBiYnBvZFNWYU44cU9GTDZmRzhKSFV2dWhIc0RMbGdGUEZaaEFOc1QzamZxNks4V1BKX0RKU1NSWXJpUlR4b3hmOC1Vb3NhSE03aTM4TnM2Y0Y0MFVrTEVyQWpqeFZXRVpNWEh2NVQ2UGtxb2FyU0duZ3VmRmRDY2c5SXE0TVFmYmxycUNUQ3l5Ym93TUU2UnlCbXNIV05RYUhCTDlZUGxObGVZbi1vTG9TcUNEYW5ia2FjU2hXRk9vbmVEQlpaZU9yVkVlYXc?oc=5"
   },
   {
-   "o": "Stamford Advocate",
-   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlhNbk1IMFE1dTJKMHJYcEFURXI4T0RiVVJNTUJjOTVaWFFkSGFUTkZYb0lzS3RibnlTVVpBZ1BEcGpWeVRGVTFGWDlIZHhBOWJwN2RmSmNNbXpzLU5hQ3pHQUtCdTAwQk9OMjllc1FWY0tqbml2TUs2UzRVRE02ZFlXNzZrV2NmRzhDcGdDSjRQX0h2cHNJa3plZFl0Z2E5bml4cklLVHRtX3JRVTZDYQ?oc=5"
+   "o": "ADSLZone",
+   "t": "El Santander ultima la llegada de Bizum Pay y prepara su propia alternativa a Apple y Google Pay",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQm9HRkZ4UzNtZC1mZ1h4SEs1UlZSeTQ3QmpsS2pZTmNuM1ZGUWxmY1FEWWtwZU9tQmxWVlRBZG9NVEtMT29RN0VWUFA4UU9SR0ZSTFl3NlhhcTRsVEg5UG5La1RNMEkyUnJwbm9yY2VWRENsSnlvREtYZkxPVF9FaVFfZmUxbGc?oc=5"
   },
   {
-   "o": "Times Union",
-   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMl9henpuT2NuYUUyeDZGd3hlSFhPRU9WZkZabjNWRC1GcEE5b1ZNVnMxWGhyTm1kY1BVR3ZZdzlpbGVRTnozaTJpdjNNWkRKUVFKYmkwY3VvTWU0Vno5RjZZWjRxaU1NQ0JCV0pkRGc4Qk9yMkZSNXhMOC1xeVFaY21RQ1pGQnY2U21Vaml5b3NSNGhlUGswanY1dXNvN21ndlR2RHdlNWs?oc=5"
+   "o": "Récord",
+   "t": "¿Favorecidos o perjudicados? Fernando Hernández y Luis Enrique Santander se reencontrarán con Chivas y Cruz Azul en Semifinales",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdUFBQWh1Q205WEt0VVlQLVJQd3JBMXJ6UERRaVZPYTdlRUZUM0FBdnpRLTVrSXRfeW9DRDBiVlIxcUhvaVBoV0dINi1rS01yNlBidWRzZE1FelpGUkZRRjlVWkxKSGd2QVdaOWZfLWZHT2dIZkJISm92S0l6T1pIRzNBSlBDVHhFWGJRVnZkWXB3Y0FBRFh3NFhjbnF3ZjNBUU5yUU55TzM1cXVpeE9KR05IWUxPS0VRYkRMd1U2b1E2NXNOczNseFE2UDVuUXR2eTBpNUZKTmw0VjhMSlBQUFM2Z28tcF9PTWp2SFVpV0lvaE9TQVJ0RmN2Z1JqbEdnTVd3eEJlMU1YbW11?oc=5"
   },
   {
-   "o": "Norwalk Hour",
-   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN0xDTFRFeVVENFRHYVlGRDJzUDJIR1EzclM1QjJUUGZkbUtOV0RLMDhsdDVVQ2VveTZQdUhWc0ZMT1BPSGpTVFhqR3ZfVENGVkt5c0xMOXdtb3FZYlh3MG5IbnFOa1Zja1p6R0htY0hac1JsNHo1OUJiNXZSWXdlS1VmNldDV0g2dXFuaEZ0M015dk9Lb1hLVlRBbHNwVVd0dkZzSg?oc=5"
+   "o": "Crónicas Económicas",
+   "t": "Santander fue calificado como el mejor banco del mundo por The Banker por sus resultados y transformación",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ2ZDdUlLT05QcG9fc2dvSGgwTTc1T1VHZktjRDhLY1BGYmtDcG02YW40QTA0THh1S0JORmVueFpsQ2pzYUFSM2FYa0xNSWtyaHFtbHl5WHBjU0tJSUZlVUhoTWpXeWdxaGRLOWF4WDVvN184b1R0M1Exdl85aHJ0MVVhaXZYOEoxNFYtYm5Cdk9lOW1acXRUNkVMYmxuZldmRGxfc2dEZlkxUzFlRmZ1d2s0Q09yNFlqbmNPaGlISE9iNl91SWZjdXliWjRQMHV0bVRUT3lKci1ocGZY?oc=5"
   },
   {
-   "o": "seMissourian",
-   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumb...",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ0JjckwxWTlUc3Zjc292aHlUOW13QjlvZlNuT3hhb2lMTmJfWFFTbVpLN29sS3l1N1ZJS2g0THFWS3lNVlcwT2QzV183eF9oZ0JFTW04V0FVSHNyTldIamlyU0RLUWZQaF9lNFFjTmwtREdCUjc5NGRSdXU2ZloyaDlPMkpSZnFGcVk5WHdLMTJRbmxJMWNmQUpaQ3pqT3MtUUh5elVRNDZnT1NlbjdvWDF4YTF4ZDg0WUpnejFVZzRBZFMxanc?oc=5"
-  },
-  {
-   "o": "Toronto Star",
-   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOVFxZ0t1RWpDcjQ4N3FmNU43LW8wMTdRalVaT1RBaTZETmZlN0hjSUF6dVEtTERCbXAydGZvZHQ2Zzl0TTRsSm13bzhmTTdHSWl2ZTlfQXljMGhPcC1kYnE2QURlaDJPX0txYVhSQlVnMHZhNVJ3S0hJRHRYQW9RRzlkeC01OTFxckgtWHRBUjJvdUEwM0NiR2w4NmJHcTRKM2FJVkZPY2dBbUVlUXJNRFJ2Q0FxTFJHWVl0WUMyTWJQTkd2dDZ3aHRIOTNJTnBRRkFHV3NZNVdmX3lZa09tTTYzR1p6YVBLSVFFZldZaEdGWWxIRkJJbA?oc=5"
-  },
-  {
-   "o": "U.S. News & World Report",
-   "t": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles Past a 2-Year Low",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamFyMDFUSUhXQWlYYXhLUFI4aVFDNFJSNEtweHYxQVNGYkpmR3gzbU9NMkw1M1ZvZlp4N05iTF8zZjdkN1A2emR3cUZxSUJ6cUJIeGtFUk5WeXdDeV9sQnpNNGZfcElLWk1mdU9DLTU1RVBVMFctTjJxUktiam12RFlmREhlSld2dk9QVWt2eXRiMXkwSlYwcVNycUJXSjdETl9Xam9EWE03dy1WRGRSZERJZU5oc2h6RmVud0JfMVZQX2NHS3NZSUhUdUswRjZTMkU0?oc=5"
-  },
-  {
-   "o": "WV News",
-   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOGhLSWVwU0t3ckVXVW9XRFZWQ18zVmNCdXlyaGtyWk9ULTJOMW9qaTRzSmJyODNSTlYzb3VrQzZHNVpYV0k2VUJrbHFLTDNtcllCV2tpUUE1NFNXTkhEQ1JhMVU2SzFKX1Vra1hoWVpwN0lyODNUWmhLdl9pODVwclRqYTRWM2IzN1hsZzU0Q2RyWjluQWwxY1pvNFhJWkY5WmRCTHpfSk1idTk1NFgxYmRWbG5YRFkxdUc5WGwza0ZqeF8xQlJJNzh5Yjh2eTYybWh1TWRhc0ZVTTZ0Y3Q1azgtZFJsRThYVklrX25PY2ljQ1YxNm9UYjY3MVk?oc=5"
-  },
-  {
-   "o": "Bluefield Daily Telegraph",
-   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOFA3dnFJWG9aUTNUUU1JUUpUOEtyNFFiZDJIQWV0Q0NlbXBqYTRITlpmT01mbHFXcUVCNWdSRkItMWJpUDJfMTZSM2JTSXZiMTYtV0hqTkhXc1dnM3VHVDgzSWZ4Q1pTQVNZS1NWS2VxdFJGSl9kTkFRZmdsNlRWN0JObVVlaThaUzVrMjA3dGN1eWk0Vi0yMWt5SGZ0LVZtLTVZb2d0OEI1S194TnV1TnRsSDdqYm9KRk9iTkJHUEhZc0szSWVsYUNxNENscnloeHJqUG5Da1dhT1d1blUwZldHSXdLMllYNzdEZW1sX00tS0xyUkE?oc=5"
+   "o": "Territorio Fintech",
+   "t": "Banco Santander, elegido mejor banco del mundo en 2026 por The Banker",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPajMzR2Q5RVduby1sYUJjTnB3MkdiVkZFQmlCVG5GQUUwYl8xUUdvUWdyWnh2VEMtRWxrc3VqVExjeG10VXhUUDdlTl9mb2YtbllPZGdmVlJ1ZGkyTkdRbUNXbUF0RWRud25HOEZIYjJPYUM4R2xjZ0Y4YnF3OHFfNDViZnhuZVdLOFdWTUl2R2VneFBCMHpiTDdJSnBXeDc4Z0VhTk40QUh0UQ?oc=5"
   }
  ],
  "en_espanol": [
-  "La bolsa hoy: IBEX 35, Euro Dólar, empleo EEUU, cripto-crash y datos macro",
-  "Las acciones caen ante el resurgimiento de la inquietud por la IA, mientras que el bitcóin amplía su caída por el temor a la encriptación"
+  "Santander comunica cambios en su reporte en EE.UU. tras la adquisición de Webster",
+  "El Puerto de Santander gana 3.741 metros cuadrados tras demoler cinco tinglados en Wissocq",
+  "Racing de Santander - Deportivo: dónde ver por TV el partido de la jornada 15 de LaLiga EA Sports",
+  "Santander y Torrelavega darán la bienvenida a la Navidad este viernes con el encendido de las luces",
+  "El Santander ultima la llegada de Bizum Pay y prepara su propia alternativa a Apple y Google Pay"
  ],
  "investing": [
   {
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, empleo EEUU, cripto-crash y datos macro",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckFEVjZCTnJrWHpyZ2dTdURRaFA1MGdYUzdqa2drX1JUZUpMeHFIQ3hPVmNqS0JhQXZqNHMtaXJ0Tk42SXRnbXB6NHM0N0dReFpnNTVkSU1SU0pjb1dURllwVTFDQW9pdUYzYnpnRHdCakpvaFJBRXBiTloxVUFJSjViYV9WdTRVNzdJdzZxdGlueWVoY1YyVXFrNzJKeDd3eFJpaGdhUHQ0bEtvV3djNVNQSkNNaVBKLUV3TG5OSUpRVEk?oc=5"
+   "t": "Santander comunica cambios en su reporte en EE.UU. tras la adquisición de Webster",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTndPWVNKU19QQWFWS2hCd2I4NFZ2Zjl3V3c3eWl6SnB2X0lQUWlscGh3RXlIUFU5S2lsUDZfREZadkhhUzJMLVJiNGhuZW5kazB6MG5fcHJVbGoxX2xpSzJmSXpOSE0xdlF4OHUtTXJjQThQSUJwSE4tQm04VWF5Qk16cmVFQTRHeXJIdWRkODdPemdlYXF1WFJQRDFvQUNTVjNrd2Jmc3JDcjBMWjBGN2Q1Y2FHcVhzYmdIWWpQc1UtR2s0SWo0anBXdVJvWkhpdm9F?oc=5"
   }
  ]
 }
