@@ -1,84 +1,78 @@
 {
- "ts": "2026-12-04T11:00:03+01:00",
+ "ts": "2026-12-05T00:02:13+01:00",
  "fichas": [
-  "elon",
-  "musk",
-  "tesla",
-  "spacex"
+  "sharp",
+  "ia",
+  "nvidia",
+  "wallstreet"
  ],
- "medios": 12,
- "normal": 3.0,
- "titular": "Elon Musk prepara la fusión de Tesla y SpaceX para antes de Navidad",
- "medio": "Estrategias de Inversión",
- "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUdaVHNpZ1BKcUZwR1pFRks5SjEwSUxPc0gzMWx0WnlIMnBybnRiRVppYnYzRkFrTm9FVFdjX1A4MGlWQmhPbDgwRUtaREdmWndFUk44NVoxZC1yby1Id2pCVUMwWTQ3NWtFYUdabVRYaGhPcjViRXo2aW1OMHBwcUVZYnRJOGh4QW0temVVQkplT1liQ0lCT0lUUGtLd1Etc1hBV18xVENZaG82OW5QdWwzOWU4TEE5X3RXRUhkcGdUUdIBngFBVV95cUxPVmM0T2s5NlNyOFBCcXlJWmNqTTFySVR2RDA3cEhBTFVQWkFjZDhZTGlNNkR0TWVvYUlyX1dNbk05VVlGX2NYX0liWmhVSk5lSG01UC1yZ0N6R1dERE1UR3B4bFh5Vl9oSTJiUm1jS0MxMF81eERTNm9VdExIU2dJNGNHUWRERzRQVFRRN2J1YkFQU0pHeklKb0VMeFh4QQ?oc=5",
+ "medios": 16,
+ "normal": 0.5,
+ "titular": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+ "medio": "Ottumwa Courier",
+ "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbGxmWnFKQmRoMnZNUjlGRURFbnNTMTA3SmFvY0ozYm5rY0NSSmhMdHpYc01xMmREQTVVMGlObDRycW9yQTYteWN1SnlRM2ZhaEZGeHR2c1VwOE5lTUZBT3FLREJXRkI2NFZoblVnTlZ5TzJOYWtqQXBRSHBZZU1fMEYwM0xsNGVrbm5Jd3RaM1N6czhYYkM5SzYyVW45Zi03RDdXdVNYVUtwV2VFZnpJR3k5LWRnbzlJNXQ1VDd6eDB0RFp2VlF2TkV1dVNnazNWVUZDRVItN2UyNXRxYVdBLW1CN0RuVzUyc0F0RElkdk1EVDhZZzM2TWZSMkJVRVRrS3ZVRWg2Zkc?oc=5",
  "titulares": [
   {
-   "o": "MARCA",
-   "t": "\"¡Salva el Cybertruck!\": el grito desesperado de los accionistas de Tesla que pone en apuros a Elon Musk",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTGQzQUNPM2ctbVE4Z3lDRlFEUVNRQnZrT093ZzB3Xy05ZXlRU1VBRnVoQmRfbFdIYjR2d2J1UWlFNmNCVDdIZWJLdVFROWhGYm42ZjlyaEFjYVRIbWJTbTZUeXhveVBHX2hwc2tjaUtnYlY3UDUzaGs1OUlreE5IR042UWJFVW5ITTRFNHJsTk5SQWs4OVZGTFMtRjFqYVBVSWNhdlVBSWRlTW5iWGwzQVg0VXJack5tbDl6YkpmUVN2ME16TFNfNzB2WGhHV3MzSEJZZVZNTFlELXBHTEHSAd4BQVVfeXFMT1d4dXpsMUdxWFpfZ3UydlRMX3d1bWdFaUVRcVpxN0d4c1JoVmVCZENneTlZWmtLSDVCZkZnRF9TZk5xczRrQmI5WnRJUndxdVYyU1piY1N4WEdTR1JrZVV0TzQ0TG1fNHhnWFRlbGdfZ19DVUoxTnFQeGhvRk5wekVHQ1JZYmZwQVZhZFFZQTRFSWV3MHM4THBUX1p2cUhIN2RKVExfY1hOdnpkRmEzZERyWHdLTDR4bl9RemxVYzhoa2M5UEliaEp4VzBBM3Y1dm5OdU4zQ2tyZldmdmRB?oc=5"
+   "o": "Ottumwa Courier",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbGxmWnFKQmRoMnZNUjlGRURFbnNTMTA3SmFvY0ozYm5rY0NSSmhMdHpYc01xMmREQTVVMGlObDRycW9yQTYteWN1SnlRM2ZhaEZGeHR2c1VwOE5lTUZBT3FLREJXRkI2NFZoblVnTlZ5TzJOYWtqQXBRSHBZZU1fMEYwM0xsNGVrbm5Jd3RaM1N6czhYYkM5SzYyVW45Zi03RDdXdVNYVUtwV2VFZnpJR3k5LWRnbzlJNXQ1VDd6eDB0RFp2VlF2TkV1dVNnazNWVUZDRVItN2UyNXRxYVdBLW1CN0RuVzUyc0F0RElkdk1EVDhZZzM2TWZSMkJVRVRrS3ZVRWg2Zkc?oc=5"
   },
   {
-   "o": "The Tech Buzz",
-   "t": "Elon Musk Says \"Ur btc is safe (for now)\"",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOblhiSzVBMlVVYjBLTGdYUnIxX1VEaVZEQ2IwMi16Ull6WUJiV1d2M0VXcTcxMk1IamliMmdWTmZXQU9fQVFwMUYtbUtKU1pWX3ZCOGdOMmFmV0hxWFhzLTdrMjJXNXUzSlJOS0VUdlZ2dHFKNk1VdWFWck9jb0RHNTZOQ3lzSHVrZWQ3ZWgyemFkU3ItaXpwYUYwUGdvdU83ZjhZMEM5MzVIQXl4TXZYOWc2Y0E3QQ?oc=5"
+   "o": "Traverse City Record-Eagle",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - Traverse City Record-Eagle",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbFE0TmI2MzUyYUhJVVVkdTJEaFVFVXA5OE8yaGVQbDlwWHBSQ1A3MUlmUm96dzJZNmdLV0ZzQUxLNzh5SUxpS2ljVkNhSmVUYjdrZmFWWTUxbVlOVFNDU1R5UkVsU0pWODJ0MFNCVnFlYUEyb1B3Nk5nQVBpUXlsVlJrQzg2eDJXczZDNHVVZndOd3hTd2pyQmxZei1MRmk2U01DUjJ3VEhIVHlvcnAwSEhHbldmQjkzaFhMWmdtcE5wTmlaNEFTV2NkaWFZdVc5c2VYR3l2ZjF0VW9LbWxvUER5czNOaHFJX1RzYlgwRmxFZTV6ZWxDT29ndzc?oc=5"
   },
   {
-   "o": "The Globe and Mail",
-   "t": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdldELWtSSU1YVXYzSTdjM2k3WDBFYVVDNVlxZzlaOFhIam9uSWdJUmRWUHE4NGdMOC1wTzdiclk4eFlHYkhNY2dxbnVOaVJIQXJVMjNCVjdDQk8tdkhIMG0yWGFrOEJIODdiZ2lfcENyV2RlS0JZbUFzTDdkenJXd2NrSVhqQVBtRjlDbWNyQm5PWkpicHlkdFlpRHM3NUFvZm9VTjdrdEFBTC1sSER0Q3JFVmV3ZW4xOUFUUEZOalVHUWs5Z3V2eENqWU8tR0JPYVk1Z2lKZktZSkQ0eWc2dzNLZFpSdlppTGRJSHh4ZXNyU3dwc0hXNw?oc=5"
+   "o": "Oskaloosa Herald",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaWJBWDJTZDNBWXZzckx4dW5RX0JQLV9XM2pYS3I2SkxiRmhSb2dEQkZkQXBOcGxlSlZIYzV3OVZaUE5FZUItZVhwZnpoMklabDFHb0tncDE5azRaeS1XRmlpUmZOR21VTDREb0x4UG1Vb3VVRlNiRFoyQ2lYVVN1OE8wUjJxS1IzZXE3eUNtRFhwam90UUc3YmdUdlVvSEFGSTRiSFNaTnNNeVpmb2UyUW02LW05eUFVM2FSVzdxQXZHUWR5YWJ5Q3JnOC1CRUNGbG85NHVFeWFMbkpXbk5TNWJkQ3F1NWpWTjBfMU1kR2xmSE9SYXZMT2lVempPdXdJd0E?oc=5"
   },
   {
-   "o": "Bitcoin Foundation",
-   "t": "Elon Musk Bitcoin Outlook Stays Positive After 9% Drop",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObkI1X0Ita3NEZGdtcHdtcHQ0d3h1QjY0UUVtQ3k2bnJIYzJ4OUZ2VnFCUjA3RW5jd1RKZDNHNzBkVmtpMGw1VHN3SFNmRlpwZkdhazNiR2hzOS1VMnJ1NTFUbXIzWHFzby0yWk5JUDc5T2J2QUoyZHYyMkJfMHVRbmFPMlU5cjdzT0JEbGlqVmpnbUlkTGxDUXd1clVOLW8?oc=5"
+   "o": "The Daily Reflector",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZVd0bXV0R2lRUDUzWWFXMzR6ZEF3MEVvUy1zUjJNNlBVQ1U1TDBmel82OHNWUUpnUjVEeUhEUGJFSUdIVThWbE1NclE3LTBJS1lWSUJmSVM5c2VGQmI5eEhDM0lQZ3Q0SXljeVd1YXNZR05laDJpRlR4cjdxMG1pSmtQeE5BRVdtSDI4WkM1eWJsV3p5a2o3dS1wOTQxdmh4b2NFWl9DLUlxRGtJSXFiWkpwaHJxOW44OU01VWdoajhJWUtaSEpqNEJaMlA3NkRyV2l5Z0RyejYyb19vRm9zb0NmY3NPb1lnT3drNV9BQUVBWnRtdlY5SFNB?oc=5"
   },
   {
-   "o": "FCE, noticias sobre coches eléctricos, movilidad eléctrica",
-   "t": "El Tesla Cybercab está a medio cocer, pero la marca comienza sus entregas para que Elon Musk gane una apuesta con un youtuber - FCE, noticias sobre coches eléctricos, movilidad eléctrica",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb05jX3U5X2s4amNKdDYzNHp3UnYzTk5VMjZmSmxJRlRJWHJDZXJuaGJLcHlCXzFsZXZKSUhfZDljRnJpdUxQb0JLOUtiVmdWTkJWYXgyeWJlTFVWNVVvT01yamk0UEpfTG9kSzZqZWl2VHlkVmxoc0YyVk45Ym1XRUxKdFVIaEltMXhlRnoxUkxnZHJObGk2LWpyQS0ycUgwYlF5cGFDX2Y5OXNDSlE2M0hOTC1abWxiRDd3MjV0SUdRSlI1QnA0Ry13?oc=5"
+   "o": "Yakima Herald-Republic",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - Yakima Herald-Republic",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMjV1bWVPakU1Zno0SzY2VU9oa3I3RUJGX3FucVZDaHRPeUt6S1FrNEZDb0RrMlFJSllWdzVtY2RlSXNEX3dwM28tMm1tM0V5YkxsUXNkU0Y4Und0aTdpeGRWR3gwelByWXRCeUppbjdpMllpUThXNWVCLXdrMUNySG53dk9aMTJhS0hKdlROd0NId21Eb0JKMTI2a1NJYjRMMGltd191R29zcG91N2RES0QtU2lleUFTSnh3VEJiTzZ5bHRiZzVXT09ZRE1pWm5oQ244aTI2dUdzWGhVUjFob05YaWJucGZRaXJ0M3lBUk5tMFZqcmdCcUlfZDF0N1oydWRJdkdzV0FaR0ZxZUt6RFBGWTcyQdIBmwJBVV95cUxQRXhFZDdBb2tKVExWTmV4aXE2QnFzbXhEc3JDb3diUEZ1ZlBuNU93RnNvZ0k5MFBkQ29SS0EyX0c0eG00SGJla3MxU1VXcVp6UGlPYk9LeHdWM1lweVJFXy02Nm5HdkxBdEhMOGRlNzVPbzI0NVEwWEZDWFlJODVZbnVuVEhOQ0JrT1Zpdk51dVRxbE5Rekl6TC1wT25NazBDcUxEemlsbXY5MlJUNlMycFdnbzBWb2Myd3dVakhRb2FWQzdLWXZUUWIxOUhNT24tZ0puOVRVeHk4R1pOLVBSa3g1UExzX05BVFZDT1V0TzBUU2lHWkxBaW5TdnJlVXlVS2dXUDMtZjZKclZvcFMyNmxMeWF4OUlKMnNJ?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "Gene Munster Calls Tesla Investor Meeting a ‘Non-Event’ as Elon Musk Bets 95% of Revenue on Optimus, Cybe",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQkw1QmNfaWgteGNlV014cllxbXk5SE1aWnVNUUZpX1VYZVhoY0JjUFAxNEc4eDgwMFlUNE5iVHZveDByN2VJUm9KVFplcUY4OU5rWHZILS10bmFFQ3JzX0h4Ylh3NXZaM2ZfanFfazJub25LWGdXOVRSNngyeXc4eTlkM0R0Q3N1ckNSVG1aRWJNeFh3Q2dUckpPRjV3RHdzRkt3eU9ycVBxaEtJa3RRLVI1TDVrQ1R1ZzRpdnM0bkw3dngyd2hFY3BvQ2M0dkIwY0tEdEZwY2oyekw4SmRzejRweVJ5Y2k2RW4wbmtQdw?oc=5"
+   "o": "KTVN",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week | National News | 2news.com",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVG0wQ0I3ZUpfRy1hSnRKX045SFd5WWFTVXc5Q1EzWi0tYXR1VW5GSHh4SFhlbDczRUZOQ0kwM1Z0OWRCb1ZjbnppSkNMZmttcVpqSklXUkRPalVUOTRoNlJXdWVtTDV0SGtPeC1BOHMyLUpzdURRS181UnZnM2dHVUhUSGt3blBObUlEcWNPazFJRmxpLUtraC1iZW1NUm9Ibi1aT3Y0dWVlMEx6NDF2ODZ3SDZlWDQ5Rld3UGN5YlBPeEhTdmUtRldsRHByaTVDRTdxeUw0M2JCaXMwdTNoNE9WRmVxRzRSWTdxLUE0Y3hhOGlESWc?oc=5"
   },
   {
-   "o": "Estrategias de Inversión",
-   "t": "Elon Musk prepara la fusión de Tesla y SpaceX para antes de Navidad",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUdaVHNpZ1BKcUZwR1pFRks5SjEwSUxPc0gzMWx0WnlIMnBybnRiRVppYnYzRkFrTm9FVFdjX1A4MGlWQmhPbDgwRUtaREdmWndFUk44NVoxZC1yby1Id2pCVUMwWTQ3NWtFYUdabVRYaGhPcjViRXo2aW1OMHBwcUVZYnRJOGh4QW0temVVQkplT1liQ0lCT0lUUGtLd1Etc1hBV18xVENZaG82OW5QdWwzOWU4TEE5X3RXRUhkcGdUUdIBngFBVV95cUxPVmM0T2s5NlNyOFBCcXlJWmNqTTFySVR2RDA3cEhBTFVQWkFjZDhZTGlNNkR0TWVvYUlyX1dNbk05VVlGX2NYX0liWmhVSk5lSG01UC1yZ0N6R1dERE1UR3B4bFh5Vl9oSTJiUm1jS0MxMF81eERTNm9VdExIU2dJNGNHUWRERzRQVFRRN2J1YkFQU0pHeklKb0VMeFh4QQ?oc=5"
+   "o": "Clinton Herald",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdkRsZ3dXZ2h0VTFKZ0I4RnEzV1EwSjFkY0hXTG1hc2x1TnB1N1FqUXh4ZE1GVFh5d2lqQjM5cjhSb2VndGFyRG5iRnJlaVE3TGlnYWtWeHhFVXhXQjMtRGVnQzdWM0pFSmFMdGdwTzNqeHhyN1VHYnFxQXE5VHVIcHlvaFVobG5obVdWVGF0SnVCbG1WMEMzVURDUEdVcXhxUGpSekFWeDljZnNFSVlGbUhCRlYwREJVLTVTeVZoUFYyMTZnaWthUl9WdWtDdUIxMVJ5QjcyYWJHWEJmcDJ6SnB5dk9GOG5BMlNMbUZnRElsd0wtSGhycmJPWGFDLUh2RUJUTklmbw?oc=5"
   },
   {
-   "o": "Estrategias de Inversión",
-   "t": "Elon Musk prepara la fusión de Tesla y SpaceX para antes de Navidad",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUdaVHNpZ1BKcUZwR1pFRks5SjEwSUxPc0gzMWx0WnlIMnBybnRiRVppYnYzRkFrTm9FVFdjX1A4MGlWQmhPbDgwRUtaREdmWndFUk44NVoxZC1yby1Id2pCVUMwWTQ3NWtFYUdabVRYaGhPcjViRXo2aW1OMHBwcUVZYnRJOGh4QW0temVVQkplT1liQ0lCT0lUUGtLd1Etc1hBV18xVENZaG82OW5QdWwzOWU4TEE5X3RXRUhkcGdUUQ?oc=5"
+   "o": "Idaho State Journal",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPanNvUnd2OV9wNzZuZkNwRmYwaURZUG90ejJ6WEd0dUhNd3liU2xHeHBUZnJYa1gxMWNocEtOaEUzNFhUWDFWSmk2LUowVnprMHFvVm5vdlIxVVVlTkptVkE0RG9CZHNCemQtTUFqb3NyRHRsYkVHb2ZCOFZpZ09Qd3drNnMwZFlSTjJ1RmdfT1hNUE1zOVNCZUJadVFFMEdhMGlHV2xpbV9aQVlkaTF5cjZwWm1vbmdhZ25ESGJlWUw2ejhCSDNOQUNDUk5PcDM5aXhqSlRtclY1LUx1ckJWcTlZTnc5eW91THk2NDVyc1VlOTRxY2htTw?oc=5"
   },
   {
-   "o": "Estrategias de Inversión",
-   "t": "Elon Musk prepara la fusión de Tesla y SpaceX para antes de Navidad",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmM0T2s5NlNyOFBCcXlJWmNqTTFySVR2RDA3cEhBTFVQWkFjZDhZTGlNNkR0TWVvYUlyX1dNbk05VVlGX2NYX0liWmhVSk5lSG01UC1yZ0N6R1dERE1UR3B4bFh5Vl9oSTJiUm1jS0MxMF81eERTNm9VdExIU2dJNGNHUWRERzRQVFRRN2J1YkFQU0pHeklKb0VMeFh4QdIBngFBVV95cUxPVmM0T2s5NlNyOFBCcXlJWmNqTTFySVR2RDA3cEhBTFVQWkFjZDhZTGlNNkR0TWVvYUlyX1dNbk05VVlGX2NYX0liWmhVSk5lSG01UC1yZ0N6R1dERE1UR3B4bFh5Vl9oSTJiUm1jS0MxMF81eERTNm9VdExIU2dJNGNHUWRERzRQVFRRN2J1YkFQU0pHeklKb0VMeFh4QQ?oc=5"
+   "o": "Pittsburgh Post-Gazette",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - Pittsburgh Post-Gazette",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMDd3b08ySERHN2l3eE4yM0szWENncmJXSTVqQ01NUENIc2lBX2JCLTlCR2dfVVktNlJfd2w1YTJUVlNRUnF2aWlQeTRqOVBXRERPcGYxS0Y1MFRCMjhZZ280M0Y4TTdLcmExVi1YbVBHdThsUklFcjRvY2JsNEdKMkZhVUtZQkEwZW0zenM2bnY3aWItMi1qNDU0QWhscU9xdWN0Rg?oc=5"
   },
   {
-   "o": "Cryptonews.net",
-   "t": "Elon Musk: «Tu bitcoin está seguro (por ahora)»",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0MjM3OVdJYXBFMmpYUFFZSEtSZVQ4NldRNFNOWHJsRWlpYVVQdnhjdlZtWDJKTUhMU1M5V3VqaWI0c3piWmRWVmdjOFRNTXhqdFFDSWJaQWZuTjRE?oc=5"
+   "o": "The Frederick News-Post",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - The Frederick News-Post",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQYXcwZFdjaDhjNDhONEhvX3FvNjVublNoanVTdzlxNUdMNFBLbVVZUWx4d1FrWG9QSHRxdDFtUFo1d0ozRTFUeDVLaU54NnI2bE9mbFJVNEFrQ3g2aXpIenpwSVFFYzVGMHBmWUFINnpzWXVIcV94RlRyNlJUU2h5dGJnakx4OXJXMEpwOXVkaHJUbFdDdEJvY3pMYWtMbkpiSHc3dFZ4WmdvMExHcTBxRnQwYU1QbDk1dE1HNkxZb0JoTVEwTm1Oc083Rmp1a1ZXX0M5anRrY213MlBUMS1ZaGZmdlVValNDTmtjTm5pNDY1T3FFNERGc3F2TThfWTB6eTNXVi1SWFZiaktNc1RBTjRHSzIzdw?oc=5"
   },
   {
-   "o": "Elplural.com",
-   "t": "La fusión de Tesla y SpaceX podría llegar antes de los villancicos navideños: las compañías de Elon Musk aceleran el proceso",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU1ZYZDhTaFgyMFAwSDVuczFNZnNGcXl6aU81ZGdHazh1VXZyeHktVUc0NWxOSG1Idk9ZRjhjTTJpVGNYSjZFUjhualJrTmx1Q3ZJRkxSbnQ3MlZtSDFzMHlOWGp0cW1DaW5xX3lMUDFtMHIzVklQQWxMb2RVcjNMNnNLc1hadnhxRmIyNks0Sm1mZ0lQVDJMOUVtcjZVT1pBV1NQWlRvQ3p6NW52dkRoTExzZGlja3dYYXRCbC1zNTBIS1F5VHhQNDY1eUtVSEtncnNZaHVmRklSZ9IB3wFBVV95cUxQYUhQaVpvcDROLW5oUkZUaWdlaTlodnMxRVkyakx0N29EZVdCY2tNQzRobDBkQnhvTk1XMzZSdFkwNXNQNmVnTnNxU3A3T2lKQTNDV0lDcGJBVFlTTUJnajl2Wm9iU2l5YVRjN19sSzZrLXAxc3NYdXJ5TzQ5aXpkNDRaN3JYR2llOS1remVTOVlKTmJMV3pIZkpXaGdRUE9PX2VheEczeldLWncxcE9ETEx3bFNuMFo2T3U1YmRSa29uaFRycmRjWUJfOXl2QVI1NHZLNUd1RXRLNUNkVWp3?oc=5"
+   "o": "Greater Milwaukee Today",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUlYxUm5mSVpfZ2JMTFpMd2VZMDR5ajFPUUxnNXhoRVliNmUydzRha0ExTFZIS2VvaFdvUWNPSXJVakpGLXVDRm9fdDY2c3hWT0praC1rdUxkdXZyRGczNEVhVk9rbXQ0SGEtNmJHcEh5UDZ6djBnT1FfN2M3S3YxZW5rY0tRMktQd3BqdHdQVjdkaFlmZnUwS2VKalRzMlRZX1YzbmpfSmFqYlZnWnpmcDZMZ1VWbVJTenlOLW93NmIzY0tYbTFCb2VZVXhEZDhPcmRqVDgyVGN6OUJCUktpaThyb0dwTGlNSlJvSVZGdDlBeFl5b29ZOVlrSEM3WFB2d04yS3lqbTc?oc=5"
   },
   {
-   "o": "شبكة تواصل الإخبارية",
-   "t": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GZHAyakp4REtVZDdWd3MzTDROMVk0MnhZb05yVTBVa1d1b0dpZkR2d2lQVVE4cmdweWc3UmxpZkoyMkpLdGRyOTV6d216WW1ubWJz?oc=5"
+   "o": "Toledo Blade",
+   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN01XODhjV0g0SEZTWk5RUVo3dzVhanluRXJ5YnU1TzNZWjRiMWpnN3hFNHRDTFM2UXdzTUJLWEh5NHpqWWNyRDNJWDltbko1TFR6ano1T3VLTjU4clpKdU55ZlI5RU1ZTzVNdTRuSnREUmFYUDVKUkVPV1U2dzM4MzFaTTZONkl3X040dTlZbWpnVW11Vmcwamh4S2JranlWc2pHMUd4c3lmbEdZZG1OOXJmaXJfeVhRVWp3VTZMdHZhSjVEVDFScTBNQ2t2STZCOFNCWDlQeHM4eGlHUXc4WnVTRFFhQQ?oc=5"
   }
  ],
- "en_espanol": [
-  "\"¡Salva el Cybertruck!\": el grito desesperado de los accionistas de Tesla que pone en apuros a Elon Musk",
-  "El Tesla Cybercab está a medio cocer, pero la marca comienza sus entregas para que Elon Musk gane una apuesta con un youtuber - FCE, noticias sobre coches eléctricos, movilidad eléctrica",
-  "Elon Musk: «Tu bitcoin está seguro (por ahora)»",
-  "Elon Musk prepara la fusión de Tesla y SpaceX para antes de Navidad",
-  "La fusión de Tesla y SpaceX podría llegar antes de los villancicos navideños: las compañías de Elon Musk aceleran el proceso"
- ],
+ "en_espanol": [],
  "investing": []
 }
