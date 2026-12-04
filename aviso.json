@@ -1,74 +1,87 @@
 {
- "ts": "2026-12-04T04:30:06+01:00",
+ "ts": "2026-12-04T07:16:15+01:00",
  "fichas": [
-  "openai",
-  "ia"
+  "bitcoin",
+  "empleo",
+  "dolar",
+  "euro"
  ],
- "medios": 10,
- "normal": 1.4,
- "titular": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
- "medio": "Investor's Business Daily",
- "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5",
+ "medios": 32,
+ "normal": 0,
+ "red": "investing",
+ "titular": "La bolsa hoy: IBEX 35, Euro Dólar, empleo EEUU, cripto-crash y datos macro",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckFEVjZCTnJrWHpyZ2dTdURRaFA1MGdYUzdqa2drX1JUZUpMeHFIQ3hPVmNqS0JhQXZqNHMtaXJ0Tk42SXRnbXB6NHM0N0dReFpnNTVkSU1SU0pjb1dURllwVTFDQW9pdUYzYnpnRHdCakpvaFJBRXBiTloxVUFJSjViYV9WdTRVNzdJdzZxdGlueWVoY1YyVXFrNzJKeDd3eFJpaGdhUHQ0bEtvV3djNVNQSkNNaVBKLUV3TG5OSUpRVEk?oc=5",
  "titulares": [
   {
-   "o": "Investor's Business Daily",
-   "t": "OpenAI Revenue Stalling? WSJ Report Revives AI Fears",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdGk4bW1rZlZFcFJ0MmZsc2N0QnRxeS12RVFuTk45NEpOcW5wak1DckNPcExmLXRXX0ZRc1p6b2V6RnhOV2FLWF9Pd0lmZUVvVGd0UW1Sc2JvWk5nNnE3TGN3b2hpRS04UXlLRHdITklsMERJMk00TnFLaWdqMW1TVUloZGpFRXd0aWl2MU5JZUZicmE1UEdGQXJn?oc=5"
+   "o": "Investing.com España",
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, empleo EEUU, cripto-crash y datos macro",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckFEVjZCTnJrWHpyZ2dTdURRaFA1MGdYUzdqa2drX1JUZUpMeHFIQ3hPVmNqS0JhQXZqNHMtaXJ0Tk42SXRnbXB6NHM0N0dReFpnNTVkSU1SU0pjb1dURllwVTFDQW9pdUYzYnpnRHdCakpvaFJBRXBiTloxVUFJSjViYV9WdTRVNzdJdzZxdGlueWVoY1YyVXFrNzJKeDd3eFJpaGdhUHQ0bEtvV3djNVNQSkNNaVBKLUV3TG5OSUpRVEk?oc=5"
   },
   {
-   "o": "Bloomberg.com",
-   "t": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeml4NDJ3RE1PX0tTcExOcW5Ia2g4TXphNFpIMjhmelByY1E1Zm9IcEV0UEJzR3IxekVuOVBvVk5Uc05aMjE2aXVmZktZd1dfZ0I5UlA3YlBBNzFGNnVCRzZYMkp6VENnLXQwZjg2QjUzQjdwWUNVbzAzRkNob1dpWmM5REMtZzlxenpkaDFkRTRpQzZoMlB1TW11NHNGeEllTHVjLUJXamtXT09McjVDbDV1Zw?oc=5"
+   "o": "TradingView",
+   "t": "Las acciones caen ante el resurgimiento de la inquietud por la IA, mientras que el bitcóin amplía su caída por el temor a la encriptación",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sTTVPMkthNU9fazlkOVptd3BwT29PT3pEN2JOWDFCN2pmZEJQaEhUQzlRUVg3aHp3REVkdWdySXpka1pyUkdqU0ZtOFRKRUktRnhjWHZsWWZEYVBza0hjc3B3c1M2dndGQVN1NzEybkNMQUFOTHhR?oc=5"
   },
   {
-   "o": "Fair Play Talks",
-   "t": "OpenAI Faces UN Human Rights Complaint Over AI’s Climate Impact",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdUxzRjA1aXJ0ZXhYTm1YS1g2ZlN4RjBVMlY4bDFwLXdsOF9QRWd5N1dXVmxMRnJMVERQclpKYjdGUUR3ZHFBcVJLMlB6MzlaLWhtNmdLWnJDTnhHdEVwUFpOc1IyTWdWMUEzVVNZajc2T2ljNVVBaUxiYTdXNTdfMGNYU1lLbzZsTGxTV253ZGJrUHVEM25GNkkzQ1ppSmc4OUN3SHJEcw?oc=5"
+   "o": "The Mighty 790 KFGO",
+   "t": "Morning Bid: From AI jitters to crypto nerves",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yVWI4VU05WjNlWkdDWjBfbzlRYjdtRDA1amVfVWxGTkI4SEhtR0VRNlZsWjFfXy1iQXVJX2Z4VU91a2hUY0t0MmxBRnMyemE4aWVHUjFRRkpUWHRSZ0IwUjRncjhBRHZsNDY0M1RrN1hMc3d0aE5Pb2xpOTJCZw?oc=5"
   },
   {
-   "o": "PCMag Middle East",
-   "t": "ChatGPT's AI Agents Are Now Ready to Help Plus Subscribers",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY0h6RVhnOW1nQjkwYjR5MTlWZ1NTLXFJY2h2QjdZLVF0ZGJuY2M5NkpVREFzRVJ4b0hkQXl5dDBEbjIxRGV6MG9YTUVuTllHeHhlTEl4bUNNOW5TR1BIaWlVa0diTjZidXFqNUVhNW51b3pfOS1JamlQRVpwalJWdG1oYk5OVWRFdlV3ckZwLXgxYlU?oc=5"
+   "o": "Houston Chronicle",
+   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ051dHFRTHZmMEw2R3BwcGMxekJ0dnBseG5fbURUUDg5NF8zVlhmelp5enpKeEZ1eElpRnJLNjEwT2VXUkhtSHFub1dxUms5aFBicjRicjQwTDZUWTVzcjIwUHdBMVFINHk5d3V1Z3puSUhMbjk0a1hhOWxqYUFjV2p6LWVva2lRX1JzUjdCd2t3RjNxTDc4Tk41aEFKSFo0WmkxbFllZDV0dmd0bDlwOQ?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQajFoWlllb3d6MnYxdTZwV2g5Y3pxWVp6a3pHN2tRdUxxYS1jd1lHaFZZZUo3TnQwUzlhYXJLTjdIVWhNazRMSHdMVWZqdXhiVFV4OU5wV2lEV0RfdnE0MmZhTElsSDVxX3J6MGtpOWdPVlREMHY3UDJUZ3VOWU5JMXpwZ19QWFNmZnNWYnJPRGJDQldJYklFR3RtQVVyT0c3OGtidWM4UXV6c3JUcXpqNFExWnRERi11UVpKbGFTdmVPUzlHbVI3NHJ3?oc=5"
+   "o": "Stamford Advocate",
+   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWlhNbk1IMFE1dTJKMHJYcEFURXI4T0RiVVJNTUJjOTVaWFFkSGFUTkZYb0lzS3RibnlTVVpBZ1BEcGpWeVRGVTFGWDlIZHhBOWJwN2RmSmNNbXpzLU5hQ3pHQUtCdTAwQk9OMjllc1FWY0tqbml2TUs2UzRVRE02ZFlXNzZrV2NmRzhDcGdDSjRQX0h2cHNJa3plZFl0Z2E5bml4cklLVHRtX3JRVTZDYQ?oc=5"
   },
   {
-   "o": "MLQ.ai",
-   "t": "OpenAI's annualized revenue stalls at $50 billion, nearly 20% below its goal",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3NhM0JxTWJlcWJheFV1YVhfM0lJQm9hTjlLcl9Ea0N2cDluazQ3VTJPa3RCbmVJVkZFemZJUDE1bm5BYkpTcHVzd3YtbEMwcU9yWTFtb1k4djdreUZYTTE1d05fRnVtcHpudWpCV0lfdWhRTVpRRGd4MVI0cjl3TXg1VmVLeHJWWExua2ozbk9uNkplNDNfcTJoRGRPSEhNallkSlZ6RmZwdmJGVGRLdXRB?oc=5"
+   "o": "Times Union",
+   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMl9henpuT2NuYUUyeDZGd3hlSFhPRU9WZkZabjNWRC1GcEE5b1ZNVnMxWGhyTm1kY1BVR3ZZdzlpbGVRTnozaTJpdjNNWkRKUVFKYmkwY3VvTWU0Vno5RjZZWjRxaU1NQ0JCV0pkRGc4Qk9yMkZSNXhMOC1xeVFaY21RQ1pGQnY2U21Vaml5b3NSNGhlUGswanY1dXNvN21ndlR2RHdlNWs?oc=5"
   },
   {
-   "o": "DiarioBitcoin",
-   "t": "OpenAI queda casi 20% bajo su meta de ingresos y aplaza su salida a bolsa hasta 2027",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaXdqY3JDTENvbWVxVlJFVHBqXzIxTWxrSGtVLU9HSkd4eFdDTjZ2TG1Fb2wtMjhJbl9TeDhZTWRCci16TXRodnpVX3p5OHozV0dDUUZEVjAxeXhYX2tOcWdLZlhJOVU1QkxySUdiLXJvdVBVMVg2N2x0ejN3MmpqaHhZV3VuSWg0ekdFbUpScGJIT2RXbWZ2N1UwVlQtN195cjVsM3FlazdyTHRWelJBc3U3bnJlN1hUUVpNdTI5U0t5N0dhYVVrQnlYbTBFbjBvUzdfQzNMRGlHa1VSYmpR?oc=5"
+   "o": "Norwalk Hour",
+   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN0xDTFRFeVVENFRHYVlGRDJzUDJIR1EzclM1QjJUUGZkbUtOV0RLMDhsdDVVQ2VveTZQdUhWc0ZMT1BPSGpTVFhqR3ZfVENGVkt5c0xMOXdtb3FZYlh3MG5IbnFOa1Zja1p6R0htY0hac1JsNHo1OUJiNXZSWXdlS1VmNldDV0g2dXFuaEZ0M015dk9Lb1hLVlRBbHNwVVd0dkZzSg?oc=5"
   },
   {
-   "o": "Iberoeconomía",
-   "t": "Amazon, Apple, Google, Microsoft y OpenAI lanzan una advertencia: la inteligencia artificial podría poner en jaque el cifrado que protege Internet",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQdWZpc1VaWF9NRHpiMGUyNUdzU0l5QndGRFNvMEZsYlVjYjJDWFJLcnh5TDFlSEV4NUZxMmswOXBlY3cwZEFjcFVnSHZ6aWM3ZXMtS05LZVppTGJ2WF8xamxEZUdJejlmZHpCZDNmbE5rRG9JS2NWTzRZQi1lWW8zNTE5WE1ibElCQk5XR2J3TGFDTDZlZlN5ZW13VXF5V0J1UXFvcGpYUV9IOTRkY0JhOVRhcTRDZTQ3aXJVeXVuZWxwRXB1MnVvX3NVSUpaajFKTFJBT3N4Q3BTbzRKdTlReTM0Tm1YOWxzb294Nm5zazVXX0UwVm9TYzI1aDhiMzVGd1JPT0RLTkRKZjNnN0E?oc=5"
+   "o": "seMissourian",
+   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumb...",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZ0JjckwxWTlUc3Zjc292aHlUOW13QjlvZlNuT3hhb2lMTmJfWFFTbVpLN29sS3l1N1ZJS2g0THFWS3lNVlcwT2QzV183eF9oZ0JFTW04V0FVSHNyTldIamlyU0RLUWZQaF9lNFFjTmwtREdCUjc5NGRSdXU2ZloyaDlPMkpSZnFGcVk5WHdLMTJRbmxJMWNmQUpaQ3pqT3MtUUh5elVRNDZnT1NlbjdvWDF4YTF4ZDg0WUpnejFVZzRBZFMxanc?oc=5"
   },
   {
-   "o": "El Canal de las Noticias",
-   "t": "Capacidades de OpenAI en ciberataques generan preocupación entre expertos",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWGx2NTc2OEJmU3N4R003Y3hzWEJERXYtOTdacGNPZEhLd181dG5yUHpieUxrOFAtU0JCUW03eThlY3dYendFNzZiYk9kcVQ1YTlKcUpReXhwbWlhUEgtV2NGXzNVcTZVWVRYeXFTeUZMNG5XbkRDTVlfS3RxTDVSQ1BzVWx5Rmc0bW1n?oc=5"
+   "o": "Toronto Star",
+   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQOVFxZ0t1RWpDcjQ4N3FmNU43LW8wMTdRalVaT1RBaTZETmZlN0hjSUF6dVEtTERCbXAydGZvZHQ2Zzl0TTRsSm13bzhmTTdHSWl2ZTlfQXljMGhPcC1kYnE2QURlaDJPX0txYVhSQlVnMHZhNVJ3S0hJRHRYQW9RRzlkeC01OTFxckgtWHRBUjJvdUEwM0NiR2w4NmJHcTRKM2FJVkZPY2dBbUVlUXJNRFJ2Q0FxTFJHWVl0WUMyTWJQTkd2dDZ3aHRIOTNJTnBRRkFHV3NZNVdmX3lZa09tTTYzR1p6YVBLSVFFZldZaEdGWWxIRkJJbA?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry"
+   "o": "U.S. News & World Report",
+   "t": "Asian Shares Fall After US Stocks Zigzag, While Bitcoin Tumbles Past a 2-Year Low",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOamFyMDFUSUhXQWlYYXhLUFI4aVFDNFJSNEtweHYxQVNGYkpmR3gzbU9NMkw1M1ZvZlp4N05iTF8zZjdkN1A2emR3cUZxSUJ6cUJIeGtFUk5WeXdDeV9sQnpNNGZfcElLWk1mdU9DLTU1RVBVMFctTjJxUktiam12RFlmREhlSld2dk9QVWt2eXRiMXkwSlYwcVNycUJXSjdETl9Xam9EWE03dy1WRGRSZERJZU5oc2h6RmVud0JfMVZQX2NHS3NZSUhUdUswRjZTMkU0?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "OpenAI Is Falling Behind Internal Revenue Target, WSJ Says",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+   "o": "WV News",
+   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOGhLSWVwU0t3ckVXVW9XRFZWQ18zVmNCdXlyaGtyWk9ULTJOMW9qaTRzSmJyODNSTlYzb3VrQzZHNVpYV0k2VUJrbHFLTDNtcllCV2tpUUE1NFNXTkhEQ1JhMVU2SzFKX1Vra1hoWVpwN0lyODNUWmhLdl9pODVwclRqYTRWM2IzN1hsZzU0Q2RyWjluQWwxY1pvNFhJWkY5WmRCTHpfSk1idTk1NFgxYmRWbG5YRFkxdUc5WGwza0ZqeF8xQlJJNzh5Yjh2eTYybWh1TWRhc0ZVTTZ0Y3Q1azgtZFJsRThYVklrX25PY2ljQ1YxNm9UYjY3MVk?oc=5"
+  },
+  {
+   "o": "Bluefield Daily Telegraph",
+   "t": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNOFA3dnFJWG9aUTNUUU1JUUpUOEtyNFFiZDJIQWV0Q0NlbXBqYTRITlpmT01mbHFXcUVCNWdSRkItMWJpUDJfMTZSM2JTSXZiMTYtV0hqTkhXc1dnM3VHVDgzSWZ4Q1pTQVNZS1NWS2VxdFJGSl9kTkFRZmdsNlRWN0JObVVlaThaUzVrMjA3dGN1eWk0Vi0yMWt5SGZ0LVZtLTVZb2d0OEI1S194TnV1TnRsSDdqYm9KRk9iTkJHUEhZc0szSWVsYUNxNENscnloeHJqUG5Da1dhT1d1blUwZldHSXdLMllYNzdEZW1sX00tS0xyUkE?oc=5"
   }
  ],
  "en_espanol": [
-  "Amazon, Apple, Google, Microsoft y OpenAI lanzan una advertencia: la inteligencia artificial podría poner en jaque el cifrado que protege Internet",
-  "Capacidades de OpenAI en ciberataques generan preocupación entre expertos"
+  "La bolsa hoy: IBEX 35, Euro Dólar, empleo EEUU, cripto-crash y datos macro",
+  "Las acciones caen ante el resurgimiento de la inquietud por la IA, mientras que el bitcóin amplía su caída por el temor a la encriptación"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, empleo EEUU, cripto-crash y datos macro",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckFEVjZCTnJrWHpyZ2dTdURRaFA1MGdYUzdqa2drX1JUZUpMeHFIQ3hPVmNqS0JhQXZqNHMtaXJ0Tk42SXRnbXB6NHM0N0dReFpnNTVkSU1SU0pjb1dURllwVTFDQW9pdUYzYnpnRHdCakpvaFJBRXBiTloxVUFJSjViYV9WdTRVNzdJdzZxdGlueWVoY1YyVXFrNzJKeDd3eFJpaGdhUHQ0bEtvV3djNVNQSkNNaVBKLUV3TG5OSUpRVEk?oc=5"
+  }
+ ]
 }
