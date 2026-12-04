@@ -1,88 +1,84 @@
 {
- "ts": "2026-12-04T10:10:26+01:00",
+ "ts": "2026-12-04T11:00:03+01:00",
  "fichas": [
-  "openai",
-  "bitcoin"
+  "elon",
+  "musk",
+  "tesla",
+  "spacex"
  ],
- "medios": 57,
- "normal": 0,
- "red": "investing",
- "titular": "OpenAI no alcanza sus objetivos internos; Bitcoin cae",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economy-news/openai-no-alcanza-sus-objetivos-internos-bitcoin-cae-3953254",
+ "medios": 12,
+ "normal": 3.0,
+ "titular": "Elon Musk prepara la fusión de Tesla y SpaceX para antes de Navidad",
+ "medio": "Estrategias de Inversión",
+ "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUdaVHNpZ1BKcUZwR1pFRks5SjEwSUxPc0gzMWx0WnlIMnBybnRiRVppYnYzRkFrTm9FVFdjX1A4MGlWQmhPbDgwRUtaREdmWndFUk44NVoxZC1yby1Id2pCVUMwWTQ3NWtFYUdabVRYaGhPcjViRXo2aW1OMHBwcUVZYnRJOGh4QW0temVVQkplT1liQ0lCT0lUUGtLd1Etc1hBV18xVENZaG82OW5QdWwzOWU4TEE5X3RXRUhkcGdUUdIBngFBVV95cUxPVmM0T2s5NlNyOFBCcXlJWmNqTTFySVR2RDA3cEhBTFVQWkFjZDhZTGlNNkR0TWVvYUlyX1dNbk05VVlGX2NYX0liWmhVSk5lSG01UC1yZ0N6R1dERE1UR3B4bFh5Vl9oSTJiUm1jS0MxMF81eERTNm9VdExIU2dJNGNHUWRERzRQVFRRN2J1YkFQU0pHeklKb0VMeFh4QQ?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "OpenAI no alcanza sus objetivos internos; Bitcoin cae",
-   "link": "https://es.investing.com/news/economy-news/openai-no-alcanza-sus-objetivos-internos-bitcoin-cae-3953254"
+   "o": "MARCA",
+   "t": "\"¡Salva el Cybertruck!\": el grito desesperado de los accionistas de Tesla que pone en apuros a Elon Musk",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTGQzQUNPM2ctbVE4Z3lDRlFEUVNRQnZrT093ZzB3Xy05ZXlRU1VBRnVoQmRfbFdIYjR2d2J1UWlFNmNCVDdIZWJLdVFROWhGYm42ZjlyaEFjYVRIbWJTbTZUeXhveVBHX2hwc2tjaUtnYlY3UDUzaGs1OUlreE5IR042UWJFVW5ITTRFNHJsTk5SQWs4OVZGTFMtRjFqYVBVSWNhdlVBSWRlTW5iWGwzQVg0VXJack5tbDl6YkpmUVN2ME16TFNfNzB2WGhHV3MzSEJZZVZNTFlELXBHTEHSAd4BQVVfeXFMT1d4dXpsMUdxWFpfZ3UydlRMX3d1bWdFaUVRcVpxN0d4c1JoVmVCZENneTlZWmtLSDVCZkZnRF9TZk5xczRrQmI5WnRJUndxdVYyU1piY1N4WEdTR1JrZVV0TzQ0TG1fNHhnWFRlbGdfZ19DVUoxTnFQeGhvRk5wekVHQ1JZYmZwQVZhZFFZQTRFSWV3MHM4THBUX1p2cUhIN2RKVExfY1hOdnpkRmEzZERyWHdLTDR4bl9RemxVYzhoa2M5UEliaEp4VzBBM3Y1dm5OdU4zQ2tyZldmdmRB?oc=5"
   },
   {
-   "o": "WWWhat's new",
-   "t": "OpenAI da marcha atrás y mantiene el acceso de Cursor a sus modelos tras pactar con SpaceX",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGY5MzlLcldNcDlQODV5b19TcDNOUnJtc29uUFd0Y0dRZ3kzNE5KQ1laOHh6NkRzS2lQNHkwV0JfS2NvQ3hQcXFSeDFxOTduSXFqVkhIV0ZUMWFEei1OT3kyREdPM1VyUU11NDNiYW5XUXFvZG9PcWZrWDQ4bDFRWkQxcGVWa3FIQWlfQjFUSGRac281?oc=5"
+   "o": "The Tech Buzz",
+   "t": "Elon Musk Says \"Ur btc is safe (for now)\"",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOblhiSzVBMlVVYjBLTGdYUnIxX1VEaVZEQ2IwMi16Ull6WUJiV1d2M0VXcTcxMk1IamliMmdWTmZXQU9fQVFwMUYtbUtKU1pWX3ZCOGdOMmFmV0hxWFhzLTdrMjJXNXUzSlJOS0VUdlZ2dHFKNk1VdWFWck9jb0RHNTZOQ3lzSHVrZWQ3ZWgyemFkU3ItaXpwYUYwUGdvdU83ZjhZMEM5MzVIQXl4TXZYOWc2Y0E3QQ?oc=5"
   },
   {
-   "o": "Nacionale",
-   "t": "Which stocks are tied to OpenAI? Microsoft, Oracle, CoreWeave and the chipmakers",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONGgzcGRiOHNQenZLMGo1R3JZWVZRWGdYczl3WTl0NndaWkxCT2piN3p2NkFyUE51MkdRR1FBdFZSUktTamtkMFFabThmWk5NTVNCc0hFZ0pEUHRtNXdxN1JwaTZ5S0dqOTV6US1ZRnpjdmRLQlI1SWdmb3RUR2MzdERNclVqSG1GX1VPa0dCLVFIUjVfakdKemx3bHZhMV9NZURZNW9jMDBEY0pBTWZ4ODN5X016S0lwa3c?oc=5"
+   "o": "The Globe and Mail",
+   "t": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdldELWtSSU1YVXYzSTdjM2k3WDBFYVVDNVlxZzlaOFhIam9uSWdJUmRWUHE4NGdMOC1wTzdiclk4eFlHYkhNY2dxbnVOaVJIQXJVMjNCVjdDQk8tdkhIMG0yWGFrOEJIODdiZ2lfcENyV2RlS0JZbUFzTDdkenJXd2NrSVhqQVBtRjlDbWNyQm5PWkpicHlkdFlpRHM3NUFvZm9VTjdrdEFBTC1sSER0Q3JFVmV3ZW4xOUFUUEZOalVHUWs5Z3V2eENqWU8tR0JPYVk1Z2lKZktZSkQ0eWc2dzNLZFpSdlppTGRJSHh4ZXNyU3dwc0hXNw?oc=5"
   },
   {
-   "o": "The Guardian",
-   "t": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWtwQnVkMDYwdFo5a3VPN3ZkR25rMUxyMTFYOUR5Vk9IMVNwaUF0RGlnWHc2MEgyc2VpVnlpUTJFaWxCeldSVFFid3pxbzZFamJ2TnIzbFBhVW8wVVNQdjN0X0FUTXNNd3FLVTFuZ1pzZUx5QVdodHlhNlRObkVPekl5MldyY2VkeTJOUzlPX0VEb2RkdHVscElrSQ?oc=5"
+   "o": "Bitcoin Foundation",
+   "t": "Elon Musk Bitcoin Outlook Stays Positive After 9% Drop",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObkI1X0Ita3NEZGdtcHdtcHQ0d3h1QjY0UUVtQ3k2bnJIYzJ4OUZ2VnFCUjA3RW5jd1RKZDNHNzBkVmtpMGw1VHN3SFNmRlpwZkdhazNiR2hzOS1VMnJ1NTFUbXIzWHFzby0yWk5JUDc5T2J2QUoyZHYyMkJfMHVRbmFPMlU5cjdzT0JEbGlqVmpnbUlkTGxDUXd1clVOLW8?oc=5"
   },
   {
-   "o": "The Sun Malaysia",
-   "t": "OpenAI revenue report rattles investors, sends Asian stocks lower",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVVqNHNkWklnU1FuX1dnS1pucGN3bTdxWkNtcWRuNFFrUmt0LTBnMHdLWl9DQVB4ak9KaEhYSlFUR1ZLOUpPcHV0UTAzSTNnSDRid2RtRUNvUmFwUlBqOWxSTnBKUXJEeWhXOGZ1eWxFdXFEdFlaR2JaNW1LaUNDSkZ2bXlzbFZNUE5IQjRDM3pXUQ?oc=5"
+   "o": "FCE, noticias sobre coches eléctricos, movilidad eléctrica",
+   "t": "El Tesla Cybercab está a medio cocer, pero la marca comienza sus entregas para que Elon Musk gane una apuesta con un youtuber - FCE, noticias sobre coches eléctricos, movilidad eléctrica",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNb05jX3U5X2s4amNKdDYzNHp3UnYzTk5VMjZmSmxJRlRJWHJDZXJuaGJLcHlCXzFsZXZKSUhfZDljRnJpdUxQb0JLOUtiVmdWTkJWYXgyeWJlTFVWNVVvT01yamk0UEpfTG9kSzZqZWl2VHlkVmxoc0YyVk45Ym1XRUxKdFVIaEltMXhlRnoxUkxnZHJObGk2LWpyQS0ycUgwYlF5cGFDX2Y5OXNDSlE2M0hOTC1abWxiRDd3MjV0SUdRSlI1QnA0Ry13?oc=5"
   },
   {
-   "o": "Bloomberg Línea",
-   "t": "SoftBank cae hasta 10% tras informe sobre dificultades de OpenAI para cumplir sus metas de ingresos",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSkpHU3BBUWFkTGt4QnhSQ0hBYlQtcFpuMTM4UHJCaDVaampSRGVJcm9ZUGNHbGNKZWVDd2U2OUJHMmtKYXlRSDVlSmJqdVRNRDFTT1dUS1RZUnpNbGZad1VDYXFmd3ZycUV3N1p5MVk4WThXVnZlcXZ3MjhkeTA3MWFkc2FPOUxxRF9IYy1PcmlRWWdUMVBqV3BfTkxsdzlEOGh5UHR5SmR0a3VwWC10RUxzeHlXLU5OWTZ0OHpFekRIMGdKZGhya2t6ZjRncllobm1vYUpn0gHqAUFVX3lxTE04VGk3YnRGX0loRGk3ci1CelVSRWhORjE1Y2kwYmZhSlB3RFJPTHJnV2NELTVteVVKd0RsRGlJczJJY1RzNWMxT0dXRTREdjczVGdpek5xVlBGNjR1bF95NDVRWVNqdUZyV0JqaDhOUzBldVhRd1JueE1ycmlZRkVvS1YxMHlaeGdsaGNNVUp1WF9xOXdqOXhlX05HUmlGNFI1TTZVUkFqTFEyYkNid1VKS0JUYWNUQVYwQ0tBZ2lTZUVaX0NKQmRrNDdsYUxLalljU1YxaWZVUWJ4S2hfY0xHWDB2MWFITWhGQQ?oc=5"
+   "o": "Benzinga",
+   "t": "Gene Munster Calls Tesla Investor Meeting a ‘Non-Event’ as Elon Musk Bets 95% of Revenue on Optimus, Cybe",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQkw1QmNfaWgteGNlV014cllxbXk5SE1aWnVNUUZpX1VYZVhoY0JjUFAxNEc4eDgwMFlUNE5iVHZveDByN2VJUm9KVFplcUY4OU5rWHZILS10bmFFQ3JzX0h4Ylh3NXZaM2ZfanFfazJub25LWGdXOVRSNngyeXc4eTlkM0R0Q3N1ckNSVG1aRWJNeFh3Q2dUckpPRjV3RHdzRkt3eU9ycVBxaEtJa3RRLVI1TDVrQ1R1ZzRpdnM0bkw3dngyd2hFY3BvQ2M0dkIwY0tEdEZwY2oyekw4SmRzejRweVJ5Y2k2RW4wbmtQdw?oc=5"
   },
   {
-   "o": "XTB.com",
-   "t": "Las tecnológicas se hunden por el frenazo de OpenAI: sus ingresos anualizados se quedan 20.000 millones por debajo de lo previsto",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeHhVOHJnRTRmUzBuekk3TWdwemJlYnhXX2VGS3I0SUJoanJrSXNfV0YtbVpjNDNNdzk3UEdoWFhvUjJ2aVRDNFM0OFlxcF9HZ19PenhvQTVMdTdQMzlJYTE3WnFmeWNTRXZfdHhYY3c1cDdUcTJnaWVPLXlGcGNxdmUxcWFQWDNqcnNBaEFRVmpPN3hULWxPaS1PWHp0YUNzWmotREx0dmExV3lNNnYxMkNJQjRheFBqdEhETFJZSng0VThRaHdjOUt5ajJsQ010MHpIdEIxR1NFS0U3dllGdGx6OG9jZ3U1cmlCUWJqSkZnX29JNmJmWUFQQVRwbHNu?oc=5"
+   "o": "Estrategias de Inversión",
+   "t": "Elon Musk prepara la fusión de Tesla y SpaceX para antes de Navidad",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUdaVHNpZ1BKcUZwR1pFRks5SjEwSUxPc0gzMWx0WnlIMnBybnRiRVppYnYzRkFrTm9FVFdjX1A4MGlWQmhPbDgwRUtaREdmWndFUk44NVoxZC1yby1Id2pCVUMwWTQ3NWtFYUdabVRYaGhPcjViRXo2aW1OMHBwcUVZYnRJOGh4QW0temVVQkplT1liQ0lCT0lUUGtLd1Etc1hBV18xVENZaG82OW5QdWwzOWU4TEE5X3RXRUhkcGdUUdIBngFBVV95cUxPVmM0T2s5NlNyOFBCcXlJWmNqTTFySVR2RDA3cEhBTFVQWkFjZDhZTGlNNkR0TWVvYUlyX1dNbk05VVlGX2NYX0liWmhVSk5lSG01UC1yZ0N6R1dERE1UR3B4bFh5Vl9oSTJiUm1jS0MxMF81eERTNm9VdExIU2dJNGNHUWRERzRQVFRRN2J1YkFQU0pHeklKb0VMeFh4QQ?oc=5"
   },
   {
-   "o": "MarketForces Africa",
-   "t": "Wall Street Mixed As OpenAI Misses Target, European Market Firmer",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcDhBQXNQbjU3NC1kMWREcGVtM3NBdDlRU3FlbDRLUW1GdlVobUJNQ1pZa040dlhaQ244bFAyU3VLd0k0NzRyZjJLa1BZWkdGR2lLQk1aUlZFcnR4dVM4QkFYZ0ZzTjM5SzdhN2h2bUFQY3pkV1Z2N2VrRlk0UDQ5ZGhKSWZEMExfTDBUN2RRQTI0UEYyTkE?oc=5"
+   "o": "Estrategias de Inversión",
+   "t": "Elon Musk prepara la fusión de Tesla y SpaceX para antes de Navidad",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeUdaVHNpZ1BKcUZwR1pFRks5SjEwSUxPc0gzMWx0WnlIMnBybnRiRVppYnYzRkFrTm9FVFdjX1A4MGlWQmhPbDgwRUtaREdmWndFUk44NVoxZC1yby1Id2pCVUMwWTQ3NWtFYUdabVRYaGhPcjViRXo2aW1OMHBwcUVZYnRJOGh4QW0temVVQkplT1liQ0lCT0lUUGtLd1Etc1hBV18xVENZaG82OW5QdWwzOWU4TEE5X3RXRUhkcGdUUQ?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "OpenAI no alcanza metas internas; Bitcoin cae: 5 claves en Wall Street - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR21VQkwtb1ZROS1EcUtqcTBIdDFTQ0xXR1gzNm1FQ1pwS1JTZlF2d1hDWWlxbThfYlNlOFRaT2o4RFBTbEFURXBmd3N4R3dfSWw4N283Z2poSWl5R0tXdVlmbnR3RmZPVHJTZVp0MTZZMHkyZDlfeHVqc2kyXzJDV2tCUnBPMUFjQVpEWVlIYnFtR1VvYnJlamo0elVQUFRCUUpLSFMxbHZiY1AyZjRiUWdjVDVMR21OWEsw?oc=5"
+   "o": "Estrategias de Inversión",
+   "t": "Elon Musk prepara la fusión de Tesla y SpaceX para antes de Navidad",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmM0T2s5NlNyOFBCcXlJWmNqTTFySVR2RDA3cEhBTFVQWkFjZDhZTGlNNkR0TWVvYUlyX1dNbk05VVlGX2NYX0liWmhVSk5lSG01UC1yZ0N6R1dERE1UR3B4bFh5Vl9oSTJiUm1jS0MxMF81eERTNm9VdExIU2dJNGNHUWRERzRQVFRRN2J1YkFQU0pHeklKb0VMeFh4QdIBngFBVV95cUxPVmM0T2s5NlNyOFBCcXlJWmNqTTFySVR2RDA3cEhBTFVQWkFjZDhZTGlNNkR0TWVvYUlyX1dNbk05VVlGX2NYX0liWmhVSk5lSG01UC1yZ0N6R1dERE1UR3B4bFh5Vl9oSTJiUm1jS0MxMF81eERTNm9VdExIU2dJNGNHUWRERzRQVFRRN2J1YkFQU0pHeklKb0VMeFh4QQ?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "El descalabro de ingresos de OpenAI expone un salto de fe de $750 billion",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUUyaXhCR1ZfRTNONi1XQk5Xa185WW9jdEZsT3JKejZHSncwMWJmbEVFZDItOGZtTmV4VFRrb21zVDI0OVVLM294U3E1a1JCUmpLNW42alJtWFdIWGxrczZQdElpVFc0aEwxVHBLRlFGSzlsbUtfcFpnaGVjR19ObHhFd25hcjJxRkU5Z1FCMlhwRWNGbEFHT0drT2pzS01LRWltSmk3VWJtNVNGRHlvUExVOXRxQWdFeWRmWVBB?oc=5"
+   "o": "Cryptonews.net",
+   "t": "Elon Musk: «Tu bitcoin está seguro (por ahora)»",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0MjM3OVdJYXBFMmpYUFFZSEtSZVQ4NldRNFNOWHJsRWlpYVVQdnhjdlZtWDJKTUhMU1M5V3VqaWI0c3piWmRWVmdjOFRNTXhqdFFDSWJaQWZuTjRE?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZC05dnpQRHBaaVdEQ2dMLUxmd0FXaTE1OW51azY2dlZkdkJvRGZfbjBsSHJSemFqTXFadjRnWGhFOXZvSXA3SENXWEQtVUQzYWhnaVJUV2hmNktHT3F1VjY5d09kLVRvQnNXdkxvampqUTNMcVdrbVJvWl9MWTJYQVNRQzJPaFM1ekhoTHo3b0hpQm1BTDZPTEdxeU5RMzZOZzR3VHVYWEJzNGg3RFNSaXRqSmFBdC1uei1pMWdTcHpkb0hxMFpvNnh3?oc=5"
+   "o": "Elplural.com",
+   "t": "La fusión de Tesla y SpaceX podría llegar antes de los villancicos navideños: las compañías de Elon Musk aceleran el proceso",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOU1ZYZDhTaFgyMFAwSDVuczFNZnNGcXl6aU81ZGdHazh1VXZyeHktVUc0NWxOSG1Idk9ZRjhjTTJpVGNYSjZFUjhualJrTmx1Q3ZJRkxSbnQ3MlZtSDFzMHlOWGp0cW1DaW5xX3lMUDFtMHIzVklQQWxMb2RVcjNMNnNLc1hadnhxRmIyNks0Sm1mZ0lQVDJMOUVtcjZVT1pBV1NQWlRvQ3p6NW52dkRoTExzZGlja3dYYXRCbC1zNTBIS1F5VHhQNDY1eUtVSEtncnNZaHVmRklSZ9IB3wFBVV95cUxQYUhQaVpvcDROLW5oUkZUaWdlaTlodnMxRVkyakx0N29EZVdCY2tNQzRobDBkQnhvTk1XMzZSdFkwNXNQNmVnTnNxU3A3T2lKQTNDV0lDcGJBVFlTTUJnajl2Wm9iU2l5YVRjN19sSzZrLXAxc3NYdXJ5TzQ5aXpkNDRaN3JYR2llOS1remVTOVlKTmJMV3pIZkpXaGdRUE9PX2VheEczeldLWncxcE9ETEx3bFNuMFo2T3U1YmRSa29uaFRycmRjWUJfOXl2QVI1NHZLNUd1RXRLNUNkVWp3?oc=5"
   },
   {
-   "o": "Incrypted",
-   "t": "El cifrado RSA-2048 se mantuvo intacto tras los descubrimientos de OpenAI y Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbVNYbENhX0h6Y2daZ0lsSVN0bjVISEJ4Rl9MQ3J2Z2VJTXZrYXI4VTFSM1ktcVRRWERTMUZYdHN1WG5NRUdFUjVORzZuOUdtYndNczhBNl9JS0Q3emJrQVhGVkdMX2xmZGExeG9lYkNVVFgtVVZNZWFrWXlJdXB3UGhZWHJNblV3SlMtaWVHWnpZRUdPYkFTZ2EtLS12MlNvOGhlRXVTQWdzMzd6NXhlSQ?oc=5"
+   "o": "شبكة تواصل الإخبارية",
+   "t": "Elon Musk Just Delivered Some Very Good News for SpaceX Stock. But There's a Catch.",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GZHAyakp4REtVZDdWd3MzTDROMVk0MnhZb05yVTBVa1d1b0dpZkR2d2lQVVE4cmdweWc3UmxpZkoyMkpLdGRyOTV6d216WW1ubWJz?oc=5"
   }
  ],
  "en_espanol": [
-  "OpenAI no alcanza sus objetivos internos; Bitcoin cae",
-  "OpenAI da marcha atrás y mantiene el acceso de Cursor a sus modelos tras pactar con SpaceX",
-  "SoftBank cae hasta 10% tras informe sobre dificultades de OpenAI para cumplir sus metas de ingresos",
-  "Las tecnológicas se hunden por el frenazo de OpenAI: sus ingresos anualizados se quedan 20.000 millones por debajo de lo previsto",
-  "OpenAI no alcanza metas internas; Bitcoin cae: 5 claves en Wall Street - Investing.com México"
+  "\"¡Salva el Cybertruck!\": el grito desesperado de los accionistas de Tesla que pone en apuros a Elon Musk",
+  "El Tesla Cybercab está a medio cocer, pero la marca comienza sus entregas para que Elon Musk gane una apuesta con un youtuber - FCE, noticias sobre coches eléctricos, movilidad eléctrica",
+  "Elon Musk: «Tu bitcoin está seguro (por ahora)»",
+  "Elon Musk prepara la fusión de Tesla y SpaceX para antes de Navidad",
+  "La fusión de Tesla y SpaceX podría llegar antes de los villancicos navideños: las compañías de Elon Musk aceleran el proceso"
  ],
- "investing": [
-  {
-   "t": "OpenAI no alcanza sus objetivos internos; Bitcoin cae",
-   "link": "https://es.investing.com/news/economy-news/openai-no-alcanza-sus-objetivos-internos-bitcoin-cae-3953254"
-  }
- ]
+ "investing": []
 }
