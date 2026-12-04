@@ -1,89 +1,60 @@
 {
- "ts": "2026-12-03T15:56:31+01:00",
+ "ts": "2026-12-04T05:25:15+01:00",
  "fichas": [
-  "anthropic",
-  "nasdaq-100",
-  "wallstreet"
+  "empleo",
+  "ia"
  ],
- "medios": 41,
+ "medios": 7,
  "normal": 0,
  "red": "investing",
- "titular": "Anthropic sube un 7% impulsada por el cifrado poscuántico y el Nasdaq-100",
+ "titular": "+107% desde su selección: la apuesta de IA en servicios tecnológicos se duplica antes del informe de empleo",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVhJUDNiOXpCcWVIY3VSRWZtS3R4R2VsZDFjZU1Qeng4NVJBNDdDZ24xX2REVGNnTHhobDVTamJRVEZ2MDNaVTB0Y0FRYXJzN2QxMTRGemNnUUt5MVNCLWFobkphandjMzNPbnhtMzlheVN3MzFkNXR5R3JPU0pfZ1hKRWk2bVhNT0hzNVoyLWtCOXU0aV96bnRHd0VzbVZpMS03ZGRnUnhaOFAzZlZseXdybVEtdEp1eE9mZm50elJENlFpYlE?oc=5",
+ "link": "https://es.investing.com/news/stock-market-news/107-desde-su-seleccion-la-apuesta-de-ia-en-servicios-tecnologicos-se-duplica-antes-del-informe-de-empleo-3953010",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Anthropic sube un 7% impulsada por el cifrado poscuántico y el Nasdaq-100",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVhJUDNiOXpCcWVIY3VSRWZtS3R4R2VsZDFjZU1Qeng4NVJBNDdDZ24xX2REVGNnTHhobDVTamJRVEZ2MDNaVTB0Y0FRYXJzN2QxMTRGemNnUUt5MVNCLWFobkphandjMzNPbnhtMzlheVN3MzFkNXR5R3JPU0pfZ1hKRWk2bVhNT0hzNVoyLWtCOXU0aV96bnRHd0VzbVZpMS03ZGRnUnhaOFAzZlZseXdybVEtdEp1eE9mZm50elJENlFpYlE?oc=5"
+   "t": "+107% desde su selección: la apuesta de IA en servicios tecnológicos se duplica antes del informe de empleo",
+   "link": "https://es.investing.com/news/stock-market-news/107-desde-su-seleccion-la-apuesta-de-ia-en-servicios-tecnologicos-se-duplica-antes-del-informe-de-empleo-3953010"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Anthropic sube 7% por cifrado poscuántico y posible entrada al NASDAQ-100 - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY2ZlaXVoeUJJQnlNbl8zU0IwT0JVR3F5dU1tQW9wRWF4cXF2TnYzeVN6ajFlMElGSER2cjJTYTZyRUJwQlBEUDFLTktaeEFQaTA1bTE2TkRPb0FyM2VsWUczc1F6TkFRemtZeGR1WVFkQzZIM2dYU3UxMFFSWk1DZ19jNndzbjhGamZUdmJ0b2xvZ1BVUGdLekViS0FaT0ZkQmJvMXk5Mzh3Z0pHWDctX3FXczZGQ2VtLUI5MXBjdGhFck5yZ1E?oc=5"
+   "o": "Business Recorder",
+   "t": "Gold eases as dollar firms ahead of US payrolls data",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGtfOTk1LVdqdkk4U3pHMjZUWTFlZkxHLWZyWHJITFk5cTV6b28yN1lobWJXS3BhMzBRbWlDWHFhMVhJMjhfUVdvTXJvSGM5YUd2MGp3X2ZoMTg0Z1JtbWtzeXlMemE2dW5nNlRXUmFGZ1JSUFFWSmpTcEFBUHJyaWMyakktRVU4dU9FdjdHbHJPVU9kTVp30gFWQVVfeXFMT3ZhS09DTGxWLVVKRXdCZmJxeW81NHFCRTVYQkxiQUVfSHdQN2xJaS0wVDlhM1I0UGhIcnpZTkZtNVhWcEhDNkZobmR6NW9RVUthUm1KSlE?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Anthropic jumps 7% as post-quantum encryption push, Nasdaq-100 hopes lift shares",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWV9KblctNHBaZVVyLVk3akc2REdDQWZYd3djWU11ZUxCamtQSE5SbXQ5RjJ4WmhlLXVJZXJvZEE0SWV6aC1vWHNIWm53MktVLTNlX1k4VHlkTy1jSklUMGY1SzNWbjZNVUxhUUNqbkk5WFZPc2VLaHplblZjaVF1dFlvLVZjNThydFl5clNVdHNUMmNPVFBzS042cTRWbG5Ic2YyUGN4S0cxZHExUVcycERFQ0tEWnZSdHZRYUhqem40LWoyTTB1dHgwVDhBdw?oc=5"
+   "o": "BitFinanzas",
+   "t": "Informe empleo EE. UU.: qué espera el mercado y riesgos",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb0dwaW5mSDdVSTMtNGdvN3YxZGlCVnRVYWx6SlpUamtjOGlGeHFlemJ6c1VwTV9rSE5mZ01TN25HRU52NHZNVGI2VVVadHNPTWZGMlF0a3dsdlJVUDdIOE8wdWhVQndheWsxOFB5aGNabEtSRTRMek9WdTd1TmF0eg?oc=5"
   },
   {
-   "o": "Seeking Alpha",
-   "t": "Anthropic plans to open new applied AI lab in India",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY1g5WWtTYTFKMWxMRUNXSlRrbVA1dDNJWHJpVmpsVFRMLW9nOGYyeTIwLUctY204RmdqQTI2Rm5pZGVUSDRqQzVpQ196Y1lOU0RlRUpfcTh5NXdjMEtzVUZYMDIxLTFwWm8wc281M2QzSDNPWjRuc0hCWmoxZmE0dXhiWFRBYW9MZEdYeHNPVm10cUU?oc=5"
+   "o": "FXStreet",
+   "t": "Gold Price Forecast: Can Nonfarm Payrolls confirm bullish reversal?",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0FUcWUtdGk2Nm95YnNfZ24xUkVBMG1DaVFRVzkwZ01zUl8tcG92LUo4X3BkVGZsUENZMnZ3RkJNWUJ1Snd1Y0VaTmVEc0hCR3BTeGRlUW9UM1RYbzdXQnVmelo5NWJOZEF2VExIeUNad1JPT2ZxRk51SlpWM09ia2xVZS1xMU5uM1lGV25idC1nWldvdnBJRnJ1bHh5YzBJWXF0MnE2d0piTGt6UXVWX1ln?oc=5"
   },
   {
-   "o": "The New Stack",
-   "t": "What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CSlQ0U3RYbzRwSFh3WWY0bEtmdk9ONDZOc3Q0RE1IS2lwXzVXLWVUZWtzcVl4d2VPRlpDZ2kxU0dydzcxRDhaZ0N3T3Q2VnhUOUZYN2xlS2xVMnR2MVE?oc=5"
+   "o": "Vietnam.vn",
+   "t": "Unemployment claims hit a 57-year low, giving the Fed more reason to raise interest rates?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQzBhUmp1RzBaOFhDUkplQTBvUmFlbzVId1kxRlNLYkdab1NmdHdOSS1JQ0prTEdEdklBQ0haSG1PWUFIRFBZbWNkUkM2UGFILTcxNHZuZUlUQjBrd05VVjNNcFNnREVaeFFIVUJXSWZvdmR3SHBoRktaRHg1OWdxcDF6ZWF0WXN5bTAyTzFkbnhmVDlUeXlmUnA1UFZ0MmlkemIxNFd3?oc=5"
   },
   {
-   "o": "mobidevices.com",
-   "t": "Claude entregó datos de un usuario al FBI tras una amenaza de hacer estallar la oficina de Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTZmdRMU5yMXR2bDB3T1k0X3Q0QUlub1RZcGVnQW1hZ2g0TVBHT1ZZSEEwZzF3N0xXZnNFcXUtaDV4LVFWdnFQYmNaX1J1OGhicjR5V245RUNJTkZ3b1JLcTM3R0ozc3Y4?oc=5"
+   "o": "Bloomberg",
+   "t": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/yen-risks-further-slide-as-payrolls-loom-after-us-japan-talks"
   },
   {
-   "o": "NVI Noticias",
-   "t": "Descubre Anthropic nuevo riesgo para la seguridad digital de la era cuántica",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSnR5YlZGV2JjVFZadGpPZUJrN29UeGxaaWVXdXd0WWp5WWdaR2FGLTdxakswN21ab0pTV3hJN3pZNUp5dV9zWEhzYzJ0MXZ4VVRqVzRtREZ6dHdJQlZ0WkMxdkRtQWdhenY2ZE1HYmo1RXRkdG5CVEJlVFJ1TzJhWFl1b0dDMHJ5RDVPX1R5RzZLZU5mWldlOXFFOEt3bzFRWEF4WG9Ec0dGZDMzamY0bGtCWHk0Ym5Xd0RCS2hTLURiV0k?oc=5"
-  },
-  {
-   "o": "La Veu Lliure",
-   "t": "Estados Unidos, OpenAI y Anthropic alertan de que los sistemas de protección de internet están en peligro",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNUhVTVRVajhiak1SWDU3bUNlbDgxb2dsdWp0bG5YeFZtbkZuMV93UlJhbkp0Z3FMSWY4MlZZSU5SZ0N1eEkwZHBVa00yZ0lVVmh5LWJ3T2RoZ0xPT0dtZDB2aE13TnZYM1FjTkVKZlRuc3RUZmppRU1PRTBvbDRPSGdwZzNYdlY3UU45Q21xZmFyVjhEbllLOXJWUkYwbGJLZC1XZzF5dGV5RVk?oc=5"
-  },
-  {
-   "o": "SRN News",
-   "t": "Anthropic to launch applied frontier AI lab in India in early 2027",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbHhDV1FBV2ZzRWM4LUMwMVdmb2dMMnVrNDlCSnZrRkgzUnZWRTNKaUlsSkFtemk5YnRBcm5nOFpHVGJTOUEtMFUtaVVUNWo4ZXczNFdWb1JOOGlhSHdCVVljTE4yTlhJbVVodEM3WWlxYWs1b1c4b0h2QXd1aV9ZTGw1LXZuaDBoOFRzQnN5THA?oc=5"
-  },
-  {
-   "o": "Récord",
-   "t": "Google, Apple, Amazon, OpenAI y Anthropic alertan por la IA: piden acelerar el nuevo cifrado que protegerá internet",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQVnJlZEVTQ0ZhckVxRXlUdkx4bXowT2tMZlU0dWhBcVkxb09wMEJLU29WdGV5LTVIMGpZT2tJYnFaQnNoaS02ZkQwRFhoa2RqUk5sb1VfVnJVY3BIRG55U2NuUjRfS2EyN01ROVY1QmFhWmxXVHUwLWNqX0xnclVKNUhkYjhCQi1DLUFCdUFHM0FOZUZqYVVMWDR4eTRPR3lKNW56azVnSVNFOGRTaFI5X2pfZ2NIVDBGWEF0UHBoMmlzZmFyU3VseWdFOWN6NGJHQjg2ajFrNDdOeTNLQ1Boa3otV3Vzak15VnZqTFBMOUVfOE5sTThodGVB?oc=5"
-  },
-  {
-   "o": "9to5Google",
-   "t": "Google, Anthropic, OpenAI, more back joint statement in a harrowing push for upgraded encryption",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWi1RM3I2UVpHdW1MTm1lbUM3VGFsNjMzOVFtcHdmdDlhOFJubGdVS0ZGeUFEUTVlTWxTY2FNMWtLM2dkUUFpbDdEZWRsVkFSYW5rWUhva08yemtOT3FybXQ2X0swdXNCaWJwckpkWHZZb21YRnZtMUxvMVFsdHdCOW42Ujg0REZ3X0FF?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Anthropic to launch applied frontier AI lab in India in early 2027 By Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3UzMGl2SDlDNENKdkUtcU1iWXNGZk83Yng2UGZEVGpVaEVBZXgwNEs0QmNCM3hhMy03UmhaX3NKRXNGVWdoLTVoTTRzYWpkblpnTDd2bENPVWp2QUZUSk1vWjktNmEzY2xCNUYwR0RKa0NRelBwcmtBS3hHQl9JSXJKT3FDclJCUXdxLXBpbERhNzM3bWxydnVVazFjR2lFaDJGVk1oQXpMWnZzSUZmSFdDQ2tCNUI5VU94U3BEWk8?oc=5"
+   "o": "Bloomberg.com",
+   "t": "Yen Risks Further Slide as Payrolls Loom After US-Japan Talks",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUnlteWlFcTdDZXpFZXZGc2lZSE5tOGRNbjBkcWVHU0VweDdxdEVDLUZnTnRaYTNTYzhCN0dMLTZrbWlBTGk5NTVJT2dWRUQwRG14VWlBdVJhQnZXQ2duQ1A1dGgwc1hKMkJONE9mMm43U0RSTVo5TTVSb085bDdqZi1UQVJ1eXRPNkxmWkdBOFN5dC0wc1dyVnY2eHV3bXg0bUNYbkJldERFVGNoU29seFl3?oc=5"
   }
  ],
  "en_espanol": [
-  "Anthropic sube un 7% impulsada por el cifrado poscuántico y el Nasdaq-100",
-  "Anthropic sube 7% por cifrado poscuántico y posible entrada al NASDAQ-100 - Investing.com México",
-  "Claude entregó datos de un usuario al FBI tras una amenaza de hacer estallar la oficina de Anthropic",
-  "Descubre Anthropic nuevo riesgo para la seguridad digital de la era cuántica",
-  "Estados Unidos, OpenAI y Anthropic alertan de que los sistemas de protección de internet están en peligro"
+  "+107% desde su selección: la apuesta de IA en servicios tecnológicos se duplica antes del informe de empleo",
+  "Informe empleo EE. UU.: qué espera el mercado y riesgos"
  ],
  "investing": [
   {
-   "t": "Anthropic sube un 7% impulsada por el cifrado poscuántico y el Nasdaq-100",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVhJUDNiOXpCcWVIY3VSRWZtS3R4R2VsZDFjZU1Qeng4NVJBNDdDZ24xX2REVGNnTHhobDVTamJRVEZ2MDNaVTB0Y0FRYXJzN2QxMTRGemNnUUt5MVNCLWFobkphandjMzNPbnhtMzlheVN3MzFkNXR5R3JPU0pfZ1hKRWk2bVhNT0hzNVoyLWtCOXU0aV96bnRHd0VzbVZpMS03ZGRnUnhaOFAzZlZseXdybVEtdEp1eE9mZm50elJENlFpYlE?oc=5"
+   "t": "+107% desde su selección: la apuesta de IA en servicios tecnológicos se duplica antes del informe de empleo",
+   "link": "https://es.investing.com/news/stock-market-news/107-desde-su-seleccion-la-apuesta-de-ia-en-servicios-tecnologicos-se-duplica-antes-del-informe-de-empleo-3953010"
   }
  ]
 }
