@@ -1,79 +1,73 @@
 {
- "ts": "2026-12-05T11:45:00+01:00",
+ "ts": "2026-12-05T15:44:51+01:00",
  "fichas": [
-  "fed",
-  "ia"
+  "oro"
  ],
- "medios": 12,
- "normal": 1.7,
- "titular": "AI-driven inflation pressures Federal Reserve on rate decisions",
- "medio": "Crypto Briefing",
- "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTJoblZKV0RqNlV6MS1DTllsZ1JBaXFtU051V2FnTFpzV2w0RUNtY1h4WEVHTW5aNXBrdVBFZU5IUHl0akFGMmNyYklFd05RZFd6R29PUklYTHRCQ1haZjRHemRXRkNCZWJBNll0VF9WSHV0aDA2WUNkaHN1Uk4xeExZRkxBVWdpYTM3TGdENXAtUXRaUEE?oc=5",
+ "medios": 6,
+ "normal": 0,
+ "red": "investing",
+ "titular": "El oro sube un 2% y extiende su recuperación tras un inicio negativo en diciembre",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/commodities-news/el-oro-mantiene-ganancias-modestas-tras-datos-laborales-debiles-en-eeuu-3951200",
  "titulares": [
   {
-   "o": "스타뉴스",
-   "t": "Federal Reserve 'AAA 2026, Look Forward to It' [★Photo]",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FR1AzeExuV3lzMk5nSlpoYXdqUGU2bEg0V01UUjNqbkREcGF1X0VfaEFPREdxUnc1eWxNaWJmQkNQTENmSzJ3LTNYYXd6cTNjaVcxZlhVV2ZDLXRKeU41MmZGcDV4NzJwcUFIcmsyZm1oMFFiUGcxSg?oc=5"
+   "o": "Investing.com España",
+   "t": "El oro sube un 2% y extiende su recuperación tras un inicio negativo en diciembre",
+   "link": "https://es.investing.com/news/commodities-news/el-oro-mantiene-ganancias-modestas-tras-datos-laborales-debiles-en-eeuu-3951200"
   },
   {
-   "o": "El Confidencial",
-   "t": "El bitcóin acumula una caída del entorno al 40 % en el año afectado por la Fed y la IA",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONGlOMjFhOF9SMXNDNnJwVndtbHJPdXJDYzgycEVPdEJBS3JlVTQ3eDNwVG9EbjlfZTJJdDRrVWdTUVctNEZHSWxxaXMxOEg1ZVVlN3VmS25GcW5vY0dCN2FmNkVZbjVGLXAtUHRnVV9oRjJDZEFuY05EVDh6aGl4MElhZmh0c3VmSldPSFRMY0s4T0VEVUxJSWV2bjBtQXVO?oc=5"
+   "o": "Traders Union",
+   "t": "Quantum encryption warning jolts crypto, lifts gold and cybersecurity shares",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLUljVXlPcDM0elVBT2JtSVB3S3luRkt2TW5Yd2w2SUQ0UzNtTEtYT3QxdG1qalVJUkdKTXJBU0V4a0pnRnBuN2doUWJ2SWpnYzBBWlQydGtnMm1UTVZvTlBFLTlvRWdYM25fWDhtMGtCRDJ0czNjV0Z3QUwxN2k1eU1Qc01KRGFQNE1VU09sanlRLWNuUmloYWhiSURuWUtJYjU4SXE4cTFZSktPcUw2T2Y2SVFrakU?oc=5"
   },
   {
-   "o": "Post and Courier",
-   "t": "Fed rate hike seen next week, with two on tap in 2027",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXNVSjJSZXZkcmlhYVNhYkdHQkhBa2pFQVAtdFVzVFFZNE03M0tVdVJsOGNWRHJMQUhJYmhJUGVwdVVBZFdQUmNyUVEtdVZHQl9VNm1JYVdrLTlweVU1UHVGMjNkQVNHdHk3bVgybzRZUTdZWTJLcjBGeThjZGFLdXdPWmFFTW1hUEg0WXVvZnE5T2NZS2ROR2l6ZGlxRHhjQkpJUFpRc2NlV2JZS2dIci1PakQ1bUxWMFhLTC1xWDJKOUtKdVJyYXFOSXdSX3FvTzJhSHdOYkE1RGpTR0FlRERpN0k3Mk9qZVN3?oc=5"
+   "o": "Kotak Neo",
+   "t": "Gold Rate Today in Bhandara, 05 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10OXRvNUY2RHlyRFVJZWpkZ0hwVW9sbGtMRlRJQTlNaktpc3FLbzNxZXZ0Z0lUQTRVR3YyMGljWGZRM3YwODJZSEpDdlktSEhxQ1dVWkZUTVhaWXdiU2lXVHV1SkYyQlRCNTFWXzJ6aXdkdw?oc=5"
   },
   {
-   "o": "Crypto Briefing",
-   "t": "AI-driven inflation pressures Federal Reserve on rate decisions",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTJoblZKV0RqNlV6MS1DTllsZ1JBaXFtU051V2FnTFpzV2w0RUNtY1h4WEVHTW5aNXBrdVBFZU5IUHl0akFGMmNyYklFd05RZFd6R29PUklYTHRCQ1haZjRHemRXRkNCZWJBNll0VF9WSHV0aDA2WUNkaHN1Uk4xeExZRkxBVWdpYTM3TGdENXAtUXRaUEE?oc=5"
+   "o": "theopenpress.in",
+   "t": "Gold Rate Prediction 2027: Will Gold Price in India Reach ₹1.50 Lakh or Fall Towards ₹1 Lakh?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbzhIbDhoOExVbmNqZWk3NmVnWEhLTFFnSEZaRnJCLVh5c3NSU2V6QjRYNklQazcwMFg3Ny0yZElDWllFRGR6NDFZTlFxTUZUOEJyT0owMURodEllbURaTmI1R2ZUUW9JaDFYT0tzbld4VXBTSTBkMFEyTnNUZExIY3NJMXBMd3Z5SUE?oc=5"
   },
   {
-   "o": "Simply Wall St",
-   "t": "3 US Bank Stocks Value Investors May Be Overlooking Before The Fed Meeting",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1BXTVFjTFNtMHpNN09YcHppYUpHTFlvalZHSmFZaFVidkx5QUFMRER0ZWNtblA0TU9lWGZ2aU5hZWxrdjA0RUcxbkhBN3BmWE8tOFd1UXBfLXVlU3BxVS1OdlRPMDU5a0Q0NlJ2RHlnUUxFaXItSU43bFNaellvV3NCNWFlVVo2SVA3MjZGTVYyOUhiYmxoVHBNQnUycF9hTmZ5Z3dYc011UGtjQTJ1Y29kOGFkTDZiX0ZTZtIBwgFBVV95cUxOTmxoa2E5eW1aQW1sN0k0U1pSTFRpWkVmaWZUSDBzaHFRa0tRMzQzcFBMYWd2eDFKRWRRVkY3T2ZoR1NHQnZrSDE3aUl3anI2SnZqS3B5OVlqaHVSYjBJeGhvQlJkdHZoQ1A4cnpUYnA2NHlQVHpZLVR5TjJfaHBTUnBTN2tuZ2t2Zjl3bnl1MktCRDZpZU9EdlA5RUQwZXNGRDdRMmNNaU1OelZGV3BPNVRjY01qUTRMTVVHbEFtS29LZw?oc=5"
+   "o": "Kotak Neo",
+   "t": "Gold Rate Today in Meghalaya, 05 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yVWFqOXpDNVFOSVdScmUxelNwNnJ2S05hQ2NtS0ZSUTBHTUMxTFpwazVZRmVMaHplcktBTGxwRmRFREM1OHdmRmI3V0FFdWtKQVo1bHpiWUJLSVF5TFpmb0sxTThudC1CNHd2blRseTlId0U?oc=5"
   },
   {
-   "o": "www.tokenpost.com",
-   "t": "AI Investment Raises Inflation Questions Ahead of Fed Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDcU95M1ZUZjdlTDJ0Y3VMQ202UGFzTnBBakJoMXpPQmx4RFJLQnlqUWlwbjdacTZ6QjJ6ZkJFWk5FZ0U3VEF2dXJRWEEyRm1Tc3BQT2NDN3duVUU?oc=5"
+   "o": "Kotak Neo",
+   "t": "Gold Rate Today in Kalahandi, 05 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZWhMcFlvSkc3WnNQLUFrZk9EVjN0cDhqaXJnbzZGSnRjNDg1am5lU2p3cXlFcnRac1ZtZThtMmVxMG9TVF9zRi12MFFYSVFDMkE1WmpHbmZpWkFtaUtxUHJhUHpYRDE1SXRkMEtPRzhjbFk?oc=5"
   },
   {
-   "o": "BW People",
-   "t": "US Jobs Fall By 6,000 In November Ahead Of Fed Decision",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnM4UVVVcGdiVncwRVBraVlsd2lNSmIzZU9zQmVWR0FiMVFvTGZyVlpXOXBQX2JTZjFGa1FZMWQ0TUxRaS1oeFhVdVZuRVVST0s5WDZ5eXo3LVVXZUZRN1dXQlhYczc4QTNUczd2cHl5VEtxYWNGYlV2czZaRml3T1lub19sWmV5dnlpOWtpaHAtMkhnR2tVSlpB?oc=5"
+   "o": "Kotak Neo",
+   "t": "Gold Rate Today in Arwal, 05 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53X3FKSk5rNjc4SXdnSWRWUlozaU9Od1RvbFBpaGZLSDRDLU1xc1d0RmZ1MU1GV1VtbEc5Zi13S2FhMlFlRE1QVmlRdkpVOWdjQ3VhQVBCak5vc2RtN3JrYlVRMkhtdU1HVlFmZERB?oc=5"
   },
   {
-   "o": "Fortune India",
-   "t": "Banks, gold loan firms to closely eye US Fed interest rate outcome Dec 9",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTZsWW5lclk5azN0YTBQLVl4QnBUb05ubWdNZHhBd3Juc1F0WEppVkFlcGFJT3haeUdmRjdjblJaWmEyeDNQME5FV0ViQklwUk93V0RhelVoZWFyNVA1OWppcU4wRnZMLUJKSjEwZjRfTFM3dnl2ZjlsV1R5VW9UeXMtVWh3RTdMbDk4NXdqODZNVTRKeTduNGtESVc1M2x0WlZiV3NCX0pVTEUxUEtuczJ2M0VQZWRjbU9iUEN30gHLAUFVX3lxTE5sNmlKbzBiemdhUXFmejFOMTJadThsUFBtMUROemZUQkJFNjlFcmM2UWMwUWoxXy1xR09OendjcER4OUNDeVN0VjFCTm5MRnc1TXc0Mi1SNWo5VkFwNkxETWI1c0pIMkduZkRvY1dkSFY1ZVZKRWtOMk9OSENOTkFReE9fZGoyd0lZdl9DdlhtTS11bEFVdDNrWC1jWnhuRFRzN1k0a2JrVUFwUTlwNHRwY2hEbExFYjBKeWJGb3ozRGhKeWxZWGc2YzRr?oc=5"
+   "o": "Livemint",
+   "t": "Gold price prediction 2027: Can MCX gold rate in India reclaim ₹1.50 lakh or fall towards ₹1 lakh? Experts' views",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSnB2cFN2YjZhcXljMmNwUUZmOHdxTWdOTVZGMTBucC0zdWt5TU5nYmZUdGI4NXYzaURGNEZsQmFHcGcwc0dKc296ajFBN3dkUDViZVpkaGhWMEQ4VUlkZUI3ZWV2VEdLRFJiZ2g4Q3JPQUw1VkZNa0dMVlptNWJ0UXc3ekdxUEhwcTM0bFpYOUNtTGtBT2R0c0NGLWt3QThRSGdhbGRwNDdPbXQtVTViVDBjbjBBZVRlMUNaY2dTc0lfOVhaN0VPZGVLUWFCenhhNjlHeExKT0VJUDR5bm9CQ003SzUwWVgyM3ltekhPZzl3OWpzUWoyOG5FVVBkcW1hdnUwazU1UDVZQdIBjwJBVV95cUxOSlRuVnBUajlVSnJBZlZuYU1kaXdiejNPVFpnaU1sUlNhdGhsWG1SQmpXeURBU3czMUFaY19Pa3V1WGhQbGhraW9BeVRKdm9CZW1MOXlxQ1ZlLXlKU3VvTjVFeWR0WkhGYXo0eEl2Z1BlLUJiYjRtclNNc2FSeURvQ0t2Y1BtMG1lbU5LLUtmRm4xcmZNUGlDX3V3ZUlmaXhMTFEwdVZOaUc2MjFTeElGUDRFTjlTWTRwZnE1bUpUX2hDT2VNa1ZlTVpoTktncHlVLVZBOFpWVFl1Tkc2Y1RWWnJ3eFpfVDJvRFNoRi1LTUMzMVpuT01ZTF84aXNYLWtxcGRYaVY4U0t6OVIxRnFz?oc=5"
   },
   {
-   "o": "Robin J Brooks | Substack",
-   "t": "Why the Fed Is Wrong to Hike",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91SEFDVVBzMHRJd29la21jR21ibXJqNTFkR3NLaU9FTTd2d1lnTElWSWo4N2lSVlVYY2NDazV6b1BHT3h6OVVrRXZQQzAwNnVjcmlhVUd3Q3VsTjFzQlhDT3ZSMDhWUWs4SkRhSlRPbW5Ndw?oc=5"
+   "o": "Kotak Neo",
+   "t": "Gold Rate Today in Nashik (05 Dec 2026)",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wdmVKSTF5bTdTWVVMUjc5NDRBcEU4Qlh0VHl2b1VtOUstZmJ1R3dFUDRYaG54dmRsZHUwZ0RiUWpEckl4dEZrZHo4czdjNUxTS2NzcEZDeVl4bHFPd1BHMWY3YlJaakxIMHJDdTl3UQ?oc=5"
   },
   {
-   "o": "FundsPeople España",
-   "t": "La debilidad del empleo enfría las expectativas de la Fed mientras la IA vuelve a agitar los mercados",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeDJCMnM2ZlNwNnBXc1dfRUduMUdsUXBYb1QzS1o4SnJ0TElWaG1BakNJTl84T3VFTS0xTklIT2tZcjRNZmNtRk9xSDRPdXV3eHJsRzBaeHlDWnczVzI2c3dncmFMN001d2lsaXFLN3U4Sjdsa2pJSUlLQ1NOR1JSM0JYVW5TOVY4UHltTW5aZF9DWllReC1wek5NZmVnTFY0cW9pd3BoTDdLaHZiTkl4c25zQ3N6VTgtTFRnT0U1Y0E3cUUxSXNwQg?oc=5"
-  },
-  {
-   "o": "Anadolu Ajansı",
-   "t": "Eyes turn to Fed rate decision after surprise US job losses",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFhsSzRsVE9LcmhIc2xaX19yN2E5aHZRVThqdkhJNHA3b1Zlbk1IVzFJZ1JkYkpXZXN6RFlkOWRGUUY2MnZ5bWVBYWtkSUVieDA0aWpGSWJYczNUbVZQeFBnck9ueXVWbkFvV2ZrRVdrNDZobWR4SEhiUGd1WGhZQS1NdkdjOG9EeDFrZF9vTlFJWmxwRG1pbGZHRXJQZ2NSaWc?oc=5"
-  },
-  {
-   "o": "Pluang",
-   "t": "Sean Williams argues AI-driven inflation could put the Fed in a bind, threatening the bull market and Trump’s economy.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWE1YMEZRcldyUG5xTUdOSDh6ZWdEbWh4cmdFZDBNbktlclA4cFA1SnRCdkNtZDcwaV83dHlZNXp5UXVZY3dhZkl0LWxZQ09sR0Y4czNpRllHTnl6enNrV21zM1ZpakQtM0J3b0hjZHhwLXJlbWlsQ1F1OTcyM3lQeFdWQ0U2cnFDVWl5UF9WSTY?oc=5"
+   "o": "Sada Elbalad English",
+   "t": "Gold Tops 5,900 Pounds Locally as Ounce Gains 3.9% Weekly",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pM1MyWUZUcjNDUWVLdVVkSXBudUozYmRLaGRzd3dZS0hUZDBKU3Bpc1dWQnpJMVBBTGdTV1VqalJYa1RLeEVyUUhSb055aTFWSWFEcWpHMkl0Yjc4R0N3elB5b2E5anFGSk13elh6Z2ZIbEpiR1l0TzQ5TQ?oc=5"
   }
  ],
  "en_espanol": [
-  "El bitcóin acumula una caída del entorno al 40 % en el año afectado por la Fed y la IA",
-  "La debilidad del empleo enfría las expectativas de la Fed mientras la IA vuelve a agitar los mercados"
+  "El oro sube un 2% y extiende su recuperación tras un inicio negativo en diciembre"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "El oro sube un 2% y extiende su recuperación tras un inicio negativo en diciembre",
+   "link": "https://es.investing.com/news/commodities-news/el-oro-mantiene-ganancias-modestas-tras-datos-laborales-debiles-en-eeuu-3951200"
+  }
+ ]
 }
