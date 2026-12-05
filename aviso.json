@@ -1,89 +1,79 @@
 {
- "ts": "2026-12-05T02:26:13+01:00",
+ "ts": "2026-12-05T11:45:00+01:00",
  "fichas": [
-  "amazon",
-  "ark",
-  "wood",
-  "beam"
+  "fed",
+  "ia"
  ],
- "medios": 27,
- "normal": 0,
- "red": "investing",
- "titular": "ARK de Cathie Wood vende Amazon y Shopify y compra Beam Therapeutics",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-amazon-y-shopify-y-compra-beam-therapeutics-93CH-3954460",
+ "medios": 12,
+ "normal": 1.7,
+ "titular": "AI-driven inflation pressures Federal Reserve on rate decisions",
+ "medio": "Crypto Briefing",
+ "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTJoblZKV0RqNlV6MS1DTllsZ1JBaXFtU051V2FnTFpzV2w0RUNtY1h4WEVHTW5aNXBrdVBFZU5IUHl0akFGMmNyYklFd05RZFd6R29PUklYTHRCQ1haZjRHemRXRkNCZWJBNll0VF9WSHV0aDA2WUNkaHN1Uk4xeExZRkxBVWdpYTM3TGdENXAtUXRaUEE?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "ARK de Cathie Wood vende Amazon y Shopify y compra Beam Therapeutics",
-   "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-amazon-y-shopify-y-compra-beam-therapeutics-93CH-3954460"
+   "o": "스타뉴스",
+   "t": "Federal Reserve 'AAA 2026, Look Forward to It' [★Photo]",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9FR1AzeExuV3lzMk5nSlpoYXdqUGU2bEg0V01UUjNqbkREcGF1X0VfaEFPREdxUnc1eWxNaWJmQkNQTENmSzJ3LTNYYXd6cTNjaVcxZlhVV2ZDLXRKeU41MmZGcDV4NzJwcUFIcmsyZm1oMFFiUGcxSg?oc=5"
+  },
+  {
+   "o": "El Confidencial",
+   "t": "El bitcóin acumula una caída del entorno al 40 % en el año afectado por la Fed y la IA",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONGlOMjFhOF9SMXNDNnJwVndtbHJPdXJDYzgycEVPdEJBS3JlVTQ3eDNwVG9EbjlfZTJJdDRrVWdTUVctNEZHSWxxaXMxOEg1ZVVlN3VmS25GcW5vY0dCN2FmNkVZbjVGLXAtUHRnVV9oRjJDZEFuY05EVDh6aGl4MElhZmh0c3VmSldPSFRMY0s4T0VEVUxJSWV2bjBtQXVO?oc=5"
+  },
+  {
+   "o": "Post and Courier",
+   "t": "Fed rate hike seen next week, with two on tap in 2027",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcXNVSjJSZXZkcmlhYVNhYkdHQkhBa2pFQVAtdFVzVFFZNE03M0tVdVJsOGNWRHJMQUhJYmhJUGVwdVVBZFdQUmNyUVEtdVZHQl9VNm1JYVdrLTlweVU1UHVGMjNkQVNHdHk3bVgybzRZUTdZWTJLcjBGeThjZGFLdXdPWmFFTW1hUEg0WXVvZnE5T2NZS2ROR2l6ZGlxRHhjQkpJUFpRc2NlV2JZS2dIci1PakQ1bUxWMFhLTC1xWDJKOUtKdVJyYXFOSXdSX3FvTzJhSHdOYkE1RGpTR0FlRERpN0k3Mk9qZVN3?oc=5"
+  },
+  {
+   "o": "Crypto Briefing",
+   "t": "AI-driven inflation pressures Federal Reserve on rate decisions",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTJoblZKV0RqNlV6MS1DTllsZ1JBaXFtU051V2FnTFpzV2w0RUNtY1h4WEVHTW5aNXBrdVBFZU5IUHl0akFGMmNyYklFd05RZFd6R29PUklYTHRCQ1haZjRHemRXRkNCZWJBNll0VF9WSHV0aDA2WUNkaHN1Uk4xeExZRkxBVWdpYTM3TGdENXAtUXRaUEE?oc=5"
+  },
+  {
+   "o": "Simply Wall St",
+   "t": "3 US Bank Stocks Value Investors May Be Overlooking Before The Fed Meeting",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1BXTVFjTFNtMHpNN09YcHppYUpHTFlvalZHSmFZaFVidkx5QUFMRER0ZWNtblA0TU9lWGZ2aU5hZWxrdjA0RUcxbkhBN3BmWE8tOFd1UXBfLXVlU3BxVS1OdlRPMDU5a0Q0NlJ2RHlnUUxFaXItSU43bFNaellvV3NCNWFlVVo2SVA3MjZGTVYyOUhiYmxoVHBNQnUycF9hTmZ5Z3dYc011UGtjQTJ1Y29kOGFkTDZiX0ZTZtIBwgFBVV95cUxOTmxoa2E5eW1aQW1sN0k0U1pSTFRpWkVmaWZUSDBzaHFRa0tRMzQzcFBMYWd2eDFKRWRRVkY3T2ZoR1NHQnZrSDE3aUl3anI2SnZqS3B5OVlqaHVSYjBJeGhvQlJkdHZoQ1A4cnpUYnA2NHlQVHpZLVR5TjJfaHBTUnBTN2tuZ2t2Zjl3bnl1MktCRDZpZU9EdlA5RUQwZXNGRDdRMmNNaU1OelZGV3BPNVRjY01qUTRMTVVHbEFtS29LZw?oc=5"
+  },
+  {
+   "o": "www.tokenpost.com",
+   "t": "AI Investment Raises Inflation Questions Ahead of Fed Rate Decision",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDcU95M1ZUZjdlTDJ0Y3VMQ202UGFzTnBBakJoMXpPQmx4RFJLQnlqUWlwbjdacTZ6QjJ6ZkJFWk5FZ0U3VEF2dXJRWEEyRm1Tc3BQT2NDN3duVUU?oc=5"
+  },
+  {
+   "o": "BW People",
+   "t": "US Jobs Fall By 6,000 In November Ahead Of Fed Decision",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdnM4UVVVcGdiVncwRVBraVlsd2lNSmIzZU9zQmVWR0FiMVFvTGZyVlpXOXBQX2JTZjFGa1FZMWQ0TUxRaS1oeFhVdVZuRVVST0s5WDZ5eXo3LVVXZUZRN1dXQlhYczc4QTNUczd2cHl5VEtxYWNGYlV2czZaRml3T1lub19sWmV5dnlpOWtpaHAtMkhnR2tVSlpB?oc=5"
+  },
+  {
+   "o": "Fortune India",
+   "t": "Banks, gold loan firms to closely eye US Fed interest rate outcome Dec 9",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTZsWW5lclk5azN0YTBQLVl4QnBUb05ubWdNZHhBd3Juc1F0WEppVkFlcGFJT3haeUdmRjdjblJaWmEyeDNQME5FV0ViQklwUk93V0RhelVoZWFyNVA1OWppcU4wRnZMLUJKSjEwZjRfTFM3dnl2ZjlsV1R5VW9UeXMtVWh3RTdMbDk4NXdqODZNVTRKeTduNGtESVc1M2x0WlZiV3NCX0pVTEUxUEtuczJ2M0VQZWRjbU9iUEN30gHLAUFVX3lxTE5sNmlKbzBiemdhUXFmejFOMTJadThsUFBtMUROemZUQkJFNjlFcmM2UWMwUWoxXy1xR09OendjcER4OUNDeVN0VjFCTm5MRnc1TXc0Mi1SNWo5VkFwNkxETWI1c0pIMkduZkRvY1dkSFY1ZVZKRWtOMk9OSENOTkFReE9fZGoyd0lZdl9DdlhtTS11bEFVdDNrWC1jWnhuRFRzN1k0a2JrVUFwUTlwNHRwY2hEbExFYjBKeWJGb3ozRGhKeWxZWGc2YzRr?oc=5"
+  },
+  {
+   "o": "Robin J Brooks | Substack",
+   "t": "Why the Fed Is Wrong to Hike",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91SEFDVVBzMHRJd29la21jR21ibXJqNTFkR3NLaU9FTTd2d1lnTElWSWo4N2lSVlVYY2NDazV6b1BHT3h6OVVrRXZQQzAwNnVjcmlhVUd3Q3VsTjFzQlhDT3ZSMDhWUWs4SkRhSlRPbW5Ndw?oc=5"
+  },
+  {
+   "o": "FundsPeople España",
+   "t": "La debilidad del empleo enfría las expectativas de la Fed mientras la IA vuelve a agitar los mercados",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeDJCMnM2ZlNwNnBXc1dfRUduMUdsUXBYb1QzS1o4SnJ0TElWaG1BakNJTl84T3VFTS0xTklIT2tZcjRNZmNtRk9xSDRPdXV3eHJsRzBaeHlDWnczVzI2c3dncmFMN001d2lsaXFLN3U4Sjdsa2pJSUlLQ1NOR1JSM0JYVW5TOVY4UHltTW5aZF9DWllReC1wek5NZmVnTFY0cW9pd3BoTDdLaHZiTkl4c25zQ3N6VTgtTFRnT0U1Y0E3cUUxSXNwQg?oc=5"
+  },
+  {
+   "o": "Anadolu Ajansı",
+   "t": "Eyes turn to Fed rate decision after surprise US job losses",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRFhsSzRsVE9LcmhIc2xaX19yN2E5aHZRVThqdkhJNHA3b1Zlbk1IVzFJZ1JkYkpXZXN6RFlkOWRGUUY2MnZ5bWVBYWtkSUVieDA0aWpGSWJYczNUbVZQeFBnck9ueXVWbkFvV2ZrRVdrNDZobWR4SEhiUGd1WGhZQS1NdkdjOG9EeDFrZF9vTlFJWmxwRG1pbGZHRXJQZ2NSaWc?oc=5"
   },
   {
    "o": "Pluang",
-   "t": "An analysis says Alphabet and Amazon offer diff...",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTURuclVBVVJwLW9rQkI3TmsxdG1JQlNOTjhXU3JGQXEwVm5LS0lWVFdjekNkdWhOdXRUT1FyNUdzeDJtOWVIUzdTMEVCWnl1NUw1ekpRWUFHNzBTalE2RTAtU0h4UVRFanlBa2ROMzBSV3BfOHlmM3VWR2F3YzFLVDJER2JlVkF3ZHY0?oc=5"
-  },
-  {
-   "o": "Investing.com Nigeria",
-   "t": "Cathie Wood’s ARK sells Amazon and Shopify stock, buys Beam Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1ZWdmlLQ3dadGpBUTR5bldHN1J5MFpTRzkxQjdLYWtoMHlwcVYxSEgwNS1ScEdMRkxnV2JCb09aMjVDYWVnYmgzb1ZrTEtfNThmOWVTMzBCYmtDQ2h1cFJWVHlaQll1cFE2OGpzWE02bHdjTmdfSGdnTnZBdTdWV0lPS05yT0RRSGRfUGZPaTBRaUl1VXJlSnhCaHB5bS1vM0RLdHBXeWRpVU5oX181YmN3cjdqTHhxVmJZeHhWRXpBWFlMa0hyS0JzOA?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Cathie Wood’s ARK sells Amazon and Shopify stock, buys Beam Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdkhEclBRNnQ4cFJJNkJfeEljOC15ZW5xRE5mNzdlUUtTaF9ieGdfaGlCaVBDTE5WdUpUQ0pWRUROY2M2RmxOaDJVMzVGZHR2ZDdJXzg2WlA1aWJ1MF9faFRIUXVHUDBpMTFiMTI5N1BWVWJaVml3OXZsbHFqZXU2aEpUZXBXT2xZT3RuRmljWVU0RjZLN2dNT0hGTHkyMFNMZGFkZWR5cWZ4cm9fckF2aENkb1hadTRKeFAwNWVRR1Zvc0U1cVE?oc=5"
-  },
-  {
-   "o": "Around Prague",
-   "t": "PACEARTH Swing Seat Recall: 2,539 Units Sold on Amazon.ca Over Fall Hazard",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR0llUkR4a3VicUYtbnlqQUVUeWNNYjZnTWdkTm02aGdZRm1VNnViang2QzJtS3Q1TDRxdkpXNmNIRlZCcGpKQloycklzdUlaeWl5cVpDU3J2QTVNMVprNm9xWW1WTDFRWEE0OWRhQjdqRm4yN1Y0V0lqblBPYXlkQ1pzSDhfd1djdnE1WUxXejdzdXBEbGZyY3dwOGJuM1hoaDY2N2pXQmNmT2ZZSHFyTg?oc=5"
-  },
-  {
-   "o": "Radio Mitre",
-   "t": "Un gato quedó encerrado en una caja de devolución de Amazon y viajó casi 1.000 kilómetros: lo encontró un empleado",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQREVzclNNSThlemt6QWtxQzdjZzRiWDlXNm9zNElqRmJ1QlcxOTZhZDdjR3lPWDNkM3ZyQ2xJdDVSY1M3eUNTWFMtOWxEeEtjSHgxVExzb1NCdUhsTG5WbEpKQlItanE1UG9uVVREWHVjRVhPSm0wd0dyRVZLZmx6cEZIeXpnXzVHc3JySkVOeWppQkYtUHo1enE4UnhoVGZzRk1jajkwM3czaWtWRVdVZjIybkVkMVJxXzRRbHdrVmZNVmtRT1ppSF9ESV83bnZQQW5OZjFOZ2E0dXMyRG9DWTdaNTRjaTBP?oc=5"
-  },
-  {
-   "o": "NeoTeo",
-   "t": "Qué se sabe de Eiliko en Amazon y la norma para juguetes con IA",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT0ZXaUs3Y0QySFRRa2lmT2hZdGtndkgtWUlPTmJqbHl2aUJocV81c19fZ1huRGJ6Q3dweGM3M3VESzFoR2hETHg3MGpqRlctZ1dBSXUxNjBGczhDaE9jUXpLcWlMX0pqOGhtLVh2djZqLTlaVS1MeHFqeGEwM3dGT0dHM2dTUWYxdmwxYlRxdUc5cnc?oc=5"
-  },
-  {
-   "o": "NeoTeo",
-   "t": "Eiliko listings on Amazon and the reported US AI-toy rule",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0lXYkRtTmdlV2lWRVNud1FoWjdUOGozU1ZORUgxQjdtVjZoOUtsYzJNV1Zoa2NnMDg0X21yOTd4ZThTUm1ldEdTc3dQRVh0LXA5U2tROEdkXzd5aThpODZ0bm1VMzkwNjFvaFl4WEhqd1ZCdW04bzR1bmowN2g3SmMteTM5dHJ1Qndz?oc=5"
-  },
-  {
-   "o": "news.lavx.hu",
-   "t": "Amazon recurre a Samsung y SK Hynix para la memoria HBM4 del chip de IA Trainium4",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXlUekJCcHBkWmRWQWVNLURPZWtmaDRGY0RxSzBvT1o0N3JyemF1Ymt4OE9nM3dMTENET1RoTGpiR3lwQW4xb0JPU2hvcmNjSVNwVlVGWlBRMEtycWRMMXBzbENrelJ2cmFGRHBhSGd2RFFJOTdSZXpJLWxfMWxtREJucjJUTnpodDh4blRMN01nV2s4UFlyV3RaeklBTHhWcnBmSUt1eHJHUHl1RnpabzlEMA?oc=5"
-  },
-  {
-   "o": "StreetInsider",
-   "t": "Boston Truck Accident Attorney Darin Colucci Explains Liability When Amazon, FedEx, or UPS Delivery Trucks Cause Crashes",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQkg0VWJzMDFUc1p6TzVLeFhyMllSYzh0RE14YlNkZHV4R040MURDcW9qSk04YzR2MWQ1ZHdfSGMzZExBcW5PZ2JWLThwakFqTy1yUFZIOWFaMGloU3hPTm42b2txV0JVTXVkcmtHVllWaTh1dkNRajR5RTZOc0hocGd0Z3hDOWV0MmEtVDBlbDZMZXhEcHZzV1gyM3BEMkZQeTRLTUR6djFUOGtkRmt5am9tbkxsOWhQWjVISUVWdlpKV0NjT0pRSFJrTlRVT1phRW92U1V3bEZnQmJiMW9paHhQQkhoOENyZENhYzFZNVZXNjh3Y2Njcm5FclgzcDIzbVhOYkY2NA?oc=5"
-  },
-  {
-   "o": "PYMNTS.com",
-   "t": "Amazon Cuts Nearly 1,000 White-Collar Jobs in Books, Kindle and Amazon Business",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVh4WWtkODBWd2tzQ19JS0M0bGZ1TVRYZnpTRDAzVDFFMUpFeTZ4Mk5BMDZVRGJvVkxlWHY5MmNjbVVFdzBwWTJrV1ZxSFloeTd6b3ZXeWcweFFPUUNjRmtBN2c2SFlCZ3g3d0QtWkd6VGpYMThLVWhMYTlGTDl0cllpX2F2UGNMb0Q5ZldmWk1VaXlrX1lkekptM204MlhIc3k5aEtCMVplQmJRa05UU2FlOE8tR00?oc=5"
-  },
-  {
-   "o": "GuruFocus",
-   "t": "Amazon (AMZN) Completes $13 Billion Convertible Senior Notes Offering",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUZMVGFwTlJPY1kzMHVxZlVqUm8zdlNmSUwwcG9ILWM0d1NRVjNBcFFaX25KeGMxMzU1TXJNTGxISlRrUm9qYmdIVDJ3MnFReEJCTVFWSHB3ZVFQcllibms1eXlMZHp1UV9MbDExcGVfbUNPV0ZUV2RTX3JrV1BFcWY2MnNDN0lWVm11aUpfQ09kNV9Ub0l4UE1iNFdocVRGZWlIUUZabDU?oc=5"
+   "t": "Sean Williams argues AI-driven inflation could put the Fed in a bind, threatening the bull market and Trump’s economy.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWE1YMEZRcldyUG5xTUdOSDh6ZWdEbWh4cmdFZDBNbktlclA4cFA1SnRCdkNtZDcwaV83dHlZNXp5UXVZY3dhZkl0LWxZQ09sR0Y4czNpRllHTnl6enNrV21zM1ZpakQtM0J3b0hjZHhwLXJlbWlsQ1F1OTcyM3lQeFdWQ0U2cnFDVWl5UF9WSTY?oc=5"
   }
  ],
  "en_espanol": [
-  "ARK de Cathie Wood vende Amazon y Shopify y compra Beam Therapeutics",
-  "Un gato quedó encerrado en una caja de devolución de Amazon y viajó casi 1.000 kilómetros: lo encontró un empleado",
-  "Qué se sabe de Eiliko en Amazon y la norma para juguetes con IA",
-  "Amazon recurre a Samsung y SK Hynix para la memoria HBM4 del chip de IA Trainium4"
+  "El bitcóin acumula una caída del entorno al 40 % en el año afectado por la Fed y la IA",
+  "La debilidad del empleo enfría las expectativas de la Fed mientras la IA vuelve a agitar los mercados"
  ],
- "investing": [
-  {
-   "t": "ARK de Cathie Wood vende Amazon y Shopify y compra Beam Therapeutics",
-   "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-amazon-y-shopify-y-compra-beam-therapeutics-93CH-3954460"
-  }
- ]
+ "investing": []
 }
