@@ -1,78 +1,89 @@
 {
- "ts": "2026-12-05T00:02:13+01:00",
+ "ts": "2026-12-05T02:26:13+01:00",
  "fichas": [
-  "sharp",
-  "ia",
-  "nvidia",
-  "wallstreet"
+  "amazon",
+  "ark",
+  "wood",
+  "beam"
  ],
- "medios": 16,
- "normal": 0.5,
- "titular": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
- "medio": "Ottumwa Courier",
- "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbGxmWnFKQmRoMnZNUjlGRURFbnNTMTA3SmFvY0ozYm5rY0NSSmhMdHpYc01xMmREQTVVMGlObDRycW9yQTYteWN1SnlRM2ZhaEZGeHR2c1VwOE5lTUZBT3FLREJXRkI2NFZoblVnTlZ5TzJOYWtqQXBRSHBZZU1fMEYwM0xsNGVrbm5Jd3RaM1N6czhYYkM5SzYyVW45Zi03RDdXdVNYVUtwV2VFZnpJR3k5LWRnbzlJNXQ1VDd6eDB0RFp2VlF2TkV1dVNnazNWVUZDRVItN2UyNXRxYVdBLW1CN0RuVzUyc0F0RElkdk1EVDhZZzM2TWZSMkJVRVRrS3ZVRWg2Zkc?oc=5",
+ "medios": 27,
+ "normal": 0,
+ "red": "investing",
+ "titular": "ARK de Cathie Wood vende Amazon y Shopify y compra Beam Therapeutics",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-amazon-y-shopify-y-compra-beam-therapeutics-93CH-3954460",
  "titulares": [
   {
-   "o": "Ottumwa Courier",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbGxmWnFKQmRoMnZNUjlGRURFbnNTMTA3SmFvY0ozYm5rY0NSSmhMdHpYc01xMmREQTVVMGlObDRycW9yQTYteWN1SnlRM2ZhaEZGeHR2c1VwOE5lTUZBT3FLREJXRkI2NFZoblVnTlZ5TzJOYWtqQXBRSHBZZU1fMEYwM0xsNGVrbm5Jd3RaM1N6czhYYkM5SzYyVW45Zi03RDdXdVNYVUtwV2VFZnpJR3k5LWRnbzlJNXQ1VDd6eDB0RFp2VlF2TkV1dVNnazNWVUZDRVItN2UyNXRxYVdBLW1CN0RuVzUyc0F0RElkdk1EVDhZZzM2TWZSMkJVRVRrS3ZVRWg2Zkc?oc=5"
+   "o": "Investing.com España",
+   "t": "ARK de Cathie Wood vende Amazon y Shopify y compra Beam Therapeutics",
+   "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-amazon-y-shopify-y-compra-beam-therapeutics-93CH-3954460"
   },
   {
-   "o": "Traverse City Record-Eagle",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - Traverse City Record-Eagle",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbFE0TmI2MzUyYUhJVVVkdTJEaFVFVXA5OE8yaGVQbDlwWHBSQ1A3MUlmUm96dzJZNmdLV0ZzQUxLNzh5SUxpS2ljVkNhSmVUYjdrZmFWWTUxbVlOVFNDU1R5UkVsU0pWODJ0MFNCVnFlYUEyb1B3Nk5nQVBpUXlsVlJrQzg2eDJXczZDNHVVZndOd3hTd2pyQmxZei1MRmk2U01DUjJ3VEhIVHlvcnAwSEhHbldmQjkzaFhMWmdtcE5wTmlaNEFTV2NkaWFZdVc5c2VYR3l2ZjF0VW9LbWxvUER5czNOaHFJX1RzYlgwRmxFZTV6ZWxDT29ndzc?oc=5"
+   "o": "Pluang",
+   "t": "An analysis says Alphabet and Amazon offer diff...",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTURuclVBVVJwLW9rQkI3TmsxdG1JQlNOTjhXU3JGQXEwVm5LS0lWVFdjekNkdWhOdXRUT1FyNUdzeDJtOWVIUzdTMEVCWnl1NUw1ekpRWUFHNzBTalE2RTAtU0h4UVRFanlBa2ROMzBSV3BfOHlmM3VWR2F3YzFLVDJER2JlVkF3ZHY0?oc=5"
   },
   {
-   "o": "Oskaloosa Herald",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaWJBWDJTZDNBWXZzckx4dW5RX0JQLV9XM2pYS3I2SkxiRmhSb2dEQkZkQXBOcGxlSlZIYzV3OVZaUE5FZUItZVhwZnpoMklabDFHb0tncDE5azRaeS1XRmlpUmZOR21VTDREb0x4UG1Vb3VVRlNiRFoyQ2lYVVN1OE8wUjJxS1IzZXE3eUNtRFhwam90UUc3YmdUdlVvSEFGSTRiSFNaTnNNeVpmb2UyUW02LW05eUFVM2FSVzdxQXZHUWR5YWJ5Q3JnOC1CRUNGbG85NHVFeWFMbkpXbk5TNWJkQ3F1NWpWTjBfMU1kR2xmSE9SYXZMT2lVempPdXdJd0E?oc=5"
+   "o": "Investing.com Nigeria",
+   "t": "Cathie Wood’s ARK sells Amazon and Shopify stock, buys Beam Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU1ZWdmlLQ3dadGpBUTR5bldHN1J5MFpTRzkxQjdLYWtoMHlwcVYxSEgwNS1ScEdMRkxnV2JCb09aMjVDYWVnYmgzb1ZrTEtfNThmOWVTMzBCYmtDQ2h1cFJWVHlaQll1cFE2OGpzWE02bHdjTmdfSGdnTnZBdTdWV0lPS05yT0RRSGRfUGZPaTBRaUl1VXJlSnhCaHB5bS1vM0RLdHBXeWRpVU5oX181YmN3cjdqTHhxVmJZeHhWRXpBWFlMa0hyS0JzOA?oc=5"
   },
   {
-   "o": "The Daily Reflector",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZVd0bXV0R2lRUDUzWWFXMzR6ZEF3MEVvUy1zUjJNNlBVQ1U1TDBmel82OHNWUUpnUjVEeUhEUGJFSUdIVThWbE1NclE3LTBJS1lWSUJmSVM5c2VGQmI5eEhDM0lQZ3Q0SXljeVd1YXNZR05laDJpRlR4cjdxMG1pSmtQeE5BRVdtSDI4WkM1eWJsV3p5a2o3dS1wOTQxdmh4b2NFWl9DLUlxRGtJSXFiWkpwaHJxOW44OU01VWdoajhJWUtaSEpqNEJaMlA3NkRyV2l5Z0RyejYyb19vRm9zb0NmY3NPb1lnT3drNV9BQUVBWnRtdlY5SFNB?oc=5"
+   "o": "Investing.com",
+   "t": "Cathie Wood’s ARK sells Amazon and Shopify stock, buys Beam Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdkhEclBRNnQ4cFJJNkJfeEljOC15ZW5xRE5mNzdlUUtTaF9ieGdfaGlCaVBDTE5WdUpUQ0pWRUROY2M2RmxOaDJVMzVGZHR2ZDdJXzg2WlA1aWJ1MF9faFRIUXVHUDBpMTFiMTI5N1BWVWJaVml3OXZsbHFqZXU2aEpUZXBXT2xZT3RuRmljWVU0RjZLN2dNT0hGTHkyMFNMZGFkZWR5cWZ4cm9fckF2aENkb1hadTRKeFAwNWVRR1Zvc0U1cVE?oc=5"
   },
   {
-   "o": "Yakima Herald-Republic",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - Yakima Herald-Republic",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMjV1bWVPakU1Zno0SzY2VU9oa3I3RUJGX3FucVZDaHRPeUt6S1FrNEZDb0RrMlFJSllWdzVtY2RlSXNEX3dwM28tMm1tM0V5YkxsUXNkU0Y4Und0aTdpeGRWR3gwelByWXRCeUppbjdpMllpUThXNWVCLXdrMUNySG53dk9aMTJhS0hKdlROd0NId21Eb0JKMTI2a1NJYjRMMGltd191R29zcG91N2RES0QtU2lleUFTSnh3VEJiTzZ5bHRiZzVXT09ZRE1pWm5oQ244aTI2dUdzWGhVUjFob05YaWJucGZRaXJ0M3lBUk5tMFZqcmdCcUlfZDF0N1oydWRJdkdzV0FaR0ZxZUt6RFBGWTcyQdIBmwJBVV95cUxQRXhFZDdBb2tKVExWTmV4aXE2QnFzbXhEc3JDb3diUEZ1ZlBuNU93RnNvZ0k5MFBkQ29SS0EyX0c0eG00SGJla3MxU1VXcVp6UGlPYk9LeHdWM1lweVJFXy02Nm5HdkxBdEhMOGRlNzVPbzI0NVEwWEZDWFlJODVZbnVuVEhOQ0JrT1Zpdk51dVRxbE5Rekl6TC1wT25NazBDcUxEemlsbXY5MlJUNlMycFdnbzBWb2Myd3dVakhRb2FWQzdLWXZUUWIxOUhNT24tZ0puOVRVeHk4R1pOLVBSa3g1UExzX05BVFZDT1V0TzBUU2lHWkxBaW5TdnJlVXlVS2dXUDMtZjZKclZvcFMyNmxMeWF4OUlKMnNJ?oc=5"
+   "o": "Around Prague",
+   "t": "PACEARTH Swing Seat Recall: 2,539 Units Sold on Amazon.ca Over Fall Hazard",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR0llUkR4a3VicUYtbnlqQUVUeWNNYjZnTWdkTm02aGdZRm1VNnViang2QzJtS3Q1TDRxdkpXNmNIRlZCcGpKQloycklzdUlaeWl5cVpDU3J2QTVNMVprNm9xWW1WTDFRWEE0OWRhQjdqRm4yN1Y0V0lqblBPYXlkQ1pzSDhfd1djdnE1WUxXejdzdXBEbGZyY3dwOGJuM1hoaDY2N2pXQmNmT2ZZSHFyTg?oc=5"
   },
   {
-   "o": "KTVN",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week | National News | 2news.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVG0wQ0I3ZUpfRy1hSnRKX045SFd5WWFTVXc5Q1EzWi0tYXR1VW5GSHh4SFhlbDczRUZOQ0kwM1Z0OWRCb1ZjbnppSkNMZmttcVpqSklXUkRPalVUOTRoNlJXdWVtTDV0SGtPeC1BOHMyLUpzdURRS181UnZnM2dHVUhUSGt3blBObUlEcWNPazFJRmxpLUtraC1iZW1NUm9Ibi1aT3Y0dWVlMEx6NDF2ODZ3SDZlWDQ5Rld3UGN5YlBPeEhTdmUtRldsRHByaTVDRTdxeUw0M2JCaXMwdTNoNE9WRmVxRzRSWTdxLUE0Y3hhOGlESWc?oc=5"
+   "o": "Radio Mitre",
+   "t": "Un gato quedó encerrado en una caja de devolución de Amazon y viajó casi 1.000 kilómetros: lo encontró un empleado",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQREVzclNNSThlemt6QWtxQzdjZzRiWDlXNm9zNElqRmJ1QlcxOTZhZDdjR3lPWDNkM3ZyQ2xJdDVSY1M3eUNTWFMtOWxEeEtjSHgxVExzb1NCdUhsTG5WbEpKQlItanE1UG9uVVREWHVjRVhPSm0wd0dyRVZLZmx6cEZIeXpnXzVHc3JySkVOeWppQkYtUHo1enE4UnhoVGZzRk1jajkwM3czaWtWRVdVZjIybkVkMVJxXzRRbHdrVmZNVmtRT1ppSF9ESV83bnZQQW5OZjFOZ2E0dXMyRG9DWTdaNTRjaTBP?oc=5"
   },
   {
-   "o": "Clinton Herald",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdkRsZ3dXZ2h0VTFKZ0I4RnEzV1EwSjFkY0hXTG1hc2x1TnB1N1FqUXh4ZE1GVFh5d2lqQjM5cjhSb2VndGFyRG5iRnJlaVE3TGlnYWtWeHhFVXhXQjMtRGVnQzdWM0pFSmFMdGdwTzNqeHhyN1VHYnFxQXE5VHVIcHlvaFVobG5obVdWVGF0SnVCbG1WMEMzVURDUEdVcXhxUGpSekFWeDljZnNFSVlGbUhCRlYwREJVLTVTeVZoUFYyMTZnaWthUl9WdWtDdUIxMVJ5QjcyYWJHWEJmcDJ6SnB5dk9GOG5BMlNMbUZnRElsd0wtSGhycmJPWGFDLUh2RUJUTklmbw?oc=5"
+   "o": "NeoTeo",
+   "t": "Qué se sabe de Eiliko en Amazon y la norma para juguetes con IA",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPT0ZXaUs3Y0QySFRRa2lmT2hZdGtndkgtWUlPTmJqbHl2aUJocV81c19fZ1huRGJ6Q3dweGM3M3VESzFoR2hETHg3MGpqRlctZ1dBSXUxNjBGczhDaE9jUXpLcWlMX0pqOGhtLVh2djZqLTlaVS1MeHFqeGEwM3dGT0dHM2dTUWYxdmwxYlRxdUc5cnc?oc=5"
   },
   {
-   "o": "Idaho State Journal",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPanNvUnd2OV9wNzZuZkNwRmYwaURZUG90ejJ6WEd0dUhNd3liU2xHeHBUZnJYa1gxMWNocEtOaEUzNFhUWDFWSmk2LUowVnprMHFvVm5vdlIxVVVlTkptVkE0RG9CZHNCemQtTUFqb3NyRHRsYkVHb2ZCOFZpZ09Qd3drNnMwZFlSTjJ1RmdfT1hNUE1zOVNCZUJadVFFMEdhMGlHV2xpbV9aQVlkaTF5cjZwWm1vbmdhZ25ESGJlWUw2ejhCSDNOQUNDUk5PcDM5aXhqSlRtclY1LUx1ckJWcTlZTnc5eW91THk2NDVyc1VlOTRxY2htTw?oc=5"
+   "o": "NeoTeo",
+   "t": "Eiliko listings on Amazon and the reported US AI-toy rule",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU0lXYkRtTmdlV2lWRVNud1FoWjdUOGozU1ZORUgxQjdtVjZoOUtsYzJNV1Zoa2NnMDg0X21yOTd4ZThTUm1ldEdTc3dQRVh0LXA5U2tROEdkXzd5aThpODZ0bm1VMzkwNjFvaFl4WEhqd1ZCdW04bzR1bmowN2g3SmMteTM5dHJ1Qndz?oc=5"
   },
   {
-   "o": "Pittsburgh Post-Gazette",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - Pittsburgh Post-Gazette",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMDd3b08ySERHN2l3eE4yM0szWENncmJXSTVqQ01NUENIc2lBX2JCLTlCR2dfVVktNlJfd2w1YTJUVlNRUnF2aWlQeTRqOVBXRERPcGYxS0Y1MFRCMjhZZ280M0Y4TTdLcmExVi1YbVBHdThsUklFcjRvY2JsNEdKMkZhVUtZQkEwZW0zenM2bnY3aWItMi1qNDU0QWhscU9xdWN0Rg?oc=5"
+   "o": "news.lavx.hu",
+   "t": "Amazon recurre a Samsung y SK Hynix para la memoria HBM4 del chip de IA Trainium4",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUXlUekJCcHBkWmRWQWVNLURPZWtmaDRGY0RxSzBvT1o0N3JyemF1Ymt4OE9nM3dMTENET1RoTGpiR3lwQW4xb0JPU2hvcmNjSVNwVlVGWlBRMEtycWRMMXBzbENrelJ2cmFGRHBhSGd2RFFJOTdSZXpJLWxfMWxtREJucjJUTnpodDh4blRMN01nV2s4UFlyV3RaeklBTHhWcnBmSUt1eHJHUHl1RnpabzlEMA?oc=5"
   },
   {
-   "o": "The Frederick News-Post",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - The Frederick News-Post",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQYXcwZFdjaDhjNDhONEhvX3FvNjVublNoanVTdzlxNUdMNFBLbVVZUWx4d1FrWG9QSHRxdDFtUFo1d0ozRTFUeDVLaU54NnI2bE9mbFJVNEFrQ3g2aXpIenpwSVFFYzVGMHBmWUFINnpzWXVIcV94RlRyNlJUU2h5dGJnakx4OXJXMEpwOXVkaHJUbFdDdEJvY3pMYWtMbkpiSHc3dFZ4WmdvMExHcTBxRnQwYU1QbDk1dE1HNkxZb0JoTVEwTm1Oc083Rmp1a1ZXX0M5anRrY213MlBUMS1ZaGZmdlVValNDTmtjTm5pNDY1T3FFNERGc3F2TThfWTB6eTNXVi1SWFZiaktNc1RBTjRHSzIzdw?oc=5"
+   "o": "StreetInsider",
+   "t": "Boston Truck Accident Attorney Darin Colucci Explains Liability When Amazon, FedEx, or UPS Delivery Trucks Cause Crashes",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQQkg0VWJzMDFUc1p6TzVLeFhyMllSYzh0RE14YlNkZHV4R040MURDcW9qSk04YzR2MWQ1ZHdfSGMzZExBcW5PZ2JWLThwakFqTy1yUFZIOWFaMGloU3hPTm42b2txV0JVTXVkcmtHVllWaTh1dkNRajR5RTZOc0hocGd0Z3hDOWV0MmEtVDBlbDZMZXhEcHZzV1gyM3BEMkZQeTRLTUR6djFUOGtkRmt5am9tbkxsOWhQWjVISUVWdlpKV0NjT0pRSFJrTlRVT1phRW92U1V3bEZnQmJiMW9paHhQQkhoOENyZENhYzFZNVZXNjh3Y2Njcm5FclgzcDIzbVhOYkY2NA?oc=5"
   },
   {
-   "o": "Greater Milwaukee Today",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNUlYxUm5mSVpfZ2JMTFpMd2VZMDR5ajFPUUxnNXhoRVliNmUydzRha0ExTFZIS2VvaFdvUWNPSXJVakpGLXVDRm9fdDY2c3hWT0praC1rdUxkdXZyRGczNEVhVk9rbXQ0SGEtNmJHcEh5UDZ6djBnT1FfN2M3S3YxZW5rY0tRMktQd3BqdHdQVjdkaFlmZnUwS2VKalRzMlRZX1YzbmpfSmFqYlZnWnpmcDZMZ1VWbVJTenlOLW93NmIzY0tYbTFCb2VZVXhEZDhPcmRqVDgyVGN6OUJCUktpaThyb0dwTGlNSlJvSVZGdDlBeFl5b29ZOVlrSEM3WFB2d04yS3lqbTc?oc=5"
+   "o": "PYMNTS.com",
+   "t": "Amazon Cuts Nearly 1,000 White-Collar Jobs in Books, Kindle and Amazon Business",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVh4WWtkODBWd2tzQ19JS0M0bGZ1TVRYZnpTRDAzVDFFMUpFeTZ4Mk5BMDZVRGJvVkxlWHY5MmNjbVVFdzBwWTJrV1ZxSFloeTd6b3ZXeWcweFFPUUNjRmtBN2c2SFlCZ3g3d0QtWkd6VGpYMThLVWhMYTlGTDl0cllpX2F2UGNMb0Q5ZldmWk1VaXlrX1lkekptM204MlhIc3k5aEtCMVplQmJRa05UU2FlOE8tR00?oc=5"
   },
   {
-   "o": "Toledo Blade",
-   "t": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN01XODhjV0g0SEZTWk5RUVo3dzVhanluRXJ5YnU1TzNZWjRiMWpnN3hFNHRDTFM2UXdzTUJLWEh5NHpqWWNyRDNJWDltbko1TFR6ano1T3VLTjU4clpKdU55ZlI5RU1ZTzVNdTRuSnREUmFYUDVKUkVPV1U2dzM4MzFaTTZONkl3X040dTlZbWpnVW11Vmcwamh4S2JranlWc2pHMUd4c3lmbEdZZG1OOXJmaXJfeVhRVWp3VTZMdHZhSjVEVDFScTBNQ2t2STZCOFNCWDlQeHM4eGlHUXc4WnVTRFFhQQ?oc=5"
+   "o": "GuruFocus",
+   "t": "Amazon (AMZN) Completes $13 Billion Convertible Senior Notes Offering",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaUZMVGFwTlJPY1kzMHVxZlVqUm8zdlNmSUwwcG9ILWM0d1NRVjNBcFFaX25KeGMxMzU1TXJNTGxISlRrUm9qYmdIVDJ3MnFReEJCTVFWSHB3ZVFQcllibms1eXlMZHp1UV9MbDExcGVfbUNPV0ZUV2RTX3JrV1BFcWY2MnNDN0lWVm11aUpfQ09kNV9Ub0l4UE1iNFdocVRGZWlIUUZabDU?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "ARK de Cathie Wood vende Amazon y Shopify y compra Beam Therapeutics",
+  "Un gato quedó encerrado en una caja de devolución de Amazon y viajó casi 1.000 kilómetros: lo encontró un empleado",
+  "Qué se sabe de Eiliko en Amazon y la norma para juguetes con IA",
+  "Amazon recurre a Samsung y SK Hynix para la memoria HBM4 del chip de IA Trainium4"
+ ],
+ "investing": [
+  {
+   "t": "ARK de Cathie Wood vende Amazon y Shopify y compra Beam Therapeutics",
+   "link": "https://es.investing.com/news/company-news/ark-de-cathie-wood-vende-amazon-y-shopify-y-compra-beam-therapeutics-93CH-3954460"
+  }
+ ]
 }
