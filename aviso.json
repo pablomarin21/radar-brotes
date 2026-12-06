@@ -1,79 +1,85 @@
 {
- "ts": "2026-12-06T11:11:23+01:00",
+ "ts": "2026-12-06T13:35:00+01:00",
  "fichas": [
-  "fed",
-  "petroleo"
+  "bitcoin"
  ],
- "medios": 13,
- "normal": 2.0,
- "titular": "Stock Market Next Week: Will Sensex and Nifty Rise Further? Fed Meeting, Budget 2027 and Crude Oil in Focus",
- "medio": "theopenpress.in",
- "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlp0SE9ka1dYSi1ZLW9xWHJVcmxUQlJoQXo0aVdweHNLalpWMFNZeDlGWXloRlZLQXplWnJrR2REX25YZHpiTHNCMllGNXpaNDZaby1ucHc3OHQ3LWswSnQ5VTM0cjRzSWRNdE4yZC1hS3FGbTZHYm0xUDRuZmRKczlIS2d1dG5xcmJvYm9HamhnUmY5TGp6dlNR?oc=5",
+ "medios": 24,
+ "normal": 0,
+ "red": "investing",
+ "titular": "El Bitcoin gana un 10% en un día de rally en el mercado",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/cryptocurrency-news/el-bitcoin-gana-un-10-en-un-dia-de-rally-en-el-mercado-3954769",
  "titulares": [
   {
-   "o": "The Star",
-   "t": "Bursa Malaysia expected to trade cautiously from Monday (Dec 7) amid US data and Fed decision",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVUQzNzZTUTJBMWxoWVd0cENfSnFWZWNSel92clp0dFU3WDdhMHE0aVZPRGgzNGRHNS1tODAxbHJ1MENZeEZwUnp3UTZfTmN1VmFWcEsxT3ZPU2tFZjd6d09EbW5iLU5ZSTdHeXVvU2xQMkpkUmxzVHJvdldLMmVtVFhtR0otSVIxS0poQ3VBWnU5dS0tNmlhX3dWeFVIbUhidE9oY0JaV3p0bmYxdy12SVRVQUMyRGU4V1NRNzhPS3NqZ3B2b1REaG1VNVdyZFIyaDFudUlnOVA0RVZwbkVUOE81Z25zMExlbXc?oc=5"
+   "o": "Investing.com España",
+   "t": "El Bitcoin gana un 10% en un día de rally en el mercado",
+   "link": "https://es.investing.com/news/cryptocurrency-news/el-bitcoin-gana-un-10-en-un-dia-de-rally-en-el-mercado-3954769"
   },
   {
-   "o": "The Express Tribune",
-   "t": "US Federal Reserve expected to raise rates as inflation bites",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNWhjaVZDQVFHOXZLam9BVVY2aEFIcjRhaW84S2Z0bTF1YlpvVHFVaTJveW9FTXNaRHpWdGhCSE5NUWNjZ3BfeW5RQkFfU3VZaVNWUGFrMUdKZjhib0hWMENydDEtdl9uYXdGRWVMS2I5TGs3cjA2eUp0bjM3bUNrNjR2LUN3eXRVcTE1STJ4ZEtTZ3NUUEFpLWZyVTFLZ1XSAacBQVVfeXFMUDVzSG9zTHZPd0NRcUhnQWI4QXVVMllZVXRZREhwaGsxNW8xVmY2Q1d1Y1NoSmtOdE9QTWpwVU8yYVJhWFE2czY5QjZJYTh1X2c0NmxubHhVMkFIdkJkQ25IWjIyaklSSjMyaFBKN3VYWjJfaXFMNndoQVdobmFMeHI2al9NLU1OQ3lyYy1TMHk1UGpUSEJRR1IyMWVRUFNNM2x2R3B6SFU?oc=5"
+   "o": "Incrypted",
+   "t": "Weekly: Quantum Threat, Another Bitcoin Crash, WLFI Issues, and New Challenges for NVIDIA",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTl8xMTczMi03a0lmYng2eWNSZUY2T0JaNDh4cWY4VnhsazEycXFmQV9Tb3ZpT3A5TXFkTUptR2NneFJwTF9ZaE1CS0tWRzdUMnZUVXdFb1JMNllpWDR0b3lZWGFDNGg4S05IQ2JhZDJfdFBGcGVfR3plajdZal9KWWNQN0V4Z180b3J5NG8tR0JGZFVYOHhzZ01sRXAzRm5lanFFVE44MzVvdGdlR09LbQ?oc=5"
   },
   {
-   "o": "FourWeekMBA",
-   "t": "AI Morning Brief: Crypto Now $49B Below Anthropic; Fed Wed",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVTFqNzRRSG52ZGtoSUhSeWZLS2VkSmdHTWM3OTB4NTZheXQyTjdqa01nbHhrQ1NraVJFNXhSY19uYlN3UFFURHVjcS1LYWgwcHM4MkZZSDJkUG84bUVTM2RKdzFpLVhtX0lYZHZLamlDMUpZaTNzM1Utd1FQWmNlUi1mMHM5RUU?oc=5"
+   "o": "Crypto Briefing",
+   "t": "Espresso CEO says Bitcoin could move 99.6% of holdings to quantum-safe addresses in 64 days",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlQ2YnVKSnpzSjRFU3V4UWtYZEpCeS1UVHRJOWZ6ejBnTjFDRkR1RlZuRTF3QnRLbmI5S0FpNV9OQ0stTEFJX29GSGs1WGhoVzA4Z2NvdHRIUVctQ0IyanRzRTdqd09aQTdvbkdtbE5Zdkk3WERJaTloZlRxS1BsSg?oc=5"
   },
   {
-   "o": "Business Standard",
-   "t": "Fed policy decision, FPI flows, crude oil prices to guide markets this week",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZmpURGppRC1QcGUyUG9zMGRnb1ZjaDBNUVlYQlBvbVNfZjJqc3FKcnA5N21oWTFGZ1EwMW5vd09TT1RSdVEyUlJTV3RlemJIdzU0MGZEUWpMbUlTS2lzVHBsWE5ybEIxbVpCWkJFME10d0d2U1lwTUFBanRzc1pmaEpaalNfSDhqX0Zvckh0U1ZhTG1ZcFFadFFLMDREeUVJRGVQTUNYZzY1cVlWeDJrOEFVUngxMTNzS2lnOXkzdlFUSWtrdDJLdXBmZmNNdzQ3c3lxRnFPamI3aWVX0gHcAUFVX3lxTE9malREamlELVBwZTJQb3MwZGdvVmNoME1RWVhCUG9tU19mMmpzcUpycDk3bWhZMUZnUTAxbm93T1NPVFJ1UTJSUlNXdGV6Ykh3NTQwZkRRakxtSVNLaXNUcGxYTnJsQjFtWkJaQkUwTXR3R3ZTWXBNQUFqdHNzWmZoSlpqU19IOGpfRm9ySHRTVmFMbVlwUVp0UUswNER5RUlEZVBNQ1hnNjVxWVZ4Mms4QVVSeDExM3NLaWc5eTN2UVRJa2t0Mkt1cGZmY013NDdzeXFGcU9qYjdpZVc?oc=5"
+   "o": "Bloomberg Línea",
+   "t": "OpenAI y Nvidia agudizan pérdidas de Wall Street, mientras el bitcoin cae debajo de US$50.000",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOVIxWWlWNGJvNEhCYXVld3dxWkkxU1V1NG5RSG0tM2NJcmtYWFE2VkRER05ObldEX1ZqWG9DSGV0dlJlVHpqMWdXUklyX0R0Qkh4T01zenoxNmkydEw3Q2lsYUY5dWx5THdoODRTY2lsU2RGSWVSVUI1c0lPU21rYnZsX0s1MEVEZWNQTk9UZlRoaE0wZmgwVmphbkZIYzVPSmcyNFVIZGRPanRaQUs5WmNROUZ3U3hRaGwwNHZyNURDb0xjY2hIMDd4bnlScllM?oc=5"
   },
   {
-   "o": "Business Standard",
-   "t": "Fed policy decision, FPI flows, crude oil prices to guide markets this week",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObld1N3FlbjZfT29CejNidU04N1EwTjczaW16MXhuNndGN1N2ZUg1SzdQaTVuVDExVzVYMjBmLUt3bndjdGRobXFsZFRYWjAwSkJBSTJ4VXdrTEc0VHYtWUNXSG5nNmQ5RWVjVVdMVHQ3OWVJNzJFdHFzRDFVMFJkNm9xcXMtYUM2VXQzY1dqb1JtWU9Yd1N4TzRxMGhDZHhUTllVdGtsbVpxYzJwLWxrUUFpTDN0bUFNaUNxZVFaT0pzbkd0a2kyTWg3cy1UZTljT3J2SmNnMNIB3AFBVV95cUxPZmpURGppRC1QcGUyUG9zMGRnb1ZjaDBNUVlYQlBvbVNfZjJqc3FKcnA5N21oWTFGZ1EwMW5vd09TT1RSdVEyUlJTV3RlemJIdzU0MGZEUWpMbUlTS2lzVHBsWE5ybEIxbVpCWkJFME10d0d2U1lwTUFBanRzc1pmaEpaalNfSDhqX0Zvckh0U1ZhTG1ZcFFadFFLMDREeUVJRGVQTUNYZzY1cVlWeDJrOEFVUngxMTNzS2lnOXkzdlFUSWtrdDJLdXBmZmNNdzQ3c3lxRnFPamI3aWVX?oc=5"
+   "o": "www.trendingtopics.eu",
+   "t": "‘No Immediate Threat’: Bitcoin Recovers to $45,000",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53RG8zRWdvVlljeG5yRU5EODlzMGVxSFdLRjdRQzR2ejhacjBGTkFIV25MYVVNX0lZSF9uTjFMQUpaOFhrc2s3bVV1LV8yYWRCdFVweFJUVVNUaHlqTGJrd0RtaGd3NVZZYUdYT2QwNXlBSW1SekJ1cHdXbnlFZw?oc=5"
   },
   {
-   "o": "Moneycontrol.com",
-   "t": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMlphVVpJRUpOaUUxdGhWdTdUdUZKck1JaDJmTl9TcEhNd2xzZ2hQc1RIeTlBNFNld3c5M1ZLT2IxOVpWWEl1Q0JYYjVCdGZKSGsycmRXSXRhSlIxUmlPTC05czhRdVRob2IxR3dzbHNGbnhPOWI3QzVraEhkZkthVkFFSUM0UXhRcmN0cklmaFhaMEZ6ejc1TXYtYWZ0M2ZhOUVBS3lOWDlDSEU3NnJGNmRvZGtOeTFoeHZ6bjZsbERNX0twN2haai02bzRpNDNQM1ZDaUlGVThXYnJCUmFMLUtkQjM2a2_SAecBQVVfeXFMTjJaYVVaSUVKTmlFMXRoVnU3VHVGSnJNSWgyZk5fU3BITXdsc2doUHNUSHk5QTRTZXd3OTNWS09iMTlaVlhJdUNCWGI1QnRmSkhrMnJkV0l0YUpSMVJpT0wtOXM4UXVUaG9iMUd3c2xzRm54TzliN0M1a2hIZGZLYVZBRUlDNFF4UXJjdHJJZmhYWjBGeno3NU12LWFmdDNmYTlFQUt5Tlg5Q0hFNzZyRjZkb2RrTnkxaHh2em42bGxETV9LcDdoWmotNm80aTQzUDNWQ2lJRlU4V2JyQlJhTC1LZEIzNmtv?oc=5"
+   "o": "Barchart.com",
+   "t": "Fed Decision, Crypto Panic and Other Key Things to Watch this Week",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjFKaTAtUWhsS01pYVZyU0ZnV3NBYm5fc2FSRnZtNVFDcUZJY2UxNHhjRVNMRHZ6M1M4WWlocWtBZmpuTEt6Uy1uQ2ZkUmE5TnkxSTRBZk9xZmpsd19uMjNSWjd1SDV5ZS00dXVkaHY4eHRQVzkzNG14azR0d0RQZ05sQ3RfX3NYNDhhQ1NjWmM2VWdQcG9JZ2lBcmgyeTNjVEE2QThROUN2OXcwR0E?oc=5"
   },
   {
-   "o": "Moneycontrol.com",
-   "t": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMDMzejJWeUxpRm5KaElpR3BZM1lFclcwNHhrTFg2NTB3WVhmTUlVbmhtX3E5QmFRMDRudTlualpnZm5ldExGWWZkVlNIWmk3emszTDhySGFQNi10M3lFdVNXS1lLNEFRQkZNZTl0bVY4S0pOcnl6aUYzdldBUEI4ZERheVI0T2hpOTZZTVdrMTBOT21URVVQc1VBa0FfemIzLXo3NGYwd3NaenpaeU5rb3VJLXdtVzFTYy1vVk5STzBHSVlsYmNGODJQUVdBMzBSSWRfX2x4UnltbE0xRGswRGZR0gHnAUFVX3lxTE4yWmFVWklFSk5pRTF0aFZ1N1R1RkpyTUloMmZOX1NwSE13bHNnaFBzVEh5OUE0U2V3dzkzVktPYjE5WlZYSXVDQlhiNUJ0ZkpIazJyZFdJdGFKUjFSaU9MLTlzOFF1VGhvYjFHd3Nsc0ZueE85YjdDNWtoSGRmS2FWQUVJQzRReFFyY3RySWZoWFowRnp6NzVNdi1hZnQzZmE5RUFLeU5YOUNIRTc2ckY2ZG9ka055MWh4dnpuNmxsRE1fS3A3aFpqLTZvNGk0M1AzVkNpSUZVOFdickJSYUwtS2RCMzZrbw?oc=5"
+   "o": "Seeking Alpha",
+   "t": "Whale's Insight: Fed Hikes And Quantum Security, What Matters For Crypto Now?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOak96Wjc5VHNIRDk1QW5VNzFSbXRjdHdTbkJKbkJxSmxVN1haaGIwaTBTN2ZJVmVwNmg5REtCS3FDY0xNeXFHTkJiMzZLRGdLeXVaNTc4Nzd5YmExTHctcUIwRWpLZk5MSkQxOEpGa2x3WVliSWdzbUxxUGZ4Um53WWFZd3BTZUktOEpQeXNIRjlBZjJfZnlFVXFnWQ?oc=5"
   },
   {
-   "o": "The Times of India",
-   "t": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPd3dHUnFTc2tFTGg5d1Y2ZjhUVEdZMklpYkJSVXlHUUVBUXBDdnRlWnhERERYVFJpb29fdUVwYVR2ck5Vb1JheFc1MWtxNWJoNmZEM2hueTZ6dU5lRk9LZXRjbU9rVV9yY0FDcDNVQzc4UWlUU3lLbmdrUXpPMGdKd0hwMjZiWXdkX0VaWVhabll4VWo1MVFhVXNwU2tuQVhmU3RfYjdHZVNKdTd5d0NXMDEwamI1WDZZaUdhcTRQUFZxSHR4ejFJNVlpYm1oMlRsMTZuZFdVNDBzdG56X0NCUUVkM3FIWGhWOEFLSVJHWGZRdDN2MmxLdEVpbXBfS1AtSEJ5dnczcXBLX0d3SDNvcWhWaWI0SkXSAZwCQVVfeXFMTWJsaEk2Tjk2eElvLVlDbVNhTUhnVURIQmx5LTdqelJJSlVQVjRwN056U1hGUURSYlRlOV9oc1djRGw2b1psSC12eUhMRVdlQi1KSG5hZTdXOHJ3N0p3SjZKeENTRW5tVDd3d2ZlNVVKcjZGUXl6RDFXY0JFbklmN25ONURabC1MaVBEaXdLUHpSdTNWbDdZYVMtS25QOVRORjlIYk9LTkl1MzBZMzZvVVQzWGlZQXU4ZWhFZnMxaWZXcUpwN0JqbkJWMWszSmY1aUJCWnZQOHZuU1Frb2VhS1VuUlEtUGRTSlEtbzlHQjZGTVBneVBlMnUwSHZIYVJ4MTlvRVhHQ2xIQnNHVEhUQ0pkSjV5ZlpFbUppQ0o?oc=5"
+   "o": "Crypto News",
+   "t": "Bitcoin ETFs face $35B in paper losses as Wall Street’s crypto bet turns sour",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xc0Zrdno4dXo2dU1iN0txOE9ocXRTb0xEUk1NYzNpZk1ZTU16Nm81ZC1hOHNjc0pueWJZdUhTRkdON0NuSlRhNm1lLUF5YzY5dFVqem5kMy1KZ3pHMVdzNDNWZTVCU3h2V3NuaUQwSG9HT1ppY1FDQQ?oc=5"
   },
   {
-   "o": "theopenpress.in",
-   "t": "Stock Market Next Week: Will Sensex and Nifty Rise Further? Fed Meeting, Budget 2027 and Crude Oil in Focus",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlp0SE9ka1dYSi1ZLW9xWHJVcmxUQlJoQXo0aVdweHNLalpWMFNZeDlGWXloRlZLQXplWnJrR2REX25YZHpiTHNCMllGNXpaNDZaby1ucHc3OHQ3LWswSnQ5VTM0cjRzSWRNdE4yZC1hS3FGbTZHYm0xUDRuZmRKczlIS2d1dG5xcmJvYm9HamhnUmY5TGp6dlNR?oc=5"
+   "o": "Traders Union",
+   "t": "Nexo Ventures announces acquisition drive targeting established crypto companies",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2NYNzRrZlRlS3hWN1Y2R3BXX3czMWZhQjZYVDh4N3kxWG41TUFubThoeDNCTHF5cDBWSnc3NjVGNXhicTk3Y0NPZnYxUENQbGNtTUlZcEJoWEZOQ0xEYXlIR0doSjdMVmRTclRCRV9HYTVTMG5uMVZqaTVqVG84Z1lNQU84SVFheXZLXzBBZ2MzcGlKdk5sV3V5MA?oc=5"
   },
   {
-   "o": "Minute Mirror",
-   "t": "US Fed may raise interest rates again as inflation persists",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2NtYk13NWFJRmRCbUgtNXdwNktfblkxbTRjdXcyaDRzNkMyUnI4akFKYU1vc1ZHYzJzZXdOS1p3eUxGWV9ZYmdVM3ZaYWtHbHRIYVFnNVI1RjhBVURicWNmeW1fSE5la2tnUFhvcTluRzBkcTAxSGRGU0gzSThtbkpJYm14QUtFUllpaERBY0hxcVctNmJmU0hiZw?oc=5"
+   "o": "Cinco Días",
+   "t": "La IA amenaza los cimientos de bitcoin y plantea un riesgo existencial para la criptomoneda",
+   "link": "https://cincodias.elpais.com/criptoactivos/2026-12-05/la-ia-amenaza-los-cimientos-de-bitcoin-y-plantea-un-riesgo-existencial-para-la-criptomoneda.html"
   },
   {
-   "o": "Livemint",
-   "t": "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTXNCdEZIN2xGTXJwY3NodUozc3c0bUNRdUJwNl9taVpIOWx6LXB4UUpkeDc3bmoyUTNhWFNZOEtyWUJCamFVTmIyRmVCVUFQU1VnazlzWnM4WkdsZmVVclF0RUd1TFRDdWhkTlhrX1Z2b0pFZGVmX1R1SXVzS1NBaEVwcU1UZjVsN1l2RHlZSGItUDJJbWZsbTRqTzR3UzhLUzBEb3J3ZnBnSnZDaE0zTG5ZdGFobzhhTUdKbWZjOGhNVE9OeEoxWHN0Y0xlRW1sdjU0V0hzbEV4NnJYMF9ubUxPYUFyU2IwUHJ30gHwAUFVX3lxTE04WmVIeTVVeU1hMnZUMmZOeDVFa1pDZm9XdUV0VnZON3pGT0diUnJQdV9jTlFRamE1QlNULU8xYkF3VXRfRElrcVZoa3hCRkZNeDBiVXduMnBQa1U0NzhUbmJaeWNkM2oxM0JuX2ZGcTlPdGZZMjNVV1FQcE92dTQxVGpYWGp6aU81aS1INllFOXNQOGdxU0NhekQxTFpqZWZ0c3k0STgzVS0zSTl3YzBpZlEyZHdScXY5TGpKVkdGU3NHc1VhTmswTUJwQ1VyQUlzTXpfZ2xrVldQU3dtR0RfZ3Q2UjhXdXBCMnhkRFRGVA?oc=5"
+   "o": "StoneX",
+   "t": "Bitcoin Forecast: Is Fear Returning to the Market?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWtpUHJnbV9abGwzTDdpVWRJM0dyREJDVlozZUNVem9oY21uWTJQbklKOWY3dG90Nnd1YXFxNG5KM0RVbW04SUFESnh4a1hCMW1QeERuWUVtVnNSTkd4eXhpeWRHYmw5ZDR3N1pSR28yNnFyNWM2UlVlc3lwUzFBLTFvVUh0OUQ0LWkzRTBGSmx0TE13MWhoVW9lMXU?oc=5"
   },
   {
-   "o": "Robin J Brooks | Substack",
-   "t": "How Will Markets Trade the Fed?",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uN1NKUnBaTW4yWjZSazR4ZFJNaXlMSGhDdXRiWGZYRnFrQkZMcVN3LW9ZWmNGRVVydEw1U0F0Slk2YUZwTmpJZzlqNW1LclBVWF9DRTZlTlI2Z0RTT3BRcTQ1SVM3Y3BNMzA0ZTBacXFHZ1JZVFJHV1NB?oc=5"
+   "o": "StoneX",
+   "t": "Gold Breaks Out as Quantum Fears Overtake Bitcoin",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc1lxMFBiQklzYmI2MEh4WlFxdkk5MWtBYURGWlM0aTN5MEtRZUs1bUE2aUpZVUJSNEZKTUg5SlNCdXJvbVp5cTNLaU5GQTN0UnBnVzUxU0pGc3gybmtXbnFINGY2XzhiVUwzRVJpLXl0R0tvNmZLZ1RCOEl6LVhHcjdmRFlNNklKaUVWWGdIVHlIdnd2bTFjaVIxVF9Ndw?oc=5"
   }
  ],
  "en_espanol": [
-  "Los inversores prevén que la Fed eleve 25 puntos los tipos de interés en su última cita del año",
-  "Los mercados no tienen dudas: la Fed subirá los tipos de interés esta semana"
+  "El Bitcoin gana un 10% en un día de rally en el mercado",
+  "OpenAI y Nvidia agudizan pérdidas de Wall Street, mientras el bitcoin cae debajo de US$50.000",
+  "La IA amenaza los cimientos de bitcoin y plantea un riesgo existencial para la criptomoneda"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "El Bitcoin gana un 10% en un día de rally en el mercado",
+   "link": "https://es.investing.com/news/cryptocurrency-news/el-bitcoin-gana-un-10-en-un-dia-de-rally-en-el-mercado-3954769"
+  }
+ ]
 }
