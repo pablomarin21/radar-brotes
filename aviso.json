@@ -1,85 +1,56 @@
 {
- "ts": "2026-12-06T13:35:00+01:00",
+ "ts": "2026-12-06T20:52:09+01:00",
  "fichas": [
-  "bitcoin"
+  "bce"
  ],
- "medios": 24,
+ "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "El Bitcoin gana un 10% en un día de rally en el mercado",
+ "titular": "El BCE considera \"probablemente necesaria\" una subida de tipos en diciembre",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/cryptocurrency-news/el-bitcoin-gana-un-10-en-un-dia-de-rally-en-el-mercado-3954769",
+ "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmxtZDV4Z0M2S2RuNVVTbnItMkxqSVVwN2JHcDB2Yjk1MHhvN2gwb1NuSTZhNlc3eUNBN0I5emlqZ3VvaS1abzhpemxfUHVzbWdRenhrcDVGV0JXOGQ4S1piMW5taGZPdXo1WFJTZVp5b2RTTGF6cE1HUk5JNnROcElIOVItRVc5bjhUYkgzaGduSnZxb0Q1WDlIMzlKZ0lfR3hLRGZObkVsUlZGdFByR2ZjaDNyN2I5MFRBWjl0eVBvdw?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "El Bitcoin gana un 10% en un día de rally en el mercado",
-   "link": "https://es.investing.com/news/cryptocurrency-news/el-bitcoin-gana-un-10-en-un-dia-de-rally-en-el-mercado-3954769"
+   "t": "El BCE considera \"probablemente necesaria\" una subida de tipos en diciembre",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmxtZDV4Z0M2S2RuNVVTbnItMkxqSVVwN2JHcDB2Yjk1MHhvN2gwb1NuSTZhNlc3eUNBN0I5emlqZ3VvaS1abzhpemxfUHVzbWdRenhrcDVGV0JXOGQ4S1piMW5taGZPdXo1WFJTZVp5b2RTTGF6cE1HUk5JNnROcElIOVItRVc5bjhUYkgzaGduSnZxb0Q1WDlIMzlKZ0lfR3hLRGZObkVsUlZGdFByR2ZjaDNyN2I5MFRBWjl0eVBvdw?oc=5"
   },
   {
-   "o": "Incrypted",
-   "t": "Weekly: Quantum Threat, Another Bitcoin Crash, WLFI Issues, and New Challenges for NVIDIA",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTl8xMTczMi03a0lmYng2eWNSZUY2T0JaNDh4cWY4VnhsazEycXFmQV9Tb3ZpT3A5TXFkTUptR2NneFJwTF9ZaE1CS0tWRzdUMnZUVXdFb1JMNllpWDR0b3lZWGFDNGg4S05IQ2JhZDJfdFBGcGVfR3plajdZal9KWWNQN0V4Z180b3J5NG8tR0JGZFVYOHhzZ01sRXAzRm5lanFFVE44MzVvdGdlR09LbQ?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Moulin del BCE: alza de tasas en diciembre \"probablemente necesaria\" - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnd4NDA0UUgteDRpajJadXR6ZHFPYlVwbmlna1FfaXJ4azVJTWV2VGhsdlpLSXhZQ0JFdE03SkpfY1ZpQ0VIU1hmb1A0bDlicGgzTWtrM21PRUx3N2RFd3U0VmpuUkJQWjhyUU1xNUNQQ1JZV21MX19Wd3FtdnFZY2J0YTk2aFFiWWwyamRwQ2N6bGtZcnQ5LTlub1FuSVpvU1llVjNnNHl3RzhuYzBwZEM2ZFRyQ1k?oc=5"
   },
   {
-   "o": "Crypto Briefing",
-   "t": "Espresso CEO says Bitcoin could move 99.6% of holdings to quantum-safe addresses in 64 days",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQlQ2YnVKSnpzSjRFU3V4UWtYZEpCeS1UVHRJOWZ6ejBnTjFDRkR1RlZuRTF3QnRLbmI5S0FpNV9OQ0stTEFJX29GSGs1WGhoVzA4Z2NvdHRIUVctQ0IyanRzRTdqd09aQTdvbkdtbE5Zdkk3WERJaTloZlRxS1BsSg?oc=5"
+   "o": "Investing.com India",
+   "t": "ECB’s Moulin says December rate hike ’probably necessary’",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlB2eDJaMk1ISGlqOUQ1bXFGUUVPU3NzQnRwTTZ5V3k3Y0NzNExXWHRuTVo5YUJTVGs3Q1RqbE91RFZVbzktWHc1OUdPYV8wTVEwOE1aWmZxMDRIM0FQSThFZnZWVHpBUTVHQUplRF9idWp5OHBBazFzLWdHdzFBTTcwWDZtZ3lDT2x5U3hnQ1pUQTE4bGluNEtqS0kxYlJydGw0c0ZRSEk?oc=5"
   },
   {
-   "o": "Bloomberg Línea",
-   "t": "OpenAI y Nvidia agudizan pérdidas de Wall Street, mientras el bitcoin cae debajo de US$50.000",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOVIxWWlWNGJvNEhCYXVld3dxWkkxU1V1NG5RSG0tM2NJcmtYWFE2VkRER05ObldEX1ZqWG9DSGV0dlJlVHpqMWdXUklyX0R0Qkh4T01zenoxNmkydEw3Q2lsYUY5dWx5THdoODRTY2lsU2RGSWVSVUI1c0lPU21rYnZsX0s1MEVEZWNQTk9UZlRoaE0wZmgwVmphbkZIYzVPSmcyNFVIZGRPanRaQUs5WmNROUZ3U3hRaGwwNHZyNURDb0xjY2hIMDd4bnlScllM?oc=5"
+   "o": "Expansión",
+   "t": "El BCE, partidario de subir tipos, según el economista jefe",
+   "link": "https://www.expansion.com/mercados/2026/12/03/bce-partidario-subir-tipos-economista-jefe.html"
   },
   {
-   "o": "www.trendingtopics.eu",
-   "t": "‘No Immediate Threat’: Bitcoin Recovers to $45,000",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53RG8zRWdvVlljeG5yRU5EODlzMGVxSFdLRjdRQzR2ejhacjBGTkFIV25MYVVNX0lZSF9uTjFMQUpaOFhrc2s3bVV1LV8yYWRCdFVweFJUVVNUaHlqTGJrd0RtaGd3NVZZYUdYT2QwNXlBSW1SekJ1cHdXbnlFZw?oc=5"
+   "o": "VT Markets",
+   "t": "EUR/USD steadies after weak US payrolls, while ECB and Fed decisions loom",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWElob2FIaThjT3RDVFMzbDJlbnRXN1FQM2FncmFyOXV4cWRfRlM4a09NZFYtYm5PZzZwSzNIMVZ0MnBuQkpuZFdFYWRNbGVoRXBqZGJEbHNUUlFwRDdKWmZ5Tk8xcnc5dGJnR3ZmS2VpQnhjUnJfSUpURjJNOE9qSXBBTHNFZHpnbVFRX0NEbkNCQ0lHVi1NZW02T0VkNnhhMHhfSV9oMjM4ckczNnV5RUY0YXlWVkFxWGc?oc=5"
   },
   {
-   "o": "Barchart.com",
-   "t": "Fed Decision, Crypto Panic and Other Key Things to Watch this Week",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjFKaTAtUWhsS01pYVZyU0ZnV3NBYm5fc2FSRnZtNVFDcUZJY2UxNHhjRVNMRHZ6M1M4WWlocWtBZmpuTEt6Uy1uQ2ZkUmE5TnkxSTRBZk9xZmpsd19uMjNSWjd1SDV5ZS00dXVkaHY4eHRQVzkzNG14azR0d0RQZ05sQ3RfX3NYNDhhQ1NjWmM2VWdQcG9JZ2lBcmgyeTNjVEE2QThROUN2OXcwR0E?oc=5"
-  },
-  {
-   "o": "Seeking Alpha",
-   "t": "Whale's Insight: Fed Hikes And Quantum Security, What Matters For Crypto Now?",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOak96Wjc5VHNIRDk1QW5VNzFSbXRjdHdTbkJKbkJxSmxVN1haaGIwaTBTN2ZJVmVwNmg5REtCS3FDY0xNeXFHTkJiMzZLRGdLeXVaNTc4Nzd5YmExTHctcUIwRWpLZk5MSkQxOEpGa2x3WVliSWdzbUxxUGZ4Um53WWFZd3BTZUktOEpQeXNIRjlBZjJfZnlFVXFnWQ?oc=5"
-  },
-  {
-   "o": "Crypto News",
-   "t": "Bitcoin ETFs face $35B in paper losses as Wall Street’s crypto bet turns sour",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xc0Zrdno4dXo2dU1iN0txOE9ocXRTb0xEUk1NYzNpZk1ZTU16Nm81ZC1hOHNjc0pueWJZdUhTRkdON0NuSlRhNm1lLUF5YzY5dFVqem5kMy1KZ3pHMVdzNDNWZTVCU3h2V3NuaUQwSG9HT1ppY1FDQQ?oc=5"
-  },
-  {
-   "o": "Traders Union",
-   "t": "Nexo Ventures announces acquisition drive targeting established crypto companies",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU2NYNzRrZlRlS3hWN1Y2R3BXX3czMWZhQjZYVDh4N3kxWG41TUFubThoeDNCTHF5cDBWSnc3NjVGNXhicTk3Y0NPZnYxUENQbGNtTUlZcEJoWEZOQ0xEYXlIR0doSjdMVmRTclRCRV9HYTVTMG5uMVZqaTVqVG84Z1lNQU84SVFheXZLXzBBZ2MzcGlKdk5sV3V5MA?oc=5"
-  },
-  {
-   "o": "Cinco Días",
-   "t": "La IA amenaza los cimientos de bitcoin y plantea un riesgo existencial para la criptomoneda",
-   "link": "https://cincodias.elpais.com/criptoactivos/2026-12-05/la-ia-amenaza-los-cimientos-de-bitcoin-y-plantea-un-riesgo-existencial-para-la-criptomoneda.html"
-  },
-  {
-   "o": "StoneX",
-   "t": "Bitcoin Forecast: Is Fear Returning to the Market?",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWtpUHJnbV9abGwzTDdpVWRJM0dyREJDVlozZUNVem9oY21uWTJQbklKOWY3dG90Nnd1YXFxNG5KM0RVbW04SUFESnh4a1hCMW1QeERuWUVtVnNSTkd4eXhpeWRHYmw5ZDR3N1pSR28yNnFyNWM2UlVlc3lwUzFBLTFvVUh0OUQ0LWkzRTBGSmx0TE13MWhoVW9lMXU?oc=5"
-  },
-  {
-   "o": "StoneX",
-   "t": "Gold Breaks Out as Quantum Fears Overtake Bitcoin",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc1lxMFBiQklzYmI2MEh4WlFxdkk5MWtBYURGWlM0aTN5MEtRZUs1bUE2aUpZVUJSNEZKTUg5SlNCdXJvbVp5cTNLaU5GQTN0UnBnVzUxU0pGc3gybmtXbnFINGY2XzhiVUwzRVJpLXl0R0tvNmZLZ1RCOEl6LVhHcjdmRFlNNklKaUVWWGdIVHlIdnd2bTFjaVIxVF9Ndw?oc=5"
+   "o": "www.moncloa.com",
+   "t": "El Banco de España defiende el anonimato del euro digital ante las dudas de privacidad del BCE",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNamNUZjNqNktJam43aUNUekc1MzVWd25CVGoycU1XcU9mVF9lTXVMY3AzRFVMT0lHeHlSNDUwNjUySklKTXo2T1RTN3hBS3pyTXpyRUliSFd2YVFKSjNMUGd3Q29tOVZYQW9FRHI1MmN3TEl0NFp0RVlORWRrbHZ4SE8yaGsyUQ?oc=5"
   }
  ],
  "en_espanol": [
-  "El Bitcoin gana un 10% en un día de rally en el mercado",
-  "OpenAI y Nvidia agudizan pérdidas de Wall Street, mientras el bitcoin cae debajo de US$50.000",
-  "La IA amenaza los cimientos de bitcoin y plantea un riesgo existencial para la criptomoneda"
+  "El BCE considera \"probablemente necesaria\" una subida de tipos en diciembre",
+  "Moulin del BCE: alza de tasas en diciembre \"probablemente necesaria\" - Investing.com México",
+  "El BCE, partidario de subir tipos, según el economista jefe",
+  "El Banco de España defiende el anonimato del euro digital ante las dudas de privacidad del BCE"
  ],
  "investing": [
   {
-   "t": "El Bitcoin gana un 10% en un día de rally en el mercado",
-   "link": "https://es.investing.com/news/cryptocurrency-news/el-bitcoin-gana-un-10-en-un-dia-de-rally-en-el-mercado-3954769"
+   "t": "El BCE considera \"probablemente necesaria\" una subida de tipos en diciembre",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmxtZDV4Z0M2S2RuNVVTbnItMkxqSVVwN2JHcDB2Yjk1MHhvN2gwb1NuSTZhNlc3eUNBN0I5emlqZ3VvaS1abzhpemxfUHVzbWdRenhrcDVGV0JXOGQ4S1piMW5taGZPdXo1WFJTZVp5b2RTTGF6cE1HUk5JNnROcElIOVItRVc5bjhUYkgzaGduSnZxb0Q1WDlIMzlKZ0lfR3hLRGZObkVsUlZGdFByR2ZjaDNyN2I5MFRBWjl0eVBvdw?oc=5"
   }
  ]
 }
