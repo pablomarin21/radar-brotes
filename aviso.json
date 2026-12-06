@@ -1,56 +1,76 @@
 {
- "ts": "2026-12-06T20:52:09+01:00",
+ "ts": "2026-12-06T23:43:09+01:00",
  "fichas": [
+  "moulin",
   "bce"
  ],
- "medios": 6,
- "normal": 0,
- "red": "investing",
- "titular": "El BCE considera \"probablemente necesaria\" una subida de tipos en diciembre",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmxtZDV4Z0M2S2RuNVVTbnItMkxqSVVwN2JHcDB2Yjk1MHhvN2gwb1NuSTZhNlc3eUNBN0I5emlqZ3VvaS1abzhpemxfUHVzbWdRenhrcDVGV0JXOGQ4S1piMW5taGZPdXo1WFJTZVp5b2RTTGF6cE1HUk5JNnROcElIOVItRVc5bjhUYkgzaGduSnZxb0Q1WDlIMzlKZ0lfR3hLRGZObkVsUlZGdFByR2ZjaDNyN2I5MFRBWjl0eVBvdw?oc=5",
+ "medios": 12,
+ "normal": 1.3,
+ "titular": "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
+ "medio": "Investing.com",
+ "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHg5WWdVZjhIZlY1NklKVTJtT0VsWEU3ancwVUpmZWxVVFNCZVAzb2ttci04WlI1ZllUWHRCZFFkampGNGNXWXprVk1BRmEzOWpiRjhybWFmVlQyMEljcm5FU2paVzNkcmpqeGNOa3pnZ1MzdDgyQXQyWTlheWdJNG1LOVZsYnRlUy1yZ1JrRzQtNEpWMlQ4MzhnajQ2WVNzUTVSMkZkMU1pZm9uMVhKX2lDa3M5RU43?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "El BCE considera \"probablemente necesaria\" una subida de tipos en diciembre",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmxtZDV4Z0M2S2RuNVVTbnItMkxqSVVwN2JHcDB2Yjk1MHhvN2gwb1NuSTZhNlc3eUNBN0I5emlqZ3VvaS1abzhpemxfUHVzbWdRenhrcDVGV0JXOGQ4S1piMW5taGZPdXo1WFJTZVp5b2RTTGF6cE1HUk5JNnROcElIOVItRVc5bjhUYkgzaGduSnZxb0Q1WDlIMzlKZ0lfR3hLRGZObkVsUlZGdFByR2ZjaDNyN2I5MFRBWjl0eVBvdw?oc=5"
+   "o": "TradingView",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMGM3NXQ4Q2ZrcV9xZ0d4MEZJb3VkOGdBSXpRSGlDWVAwWG5PdUp1M3lxb0dfakZSMkhFV1NfbURGSWx4VjdmcVFsbmlDM3lZLWJHODFWNDUweTRSV19aem0yWkhnSlFCUS1ldlNUMVNnanBuVHEzSUYzaV9PQlJ5aHNZZXZ4VHZzdm9GTnM4Y1NkMVNUUzUwRDBsS1pZVVg2R1owRUxya2tPQXZ6M1I0X3U0QWo2eHhEd1FZclV2aXFrNmgwbGlyRFBVOEVjRUdEdEE?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Moulin del BCE: alza de tasas en diciembre \"probablemente necesaria\" - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYnd4NDA0UUgteDRpajJadXR6ZHFPYlVwbmlna1FfaXJ4azVJTWV2VGhsdlpLSXhZQ0JFdE03SkpfY1ZpQ0VIU1hmb1A0bDlicGgzTWtrM21PRUx3N2RFd3U0VmpuUkJQWjhyUU1xNUNQQ1JZV21MX19Wd3FtdnFZY2J0YTk2aFFiWWwyamRwQ2N6bGtZcnQ5LTlub1FuSVpvU1llVjNnNHl3RzhuYzBwZEM2ZFRyQ1k?oc=5"
+   "o": "marketscreener.com",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2dnM0U5RHBLb21sUlZlQmM0T21hR2NkRm9ybXlnQ0g3MFU0QVctTDVXa1hKczl3RExoblZTUnl5dFlCZW1nLTdxV05CVHItZXVpb0xWd1RZVTNZT045ZWJZemNuRGs2Q0NmUFBHRVQ0aVpEZ2JwbnlUSzdGQTBZMDBfNk5vTi1pZjFFd1Fhcm1UQlp3MldyTmNEclVXeUpxeDBLRlBlWXgyTm1iTmFVTFVuQ3V0d241clpB?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "ECB’s Moulin says December rate hike ’probably necessary’",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlB2eDJaMk1ISGlqOUQ1bXFGUUVPU3NzQnRwTTZ5V3k3Y0NzNExXWHRuTVo5YUJTVGs3Q1RqbE91RFZVbzktWHc1OUdPYV8wTVEwOE1aWmZxMDRIM0FQSThFZnZWVHpBUTVHQUplRF9idWp5OHBBazFzLWdHdzFBTTcwWDZtZ3lDT2x5U3hnQ1pUQTE4bGluNEtqS0kxYlJydGw0c0ZRSEk?oc=5"
+   "o": "Yahoo Finance",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY05teTBPWm9qcm9FXzJadTdhS2hKb2RTTUt1Q2xMYnhmX3lkdTBIS0k1cEpZc3NueWRaM3JnLTVHWHJYWUkzcU9tSE5zV05HT2xFanl4cGRLb0RyT3hMTHBUNW1mTUttMEkzZGg1OVQ4SkJwNzF4OTBJQktCQzd0dG9nSnJqamxFVEx2eWpXYkRsMl9hSzZyY0JLOA?oc=5"
   },
   {
-   "o": "Expansión",
-   "t": "El BCE, partidario de subir tipos, según el economista jefe",
-   "link": "https://www.expansion.com/mercados/2026/12/03/bce-partidario-subir-tipos-economista-jefe.html"
+   "o": "The Lufkin Daily News",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNV2w5Ny1XcF9Rb2JYenF5S0tmdUNBeGJRWlQ0a1pTZl9kTC1CODZfQ0pDWGcyc2ctQlJxSFA0YkV3YTM0ZkxUcWlCTzVzWWg4MlJqMzdMYkpkTExJckNlNW90RURLcXVLQjBITEtPbWw0Wm9MbHFBeVNLejdQeXhiUmNoV2tBNlFLZjdBejR2aGxyOGJZVDZEUE4ySWtONV9aT0RFMjg2VHFHNmRXdGpNT1hnQ3MyMWxCY0JsOEViUjBuT0JZcmNqUnMxbk5PdHM4ZzEyakhBSDdvVWRFMWJTVmNzYkVvRDVDN1FCT1J4RERncXZ4azIzeGpn?oc=5"
   },
   {
-   "o": "VT Markets",
-   "t": "EUR/USD steadies after weak US payrolls, while ECB and Fed decisions loom",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWElob2FIaThjT3RDVFMzbDJlbnRXN1FQM2FncmFyOXV4cWRfRlM4a09NZFYtYm5PZzZwSzNIMVZ0MnBuQkpuZFdFYWRNbGVoRXBqZGJEbHNUUlFwRDdKWmZ5Tk8xcnc5dGJnR3ZmS2VpQnhjUnJfSUpURjJNOE9qSXBBTHNFZHpnbVFRX0NEbkNCQ0lHVi1NZW02T0VkNnhhMHhfSV9oMjM4ckczNnV5RUY0YXlWVkFxWGc?oc=5"
+   "o": "Reuters",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlFlbGZqNzVwSzNnZFFsUlVNUF9BeHRMUmVHM2hjSlA2NDhTSC1jbzNUTGdjOXZvam12MkdkYWhoX3dOLXF0aWhLTXR4Q3lUY09ZQi1mNlpDNTg3WDNsSE9tY3paWVd0TXZsc1hBekc1S09zZ0EtN0lhQV85NzB3RXdmVDR1S2luZ1lGXzhLMlJJbGNxemxMWHZhTm41Sk41THNMNzVya1B5TWs?oc=5"
   },
   {
-   "o": "www.moncloa.com",
-   "t": "El Banco de España defiende el anonimato del euro digital ante las dudas de privacidad del BCE",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNamNUZjNqNktJam43aUNUekc1MzVWd25CVGoycU1XcU9mVF9lTXVMY3AzRFVMT0lHeHlSNDUwNjUySklKTXo2T1RTN3hBS3pyTXpyRUliSFd2YVFKSjNMUGd3Q29tOVZYQW9FRHI1MmN3TEl0NFp0RVlORWRrbHZ4SE8yaGsyUQ?oc=5"
+   "o": "StreetInsider",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM3VadERDRW9mRjJkVS1yLW8yeEtKSWs0WWk3Y0VBLVlicmVaandZdHVWRm1oLVFEQ21OU0VkekwyZ19pTW11bkFYUmYzeWFfQzlBS3oxNjJOSmlWeUY3ekRFYUFmRGtYNkpwT3hxZ0s5UmpVWWszZWdtLThoSF9VemZlT01xRkdPa3VNU0RJZHlmSjd5ajBpSE5xeXZMdUpSWndNcU5jUDVkaWx4WERXcXl6eXpxR3ltamY2WHk5UHJteEho?oc=5"
+  },
+  {
+   "o": "Investing.com",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHg5WWdVZjhIZlY1NklKVTJtT0VsWEU3ancwVUpmZWxVVFNCZVAzb2ttci04WlI1ZllUWHRCZFFkampGNGNXWXprVk1BRmEzOWpiRjhybWFmVlQyMEljcm5FU2paVzNkcmpqeGNOa3pnZ1MzdDgyQXQyWTlheWdJNG1LOVZsYnRlUy1yZ1JrRzQtNEpWMlQ4MzhnajQ2WVNzUTVSMkZkMU1pZm9uMVhKX2lDa3M5RU43?oc=5"
+  },
+  {
+   "o": "Tacoma News Tribune",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNFY0VUxtZERoaXltT2V2cWkycVZhSkhkV0JOb2QzUW9malZIZ21pTkpjbjh5dkx5TGxZMU0wWENQX2dKLVNwWDBMQnZSTXlvVUJRZkk5UnFXb3ZKZzcyNlhoUVJDY2Nldm96bTFEaEJWa1N1RUZLRHNJZ19nSGNyalJ5T2syQQ?oc=5"
+  },
+  {
+   "o": "WTAQ",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUTNjWE1YeXdjYXlfM2FyLVlIQnJEcDBvVWJfX3NXSzBSZlJ6MzBJdnFoU2JZYkg0WDZCS1J3ZTlSOG9UamFoM0NuNTVKLVBDVmxJVDIwM1BqNU9qTzI2S09CaWhwQ1lkU3BFc3FZWkUwTUJxemV1bEY2MUZKTWhRLUV1bHVDQ1FaSDMtTFdqaUlCWUx1azJkSHQ1TQ?oc=5"
+  },
+  {
+   "o": "investingLive",
+   "t": "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWVhzM255aXNET3I2UWlKV0ltb0dXZ1RXRXhzOVR3ZVJTX3hqdG8yQjlmd0ZRUjlEUVBNRXlWelcyY01IZ3Zwdkh6MG0tN0d6d09DTVdFc2pLTFhjSk4tdXdjVm8wdmlpbl9tVXg2XzlIcUxJOUxWZ2pHRnpzSkN0SGRTZ2pkY3N2R0JiTE5sYURqQndxb1laZ05sZGJtUktIemtFdHVNOTlVaTMwWWFBd3hHSHA?oc=5"
+  },
+  {
+   "o": "WTVB",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHY2Yy1haWNicy1CczBiX05rZjVIaEhZekZLRUNMcHpwbi1xWThDdGRrWFdUWUY5VUZUcHIwZnptSkRyZ0M0bkxJcFptY3RLODlIenY4cTB1ekk2ZG9JUk1fbXBpX05mWkl0NDl2Z0ljSVNFeWJhTV9yYzZ2OGM1U3lEWWNBV1c4U09qNVhLV2xrcS1xdzlEajhGanN6UQ?oc=5"
+  },
+  {
+   "o": "KELO-AM",
+   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin - KELO-AM",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX0ZOYktvaGdmU2hYRTRHTDB4Mjc0NDVXTmJUdUpRSUpYdlotM0diQXk5anN1OWRUTlVnMEU2TGlWT2tTTmhETjJHM0hNVjhzYnpMQXRNUDVlUjFrWWtzWWhKMFRlLWZyejlTNGxIZGRabzdwTGprdnZaaTRwU3BuZGdIdWxZZXdPVkY5STNCZjNLZ25QNTVPRWl0bw?oc=5"
   }
  ],
- "en_espanol": [
-  "El BCE considera \"probablemente necesaria\" una subida de tipos en diciembre",
-  "Moulin del BCE: alza de tasas en diciembre \"probablemente necesaria\" - Investing.com México",
-  "El BCE, partidario de subir tipos, según el economista jefe",
-  "El Banco de España defiende el anonimato del euro digital ante las dudas de privacidad del BCE"
- ],
- "investing": [
-  {
-   "t": "El BCE considera \"probablemente necesaria\" una subida de tipos en diciembre",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmxtZDV4Z0M2S2RuNVVTbnItMkxqSVVwN2JHcDB2Yjk1MHhvN2gwb1NuSTZhNlc3eUNBN0I5emlqZ3VvaS1abzhpemxfUHVzbWdRenhrcDVGV0JXOGQ4S1piMW5taGZPdXo1WFJTZVp5b2RTTGF6cE1HUk5JNnROcElIOVItRVc5bjhUYkgzaGduSnZxb0Q1WDlIMzlKZ0lfR3hLRGZObkVsUlZGdFByR2ZjaDNyN2I5MFRBWjl0eVBvdw?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
