@@ -1,56 +1,76 @@
 {
- "ts": "2026-12-06T03:12:16+01:00",
+ "ts": "2026-12-06T10:00:39+01:00",
  "fichas": [
-  "fed",
-  "inflacion",
-  "federal",
-  "reserve"
+  "boj",
+  "japan",
+  "bank",
+  "kyodo"
  ],
- "medios": 8,
- "normal": 1.6,
- "titular": "US Federal Reserve expected to raise rates as inflation bites",
- "medio": "The Straits Times",
- "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORndHWFdIUXEtb3lueTRxZDNIZDRBTGJwbmRPSG5IcDMybWZqekFUMkplU1owRmtveEJvYXV1LXZ3b1BaODdOc0MyMGt3cGFJbG5aU0Nsd2RxYUJVdkVaYzJpd1RuSkwwckZyWlVUcklUSFkwUnc3bkJTSDVrOXJ3ZU1HRFdGYW5CQ3h0LTdiVmdIaURmTVctTGQ2NVhuS0Y2?oc=5",
+ "medios": 14,
+ "normal": 1.3,
+ "titular": "Bank of Japan tells Japan government it plans to raise rate to 1.5% next week: Kyodo",
+ "medio": "The Business Times",
+ "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWpUcHpRZjFwejFnRHBHSDNtNm9QeFp2d1QzTU16elpxM1RXeXRGQy1mYUtmX1pTcV9ZdkxFNjdsZVkyQUZRM3BtZURiZVlWdUFZUjRtZjZFVE40OWZPMGptdVJMY2twdHBkR3Q0SENZdXdMaDZYVWg0Z2c2bjF5cm50Wk82ajlEaUk4OWY4bUlCWEs2MmZydjRKRU9wNW0yQ0ZTRmdGZVlCMVlUUjhOb0FZd3pUS25TZWdQTU9KLVpVZw?oc=5",
  "titulares": [
   {
-   "o": "The Straits Times",
-   "t": "US Federal Reserve expected to raise rates as inflation bites",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORndHWFdIUXEtb3lueTRxZDNIZDRBTGJwbmRPSG5IcDMybWZqekFUMkplU1owRmtveEJvYXV1LXZ3b1BaODdOc0MyMGt3cGFJbG5aU0Nsd2RxYUJVdkVaYzJpd1RuSkwwckZyWlVUcklUSFkwUnc3bkJTSDVrOXJ3ZU1HRFdGYW5CQ3h0LTdiVmdIaURmTVctTGQ2NVhuS0Y2?oc=5"
+   "o": "Vietnam.vn",
+   "t": "The weak yen is prompting the Bank of Japan to 'catch up' with the Fed's interest rate hikes.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc1JpVUhHN1d0R01LQ3dvRmVlc1dPdDQ3WE9YZkZDcDhZNzUwUjBfa09mRTZ6RXZ6S2dxdE5ZQzNRRW1vbjNCRE9iZ0pGOU82OGd0dXF5ZkYzRWxIRi0tcHRYR3JUWWNCYkJTZl92cjJyeHBzN0tuZGdDYnRkWVl1V2g2aldfNGJtNnU1cmtCdjh4UWNESXZpSUdmZw?oc=5"
   },
   {
-   "o": "WSJ",
-   "t": "The Fed Could Spoil a Surprisingly Decent Year for Stocks",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzBtZXJ5TlQ3b0JYZlpTcDc4eE5zMHJNOGQ0S2xFSENkQkdnUFFUaGFtZTVoOEdLSWFvNE8yaEpUY2xtcjdiYk5URnFvRndKN1NDVGx1WXlCWjhIdldNZHlUQl84Nm1OeXRxRmYycEdESVNTNHR6S0FuQjU4c19jdzRpY0xPOFVfamFpU01EWUhrR1FJcXNHZXh2YUFKNkZoTGVN?oc=5"
-  },
-  {
-   "o": "Khaleej Times",
-   "t": "UAE borrowing costs set to rise next week as US Fed expected to hike interest rates",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMjFRRjRrbnZOUDNUbWFUWWJTY1BobGdIdHZLSFhocWlObDlseWFkUnhpNG00OHFNSVhQZk5QQkkzdUxLczJpQmFiWmNFV0locEV4a19PTUhvYVQ4ajZkVnhtb2p3a1JsOUhJU2t5LWJPVTFDT2dQQVczZm5CNXZaVHZRV0J5dVJiS0stWkRUVkNyNjdTLWE2YWw4TXQ5am5RMUN0UzZfOHRrOXJZNHBZVFZ5blpfOEpJSDVPUXBB0gHGAUFVX3lxTFBPV1h0VFBWdUkwX3hnMC1hX0tpLV9fNGFQZ3R5Ylc3cXZCckxsLUN6Wmh0bFVudmVScnVMTXRmV1ZGWjRsWmxtWml0Mlc3djdkQnYwYmFlTTVMbWI2MjBWZ1B0U3hCcGhsQllRa3hWYTdyaFpNUnZGN3Z4ZVJWU3RUOWxobjF1RkEyWllIZVVfNjFrVXpCVndFMl9uTDh6eDNsX25YSlkwcURqTktNYncyUnpvYkpxcy1iVUMtMGxlUjlzMVJyUQ?oc=5"
-  },
-  {
-   "o": "Livemint",
-   "t": "Gold, silver rates today, 6 December: Will MCX price rally in India continue after US Fed meeting? Experts views, target",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONFJrY2EwUld3TmNUMXU4Ry1BNHA5UkRzVHE4WUVzVHJjdVN2bWtCYVNuX09kTmMzb21ESXZTdVk0bUNHRjMwM3RQODlsanJoY1JOZ0RRTXFwUnJaX1l2WUhTSVA5cnlDWjlIeVhzTzFPRUdXN08zU09XeGp2Um9aZjVEUW9rVTB3My1iU21zT2U4aFF5VjY2QXBCZEx0dkVMT2htWVBvdmt3Y0MycWQxaDFsRkRjMmp1WUVfdlI0RFBDTlhzUkdlajduTFdRU3VMN1VRbG5kTXJHcW5wYVo4S2c2ODR3SWQ2X2toTmx1aGw0ZUVvUE5DbU00ZDRvMm9aWFp6LXBHTmxsLUnSAZACQVVfeXFMTWFDaktuMXg4RWszcHk1a0Z6ZmJFa2ZQMWdWQ1o1UGE2U0YwU19lRHRBMDVMbmVOMUxDclhiWnAyeXJWUWRkaDhvcjc3ajBHcGZUMFFzb3I5cEN3Tjg0eWFrNGlUSU11VVdkb29nSWxVOC1iVUMzVGZ5dEpGd0thQ3B6anJya01sZ3ZZQWVEYjY1NHJ5blRrV3czMFJrXzZmbmJMMDBNd0RLZkF5b2lkd0dzOUdES1FEd2pXNmE4aHI2TElSV080X0cwWnR1UmVNYWxiNlBFS3plUEZULWtsNi1teGQ4N1lmX1Vvd1pMMjl5UjVKTW1sVkdMaW05YW5CSFhIRmR5MGV4YXRVaEFNWE8?oc=5"
-  },
-  {
-   "o": "NST Online",
-   "t": "US Federal Reserve expected to raise rates as inflation bites",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdS1YODdDQ0pOa3FISDZVWUNMUndlbXlka0RtYW1FUFlaT3dnMWs0SVBPRUlBZjhNZzlMNGtKQTdManpKQ2t2RHpXdFBBSERDT3RneklTSFBmdTZqYktZVkdvX05CaFhhd3lHU2Y0Ql9qYkZOMGl3X2V2UE1fQUdmZkhnVy1FUW9PUGRnRE5zN21iUW9FczVtbnI3eVZfajM4cmVrQ3M4bUVNeDJnYTRoTGlCb9IBuAFBVV95cUxPckNGRzdIT3gzY3J2NGJDS0Q2aHk2bEE2ZTlmLVVGQXRYZHZTNG9VdHRQMjk1UlpsLXpnRE82cnpXWHRnOXdfRUY2M240YV9iVk5obW9UYTVWN3NYZGtGX19hV0N6RDVrRi1rUWF1clRfNlFoTDRNeGFYY3hXdGtFaDVreWdmVjRNYVRsOFBuSnlBVDFFTkFTdl8xYk1EVDU4U3llVC1fMTZPWTBsNVhYVGJPaXVZRWR6?oc=5"
-  },
-  {
-   "o": "머니투데이",
-   "t": "'AAA' Tomorrow X Together's Federal Reserve wins solo double crown: \"I could feel the popularity of 'Ice Cream'\"",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TWHlQQ2ZSZzdRcmdBZy1PX0FqX2V3cGJlZWE5ZVJLZWRNM0NwMk05TXpvTkRJTV9jYTB4THd2Ym43V2xkbFYzOFVDTGdzVTJ3bXNuOEpteDZ6eEo3b1pET1E4SU5CRG1BLVd0X0I2dHpCR25aNFdz?oc=5"
-  },
-  {
-   "o": "شبكة تواصل الإخبارية",
-   "t": "Fed, Bank Of Canada To Kick Off Year-End Round Of Rate Hikes",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9saXJZRlZKT3VjNEJ5TWhKM01NT2pGUi14eFZrbGVPa001Sk5ZbWtiNDBLZ1NocnF6SktNUVgxWE1HYkN4WkRUb3U3VUhCbWMyNWV3?oc=5"
+   "o": "毎日新聞",
+   "t": "BOJ set for 3rd rate hike this year, to 1.5%: sources",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01a3ktU1kyRC1pZi1KcGVjTnV2WXlaV1N2TXRRLTZiZVI5SGpCV0ltSHNzQzhrOWxONkZseVFCY3FpT05sblk4cUM1YTRPbV9oeHA3eWNsUENxOTVsUWlMMEYwMENyX1ZOODQta1VXZm1DOVE?oc=5"
   },
   {
    "o": "www.tokenpost.com",
-   "t": "Fed Rate Decision, CPI and Ethereum Upgrades Shape Next Week",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42M2ZlQnVGNExJWlpSc3hETGlVSHBNQWJvcTEwMm5PZk9kUUNZQWFMckU0TFV4RUxKbHBlOHRNbHhKQUphQ2c3dmk5NEw5aWN5bWtGQ25tcDRQUQ?oc=5"
+   "t": "Bank of Japan Signals December Rate Hike to 1.5% in Policy Shift",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jYmtlbXRTRUVnWEFOMWliTlFnZm5VNmltUnNyUWhwQ3RBTXZxcUZ5Vk5kSXlMSmFXZTQxeFNfSWsyT25xWkJwTy01Y1hEVlNQUGF4YzZPaFh6M3M?oc=5"
+  },
+  {
+   "o": "AOL.com",
+   "t": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTF9BRHJtQy0tWG1yQ1cybXVqNnR5ZmgtNS0yMFNZNkppM3VldVlVWW9XWEZpM2ZlRGNqSmUyRm1xUkpCTlE1Nlc0dVFjNHk4VXNDbm1qQTRwdjdmZnVhX0c5Y0NZMTY3Z05jRGJxOXRrdEN0QllKTjdxRWxlUWE5Qg?oc=5"
+  },
+  {
+   "o": "The Lufkin Daily News",
+   "t": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQLXYyVFlTRWhfZXFCOTdYc2luS3JUUDNLRUN5RkRNbWVoM0lUX3h3aU9ta1hzZ3hpanZod3dlc3JCQVB6aU54UEFYWlZTMTMxWXFEd1NkQ2dlaTZjMTJNQTl2a0s4OG4yR2lsYk5SY1REbTZZWktXTVBrbVlQam5xTlJJZGlMc2lSM2g1VFViZ0p0ejZnMlpJUTd1YTZnZHpkc2tjMlBGU2tBRDNfWlNBbnpTWURGemJtZ1NDeko4TTNnSWJzQnJtZ053eVFVbklMZklERUdSaklPVThFMHNtX1ZvNHpyR3JMcENzdVIwYkNPVUkyT2VrYkxpZTdGQQ?oc=5"
+  },
+  {
+   "o": "Reuters",
+   "t": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVmVJdUlPdENtcjJxWHJSajhmemxhRTBEeVA0VGRLN0lQQXk5LVhHV2FkWnJ4OXRJck5LX21uU3FzS0ZFc1YweWhvNlR6S0Rlcm9LRFE5cVZjeEtrQ3RuT0Rua3F5ZnZxQWlKQWpiek95aFQybU5Zcno4bldYYmxoY0dEY2V2cUlhbFc2WUNaMWNJcmc1SWtUbzAxeWR6TXJELWhBdXBYZmRCMHNfV1dBZHpETWZ5VVpxc3c?oc=5"
+  },
+  {
+   "o": "The Standard (HK)",
+   "t": "BOJ has told Japan government it plans to raise rate to 1.5 percent next week, Kyodo reports",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaFNEVEZJdDJQN0Z2SWFkT3VpcTBtWGswNno4aFFWZ2diMTJLX1JqOG9ibllwN0RhNk1mMTR5TDVtd1FmYUpqQTdBY09SYWRYTlRzU2l4dmpDakoxOXBlT2RFNllhUVZaN2wtQ0ZUZGRMdUhvdjVCdUVLdncxOEptZFlQRVRxV19YNzhYVzI3QlR0VnZpTFJlbFJ6SmhUYUNmVVF3SFRmWHVBRnl2QTdKNlI2TldZQVdiY1o1SnFRQlFKNjR1OGtUN3h0UGI3NWg2NHNiSUo2eEhIOXhz?oc=5"
+  },
+  {
+   "o": "Big News Network.com",
+   "t": "Bank of Japan plans to raise key interest rate to 1.5 percent",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGFZaXI5d1lFcU9HZ0RETU1wVGd6QjJJbjlxOFNsMlJ1Ry1hSS1FS2p3eGZ4d2NUQWgxSHg4X2RYODF3d0RtaVMwUHZkUlhpTVNDR0xaRkdsdDVQRzB5TlNhTmZXNmZqU2I3R3pycnd4WXNvWVdkZFpQaGwyRlVVbXM1Z3gxdFFZcjdab25Bcy1zUXBnbmg5SkNJS1pfQ1RXU19vMjdNZUhQZw?oc=5"
+  },
+  {
+   "o": "www.wam.ae",
+   "t": "Bank of Japan plans to raise key interest rate to 1.5 percent",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVnJVZWpHSkNSN1hfaEtLZWFKamJsTmNBNU9sOFVqNUtZVmljamttUHdNYm5OUFBqR1plZ0hJUmp5d24zTUUzeXZJT1ZDcGJjRi1lWUNhRWJiS2xtMm5PUmJiR21INFhtX2hVM1BhY2gzOWl4WER6WlNHWVhyUmJyYmF0Q1lpblIw?oc=5"
+  },
+  {
+   "o": "UrduPoint",
+   "t": "Bank of Japan plans to raise key interest rate to 1.5 percent",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLVV1RTlFWGlORXJMdkxQX0ZlT21Ja0hmVmM3c1NDZ09mZ1d4RGl4QnpabG56VHowcGFHcTZMX2R1NGN6b1NPZ1BMcFhaekJmRkdNMDBMTkRuT2JBeWhJbXBfMkpNYlB0UzItdE9JVVZnb2FEMUszNUx0WV8yNFhQX1p1ZWNyRFRmU0tlbHVDZllPT2QtY0R5SEhNNmU?oc=5"
+  },
+  {
+   "o": "아시아경제",
+   "t": "Bank of Japan Plans to Raise Benchmark Rate to 1.5%, Informs Government of Its Plan",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0VHlxU0JlV2tLMjlkUkRka0h0RUcxMW95ZjVmZzhzX2NkcE91UGxPcl9CdFJOXy01QnR1THQxbjJwd1ptbWY3czRkZHhKMmIwcHJDSTFsNE9kaURPcHM4RkhqM2k?oc=5"
+  },
+  {
+   "o": "联合早报",
+   "t": "Bank of Japan plans to raise policy rate to 1.5%: Japanese media",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZ3V4d2ZDUDNCVEtwMmt5aTFiMzlXMVRLNnZ0LWN2NE52VExFbzlmSkNCM09BMWhXZUNzR3RzMkdjMWh1SG14NklhMmt5a3dzMGlsdU9xVExfdU04V19YT255T2lzRmFtUU45ZmlZS0szSmpnZUEyNUM4UjhBYS1TLUk1b25INUpreURrSm5aSktOTFFqdDRGVA?oc=5"
   }
  ],
  "en_espanol": [],
