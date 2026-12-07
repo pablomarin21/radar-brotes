@@ -1,86 +1,78 @@
 {
- "ts": "2026-12-07T07:01:39+01:00",
+ "ts": "2026-12-07T07:46:39+01:00",
  "fichas": [
-  "nvidia",
-  "ia",
-  "taiwan"
+  "focus",
+  "fed",
+  "fact",
+  "trump"
  ],
- "medios": 56,
- "normal": 0,
- "red": "investing",
- "titular": "Las acciones de Taiwán caen mientras Nvidia revisa envíos y se debilitan las perspectivas de IA",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ1NqSmlsZl9TcFVMQzBJaWJsOURQSWhCWXRITkV5UG9Id2hKNkNNUGNSMGFucGFMbmp4NjBrYXk4SjBOYTNZWHM3T2ZKeWxKaDB0VFVhWkdWOTRfWUhNaDRyVmVNNWRvQVdoZTdkQXk0MUw5S3dFbnBQbkpGeC1rOExMWkh2V2tYWVlCbG5wQTNwNERnc0FGM1hfX1NvcGlESzhLLWN2U081TWxsU1h2T29WSkFCUm1zc1pfdkRXT3d1VzZKWk15WFlVeU1jRHRudEVjZXVES0VDbGprRjE0cVJ2R3NOQQ?oc=5",
+ "medios": 12,
+ "normal": 3.0,
+ "titular": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates",
+ "medio": "Newsday",
+ "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHdJRFVONjFMNVMxXzYyYk1QVHRCazRnam5TdFVuRXNYY1BacW5WcG1wR3F3Ulh5XzZQRjZtV1QzZHJXYTB5NTA0UXljNkdDcHV3dkFKV080Qm5CclA5UHNJQkR0SDBuM3RtUWFlWk9LT0hPZGtWTTk1TkdSOGcwUHZqTHV6VjhvM1NTazhUbw?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de Taiwán caen mientras Nvidia revisa envíos y se debilitan las perspectivas de IA",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ1NqSmlsZl9TcFVMQzBJaWJsOURQSWhCWXRITkV5UG9Id2hKNkNNUGNSMGFucGFMbmp4NjBrYXk4SjBOYTNZWHM3T2ZKeWxKaDB0VFVhWkdWOTRfWUhNaDRyVmVNNWRvQVdoZTdkQXk0MUw5S3dFbnBQbkpGeC1rOExMWkh2V2tYWVlCbG5wQTNwNERnc0FGM1hfX1NvcGlESzhLLWN2U081TWxsU1h2T29WSkFCUm1zc1pfdkRXT3d1VzZKWk15WFlVeU1jRHRudEVjZXVES0VDbGprRjE0cVJ2R3NOQQ?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Dax on Recovery Track Despite Tech Weakness, Focus on Fed",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONmtjMzJfMTI5MXM2MWllTmRzdmVNT2JxS2lzRUVJbGpxTWtOUVNFYTZEMnRuQ2todVB2bFRLS3ZjY3FZbnJadjBscngwMXIxRFI2UEszVV9JUW9nYndUZEJZcVh5TE5nbHRfNkI4WWd3OWV0ZnpMeWE4Y2JDSDVjak5nM1JlTF9tTlJMX3g3UXpNRGV5SmdlbUJFT3ZqcVlOcTQyanl3WjlicmY2ZlE?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones de Taiwán caen por revisión de envíos de Nvidia - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ3I4dXFnTFlyQzJzRUFDaXpLUnJIbHZIeVFXR2hVc3lubXNQUnNSU2Y3SlVoY1VJTkp2YWZMTGt2VXowUkduZUF5YkpsdnJVd3lkZ3BWNHhkSERzZjBlNHhndFZ5N3dpaFB0eTZrY0NIRG5GQVZlN2FkMGV6LTNSS2tpWjUxdjQ0ZHlJUHhXVVhFelg0dFI4ak1IX3FoSGg3cWtDUWJzQmcybHhHQ3NLSU5B?oc=5"
+   "o": "Traverse City Record-Eagle",
+   "t": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates - Traverse City Record-Eagle",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVWZsUXZacnc4T0VjdGpBYW9LSGswUGMzU2dKU2VQejZ1VWF5SVZLVl9PbloyTnVQT3VTZ3NRYkp4bTV6UlVlQUNHeE1pTi1ONmJTc1NqNlNYZHQyRUNJMF8tLXlLV1hiODN0cjN2OExyY0JjMFFqc3h2UWx2eFhwTG5Ka2ljVFdHMXFtSGtsUW91TmZjcWczbHI4U3BmdkZJVTlBY1VKNWV3Z2JNcXRJNWNRSVd0andFSUZaZkkyWUF5eVdONFVCSjdGMnp6TVNiaHVLTTdUTHBsenBoaElrNkw2QVBBbWVvR1JnNGduTTFLMllkTnc?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGdmdmh4UENYMzhBdjFOOFg5WWUxNzd3ZzRVV2hFV1J4SE51MVlEY01UZ21TZ25WdU5hRk5xNkRkaGJUUTliZWJpaGZFWHFxaHM3WE1VdHdVTjF3NUVaaEd0aUF1YVlWNFZlZVJ5T01fd3pvUTdxRzJtRC05QkpSWTFVcGxhR1ZHOXl2Q0o3ZnVkMnViMXZsQl9KYzFVbmtyeWRveDZGd1lBRkl0LVRNb2JLVGRmc0owU0VIQ3VjNA?oc=5"
+   "o": "Ottumwa Courier",
+   "t": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQLVF5MnNWY1JZTzVkdUhtNlFuSUxMZjZYQjV1cnZPdXNZWmsyVFlJbWpkdjQ3NHFwc3dELVBwckpjNTB6NzBPTk9VRXJWdi1VaDdlY2FNQ3ZaaW1aeExBM0h0cGJlU1pRcTJ1Z1hIbmhrd09WbEZmcXdtN3ZGQlladVBVSFBMdVRyZ2owRGdlcFA3dl9XbUVmUml1aGppeFBIZUljTWNLOE9Eb3prWnZ6SlBaMDFZajM2T2F4MDY5bV81WV9RNW1SLWpXMzA5OFg3WXRtNmhnWkJESHk2Njh1V0RMdmFINDd5QXN1MklITUZlMHBOSF85WlJSWkVQMDVOaUE?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipm",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUF9SejJQRFUtZUtNMmk0dnQ2bzhEb18wdzJXd0ZTeWJULVdwTDhBMXA4X1JJOFlkOUtCaEFwamhrWGkyREJ0WGlzSWwyN0F2czFzUTBvU2t6SjAyNDFoMmZwdTdaVHVMcGxTTDdqWXU5N1FEQ2dTTXN5bEM5aUpNcTlWbnZZOXJwOHhF?oc=5"
+   "o": "Newsday",
+   "t": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHdJRFVONjFMNVMxXzYyYk1QVHRCazRnam5TdFVuRXNYY1BacW5WcG1wR3F3Ulh5XzZQRjZtV1QzZHJXYTB5NTA0UXljNkdDcHV3dkFKV080Qm5CclA5UHNJQkR0SDBuM3RtUWFlWk9LT0hPZGtWTTk1TkdSOGcwUHZqTHV6VjhvM1NTazhUbw?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0NGVEEydUpMZGliZ2phYTZDUTVETy1xNTU1R3FJNU1naE43YkZRbUFkUFBtN2Z4aGhEOW9YMUJXLUhJUENuRnJCRThKNnFhUGM2Vm1lMUxSd1V4X01VSzBCdzVmbjZITmZYX0h2RFFiNlFCX0E2SEdNZUY4V1pxdzdyQ2JpM2pQNFR0N2lsZWIxNE9HZXo0RENMNXg0aVV5a2Q0OEtRRDBpN3BabkR5M2tZbXl5cUZ0SkJCdncyQQ?oc=5"
+   "o": "Toronto Star",
+   "t": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNS25XbDduVWVPV0cyOE82Q2dTUGkyZFBVUUpMMVVlcnQyVWs2d0lhNFVwUXNWeE5BZkJxMXcyWHJPemNVcTFlRi1BSEgyVGdMR0ZvR1VSTkZyQnhObUVPVnZZcG9sWGdMamE1RlNLR3RZSjh1eGFxQ084RkpNSl8wSkxrbFJaUVRqWmFITTU2b1BWX2pNQnB0VzBSNjNubjFBSjJndWZUS0dpWXNLSEtFNlJfeFVtQW1YVW95RUNpTWU0NUViRl8xVVN0QUp2dXF5cE1rbkdGNWp4YTZhV090WG1nTF85bkNud2luenlUTE0yZXhKSDVYODg4VVplendK?oc=5"
   },
   {
-   "o": "Livemint",
-   "t": "Nvidia and the crisis of corporate governance: when the CEO becomes bigger than the board",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVVlmbnVJYXM1eDJTUnBJZVI2VjlrUm5VMko3TXRYbnNSUlNfQUxvTl9VMFo4ckZoX01FWmFIOVZlZGVrVy1VbjJEUFJaRXZzdk1hQnc1Q0d2aDRjcHljLU5ZMWV5NUpTb3Y2SDBqX0tnU29DQldXYWp6THh6dEZaOWo0YmIwdUx4R0ZxVUJBN2dqM1BoWkZSTktKYlViUW1pRlZZbk42UWtHNnBMeGJ1cFhsSFEycWRSZXNpZkxYUmN4NVpxTmRIUlMwc1g1bGPSAdQBQVVfeXFMT29YVTk4WDJyMk5GVkpXanNxTmV1c2JPUUJvemtqWF8wejFoZDBuOWF2NnEwWlBDVHhQTmViQlhfdEJrYnczUUd0VF9YNmU4dU5aajdTYXFrZmM2NHFBWG9Ya194Q0VLckJjTm9IOXZ5aUJYYUJISDgzWExhdVZhcldtTUFjd19QV01INEh4ZXRqeTk1clVJNHpBWVRZZFJ6NjFZMURBVUc1UmVKeUYwYWFRXzJMWFVwcWVFLTZMeUFfd1ZCeHJ3LW9uWGx6X2Mtb2U4bUU?oc=5"
+   "o": "Greenwich Time",
+   "t": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWUVMN09pZEh4ajNXcktxVTlXR3VLWTBJU2tfLXE5QmdrVWV0VUxaZk9tR1FnOXpkRzhtaTBRUXVlODdMX0t1TVNwdDNyUUgwRFF2MTd0T1hMcHk3ellsRWNCcWpETjAzVVRSY3ZLRG9iUVFMZHZwV0F6SGJiWXB2eG9LdkpyY1ZoejBab0FndkQ5eU1nQ29TeXVGWm1HSE1aaUE?oc=5"
   },
   {
-   "o": "WTVB",
-   "t": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObktXZE9MeUFRb0pNU205NmJIMzMtOTh2Q2dYYkdJZmh0Z3B0NG5oczlLTHFaLXJPa1RBaDktSkMzWkpnaHdMZDdydy03MzZPQ2VYZG9PMC1sb1YwN0doSldRRHRVeV9HWHc1N1ZZSFdISDNOTlpYTmNrUVJlT1ExWXc0dUtlZmZ3R00zXzlSOU13cnEtNGc?oc=5"
+   "o": "Houston Chronicle",
+   "t": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjRSaFJrdlM1Rmt5OGRQMUJaZXc5bXAycTJZSy1oOE9oaXlmaTgyakNxMWZmT3RqTmo4UlNvWkFMMHRNY1ZreEJGLWJBeldRa2dvcWtKNHBjZzRGZjNXdXlWSzFtaVJqT0lWeVhRaUZuTTNiTWdwNXA4RmRsR05LaDBSQ1M0UnhwTTFzRDIwdGtudW8zWjVVcGs1Wm5TM2o1Nk1LdzdB?oc=5"
   },
   {
-   "o": "Forbes",
-   "t": "Nvidia SEC Filing Puts Board’s Huang Reinstatement Under Scrutiny",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXcweVdkVTR6MzFjZlp4SXFia2VpUDdLV3VTWUhGbmR6QVhQMlQxZHFOMEs2STlHdmVLUkUxR2RIS0VVNGE4VEFfQnNpSWk1dDlRdnpjbHVTOUxIOG9lRjZ4MmV2OEVzQ1JjWkVDaFo4RF80LTNKbFNZSDZnbHUyQ2R2ZVhyTXRnbkhBRXo4aFdfZFlfUTRnN28tUFVZUmc2YzIycjRpaEZNdFZkUjIzRmsyTXNoaTJJ?oc=5"
+   "o": "La Nación",
+   "t": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORmpkcXpvYlRhNEFOTHB5SE5SQXFCeDh0bTZmYlV0dVRBV3FxUGhmZXpvNWQwTlJacWVYLWpnZzNRcW9rWTRYRFo4U3BrcjR1RVVHbGhxMFBZQTIzaHdlbThvWW16QXRlUXFxUVZ1cWpsNGNubEdIaUpaOERISGNkUS1YSVcza19MNTZKYnB2RC02YWp4ck9ISkVkMzlRNklndlhpMFllTFljVU1hQ2lNVDZzREk1YVFQ?oc=5"
   },
   {
-   "o": "شبكة تواصل الإخبارية",
-   "t": "Great, now we have to watch Nvidia 23 hours a day",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FT1g2MkJSREpWNWsxR1VqZFZGRERZNnZVTjlFbTAtY3hlRzVZUEk3RndtaDVzbjZnM2xlandQeHNEakQyZWd4Z2NBalpvRENGMHd3?oc=5"
+   "o": "The Seattle Times",
+   "t": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVVJNWHR4X2l1TUNlY1dEM2FTSXQ1bHc4ckZHaEctUEZnQ1pNS0F1bkpRY1RsSUllQm91MkxHdENGVWkxdXZfRkxabFZ3UmtrR1ZSLTk3SWR6ZGpGRk41cFFKbTV0Uk1mLVZ4NFJEVlhid2FfTXd5WTNBaThBaTBDLUY3VzlQMnFVQll6N1htSTkzTF8teDlJeGNyU2tETlduVUMzb2QxR1lVLUxwSUc3Qg?oc=5"
   },
   {
-   "o": "Ticker News",
-   "t": "Asian shares fall on Nvidia uncertainty",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wR1JMazNzTXpPejZmOGlnQ2lrWkxOb0UyV3hpTXVDV0xiZGZzM1VESnNqaXUtVzhjbDBsTXVhVldfeFNNdWo5Y2xvalBXdi0teWNpbmN5bXdIdTBZZm5ZSVVmY2FhM0tJWmc1cExyQQ?oc=5"
+   "o": "The Sun Chronicle",
+   "t": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcFRJWWZRemdFQ0dyVXRVb2RjTS1YTzBXUVYxUHJBX2tkazFMNUY5ZG1BUkcwSkxmQXlrVWkwUnZKTDZHMU05QTV5VFk4aE9VOEprSmhGRVpzc2podU50NmpMLWhnOU51NGd5cGgzem94OGNYd3BmbGtOdl9USFN1YkpoMnBSVEdZVFlHc3MtdkNWX0JDRlNhVU5DYUQ5LWpfWlFDTHpHOTFkZGNLc05qLWo1aFNvVlJhN29pMjMtaHFzMkRrak56YjVhSnFOT2daVW01aW9vZ0hwR1BNdm51TzZiOU9yR2Y0d2wxcEFtUklnc1pXSDQyYnlFdlBYV2swX1E?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "SK Hynix stock pulls back as Nvidia turns from tailwind to risk",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYm01cnFoMi0wYXFHZHRQUzhRSnoxcEtUNkV4bHl3NDA4TzhEU2RzR096Y3diR1J0bTdsOXlXQnRFMG1FYngyUnZZalNHbV80TFVyQ1NFa0xOZWp4a3VlQjQ3NDB2MzI2TkN6cGo3cE1NWkdYUDdqVEs0cHMyb0pZUWFjT28wc2VmYmRqaXpadk9CcWUxRDVkVW95YXVXWlN5aXJtdQ?oc=5"
+   "o": "CXO Digitalpulse",
+   "t": "SentinelOne’s AI Security Business Gains Momentum as Prompt Security Acquisition Comes Into Focus.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVEZXWE80bnhIbkE4RVpJbGEydkhvNHpUdWJHY2JocHlMWmNsS2tfWFljNkpDblQ4VWhUVEkzWjViUzBxRjNsMW9sam8xS3hWMXF4b0JON1FVNkZfNTJpU0lRU1lCdUpmaXU2cHZzTFpUVXIyNFJUNm1ZMnJKRjdMMG95ZmFjWXd1V3Jjcm5xNmFUVVV3WUtpckpndFVodFBkYWRSeS11MkMtVjJFbTFQOUdPMmtkblp1NzdMSV9nNmNOTXFKQzZ6eg?oc=5"
   },
   {
-   "o": "Reuters",
-   "t": "Great, now we have to watch Nvidia 23 hours a day",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMVZfY29yYzNodGpEYXRVVF85TE52LXRSRURtdmVoVGpmNnotSXFJSzdtX3YweDdrZ0VLUG1mLUNvY1lURW5ZdUc4QzkyU2x5Ri15cVp1Q21ub3BUeGoyZWNxV0dqeHl3VVBtaVlJVEVubGc2QUR0R2IzdXJVc3M?oc=5"
+   "o": "WFMZ.com",
+   "t": "FACT FOCUS: Trump claims there 'is no real inflation,' demands Fed cut rates",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQY0J0QVZELVpBeVFjcGtuOHlLQWNOdTZTLTlxcmZyTTVKYkh2Sng1U1JtdnUydXpTTzNFTUNGTWVBZVdjYnhUb1lpcUNkN0dRRC16VDVPaE1WWlMyNEdQT24zX003VWlsbjhFSVRxc29vekpwNVVYQTVWemZDSzJsbVA1S2tPM1poQjdWVmhqY19YNl95LTFBQzE1ME5OSC1fSUs1S29OMjF5WVNyalJOQkFXNHZpeHkzX2ttdmlnNUpzQ0I2M3hJMmxPaFhMb2YtWk5kMFpXQThvU1FTWjVudVNTWGV1T013bFAzUVhCc3JDSlVfNWc?oc=5"
   }
  ],
- "en_espanol": [
-  "Las acciones de Taiwán caen mientras Nvidia revisa envíos y se debilitan las perspectivas de IA",
-  "Acciones de Taiwán caen por revisión de envíos de Nvidia - Investing.com México"
- ],
- "investing": [
-  {
-   "t": "Las acciones de Taiwán caen mientras Nvidia revisa envíos y se debilitan las perspectivas de IA",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ1NqSmlsZl9TcFVMQzBJaWJsOURQSWhCWXRITkV5UG9Id2hKNkNNUGNSMGFucGFMbmp4NjBrYXk4SjBOYTNZWHM3T2ZKeWxKaDB0VFVhWkdWOTRfWUhNaDRyVmVNNWRvQVdoZTdkQXk0MUw5S3dFbnBQbkpGeC1rOExMWkh2V2tYWVlCbG5wQTNwNERnc0FGM1hfX1NvcGlESzhLLWN2U081TWxsU1h2T29WSkFCUm1zc1pfdkRXT3d1VzZKWk15WFlVeU1jRHRudEVjZXVES0VDbGprRjE0cVJ2R3NOQQ?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
