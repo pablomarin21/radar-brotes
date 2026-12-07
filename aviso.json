@@ -1,78 +1,80 @@
 {
- "ts": "2026-12-07T02:40:25+01:00",
+ "ts": "2026-12-07T03:22:25+01:00",
  "fichas": [
-  "decision",
-  "fed",
-  "rate",
+  "taiwan",
+  "nvidia",
+  "ia",
   "wallstreet"
  ],
  "medios": 12,
- "normal": 2.7,
- "titular": "Dow Jones and Nasdaq Futures Rebound as Trump Demands Major Rate Cut Ahead of Fed Decision",
- "medio": "FXLeaders",
- "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbEF5WFRCUFJ5LTRyZHNITlVWdnl6U1drbGprZW9nb244eGVPUnJIVlVFYV96V1NSVG9QejVQMFgxM19Mdk9wUWtrNEdLTjdtQnBOTVdHSUd2S2Z4c0t4c0p4RUNqd1ZpTEpCOHBpOFVyQU5YOWxINXNXSm1zU2JIZFRmTExWNHlNcnZkbkZxbXpObkJlVjdFY2RlX3E5WWlSeEZxZmczYWR2UUVTc1Nnekh0OWFNX0NBRVlOSWowdXJBM3MzYXRSZ1N1ZUxWdw?oc=5",
+ "normal": 1.3,
+ "titular": "NVIDIA Internal Controls Storm Plus AI Monetization Concerns Send Taiwan Stocks Plunging Over 2,000 Points at Open, Erasing NT$6.75 Trillion in Market Value",
+ "medio": "BigGo Finance",
+ "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EQm1nNXpMN0p5UlZaSGpJYjFTLTJPMlFDTnp5WG9yMGNMbU9pWU5IQ3VSMUVSVGoxVTNKQzhkY3NhMm9ma1YwTC1PbDZIdW9qa3djcG5OTzJKTWE1OWxqR2VzakNsQnNMX2VwSXZsdjBpUzdDcGc?oc=5",
  "titulares": [
   {
-   "o": "FXLeaders",
-   "t": "WTI and Brent Oil Prices Head Down as Saudi Arabia Cuts Prices Before Fed Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUF9MbjdfbVl2STRieVRJaFo5QTdqUUJNMWMwY1Z2UXNlTnVvaW9yWU11ekRVSTRGRjlTZ0hPMjJGNC15cHdBQlI4dW9WdkF4UE5HRnR2NWNLbFJVNVRQN3BGN0JBcFVMRHB5bXNCQ3pQWWQwa2NtS3ltdTlubUxGNUdHZWQ2Z05CN2d0OGROSGdFd2RiMVRWNUFxT0ZsUlN1TE1pUFd1LURfOF9zSWEtMFJlX0o0R0txWERSZFA0TmJlYTZNWGp5VVJ3?oc=5"
+   "o": "BigGo Finance",
+   "t": "Taiwan and U.S. Conduct Joint Probe into Transshipped AI Server Exports, Tightening China Restrictions",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GVnJjVWVpVkp1dXV2TWwzVDBPM1djZ0pjWjB0RHBraDhtS0wtTUpRQlNwd2hDeUZOeDNsZGY2VlY1MXNScnJOOXlCTXN2RWRGeHprVTNudmJtVmxjcXlUZFZRQS12NWhubkNfT3FLLUh1S3RNNFE?oc=5"
   },
   {
-   "o": "조선일보",
-   "t": "KOSPI Rebound Tested as Fed Rate Decision Looms",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXY0UFN1ZFhlUEozQTNYdjZjTVVSdUZvRXNnbEJLem1GQld2dU51dC1iVWxlclJDLUhUakNRcXZqTUFXYk5jS2xmcy15ZTdPSVpUV1ZXcVJ6a2kzUktscDY5dFhBbjlEYkFNM3FTN2R6WVFJd0tfMFFwem9DczBLSHE2aG5GNXRScmY2bW9R?oc=5"
+   "o": "Nasdaq",
+   "t": "Taiwan Stock Market May Open In The Red On Monday",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91YkM3Xy1rMlpISzZMQ1k5ajB1ZzFZMkRNVnlOallmV3ZSVmZib2Y2TFpQQnZ4eTg0akhEVkd3SjZnLUNNdjRTZE5xbldwdVV1T01SdDRFT3haaDBEbFM3Z0ticFZvbFJUemVXaEFOWVNMaUJ6X2lPVzVtZw?oc=5"
   },
   {
-   "o": "FXLeaders",
-   "t": "Dow Jones and Nasdaq Futures Rebound as Trump Demands Major Rate Cut Ahead of Fed Decision",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbEF5WFRCUFJ5LTRyZHNITlVWdnl6U1drbGprZW9nb244eGVPUnJIVlVFYV96V1NSVG9QejVQMFgxM19Mdk9wUWtrNEdLTjdtQnBOTVdHSUd2S2Z4c0t4c0p4RUNqd1ZpTEpCOHBpOFVyQU5YOWxINXNXSm1zU2JIZFRmTExWNHlNcnZkbkZxbXpObkJlVjdFY2RlX3E5WWlSeEZxZmczYWR2UUVTc1Nnekh0OWFNX0NBRVlOSWowdXJBM3MzYXRSZ1N1ZUxWdw?oc=5"
+   "o": "investingLive",
+   "t": "Taiwan AI server makers pause shipments to 5 markets, but deny Nvidia ordered it",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXRkZHlkSkV3bnRXYVBxd0pqTUdHUExlV2U3U2lUc25acVR1RWxqZ3FVWUE1c1VERm4zSzRaSTNSZktfb0t5bUhRMEFvTXdnX25RR29PallkbGItZVAxUW5vbU04YW5OS3BtSFFPZElqaS1NYTdKdG5ZWWk1TWdUcDNUM3dOMWY2aXlpYXA1TjZob3hyN1JISlRfRkNaTWVqT2xXcjdRckZkbGlyQjdVeVN5MA?oc=5"
   },
   {
-   "o": "bsinews.id",
-   "t": "Nasdaq Futures Rise as Traders Await Fed Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5POG42NWp4eC1oVW1NbEN0NkI0dTRuYXNqOEZOdk1OSnYyV1F4MFdoYTVWZFVUTFIycUNkbnR0LVU2UUF6cDFaTGgyOXhjNmxBX1BvREtrNTVNcHhxNm1YcTBfdUE?oc=5"
+   "o": "marketscreener.com",
+   "t": "Nvidia Reviews Taiwan Product Shipments for US Compliance, Delays Quarterly Filing",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1ljd3gzVDFXTXJtbkVjQkxpc2tmQ2hPSkQtZDFLUXNSWFVNelhkbHMyX3pmcEx6dFduZ1p1a1pBaW9uQ2NrTkt4WlZQaklEQ0o2Z2pLOFNCN3RQUDN2dzBFTEVFcjIxaE1FVm9TSW9ZcGRwREpKaFpVeXFZQ2EyenZudDluX2tkS2dDRGVLWmV0eDlkbkxWWHJicG9LMUN6bTZLdkNiNFBucDUyZ0EzMC1lMkZfYmFaSk00Yk1vMUhETzVIVE9lbkt2ZzJVa00?oc=5"
   },
   {
-   "o": "Limapagi",
-   "t": "Nasdaq Futures Rise as Investors Await Fed Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84YXFyc2NGUGU0V1VvZGNRRzdTMDhzX3ltUGhZX1k3RUVnaFdBR0ZHMFdPN1Zka2FDZkNVa3R1dlRVVlAxOUZSQjdZSVlES1pjUjNFSEp6cGVjNGJNR21FMXhYNVEwN25jcmFj?oc=5"
+   "o": "NST Online",
+   "t": "Taiwan working with US to investigate transshipment of AI servers to China",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1hxcXAyRzVvT2FvdnVKTjlWV2FNWkRvOGdFdjJsd2RTQldTeEdZVWlqZjI0UDlfcnBZOXpWb0F2Z0xUNjBTcmtNVUFaUGFkeVdsRG1GX3dMb1JkdXJhdW1la0cwaDBBUFpOSjh0WXBUYldkT0ozTXVsMGxTNVQ4cGp3c0o1TndXNDZ1YzEtUEhFVVgyWWIzWFppX3hYUVdIRWR2YVZQaTR2REtuWXNZbmdpbDdFN213ZmpsZlp2b9IBvwFBVV95cUxQd1hxcXAyRzVvT2FvdnVKTjlWV2FNWkRvOGdFdjJsd2RTQldTeEdZVWlqZjI0UDlfcnBZOXpWb0F2Z0xUNjBTcmtNVUFaUGFkeVdsRG1GX3dMb1JkdXJhdW1la0cwaDBBUFpOSjh0WXBUYldkT0ozTXVsMGxTNVQ4cGp3c0o1TndXNDZ1YzEtUEhFVVgyWWIzWFppX3hYUVdIRWR2YVZQaTR2REtuWXNZbmdpbDdFN213ZmpsZlp2bw?oc=5"
   },
   {
-   "o": "Peradaban.id",
-   "t": "US Stock Futures Rise as Investors Await Fed Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95ZzR5TkdXS05WRVZsT2FCbWw5X1I2TWgzZjBjbGRsT1o4ckZzTVRQWThSNkZFbldMTG5FTmJuX2U0a2w1WkhpRlI2M1pHN0Z1Tzk3ek02MlpqWXJBT0dyMA?oc=5"
+   "o": "investingLive",
+   "t": "Fabricantes de servidores de IA de Taiwán pausan los envíos a 5 mercados, pero niegan que Nvidia lo ordenara",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcF8tOTZFRHJrY2pWY1dBMVpfYm1uY3NmbmpnUWx6aFhTNnpEZVFqY2hpcm5vbEViZzA5LU5nSG1TTlkyRGxUdllkNnJKLUw5WVdVajR0eldITmpPTkZFZkQ2aGw4UUMwdDQ1ZXF6TUhTUjdzeFRPWjI2dUhXU05EaDhnWW5nNlJKWVVTZ1VES01hOXhoVGFNSDJRQmtNNWF6cjllUzRWb1RJUkNLRHQyNnNsZzkteEFva0s3cG9nNWVJc1FKTFprQmRRQVh2U29CckNNQlEyT1Y0Wkt5bVRF?oc=5"
   },
   {
-   "o": "Demokratis.co.id",
-   "t": "Nasdaq Futures Rise as Investors Await Fed Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqaS1XRGE2RFBKTEhpN1Vuenlnamtqa2NXbHR4aWo5TUdiY3VmN08xanhKRlVLek82UU5RTWpDNmxYQ0l3SHBHRFhpSmh2SjA1N0dxZWdkc0FHMThSU0hlM3FmRWZoR2M1MUhfag?oc=5"
+   "o": "Focus Taiwan",
+   "t": "Taiwan shares open lower",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqRmdFLTNzTGw2TmJZYXJ6WS1lakN4NnVjUHBCVUtBQWNqWFdiQ05YNzIwcThHTDUwS2hEdnV4dGxpRkRoTXhJM2hLb0NtaXZrRGsxbjk2WQ?oc=5"
   },
   {
-   "o": "SuaraGarut.ID",
-   "t": "Nasdaq Futures Rise as Investors Await Fed Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aUFhXcTZEU1BrOEpoQ3g1QVM2ZGc4UnhqZVZGZzFRb1d5OVducGNaTXQ2cTEzdkEtaUVnX191OHJsaVk4OThtUGhNeDUyS0ZPb2hMaGhva2F1UGZ0UWVnRjhSYmVFNzg?oc=5"
+   "o": "investingLive",
+   "t": "Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4%",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb1RGU3I4RWNLR1Vpa2U3TUN0TmVRQ1l4S29vOVJKQXJSVTdTREc3MjBJTlN2YnRPZUdySFhsRWhRZTNQakdORTl5UWVpT0tfc0J6SHU0TFVXRkpvVDZYelZfd0dtVWZYMWhNaVoxRXZSUkI5WTRKUmhPRUR4cHlGZ3JIVU52aWRGckVwM25HUER4MFgwSFlRTVBLRlZpZW5QT0t6THdsbXZSWW9FZ00tLTRXTDlJdG54MTFmNFJzODkyTHNKRm0tUmhrWGhCRVhxT0E?oc=5"
   },
   {
-   "o": "cwibc.co.id",
-   "t": "Nasdaq Futures Rise as Investors Await Fed Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9taUhNZEtqSUJOd3dyWjJySV9ndk51Z0FRaFppNnVGX2NCd283SHFfWk1wNXctTEplUTR0cFh0Vzd5bzJYVXJIUHM5YVpiS2FBclFnampyQzdkUDVKblBSQzhCaGpfZw?oc=5"
+   "o": "Bloomberg",
+   "t": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5"
   },
   {
-   "o": "cwibc.co.id",
-   "t": "Silver Rebounds 6 Percent as Fed Decision Approaches",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HTWJJUG9XcmN6cVZvR3N4d0JfMlhLRm9FTjNxUGhfclNpTWxGczFBOUtFMXZUTExRdERyczAwdTNOQVdVbFBGc1JteHJFaGpTR3hubDFYZFNtMVhvUzFGLXBsdlE?oc=5"
+   "o": "Bloomberg",
+   "t": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
   },
   {
-   "o": "FXEmpire",
-   "t": "Nasdaq Index: AI Selloff Threatens Rebound Ahead of Fed Decision",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHFPUFRaWlJGS212bkdMM3pHLUZzM1lsSmVfM2NYZU45ajJyaURualgwQkx6VmFYTEdURzhlN2VpWUlVNEpvdVRoVDZfNTZiYkFEekVFWUJfQ3RYeS1tTVFsTVJCVkctMy02SXFZaTVDYkZOSWxFWEQ5MWcwVnJ3RXVJRzBzVjYtOUlGODQ2ZmtoY3kyY09waXVZMnNaYlpaSWNkaW8zSlVBV0lwS1NQZFdQRjA?oc=5"
+   "o": "Firstpost",
+   "t": "After Jensen Huang's grilling, Taiwan joins US probe into AI server diversion to China",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkpSekVRczBrcHBKeWtRcm5vcXV5UzB5Mk50X01IQm8tTUdPNmhPVkptTE9pWFhFcERsbEh0eFoyQzNwOWtndkhrQnZzVEJsczAtU19IMWFnRGZwLUMzbkVNMnBSa2syMWhqZXUxcTE1YnBUUlFLTHQ1YldCcXJfeDBPZFk2eGZXWjJIWEUxd2p3Y3ZLajNQQVE4NDdVaHUxOHhFcHBtRkZNWElfY3Rv0gGvAUFVX3lxTE9iSlJ6RVFzMGtwcEp5a1Fybm9xdXlTMHkyTnRfTUhCby1NR082aE9WSm1MT2lYWEVwRGxsSHR4WjJDM3A5a2d2SGtCdnNUQmxzMC1TX0gxYWdEZnAtQzNuRU0ycFJrazIxaGpldTFxMTVicFRSUUtMdDViV0Jxcl94ME9kWTZ4ZldaMkhYRTF3andjdktqM1BBUTg0N1VodTE4eEVwcG1GRk1YSV9jdG8?oc=5"
   },
   {
-   "o": "Demokratis.co.id",
-   "t": "Silver Rebounds 6 Percent as Fed Decision Nears",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yZnptdzNwVDdrb1E1YXFub2o2NFdHdUh3T29ZTTY1OEVsSXpHZ000THJ3UGRQOTVQMW9VdFZYUUZ6RUZmZDJmeEhSZGg0UWxqRm9CQlR5Qm9QRXdkbHNKUjJBZy0zRWhBVDEw?oc=5"
+   "o": "Firstpost",
+   "t": "After Jensen Huang's grilling, Taiwan joins US probe into AI server diversion to China",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWFotRVZuRml2b0xjNmhlc2lzTlFIVFRld09BLS1xY1BqU2dDS3ptR1hlUTkyeUFUMFNJcDhxd3dPUVQyRmRkaThnbzZxZU9KVm1lbFg0MXFqMUVhMWhvWWNxb3BVRkI0UUxtNl9ScW9nLTRHMlhOM2ZNdG5SNXJ2c00wRW9yS2RGZ0hKaTBhMm1aZ0EzZWxkTHhXVmZPZ0FVdVoyajlfU0FwZ9IBrwFBVV95cUxPYkpSekVRczBrcHBKeWtRcm5vcXV5UzB5Mk50X01IQm8tTUdPNmhPVkptTE9pWFhFcERsbEh0eFoyQzNwOWtndkhrQnZzVEJsczAtU19IMWFnRGZwLUMzbkVNMnBSa2syMWhqZXUxcTE1YnBUUlFLTHQ1YldCcXJfeDBPZFk2eGZXWjJIWEUxd2p3Y3ZLajNQQVE4NDdVaHUxOHhFcHBtRkZNWElfY3Rv?oc=5"
   }
  ],
- "en_espanol": [],
+ "en_espanol": [
+  "Fabricantes de servidores de IA de Taiwán pausan los envíos a 5 mercados, pero niegan que Nvidia lo ordenara"
+ ],
  "investing": []
 }
