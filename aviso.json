@@ -1,76 +1,85 @@
 {
- "ts": "2026-12-06T23:43:09+01:00",
+ "ts": "2026-12-07T01:07:09+01:00",
  "fichas": [
-  "moulin",
-  "bce"
+  "nvidia",
+  "fed"
  ],
- "medios": 12,
- "normal": 1.3,
- "titular": "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
- "medio": "Investing.com",
- "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHg5WWdVZjhIZlY1NklKVTJtT0VsWEU3ancwVUpmZWxVVFNCZVAzb2ttci04WlI1ZllUWHRCZFFkampGNGNXWXprVk1BRmEzOWpiRjhybWFmVlQyMEljcm5FU2paVzNkcmpqeGNOa3pnZ1MzdDgyQXQyWTlheWdJNG1LOVZsYnRlUy1yZ1JrRzQtNEpWMlQ4MzhnajQ2WVNzUTVSMkZkMU1pZm9uMVhKX2lDa3M5RU43?oc=5",
+ "medios": 75,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlhYcUFVeFdCRGJQTFVKZ2stRm9OY1EtNVAwZWFoMklUZmd3SXhKZFc5TTBFd1BsQlZPLTJqd042bnFsQWdDLThIai0zeWxFWlhkUUtCYmlzSVhBcTRTUjdCNHdCMkFWdVhrUWQyVEpOWS1CSGxLS2dTeHV3MGZVT1BrY2htd1NmcU9kNEkxX19SUUp3QUR0dW1DUmVOc0tFY200Z2pVYUJpTENtSTBvbVdsVVdFcnhSeV9JN09CUTZuNHBDdVlLLTZjdnNFRmhRZjRLeHZxUHA2NWlHNUFPZGVuYzk1R09xUlk5T1lZNWc3Zw?oc=5",
  "titulares": [
   {
-   "o": "TradingView",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMGM3NXQ4Q2ZrcV9xZ0d4MEZJb3VkOGdBSXpRSGlDWVAwWG5PdUp1M3lxb0dfakZSMkhFV1NfbURGSWx4VjdmcVFsbmlDM3lZLWJHODFWNDUweTRSV19aem0yWkhnSlFCUS1ldlNUMVNnanBuVHEzSUYzaV9PQlJ5aHNZZXZ4VHZzdm9GTnM4Y1NkMVNUUzUwRDBsS1pZVVg2R1owRUxya2tPQXZ6M1I0X3U0QWo2eHhEd1FZclV2aXFrNmgwbGlyRFBVOEVjRUdEdEE?oc=5"
+   "o": "Investing.com España",
+   "t": "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlhYcUFVeFdCRGJQTFVKZ2stRm9OY1EtNVAwZWFoMklUZmd3SXhKZFc5TTBFd1BsQlZPLTJqd042bnFsQWdDLThIai0zeWxFWlhkUUtCYmlzSVhBcTRTUjdCNHdCMkFWdVhrUWQyVEpOWS1CSGxLS2dTeHV3MGZVT1BrY2htd1NmcU9kNEkxX19SUUp3QUR0dW1DUmVOc0tFY200Z2pVYUJpTENtSTBvbVdsVVdFcnhSeV9JN09CUTZuNHBDdVlLLTZjdnNFRmhRZjRLeHZxUHA2NWlHNUFPZGVuYzk1R09xUlk5T1lZNWc3Zw?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2dnM0U5RHBLb21sUlZlQmM0T21hR2NkRm9ybXlnQ0g3MFU0QVctTDVXa1hKczl3RExoblZTUnl5dFlCZW1nLTdxV05CVHItZXVpb0xWd1RZVTNZT045ZWJZemNuRGs2Q0NmUFBHRVQ0aVpEZ2JwbnlUSzdGQTBZMDBfNk5vTi1pZjFFd1Fhcm1UQlp3MldyTmNEclVXeUpxeDBLRlBlWXgyTm1iTmFVTFVuQ3V0d241clpB?oc=5"
+   "o": "Vietnam.vn",
+   "t": "New pressure on US Vice President JD Vance from the Nvidia story.",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSURJSG4ydUl6c2VHWENvbjg3LWhBVWJSWExtLXE2dFhjdFc1b0hrU0M2T0ctMVNreUp4eC1YVldtLUZmUmkxS01GUEdGSVdNQnZNeFhiSDFVZzBOQzY3eExMUkpLX3piTVhLUTczNDhrb3hKWk9KT1FiS0dxeWdCckowV09qSXNVN2NXMUk1dVA0UQ?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY05teTBPWm9qcm9FXzJadTdhS2hKb2RTTUt1Q2xMYnhmX3lkdTBIS0k1cEpZc3NueWRaM3JnLTVHWHJYWUkzcU9tSE5zV05HT2xFanl4cGRLb0RyT3hMTHBUNW1mTUttMEkzZGg1OVQ4SkJwNzF4OTBJQktCQzd0dG9nSnJqamxFVEx2eWpXYkRsMl9hSzZyY0JLOA?oc=5"
+   "o": "The Star",
+   "t": "Nvidia delays quarterly filing amid CEO probe",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYXlBZ1dNQVdqSHlrOVU1RFdjSTBBUHJRbnEzWW5vSTV6R1JvNFlXZDJKWUx4dzkwam90MzZZbkdZYjlZc3B2ZGxmYjlEVC1yWDI5SzNNbHM1ZGdhdkM2ZmVvT3RMTVcwU1V6MUhnRWdNMk5mNG82Y0p6aU1qVXpBVFd2SERzaEFGNUNtZGNRMGxfU1kyYlBZVHBISTQ2dkNTZ2hrWkJGVjhBZw?oc=5"
   },
   {
-   "o": "The Lufkin Daily News",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNV2w5Ny1XcF9Rb2JYenF5S0tmdUNBeGJRWlQ0a1pTZl9kTC1CODZfQ0pDWGcyc2ctQlJxSFA0YkV3YTM0ZkxUcWlCTzVzWWg4MlJqMzdMYkpkTExJckNlNW90RURLcXVLQjBITEtPbWw0Wm9MbHFBeVNLejdQeXhiUmNoV2tBNlFLZjdBejR2aGxyOGJZVDZEUE4ySWtONV9aT0RFMjg2VHFHNmRXdGpNT1hnQ3MyMWxCY0JsOEViUjBuT0JZcmNqUnMxbk5PdHM4ZzEyakhBSDdvVWRFMWJTVmNzYkVvRDVDN1FCT1J4RERncXZ4azIzeGpn?oc=5"
+   "o": "Bluefield Daily Telegraph",
+   "t": "NVIDIA Congress",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGZ0ZlVtYThFS1gwNjd2d1QtS3pZSEV2MlowVmlKM1BlelhOWFVrT2w4OHJ5bEtWanF0NVhfX2hhejE2Vk9qSEtWOFRzd1djWTBVTENuaHhvWUJHWjZKV3BxbV93SWRqbUlRcE1HZGZQNEJuS0hMVXJBVTI0d1lXTUNuWHFYOE80TkRCd2NLTlQxcTlBMl9Wd1BJOGdCaHZEbG5ERkVKMUdpbFk?oc=5"
   },
   {
-   "o": "Reuters",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlFlbGZqNzVwSzNnZFFsUlVNUF9BeHRMUmVHM2hjSlA2NDhTSC1jbzNUTGdjOXZvam12MkdkYWhoX3dOLXF0aWhLTXR4Q3lUY09ZQi1mNlpDNTg3WDNsSE9tY3paWVd0TXZsc1hBekc1S09zZ0EtN0lhQV85NzB3RXdmVDR1S2luZ1lGXzhLMlJJbGNxemxMWHZhTm41Sk41THNMNzVya1B5TWs?oc=5"
+   "o": "News24",
+   "t": "Wild moment Nvidia CEO Jensen Huang grilled by horror movie icon",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNQ056Z2dhQ1hNSV9VMko3MzNUQnNKM05NdXpDa1IyMkt2NTBOZ0YtZEx4SlVyRVNqOVM2STVUUWE4VEJiRV9MZ25TeTNSbk90Rm12TGVXT2N2aDVYNnVlSDY2TFVBWXRFYTFDM3p1SjMwZExzM3ZYT3A5c0ZkVWVpVGdoSnZRRkFiR0o0djNNdmFzRnctZUZfOHVKd1dHVVAtXzlVVlYwaHV5aDNaQjJBcld1eng2aTV6S2VESGU3SVl5c1dfSno3Z1ByTlZXLVIyN2NPLVdXMTJqaU1Bck52dEZ4d2hpUzZoWW5PNW93OUdiZXRLeUl3VnhfVnpsbVpiaDJhZFJQZ05WcEdfeVV6dHdYMXdpZ2Z1Q2tsWjE0VWYzN3M5RFc1ZS1neXMxTWFM0gG2AkFVX3lxTE16U0VjdGtQV1pfUkszMGlzSklFdDB2bWN3ZUdrcG5nLVR1a3gyLUVIUmQxQWhSbzBWNHRWTzJnQ0lsTjRsVE9VSTJHWXNwVWtyU1ZTQVMtWGNHZUhaaXVaNUVqYkxjUWZQaG1UcWdjeHVGUko3UGJVNlBmcjhwYWZjLVJ1S0VvakpvLVpHcXNEQXV2WmJDUEpOamJfZUpPN2dRTm44MDlLUXAxcUM3ODBrZnlRVFVNWDZpNjdubUppVk1GUFU3MEVCZkdwT2d0Ukt5ZUdpSDFhcFdhbm1xaG9Yb0paV0Z6V3I4ZHpZYjNuU1ZESmJ2NmdSVWNXY3R3UjIteWZEeUIwcEdkcnU3azh2RkFvWTVyby1WTHVlYU45Z1ZVUkdzT0FDMlRQZGRVZlM4MC1zOUE?oc=5"
   },
   {
-   "o": "StreetInsider",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM3VadERDRW9mRjJkVS1yLW8yeEtKSWs0WWk3Y0VBLVlicmVaandZdHVWRm1oLVFEQ21OU0VkekwyZ19pTW11bkFYUmYzeWFfQzlBS3oxNjJOSmlWeUY3ekRFYUFmRGtYNkpwT3hxZ0s5UmpVWWszZWdtLThoSF9VemZlT01xRkdPa3VNU0RJZHlmSjd5ajBpSE5xeXZMdUpSWndNcU5jUDVkaWx4WERXcXl6eXpxR3ltamY2WHk5UHJteEho?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Futuros de EE.UU. suben tras alivio de Nvidia; Fed en foco - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ19qeDJ1ejVFM053N0ZNVWN1YWtoeDVQLTBwSmlKeXJDc1ZPUWlsb3ZQdEhpSXI2VnZyMWNwX2NUbkpvQ0pSYU02MmhpcDBfMFFhUFRRVWZfRG9aOE84MEVQUFRrQWp5aFYxdl9PczUtRlV6VjNKRGN6ZmwtWnlzZVRRUC1BS05IVW9DLVViWi1yUDZEYzNWNjZZZER1ZmdpSzNBdkVmY2cxSUgtNGFFMA?oc=5"
+  },
+  {
+   "o": "Investing.com UK",
+   "t": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1lRMll0YklQS0ZBd3R4MUF0MzI4TVNoRXR0a3ZReHNacm1QRmFXUG9SSUlvNHFjTUNwQ0VFcUc1RllQQUR1VktLZUFfZ0t2Q2NxTDRXZkZnQlNTbXJZM2U1Tkx0enEzY01NWVh6X0l1V01XVEVMaXotQXBhbUx4emVVVmZwMk1ja1NFN0RoTS1Lam5NdllvVnl5N01TNGRpWEk2bWE2RFc5TXYtLVQxVHlXTzZhZUJHMXlwN0hpVlo?oc=5"
   },
   {
    "o": "Investing.com",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin By Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHg5WWdVZjhIZlY1NklKVTJtT0VsWEU3ancwVUpmZWxVVFNCZVAzb2ttci04WlI1ZllUWHRCZFFkampGNGNXWXprVk1BRmEzOWpiRjhybWFmVlQyMEljcm5FU2paVzNkcmpqeGNOa3pnZ1MzdDgyQXQyWTlheWdJNG1LOVZsYnRlUy1yZ1JrRzQtNEpWMlQ4MzhnajQ2WVNzUTVSMkZkMU1pZm9uMVhKX2lDa3M5RU43?oc=5"
+   "t": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXNiT21lbjNhdnRtQ0dleXNCaWhrUG5LbHJSc1dyaXRvOHFDdFBSRkQ3NVl1V2JWZjRtdU5NaFhGV3hBa25FdXN6WUFsSTBoTjRXa0JaWkJwN05YNHdTTUkxd1hPSGxveUxhcFc4dWRGYjUtOUR2ZHFDbDZ6UTlZUzBlc1Vwdi1DUGRWM0VoZ1VqblptN0NVSGRQVGhMQjBiSUtSektfQ2wwQ3B6ZFFweGlBeGlvVkR3WkVNcjc2eTdmUQ?oc=5"
   },
   {
-   "o": "Tacoma News Tribune",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNFY0VUxtZERoaXltT2V2cWkycVZhSkhkV0JOb2QzUW9malZIZ21pTkpjbjh5dkx5TGxZMU0wWENQX2dKLVNwWDBMQnZSTXlvVUJRZkk5UnFXb3ZKZzcyNlhoUVJDY2Nldm96bTFEaEJWa1N1RUZLRHNJZ19nSGNyalJ5T2syQQ?oc=5"
+   "o": "Seeking Alpha",
+   "t": "DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny (NVDA:NASDAQ)",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPb3VDVnItc21lRi10LXVHYWtGLVk2SmRMcGsxVmpvZGdLV1ZkVm9kcENEQnc5OERyMlh0bjlLMWVueElIR294QmU3d0xCRy0wanFHVmpqZDhsMzFyMG5idG4zanVRMDJ3NVRGUmZ1eTdubll4d3ZvOVM4V0NiaGVpYzh4QlRLUWVfUGJKN09BTEJ1bVlzNHZSeTFWWG9CZEZyMHktSy1EejNEekxZMDVVYjhJajVwb0p0WlNGZTdfSmhpUERYRTdPOU9lX3dieFFpWXlUWGJRaEJOd0ZvM2k1NDRhdTczb3J2T0JZZ0NwdVpMQWFLN2pKOWdiajRsc29BcUJCVGdEMTlNWkk?oc=5"
   },
   {
-   "o": "WTAQ",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUTNjWE1YeXdjYXlfM2FyLVlIQnJEcDBvVWJfX3NXSzBSZlJ6MzBJdnFoU2JZYkg0WDZCS1J3ZTlSOG9UamFoM0NuNTVKLVBDVmxJVDIwM1BqNU9qTzI2S09CaWhwQ1lkU3BFc3FZWkUwTUJxemV1bEY2MUZKTWhRLUV1bHVDQ1FaSDMtTFdqaUlCWUx1azJkSHQ1TQ?oc=5"
+   "o": "NBC News",
+   "t": "Nvidia CEO Jensen Huang prepares for more congressional scrutiny",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbkRwNmFmcXk5WmJQU0NaRWx3R3o5TWNqa3NzUlMxYVRlTmtsd0cyWmVYZ0l0SkxnajFfM0kzM0JUQTlWY0ZkNVc5c2lCN1VOZ2tPWEhrZUJwT2pKVE1BUVM2ODhUVHU4MkVFby1ERkZGMjBCSWlPaHk3SjRzSlNEakZEVlBLaDFiR0xIcXFyQmpNM2NnT25VRHJoNnFzUXo0aTZreUd1ZGNlajNvM0EtYWtYa0FsWjJ2SktyNg?oc=5"
   },
   {
-   "o": "investingLive",
-   "t": "ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWVhzM255aXNET3I2UWlKV0ltb0dXZ1RXRXhzOVR3ZVJTX3hqdG8yQjlmd0ZRUjlEUVBNRXlWelcyY01IZ3Zwdkh6MG0tN0d6d09DTVdFc2pLTFhjSk4tdXdjVm8wdmlpbl9tVXg2XzlIcUxJOUxWZ2pHRnpzSkN0SGRTZ2pkY3N2R0JiTE5sYURqQndxb1laZ05sZGJtUktIemtFdHVNOTlVaTMwWWFBd3hHSHA?oc=5"
+   "o": "Engadget",
+   "t": "This Open-Source Alternative Could Give NVIDIA's DLSS A Run For Its Money",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkxmRE1sMWZfc2hFbEhJbmNJSmp6NmtYa2RVX3BHb1RJZUxyUTN1anlsdU9EYXIta1d5UC1peU03UnJVd2xGXzRqWU1rLTJvNWxJc0pnM2FXRmlvdDVmdlFoMTJQNTg2N0lSeTIxUGpuZEtCYnpTSENjUDY3Z2xEeUxzcWVtN3JDZEE?oc=5"
   },
   {
-   "o": "WTVB",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbHY2Yy1haWNicy1CczBiX05rZjVIaEhZekZLRUNMcHpwbi1xWThDdGRrWFdUWUY5VUZUcHIwZnptSkRyZ0M0bkxJcFptY3RLODlIenY4cTB1ekk2ZG9JUk1fbXBpX05mWkl0NDl2Z0ljSVNFeWJhTV9yYzZ2OGM1U3lEWWNBV1c4U09qNVhLV2xrcS1xdzlEajhGanN6UQ?oc=5"
-  },
-  {
-   "o": "KELO-AM",
-   "t": "ECB will likely need to hike rates at upcoming meeting, says Moulin - KELO-AM",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX0ZOYktvaGdmU2hYRTRHTDB4Mjc0NDVXTmJUdUpRSUpYdlotM0diQXk5anN1OWRUTlVnMEU2TGlWT2tTTmhETjJHM0hNVjhzYnpMQXRNUDVlUjFrWWtzWWhKMFRlLWZyejlTNGxIZGRabzdwTGprdnZaaTRwU3BuZGdIdWxZZXdPVkY5STNCZjNLZ25QNTVPRWl0bw?oc=5"
+   "o": "Bluefield Daily Telegraph",
+   "t": "NVIDIA Congress",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmx2ay13RlY3SWtTLTUwZXNpSTVTc3NTaGppT1NfSnhTbWRrQVpvcmFPNXNFVWFoUnRtdk1tcVZBZEhJcENETXdtXzJUQjhiNnZsMzRCUENVR2F2dk1IbnVsMGJsS29jYTVqVUEzaWlRaUcxeGE2anIzZ3hXWEVwY19YbGw1bjZ4cmJRTGlXWjFKWnhDTk0wOEpleG9MYzlQTDh5UlZiX2Rld00?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
+  "Futuros de EE.UU. suben tras alivio de Nvidia; Fed en foco - Investing.com México"
+ ],
+ "investing": [
+  {
+   "t": "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlhYcUFVeFdCRGJQTFVKZ2stRm9OY1EtNVAwZWFoMklUZmd3SXhKZFc5TTBFd1BsQlZPLTJqd042bnFsQWdDLThIai0zeWxFWlhkUUtCYmlzSVhBcTRTUjdCNHdCMkFWdVhrUWQyVEpOWS1CSGxLS2dTeHV3MGZVT1BrY2htd1NmcU9kNEkxX19SUUp3QUR0dW1DUmVOc0tFY200Z2pVYUJpTENtSTBvbVdsVVdFcnhSeV9JN09CUTZuNHBDdVlLLTZjdnNFRmhRZjRLeHZxUHA2NWlHNUFPZGVuYzk1R09xUlk5T1lZNWc3Zw?oc=5"
+  }
+ ]
 }
