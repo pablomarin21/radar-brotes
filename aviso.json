@@ -1,85 +1,78 @@
 {
- "ts": "2026-12-07T01:07:09+01:00",
+ "ts": "2026-12-07T02:40:25+01:00",
  "fichas": [
-  "nvidia",
-  "fed"
+  "decision",
+  "fed",
+  "rate",
+  "wallstreet"
  ],
- "medios": 75,
- "normal": 0,
- "red": "investing",
- "titular": "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlhYcUFVeFdCRGJQTFVKZ2stRm9OY1EtNVAwZWFoMklUZmd3SXhKZFc5TTBFd1BsQlZPLTJqd042bnFsQWdDLThIai0zeWxFWlhkUUtCYmlzSVhBcTRTUjdCNHdCMkFWdVhrUWQyVEpOWS1CSGxLS2dTeHV3MGZVT1BrY2htd1NmcU9kNEkxX19SUUp3QUR0dW1DUmVOc0tFY200Z2pVYUJpTENtSTBvbVdsVVdFcnhSeV9JN09CUTZuNHBDdVlLLTZjdnNFRmhRZjRLeHZxUHA2NWlHNUFPZGVuYzk1R09xUlk5T1lZNWc3Zw?oc=5",
+ "medios": 12,
+ "normal": 2.7,
+ "titular": "Dow Jones and Nasdaq Futures Rebound as Trump Demands Major Rate Cut Ahead of Fed Decision",
+ "medio": "FXLeaders",
+ "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbEF5WFRCUFJ5LTRyZHNITlVWdnl6U1drbGprZW9nb244eGVPUnJIVlVFYV96V1NSVG9QejVQMFgxM19Mdk9wUWtrNEdLTjdtQnBOTVdHSUd2S2Z4c0t4c0p4RUNqd1ZpTEpCOHBpOFVyQU5YOWxINXNXSm1zU2JIZFRmTExWNHlNcnZkbkZxbXpObkJlVjdFY2RlX3E5WWlSeEZxZmczYWR2UUVTc1Nnekh0OWFNX0NBRVlOSWowdXJBM3MzYXRSZ1N1ZUxWdw?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlhYcUFVeFdCRGJQTFVKZ2stRm9OY1EtNVAwZWFoMklUZmd3SXhKZFc5TTBFd1BsQlZPLTJqd042bnFsQWdDLThIai0zeWxFWlhkUUtCYmlzSVhBcTRTUjdCNHdCMkFWdVhrUWQyVEpOWS1CSGxLS2dTeHV3MGZVT1BrY2htd1NmcU9kNEkxX19SUUp3QUR0dW1DUmVOc0tFY200Z2pVYUJpTENtSTBvbVdsVVdFcnhSeV9JN09CUTZuNHBDdVlLLTZjdnNFRmhRZjRLeHZxUHA2NWlHNUFPZGVuYzk1R09xUlk5T1lZNWc3Zw?oc=5"
+   "o": "FXLeaders",
+   "t": "WTI and Brent Oil Prices Head Down as Saudi Arabia Cuts Prices Before Fed Rate Decision",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUF9MbjdfbVl2STRieVRJaFo5QTdqUUJNMWMwY1Z2UXNlTnVvaW9yWU11ekRVSTRGRjlTZ0hPMjJGNC15cHdBQlI4dW9WdkF4UE5HRnR2NWNLbFJVNVRQN3BGN0JBcFVMRHB5bXNCQ3pQWWQwa2NtS3ltdTlubUxGNUdHZWQ2Z05CN2d0OGROSGdFd2RiMVRWNUFxT0ZsUlN1TE1pUFd1LURfOF9zSWEtMFJlX0o0R0txWERSZFA0TmJlYTZNWGp5VVJ3?oc=5"
   },
   {
-   "o": "Vietnam.vn",
-   "t": "New pressure on US Vice President JD Vance from the Nvidia story.",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSURJSG4ydUl6c2VHWENvbjg3LWhBVWJSWExtLXE2dFhjdFc1b0hrU0M2T0ctMVNreUp4eC1YVldtLUZmUmkxS01GUEdGSVdNQnZNeFhiSDFVZzBOQzY3eExMUkpLX3piTVhLUTczNDhrb3hKWk9KT1FiS0dxeWdCckowV09qSXNVN2NXMUk1dVA0UQ?oc=5"
+   "o": "조선일보",
+   "t": "KOSPI Rebound Tested as Fed Rate Decision Looms",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdXY0UFN1ZFhlUEozQTNYdjZjTVVSdUZvRXNnbEJLem1GQld2dU51dC1iVWxlclJDLUhUakNRcXZqTUFXYk5jS2xmcy15ZTdPSVpUV1ZXcVJ6a2kzUktscDY5dFhBbjlEYkFNM3FTN2R6WVFJd0tfMFFwem9DczBLSHE2aG5GNXRScmY2bW9R?oc=5"
   },
   {
-   "o": "The Star",
-   "t": "Nvidia delays quarterly filing amid CEO probe",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYXlBZ1dNQVdqSHlrOVU1RFdjSTBBUHJRbnEzWW5vSTV6R1JvNFlXZDJKWUx4dzkwam90MzZZbkdZYjlZc3B2ZGxmYjlEVC1yWDI5SzNNbHM1ZGdhdkM2ZmVvT3RMTVcwU1V6MUhnRWdNMk5mNG82Y0p6aU1qVXpBVFd2SERzaEFGNUNtZGNRMGxfU1kyYlBZVHBISTQ2dkNTZ2hrWkJGVjhBZw?oc=5"
+   "o": "FXLeaders",
+   "t": "Dow Jones and Nasdaq Futures Rebound as Trump Demands Major Rate Cut Ahead of Fed Decision",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbEF5WFRCUFJ5LTRyZHNITlVWdnl6U1drbGprZW9nb244eGVPUnJIVlVFYV96V1NSVG9QejVQMFgxM19Mdk9wUWtrNEdLTjdtQnBOTVdHSUd2S2Z4c0t4c0p4RUNqd1ZpTEpCOHBpOFVyQU5YOWxINXNXSm1zU2JIZFRmTExWNHlNcnZkbkZxbXpObkJlVjdFY2RlX3E5WWlSeEZxZmczYWR2UUVTc1Nnekh0OWFNX0NBRVlOSWowdXJBM3MzYXRSZ1N1ZUxWdw?oc=5"
   },
   {
-   "o": "Bluefield Daily Telegraph",
-   "t": "NVIDIA Congress",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWGZ0ZlVtYThFS1gwNjd2d1QtS3pZSEV2MlowVmlKM1BlelhOWFVrT2w4OHJ5bEtWanF0NVhfX2hhejE2Vk9qSEtWOFRzd1djWTBVTENuaHhvWUJHWjZKV3BxbV93SWRqbUlRcE1HZGZQNEJuS0hMVXJBVTI0d1lXTUNuWHFYOE80TkRCd2NLTlQxcTlBMl9Wd1BJOGdCaHZEbG5ERkVKMUdpbFk?oc=5"
+   "o": "bsinews.id",
+   "t": "Nasdaq Futures Rise as Traders Await Fed Rate Decision",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5POG42NWp4eC1oVW1NbEN0NkI0dTRuYXNqOEZOdk1OSnYyV1F4MFdoYTVWZFVUTFIycUNkbnR0LVU2UUF6cDFaTGgyOXhjNmxBX1BvREtrNTVNcHhxNm1YcTBfdUE?oc=5"
   },
   {
-   "o": "News24",
-   "t": "Wild moment Nvidia CEO Jensen Huang grilled by horror movie icon",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNQ056Z2dhQ1hNSV9VMko3MzNUQnNKM05NdXpDa1IyMkt2NTBOZ0YtZEx4SlVyRVNqOVM2STVUUWE4VEJiRV9MZ25TeTNSbk90Rm12TGVXT2N2aDVYNnVlSDY2TFVBWXRFYTFDM3p1SjMwZExzM3ZYT3A5c0ZkVWVpVGdoSnZRRkFiR0o0djNNdmFzRnctZUZfOHVKd1dHVVAtXzlVVlYwaHV5aDNaQjJBcld1eng2aTV6S2VESGU3SVl5c1dfSno3Z1ByTlZXLVIyN2NPLVdXMTJqaU1Bck52dEZ4d2hpUzZoWW5PNW93OUdiZXRLeUl3VnhfVnpsbVpiaDJhZFJQZ05WcEdfeVV6dHdYMXdpZ2Z1Q2tsWjE0VWYzN3M5RFc1ZS1neXMxTWFM0gG2AkFVX3lxTE16U0VjdGtQV1pfUkszMGlzSklFdDB2bWN3ZUdrcG5nLVR1a3gyLUVIUmQxQWhSbzBWNHRWTzJnQ0lsTjRsVE9VSTJHWXNwVWtyU1ZTQVMtWGNHZUhaaXVaNUVqYkxjUWZQaG1UcWdjeHVGUko3UGJVNlBmcjhwYWZjLVJ1S0VvakpvLVpHcXNEQXV2WmJDUEpOamJfZUpPN2dRTm44MDlLUXAxcUM3ODBrZnlRVFVNWDZpNjdubUppVk1GUFU3MEVCZkdwT2d0Ukt5ZUdpSDFhcFdhbm1xaG9Yb0paV0Z6V3I4ZHpZYjNuU1ZESmJ2NmdSVWNXY3R3UjIteWZEeUIwcEdkcnU3azh2RkFvWTVyby1WTHVlYU45Z1ZVUkdzT0FDMlRQZGRVZlM4MC1zOUE?oc=5"
+   "o": "Limapagi",
+   "t": "Nasdaq Futures Rise as Investors Await Fed Rate Decision",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84YXFyc2NGUGU0V1VvZGNRRzdTMDhzX3ltUGhZX1k3RUVnaFdBR0ZHMFdPN1Zka2FDZkNVa3R1dlRVVlAxOUZSQjdZSVlES1pjUjNFSEp6cGVjNGJNR21FMXhYNVEwN25jcmFj?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Futuros de EE.UU. suben tras alivio de Nvidia; Fed en foco - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ19qeDJ1ejVFM053N0ZNVWN1YWtoeDVQLTBwSmlKeXJDc1ZPUWlsb3ZQdEhpSXI2VnZyMWNwX2NUbkpvQ0pSYU02MmhpcDBfMFFhUFRRVWZfRG9aOE84MEVQUFRrQWp5aFYxdl9PczUtRlV6VjNKRGN6ZmwtWnlzZVRRUC1BS05IVW9DLVViWi1yUDZEYzNWNjZZZER1ZmdpSzNBdkVmY2cxSUgtNGFFMA?oc=5"
+   "o": "Peradaban.id",
+   "t": "US Stock Futures Rise as Investors Await Fed Rate Decision",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95ZzR5TkdXS05WRVZsT2FCbWw5X1I2TWgzZjBjbGRsT1o4ckZzTVRQWThSNkZFbldMTG5FTmJuX2U0a2w1WkhpRlI2M1pHN0Z1Tzk3ek02MlpqWXJBT0dyMA?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1lRMll0YklQS0ZBd3R4MUF0MzI4TVNoRXR0a3ZReHNacm1QRmFXUG9SSUlvNHFjTUNwQ0VFcUc1RllQQUR1VktLZUFfZ0t2Q2NxTDRXZkZnQlNTbXJZM2U1Tkx0enEzY01NWVh6X0l1V01XVEVMaXotQXBhbUx4emVVVmZwMk1ja1NFN0RoTS1Lam5NdllvVnl5N01TNGRpWEk2bWE2RFc5TXYtLVQxVHlXTzZhZUJHMXlwN0hpVlo?oc=5"
+   "o": "Demokratis.co.id",
+   "t": "Nasdaq Futures Rise as Investors Await Fed Rate Decision",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqaS1XRGE2RFBKTEhpN1Vuenlnamtqa2NXbHR4aWo5TUdiY3VmN08xanhKRlVLek82UU5RTWpDNmxYQ0l3SHBHRFhpSmh2SjA1N0dxZWdkc0FHMThSU0hlM3FmRWZoR2M1MUhfag?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeXNiT21lbjNhdnRtQ0dleXNCaWhrUG5LbHJSc1dyaXRvOHFDdFBSRkQ3NVl1V2JWZjRtdU5NaFhGV3hBa25FdXN6WUFsSTBoTjRXa0JaWkJwN05YNHdTTUkxd1hPSGxveUxhcFc4dWRGYjUtOUR2ZHFDbDZ6UTlZUzBlc1Vwdi1DUGRWM0VoZ1VqblptN0NVSGRQVGhMQjBiSUtSektfQ2wwQ3B6ZFFweGlBeGlvVkR3WkVNcjc2eTdmUQ?oc=5"
+   "o": "SuaraGarut.ID",
+   "t": "Nasdaq Futures Rise as Investors Await Fed Rate Decision",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aUFhXcTZEU1BrOEpoQ3g1QVM2ZGc4UnhqZVZGZzFRb1d5OVducGNaTXQ2cTEzdkEtaUVnX191OHJsaVk4OThtUGhNeDUyS0ZPb2hMaGhva2F1UGZ0UWVnRjhSYmVFNzg?oc=5"
   },
   {
-   "o": "Seeking Alpha",
-   "t": "DOJ probes former Megaspeed executive as Nvidia faces congressional scrutiny (NVDA:NASDAQ)",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPb3VDVnItc21lRi10LXVHYWtGLVk2SmRMcGsxVmpvZGdLV1ZkVm9kcENEQnc5OERyMlh0bjlLMWVueElIR294QmU3d0xCRy0wanFHVmpqZDhsMzFyMG5idG4zanVRMDJ3NVRGUmZ1eTdubll4d3ZvOVM4V0NiaGVpYzh4QlRLUWVfUGJKN09BTEJ1bVlzNHZSeTFWWG9CZEZyMHktSy1EejNEekxZMDVVYjhJajVwb0p0WlNGZTdfSmhpUERYRTdPOU9lX3dieFFpWXlUWGJRaEJOd0ZvM2k1NDRhdTczb3J2T0JZZ0NwdVpMQWFLN2pKOWdiajRsc29BcUJCVGdEMTlNWkk?oc=5"
+   "o": "cwibc.co.id",
+   "t": "Nasdaq Futures Rise as Investors Await Fed Rate Decision",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9taUhNZEtqSUJOd3dyWjJySV9ndk51Z0FRaFppNnVGX2NCd283SHFfWk1wNXctTEplUTR0cFh0Vzd5bzJYVXJIUHM5YVpiS2FBclFnampyQzdkUDVKblBSQzhCaGpfZw?oc=5"
   },
   {
-   "o": "NBC News",
-   "t": "Nvidia CEO Jensen Huang prepares for more congressional scrutiny",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbkRwNmFmcXk5WmJQU0NaRWx3R3o5TWNqa3NzUlMxYVRlTmtsd0cyWmVYZ0l0SkxnajFfM0kzM0JUQTlWY0ZkNVc5c2lCN1VOZ2tPWEhrZUJwT2pKVE1BUVM2ODhUVHU4MkVFby1ERkZGMjBCSWlPaHk3SjRzSlNEakZEVlBLaDFiR0xIcXFyQmpNM2NnT25VRHJoNnFzUXo0aTZreUd1ZGNlajNvM0EtYWtYa0FsWjJ2SktyNg?oc=5"
+   "o": "cwibc.co.id",
+   "t": "Silver Rebounds 6 Percent as Fed Decision Approaches",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HTWJJUG9XcmN6cVZvR3N4d0JfMlhLRm9FTjNxUGhfclNpTWxGczFBOUtFMXZUTExRdERyczAwdTNOQVdVbFBGc1JteHJFaGpTR3hubDFYZFNtMVhvUzFGLXBsdlE?oc=5"
   },
   {
-   "o": "Engadget",
-   "t": "This Open-Source Alternative Could Give NVIDIA's DLSS A Run For Its Money",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkxmRE1sMWZfc2hFbEhJbmNJSmp6NmtYa2RVX3BHb1RJZUxyUTN1anlsdU9EYXIta1d5UC1peU03UnJVd2xGXzRqWU1rLTJvNWxJc0pnM2FXRmlvdDVmdlFoMTJQNTg2N0lSeTIxUGpuZEtCYnpTSENjUDY3Z2xEeUxzcWVtN3JDZEE?oc=5"
+   "o": "FXEmpire",
+   "t": "Nasdaq Index: AI Selloff Threatens Rebound Ahead of Fed Decision",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHFPUFRaWlJGS212bkdMM3pHLUZzM1lsSmVfM2NYZU45ajJyaURualgwQkx6VmFYTEdURzhlN2VpWUlVNEpvdVRoVDZfNTZiYkFEekVFWUJfQ3RYeS1tTVFsTVJCVkctMy02SXFZaTVDYkZOSWxFWEQ5MWcwVnJ3RXVJRzBzVjYtOUlGODQ2ZmtoY3kyY09waXVZMnNaYlpaSWNkaW8zSlVBV0lwS1NQZFdQRjA?oc=5"
   },
   {
-   "o": "Bluefield Daily Telegraph",
-   "t": "NVIDIA Congress",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUmx2ay13RlY3SWtTLTUwZXNpSTVTc3NTaGppT1NfSnhTbWRrQVpvcmFPNXNFVWFoUnRtdk1tcVZBZEhJcENETXdtXzJUQjhiNnZsMzRCUENVR2F2dk1IbnVsMGJsS29jYTVqVUEzaWlRaUcxeGE2anIzZ3hXWEVwY19YbGw1bjZ4cmJRTGlXWjFKWnhDTk0wOEpleG9MYzlQTDh5UlZiX2Rld00?oc=5"
+   "o": "Demokratis.co.id",
+   "t": "Silver Rebounds 6 Percent as Fed Decision Nears",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yZnptdzNwVDdrb1E1YXFub2o2NFdHdUh3T29ZTTY1OEVsSXpHZ000THJ3UGRQOTVQMW9VdFZYUUZ6RUZmZDJmeEhSZGg0UWxqRm9CQlR5Qm9QRXdkbHNKUjJBZy0zRWhBVDEw?oc=5"
   }
  ],
- "en_espanol": [
-  "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
-  "Futuros de EE.UU. suben tras alivio de Nvidia; Fed en foco - Investing.com México"
- ],
- "investing": [
-  {
-   "t": "Los futuros de EE.UU. suben tras el alivio de Nvidia; la atención se centra en la subida de tipos de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlhYcUFVeFdCRGJQTFVKZ2stRm9OY1EtNVAwZWFoMklUZmd3SXhKZFc5TTBFd1BsQlZPLTJqd042bnFsQWdDLThIai0zeWxFWlhkUUtCYmlzSVhBcTRTUjdCNHdCMkFWdVhrUWQyVEpOWS1CSGxLS2dTeHV3MGZVT1BrY2htd1NmcU9kNEkxX19SUUp3QUR0dW1DUmVOc0tFY200Z2pVYUJpTENtSTBvbVdsVVdFcnhSeV9JN09CUTZuNHBDdVlLLTZjdnNFRmhRZjRLeHZxUHA2NWlHNUFPZGVuYzk1R09xUlk5T1lZNWc3Zw?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
