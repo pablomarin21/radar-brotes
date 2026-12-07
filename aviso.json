@@ -1,78 +1,86 @@
 {
- "ts": "2026-12-07T06:34:25+01:00",
+ "ts": "2026-12-07T07:01:39+01:00",
  "fichas": [
-  "nifty",
-  "sensex",
-  "fed",
-  "wallstreet"
+  "nvidia",
+  "ia",
+  "taiwan"
  ],
- "medios": 12,
- "normal": 2.7,
- "titular": "Sensex & Nifty 50 | Stock Market Live Updates Today: GIFT Nifty Signals Muted Start; RBI Rate Hike and Fed Policy in Focus",
- "medio": "Trade Brains",
- "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVFBoLTZkZ2NqWE10NXJHLW8wOGdiWjRPSWdkZ0ExT292eFQ4LWkxdUVDNmVkakhzVVJ2MzQ4Vmthb2FFYTh6SDVFLWFnVXZseE9LY2VETTYyYkZVSDF0ZkEzck5Sc0lBTDhOXzc0eHd5Uk5XY1BDcGdweW5LWTI5RXZQNzBXV2ZOWXBpaGxIemhveUZMMTJiejJWTko0M0NDSkNUVWtvaUE4TGM1UU5sRmtyQjVfTlpPdnA5dDA2NzdSeVB6OG91a1BzX3g0d0JmMDl5YnF4T3NPMzc3MktTVkgwOVRrcWhITlM2UmRVdUdUUHB5cV9VOG5tRUdRcXdITWlYRQ?oc=5",
+ "medios": 56,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las acciones de Taiwán caen mientras Nvidia revisa envíos y se debilitan las perspectivas de IA",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ1NqSmlsZl9TcFVMQzBJaWJsOURQSWhCWXRITkV5UG9Id2hKNkNNUGNSMGFucGFMbmp4NjBrYXk4SjBOYTNZWHM3T2ZKeWxKaDB0VFVhWkdWOTRfWUhNaDRyVmVNNWRvQVdoZTdkQXk0MUw5S3dFbnBQbkpGeC1rOExMWkh2V2tYWVlCbG5wQTNwNERnc0FGM1hfX1NvcGlESzhLLWN2U081TWxsU1h2T29WSkFCUm1zc1pfdkRXT3d1VzZKWk15WFlVeU1jRHRudEVjZXVES0VDbGprRjE0cVJ2R3NOQQ?oc=5",
  "titulares": [
   {
-   "o": "Trade Brains",
-   "t": "Sensex & Nifty 50 | Stock Market Live Updates Today: GIFT Nifty Signals Muted Start; RBI Rate Hike and Fed Policy in Focus",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVFBoLTZkZ2NqWE10NXJHLW8wOGdiWjRPSWdkZ0ExT292eFQ4LWkxdUVDNmVkakhzVVJ2MzQ4Vmthb2FFYTh6SDVFLWFnVXZseE9LY2VETTYyYkZVSDF0ZkEzck5Sc0lBTDhOXzc0eHd5Uk5XY1BDcGdweW5LWTI5RXZQNzBXV2ZOWXBpaGxIemhveUZMMTJiejJWTko0M0NDSkNUVWtvaUE4TGM1UU5sRmtyQjVfTlpPdnA5dDA2NzdSeVB6OG91a1BzX3g0d0JmMDl5YnF4T3NPMzc3MktTVkgwOVRrcWhITlM2UmRVdUdUUHB5cV9VOG5tRUdRcXdITWlYRQ?oc=5"
+   "o": "Investing.com España",
+   "t": "Las acciones de Taiwán caen mientras Nvidia revisa envíos y se debilitan las perspectivas de IA",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ1NqSmlsZl9TcFVMQzBJaWJsOURQSWhCWXRITkV5UG9Id2hKNkNNUGNSMGFucGFMbmp4NjBrYXk4SjBOYTNZWHM3T2ZKeWxKaDB0VFVhWkdWOTRfWUhNaDRyVmVNNWRvQVdoZTdkQXk0MUw5S3dFbnBQbkpGeC1rOExMWkh2V2tYWVlCbG5wQTNwNERnc0FGM1hfX1NvcGlESzhLLWN2U081TWxsU1h2T29WSkFCUm1zc1pfdkRXT3d1VzZKWk15WFlVeU1jRHRudEVjZXVES0VDbGprRjE0cVJ2R3NOQQ?oc=5"
   },
   {
-   "o": "Hindustan Times",
-   "t": "Sensex, Nifty open flat after RBI's 50 bps repo rate hike; Fed decision in focus | Business News",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQXBOMlhpclc4M040OEo1a0VfM0pqaTVDdjlIRHU0SGdjSDVJSUJIX0ZZMVAxRzBILWV3Z3ZJUTF4SUJzZzBQNHQtbGRZQ2RzNnVWeExWZVhVTzBrMFkybEhkM1c2d25QTHR4d1VQajRNem9tS0Jxc296VERXOTlBZDUxUVdCODZqaUxGUDdJVkdiVWJBREJZTEROa2ExeVdmdW9iQ1pSdmtyWURIakN5YW96cm51dzNlN3ZNalVZNE9aUDJiZDNReWVJTUxVUi1uLWFN0gHYAUFVX3lxTE5MUWdoV2hFbGRuMHYwTEdCV3lQcG0yTmpfRFBuS2wtU2tMUHZpcDNpY0s3cHAyLWREQ1RUcXlPUDA1bjcxZ3F1ZFNrQ3BPTXZBQjR2X3YxaDVvUFNlWFNNYWd2bXE2OVpubjhZT0xod2lJaFp2cDRwd3JvMzUzWjVvVnVpaVU2V1BmbDQwX2NZZVdKMURwN1Bxb1JwZThOTTRLcjExYU1WS1QwUGFhUGN2QkRuaXlMRVVfeWVuRUwwdUg1YUp3T1NaRTNNTUhoVFpDQ0lfU0JxOA?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Acciones de Taiwán caen por revisión de envíos de Nvidia - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ3I4dXFnTFlyQzJzRUFDaXpLUnJIbHZIeVFXR2hVc3lubXNQUnNSU2Y3SlVoY1VJTkp2YWZMTGt2VXowUkduZUF5YkpsdnJVd3lkZ3BWNHhkSERzZjBlNHhndFZ5N3dpaFB0eTZrY0NIRG5GQVZlN2FkMGV6LTNSS2tpWjUxdjQ0ZHlJUHhXVVhFelg0dFI4ak1IX3FoSGg3cWtDUWJzQmcybHhHQ3NLSU5B?oc=5"
+  },
+  {
+   "o": "Investing.com India",
+   "t": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGdmdmh4UENYMzhBdjFOOFg5WWUxNzd3ZzRVV2hFV1J4SE51MVlEY01UZ21TZ25WdU5hRk5xNkRkaGJUUTliZWJpaGZFWHFxaHM3WE1VdHdVTjF3NUVaaEd0aUF1YVlWNFZlZVJ5T01fd3pvUTdxRzJtRC05QkpSWTFVcGxhR1ZHOXl2Q0o3ZnVkMnViMXZsQl9KYzFVbmtyeWRveDZGd1lBRkl0LVRNb2JLVGRmc0owU0VIQ3VjNA?oc=5"
+  },
+  {
+   "o": "Benzinga",
+   "t": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipm",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUF9SejJQRFUtZUtNMmk0dnQ2bzhEb18wdzJXd0ZTeWJULVdwTDhBMXA4X1JJOFlkOUtCaEFwamhrWGkyREJ0WGlzSWwyN0F2czFzUTBvU2t6SjAyNDFoMmZwdTdaVHVMcGxTTDdqWXU5N1FEQ2dTTXN5bEM5aUpNcTlWbnZZOXJwOHhF?oc=5"
+  },
+  {
+   "o": "Investing.com UK",
+   "t": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0NGVEEydUpMZGliZ2phYTZDUTVETy1xNTU1R3FJNU1naE43YkZRbUFkUFBtN2Z4aGhEOW9YMUJXLUhJUENuRnJCRThKNnFhUGM2Vm1lMUxSd1V4X01VSzBCdzVmbjZITmZYX0h2RFFiNlFCX0E2SEdNZUY4V1pxdzdyQ2JpM2pQNFR0N2lsZWIxNE9HZXo0RENMNXg0aVV5a2Q0OEtRRDBpN3BabkR5M2tZbXl5cUZ0SkJCdncyQQ?oc=5"
+  },
+  {
+   "o": "Livemint",
+   "t": "Nvidia and the crisis of corporate governance: when the CEO becomes bigger than the board",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVVlmbnVJYXM1eDJTUnBJZVI2VjlrUm5VMko3TXRYbnNSUlNfQUxvTl9VMFo4ckZoX01FWmFIOVZlZGVrVy1VbjJEUFJaRXZzdk1hQnc1Q0d2aDRjcHljLU5ZMWV5NUpTb3Y2SDBqX0tnU29DQldXYWp6THh6dEZaOWo0YmIwdUx4R0ZxVUJBN2dqM1BoWkZSTktKYlViUW1pRlZZbk42UWtHNnBMeGJ1cFhsSFEycWRSZXNpZkxYUmN4NVpxTmRIUlMwc1g1bGPSAdQBQVVfeXFMT29YVTk4WDJyMk5GVkpXanNxTmV1c2JPUUJvemtqWF8wejFoZDBuOWF2NnEwWlBDVHhQTmViQlhfdEJrYnczUUd0VF9YNmU4dU5aajdTYXFrZmM2NHFBWG9Ya194Q0VLckJjTm9IOXZ5aUJYYUJISDgzWExhdVZhcldtTUFjd19QV01INEh4ZXRqeTk1clVJNHpBWVRZZFJ6NjFZMURBVUc1UmVKeUYwYWFRXzJMWFVwcWVFLTZMeUFfd1ZCeHJ3LW9uWGx6X2Mtb2U4bUU?oc=5"
+  },
+  {
+   "o": "WTVB",
+   "t": "Morning Bid: Great, now we have to watch Nvidia 23 hours a day",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObktXZE9MeUFRb0pNU205NmJIMzMtOTh2Q2dYYkdJZmh0Z3B0NG5oczlLTHFaLXJPa1RBaDktSkMzWkpnaHdMZDdydy03MzZPQ2VYZG9PMC1sb1YwN0doSldRRHRVeV9HWHc1N1ZZSFdISDNOTlpYTmNrUVJlT1ExWXc0dUtlZmZ3R00zXzlSOU13cnEtNGc?oc=5"
+  },
+  {
+   "o": "Forbes",
+   "t": "Nvidia SEC Filing Puts Board’s Huang Reinstatement Under Scrutiny",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeXcweVdkVTR6MzFjZlp4SXFia2VpUDdLV3VTWUhGbmR6QVhQMlQxZHFOMEs2STlHdmVLUkUxR2RIS0VVNGE4VEFfQnNpSWk1dDlRdnpjbHVTOUxIOG9lRjZ4MmV2OEVzQ1JjWkVDaFo4RF80LTNKbFNZSDZnbHUyQ2R2ZVhyTXRnbkhBRXo4aFdfZFlfUTRnN28tUFVZUmc2YzIycjRpaEZNdFZkUjIzRmsyTXNoaTJJ?oc=5"
   },
   {
    "o": "شبكة تواصل الإخبارية",
-   "t": "Stock Market Today: Sensex Gains 200 Points, Nifty 50 Above 25,750 Led By Banks, IT Stocks; TCS, Infosys, HCL Tech Lead",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01Y05oLUlZTExQZ1B6WlVhOXRJSHpqVmlCRHVlYUt3Q2RhMWtpdHBqWFRyZFRyVmhSQWIza0NRNkI3SGZDTlFUT0thejJOZWFHVEZB?oc=5"
+   "t": "Great, now we have to watch Nvidia 23 hours a day",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FT1g2MkJSREpWNWsxR1VqZFZGRERZNnZVTjlFbTAtY3hlRzVZUEk3RndtaDVzbjZnM2xlandQeHNEakQyZWd4Z2NBalpvRENGMHd3?oc=5"
   },
   {
-   "o": "ANI News",
-   "t": "Sensex, Nifty open flat with modest gains as investors track global cues, Fed policy decision",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbWlWcHgybVBhYWM3SHRacmJQQ2dUYkZkcUJJSk5IeWZCeGdsWFphbDhiZWxoN3REeUp0RG5jVzRhN3VwSEhDZjdmZW5TMGFEVXQ1QTZzSHYwbVV0SkZ0NGlIRFBpWnpGbTgyQVZTUGdZd3FLSnEzWjRQN0lBcjFmZFpHMmYyb2lFMkgwYmNuN1VCLVNhR3EyZklCWkpGVkhtcmttbktnRTJrTjBBZG9MWmNubzFMYVNlbHZCeDZvaTNHZnNxaXNpNlVRWVhBaDJ6SVR1SEhtMjlrdw?oc=5"
+   "o": "Ticker News",
+   "t": "Asian shares fall on Nvidia uncertainty",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wR1JMazNzTXpPejZmOGlnQ2lrWkxOb0UyV3hpTXVDV0xiZGZzM1VESnNqaXUtVzhjbDBsTXVhVldfeFNNdWo5Y2xvalBXdi0teWNpbmN5bXdIdTBZZm5ZSVVmY2FhM0tJWmc1cExyQQ?oc=5"
   },
   {
-   "o": "BusinessLine",
-   "t": "Sensex, Nifty open higher as IT stocks lead; Fed meet in focus",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV3lpdEVRV3BKNFFTdHczZDl5aEM0T3pMOExiT2dSTXdUYVVmZnVGdWJSOGpXZU04SmZKS05Tb05yMDAxRUtuLUh4bFlDZG1Yb1d1SlNXWklTalRTUDZqLWowNXBZdGIzS3RlYld5V0pRcjVfb2pDMGpOek5ROGlsd2ljWkhxUTlCYmtXNVZocHNfODFJZmlPbHhlX3U1QWV0djlPSXdnUlU1R1JwdkNtRnVtbGNMcmJBdFJpYmZ0UV9FRTjSAcoBQVVfeXFMTTVsNUNIQ3BrQ3R1YVhVV2JnTjhwZ05hWU9Id19oT0lzTVptTEZSV3Y1MWoteGNVcWQyME9ESUtDLUk0ZXd3SFVpYlZNLVpBVXhCVE80ZnNWV2phT1FKVHU2WVpnejh3YUpJQnBROWxNaGJ2MUpLUDhuYTlVaFhRT3ctLWdEa3piTDg4c3VJNmRUUGszdTRqTEw3X1U3ME1JT1ZxWG9BaE4yc0FSZ3ZiZjVoSEdLb29BdEFMOW1wZnBsekhUUVJqT0RiUQ?oc=5"
+   "o": "Invezz",
+   "t": "SK Hynix stock pulls back as Nvidia turns from tailwind to risk",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYm01cnFoMi0wYXFHZHRQUzhRSnoxcEtUNkV4bHl3NDA4TzhEU2RzR096Y3diR1J0bTdsOXlXQnRFMG1FYngyUnZZalNHbV80TFVyQ1NFa0xOZWp4a3VlQjQ3NDB2MzI2TkN6cGo3cE1NWkdYUDdqVEs0cHMyb0pZUWFjT28wc2VmYmRqaXpadk9CcWUxRDVkVW95YXVXWlN5aXJtdQ?oc=5"
   },
   {
-   "o": "Kotak Neo",
-   "t": "Stock Market Update 7 December 2026: Sensex, Nifty 50 Trade Higher After Market Opening",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUTBtWVA3aDVuM3BEQ3QwYUpJb0dYRHJjYVFLNWM1MDFhTkRGTDFqT2tRVFgtSjc0MURuQlFabXp3V0RwOU5ieXZCY0xlUEc3MWNBanZtQkd6SmQ2Q1hfWDNGdnZXZkJvZ28yXzdhdXZoOWFqTDljODdqVExaaDB1QW5ZaE5BcmNIaXktOW1hOUVkYXBVWkE?oc=5"
-  },
-  {
-   "o": "bfsi.economictimes.indiatimes.com",
-   "t": "Sensex, Nifty open flat with modest gains as investors track global cues, Fed policy decision",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnc1N09VZWdLTTFDYlhvTWVtQkJQUWo3R0Vna2pVWk5IdEFCTHlpMXV0dVNVcnFiTnZaaWNnMjU3QUY1R052cm5UUkp0dE41ako0dFZOeHpoWUZlMUZ2NU9JS1djTEF2YzhCSzZuWnQzZDJiWWJGN0tDcUdRWnJTYUExM3dxa3BWczZBX0Y2cnY2cmQ1ZmNnRzdlS0RNNERZWVVLU3lkaHFsYzYyU1FnYjVkLTU2T2JaaUpHSE1YT2NiZGxhaVdua1VUdmVuWngwemJzYmgxSlh0MFBFNDhkUGlxU29LcnfSAewBQVVfeXFMT1JlVFJIb3Nsa0NCSHpqT1hFZzNfTTlCY3RPS0ZJWGtMTzhma3BWWTNiMEhwYkw4bGNMZ05xWHBGblJKckxiZWdkVk1CNTFNRzhXVlVYZzQ1T1JmN0ZJbnNqNDZFYVZiX2YxZXN4QkV6anVrY2cycjd3RDNETXhfa0xTR3JRbEJVNGlvUEdVMWFKN2Q2VnJYZEZ3Y0pfXy1lWk9hSGdNWEZLS3hiZ0dFSVZ4VUdZV3Z6SVBhdWZ3cXRCaU1HYi1BcGZEdnpQVHAyVG52NXNQeWRUSUYxYlpkRTNuYUI1bkdlRUdSOTI?oc=5"
-  },
-  {
-   "o": "Rediff MoneyWiz",
-   "t": "Indian Markets Climb: Sensex, Nifty Up on IT Stock Buying",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHBMTXhHMzlkV2xEREJ1a0dQRDl4dkpITE9VUXVwRV9CQzZ3ejBlM2ZzQVVzYXVwaTdnNkVVWXc0dEltMXRQZnF3d3lfNGpBeElwTjBIaDVlbXRhYUFMRkNHM2M4bGZueUpxdUxJcEJPR3d1em9Od3hQNU9OMXdlMVpRSnNoSS1aUjBQNFZIcXlsOUlXSWh4eUJ6QkVTaVUzdi1YdFNTRlNoUzDSAbABQVVfeXFMT3FDSkJ4WGVNWk1wazhOeDQyUm85Nmg1QjNWYkViUVhuNmhkVkRoUC0zSDNLaXNUcDY4MjJyUGt3aTBUdGVyV1pUSGNBY2hVemxpeXBTbmY3eC1HVGotZzVoZ2cwa2Y3VTNBVVkwaExkOUJGNzZwajVzUjFmN3dMbXZRMFUxX1c3eFo0OWdXUHlxUkpCNGptZE9UMXpoblNQX3hBLXF3QmdJMmVXSGVSM3Q?oc=5"
-  },
-  {
-   "o": "Rediff MoneyWiz",
-   "t": "Indian Markets Climb: Sensex, Nifty Up on IT Stock Buying",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUNKQnhYZU1aTXBrOE54NDJSbzk2aDVCM1ZiRWJRWG42aGRWRGhQLTNIM0tpc1RwNjgyMnJQa3dpMFR0ZXJXWlRIY0FjaFV6bGl5cFNuZjd4LUdUai1nNWhnZzBrZjdVM0FVWTBoTGQ5QkY3NnBqNXNSMWY3d0xtdlEwVTFfVzd4WjQ5Z1dQeXFSSkI0am1kT1QxemhuU1BfeEEtcXdCZ0kyZVdIZVIzdNIBsAFBVV95cUxPcUNKQnhYZU1aTXBrOE54NDJSbzk2aDVCM1ZiRWJRWG42aGRWRGhQLTNIM0tpc1RwNjgyMnJQa3dpMFR0ZXJXWlRIY0FjaFV6bGl5cFNuZjd4LUdUai1nNWhnZzBrZjdVM0FVWTBoTGQ5QkY3NnBqNXNSMWY3d0xtdlEwVTFfVzd4WjQ5Z1dQeXFSSkI0am1kT1QxemhuU1BfeEEtcXdCZ0kyZVdIZVIzdA?oc=5"
-  },
-  {
-   "o": "Big News Network.com",
-   "t": "Sensex, Nifty open flat with modest gains as investors track global cues, Fed policy decision",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3FyR3VlQWFGTDhWTkluMW9kNklnek9pcEctaGx3bFoxbHRuNlpWMWp5bEJFcERmc0RrTjhlam5QVm9LUHZMaGpnemN5TmI2ZDNUUmpLb2xRQXBxWEpnX0xHU01YUGk4ZW91dk1nNzZzY3BZaWdPV095bEFsSXdmLWFZN2hibVQ4TG5yVUpiX1lhZDlKUG11Nml4MzdDcGRleXh4NE12U3VGalhJd3dkNXhBQzBvX2IwZWR5VGVWNzR2ZnRJV3dlYmZBNUR5b0dKZE9z?oc=5"
-  },
-  {
-   "o": "ChiniMandi",
-   "t": "Sensex, Nifty open flat with modest gains as investors track global cues, Fed policy decision",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZTJtX1Nyai16emVreEpqbEtGS3k0a0FqYndzUUpvemcxa1NqcHg4dmJlVkVlWG13bGlHdnh0UTREbFV4UjQxdDFZUEJmOVRnanpXeEczc0tRbnlYakgxaVd6bEktOHJfdXUtZzRXZDFMa0x4bnM1VjR5N0Vtekg0eHg4eC05cU1aRi16Ml9qTk5XaDhVV0VzNGlRcWd3MzFuY2pVZXZMbXdoTkd6dnRfZUcxNjFyV3FlWjhN?oc=5"
-  },
-  {
-   "o": "Moneycontrol.com",
-   "t": "Nifty IT surges 3% amid concerns over Nvidia's role in AI financing; LTM, Coforge lead gains",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQy11QjkyZms2RFJzSFp3V3dVOGlGZHNkTU9MNlRrcml2R2JyZmtwcVBrWjRnTWJXcDZqMThVTnpWbXE3T2RUX3V6Z3g4RUhxdDhrb0NRU0ZtTzBmQTMzeW8tVk9iNVAxYlE0OERONEp2ZnpkWlI4cFVwTFlKdFlONFpqdVZlcktxZWloVjAzTHRyTnV2Rkg4S0Q3aE1lVnlvZkhkd284d0h3N2pFNXdMRUx3NGk1aDBFOVlWWnJpT2U3MnhPUGpOaDlfZnhkLUdSRHp1WTFCYWRpanR6TzRKeS12dXQyc3B4WWfSAe8BQVVfeXFMTV82TlR3X00wSmpkbGFxTmsxTFBXNUdaYlA1dkVUSmpTazJwc0lwbUZJc0xnOFpwZldtSXMyTG1ENTNZREZDZWRCLVR0dUZaY0dWWTlwWlg2RUVPYVJXdFFpY21JMm91dFdUSkc1cjlNVTFQaXZrLWhXMUNtNWFjZGktaHpNX0M3dkVZam5UelZ6aG5JZ0xzdlNNRmN3UTlkMWtsRnhCaVhNYUFyeFIxQTdyaHl0d25DVkljOUh5RVVOd044Uk83aEtzQm94RFZkeGhIOUN2REYxSU9zMGRJNFRTc2l6NVFhV2pGdDFXY2s?oc=5"
+   "o": "Reuters",
+   "t": "Great, now we have to watch Nvidia 23 hours a day",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pMVZfY29yYzNodGpEYXRVVF85TE52LXRSRURtdmVoVGpmNnotSXFJSzdtX3YweDdrZ0VLUG1mLUNvY1lURW5ZdUc4QzkyU2x5Ri15cVp1Q21ub3BUeGoyZWNxV0dqeHl3VVBtaVlJVEVubGc2QUR0R2IzdXJVc3M?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Las acciones de Taiwán caen mientras Nvidia revisa envíos y se debilitan las perspectivas de IA",
+  "Acciones de Taiwán caen por revisión de envíos de Nvidia - Investing.com México"
+ ],
+ "investing": [
+  {
+   "t": "Las acciones de Taiwán caen mientras Nvidia revisa envíos y se debilitan las perspectivas de IA",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZ1NqSmlsZl9TcFVMQzBJaWJsOURQSWhCWXRITkV5UG9Id2hKNkNNUGNSMGFucGFMbmp4NjBrYXk4SjBOYTNZWHM3T2ZKeWxKaDB0VFVhWkdWOTRfWUhNaDRyVmVNNWRvQVdoZTdkQXk0MUw5S3dFbnBQbkpGeC1rOExMWkh2V2tYWVlCbG5wQTNwNERnc0FGM1hfX1NvcGlESzhLLWN2U081TWxsU1h2T29WSkFCUm1zc1pfdkRXT3d1VzZKWk15WFlVeU1jRHRudEVjZXVES0VDbGprRjE0cVJ2R3NOQQ?oc=5"
+  }
+ ]
 }
