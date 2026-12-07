@@ -1,80 +1,83 @@
 {
- "ts": "2026-12-07T08:16:39+01:00",
+ "ts": "2026-12-07T02:59:35+01:00",
  "fichas": [
-  "amodei",
-  "anthropic",
-  "ia",
-  "china"
+  "fed",
+  "oro"
  ],
- "medios": 12,
- "normal": 0.7,
- "titular": "Anthropic shares fall as CEO Amodei reiterates call for AI slowdown with China",
- "medio": "Investing.com India",
- "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYS1yQ2hTTHVJcktkbjlRN0Q4eVlxc1B3Z29ZOVNsOEwxYXRWMk1yUmJtR211RVZHVUdPQmJfTjRrRjRYZnVLTENSY1lWSXptNVJHSXBGdW5TU2dxMXpyamx0b2VLNUVBZUk4TkQ2NmFRLXFGVFBnZ1IxTkdkODd3UGpZZ2ZndzFia2FXN1JzRnBvd3hTc0hvWUM3M0wzXzdDcjk1dkpOLWx1UUxGeU90NnhoSWlzYUN0b296TjYxREpaN1YwcjBIUE94VTdXNnc?oc=5",
+ "medios": 20,
+ "normal": 3.4,
+ "titular": "Gold and Silver Prices Today: Bullion Market Recovers Ahead of US Fed Decision, What Investors Should Watch",
+ "medio": "theopenpress.in",
+ "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0ck5sN1d5VzR3aVVMM0VfbnZDcUhvOURvMkZZa1NsSFI2S05NN2V3bUh5TUw1SkFiRWpwelZ0Y2JWcUZqcm03TUduYjFXd183TDVLUlBINHpUS1JSSW5ocE54b2g4UTBOSlhUeUU5ZWQ3XzFuRUs0b0w3QVM?oc=5",
  "titulares": [
   {
-   "o": "www.tokenpost.com",
-   "t": "Anthropic CEO Amodei Backs Five Policy Elements for AI Safety Laws",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xVm9uV24xSUFoTm9uNkdzNVJmWU00U1BGNHl3Nmp0ejdjZl9UMzAwVHg2Q3FoTTkwbHdLQ0NaWUlFZm5JdkJUdXB5ZVk0ZXpCNU5yLUR1Z0M5T1U?oc=5"
+   "o": "JournalArta",
+   "t": "Broadcom, Adobe and Anthropic shares in focus as Fed decision looms",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWVZa0ZVTzR6WGhEaHluZ2dUaVJ0Z1ZNOEtZRWc3THdxclJoR25ycV9wSTUwQXdpVTNvLWlIQjEzbGRDZVZWcEMzVDdEQllpaEdVZmNrblg3QVBrOFA4Q1pfZWJXaF9EdDFuU1lUTGlfN3RzMXB3aDZsb1Z6QnBRUXR6ZEFabEJjbWRVb0VPbW90RWx1?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Anthropic shares fall as CEO Amodei reiterates call for AI slowdown with China",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQelJ1aG84NlhZZlBiNkxwSUQ0T21sTklzbThXekRFRzREUmhWMms4UVZ3Rmdwd3FZSGdNTXl0RTVkbl9wclN3b1JPOWZ1b0Zud0lKb19RamtLSnZXTUlXNnNReTYyTTZoN3RDbnNSUGpCVkhDTkJsZVJCbVUydnNEYzdON2NRekh0UWNJOHBjYWFZNmlpcUtmNHRVUFdzVHAzeFRqM2tleDBKQ2ViZkItU2xKWDRZZ1ROenpuQk04WWxwWlE5YmhwRVZmajdCTlE?oc=5"
+   "o": "Reuters",
+   "t": "Indian shares set to open higher after policy day gains; Fed in focus",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODROUGJWeHRmaGE4WHI0R01kUzA3NzlrVFpMYmk0YWdIS1dCVDJJaWt0RWt4MFcxb3hhaWhLcHpzZVo4RmlWaGh4eWZOMjJ3dHdyRlNlSEpDVDFpM0NYZ2lWc2VrQU5wNGFnV3lTb1NVZkxudTAzWEo5Wk9sM3dBTE5neWs4NU9XYlB0SzcyVUZIR2lLUjJITUM5dTAyWVdCc3NsSkhWUmhmd0ppR1RR?oc=5"
   },
   {
-   "o": "Investing.com Canada",
-   "t": "Anthropic shares fall as CEO Amodei reiterates call for AI slowdown with China",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUXRHMkM0UmRMVWJQRlJXQWRhVDM4eTJ3cDV1QnpQZ1pOVG15SVJTQzk0d1BWT3MxY2pkQTBMaWJJWEVWVEk5Nktjd2RqQ2x4WXFQQWprMVR0VldHMjJiZWxDUWhJaW8ydnI3Sk1GY0VibE9zV3ZqMjY1SExFaWdVUHZZcWtqbTZHNHhrUWVZSXJ3UkUxRG8tNm8tYnJvUDhwbEN6SGJOclBod0FGTi1DamdxbG5jLU5FTXdOYklyVVFhcmxjZlRwUGdhY00zODA?oc=5"
+   "o": "FXStreet",
+   "t": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1E5VXhXWFZ3RHlCZW9uRkRBR1E1b250eEZIRUZJSDNPc0xaVWFwVlQ2c3RwRlpxRVBfdm1KSFJpeGJZRmVWNEZUM0dlT1EyV1hPVktOUVZ2U0V2V2FnUmlqRUZBZGtIdkxQZzZ6RUdsYU9lSHdQOUNpMDZESUJpNmxJTXYtaDZTM0pJWHVvS1h6VXZ2clA0VG85aTBGTEhfcW9DRUNqX19UNG1xY3lCR0Q4cUI4X3JNNHhn?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "Anthropic shares fall as CEO Amodei reiterates call for AI slowdown with China",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYS1yQ2hTTHVJcktkbjlRN0Q4eVlxc1B3Z29ZOVNsOEwxYXRWMk1yUmJtR211RVZHVUdPQmJfTjRrRjRYZnVLTENSY1lWSXptNVJHSXBGdW5TU2dxMXpyamx0b2VLNUVBZUk4TkQ2NmFRLXFGVFBnZ1IxTkdkODd3UGpZZ2ZndzFia2FXN1JzRnBvd3hTc0hvWUM3M0wzXzdDcjk1dkpOLWx1UUxGeU90NnhoSWlzYUN0b296TjYxREpaN1YwcjBIUE94VTdXNnc?oc=5"
+   "o": "TradingView",
+   "t": "Indian shares set to open higher after policy day gains; Fed in focus",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObUJsdUtoNXBQejNPa2tpVkltc3Y4Zzc5X1N4ck9TNkxvOC1MeXZYVTJVcE9QSGVrcXRwb0NKM1JCTllqQ3cxTlhlN1NWTWV6b0tGWGdaOTB4QVV0d2RKZ1p2bkt1NnBZcHpBeFozRkdNbWNzTEE5ZUhEbVFfSXJwVWRxZlQ5NXFlUkUyOWtHLUExNTJRN2c1bDI3RDlEeXFnbDZSQWJMWDloSTFVV2ljakVOS0NDdzUxMXJnbXliemhKeEtKUE8yRzBaRXZndWM1Y2p0Vg?oc=5"
   },
   {
-   "o": "Investing.com Nigeria",
-   "t": "Anthropic shares fall as CEO Amodei reiterates call for AI slowdown with China",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGxjeTlUMEpRS09mZDY1Q1F4eXFoRjl4R1EwUVRvNXRPMHQ5QW1ScXBTMExCZ3RnNzY2Y2w0QkZNdXQtNFlkZTY4aHU5MUcxVS1pT1FHSlY3ejJ2U2NXWE1tbEU5TUZpd0o5TzhoQkRUdS1pMS1xMWdxRFlOdkVUNFlKYWdZeDI1UUFwYnhEZDVMbVBSRXFXSFl2LTZvMm9Ec2FPdVpYQ2ZHZk9qNFJvRWJ2aHJpQkdPd1dGelA2YTA1aEI3ME82em1kMjl5THc?oc=5"
-  },
-  {
-   "o": "Investing.com South Africa",
-   "t": "Anthropic shares fall as CEO Amodei reiterates call for AI slowdown with China By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUEZ0b3cxTXU4Zzc3OUNqT0ZJdGMxM0Y0OTRnQ3FTMjhzU0tBZWFfU0FqdUR4d1ZSZFZXT1FPaVZORzd2Wi1iaUExZlZJaTFsNFloZVNxRjh6RXZUdVFLcGN0RzVOSkRZbkxSdXVRUGQ3dTJjN1pDM285UV95bUFhRzBaTHhVNkxobHdyODZycVpkVlZzTHFkcGl3Q000WlljOXRlekFrRnpRbjJscEdLaDZQQ2xBYzR4SjdLaUVGX0I2UzRVR3pKRWE5M2puQVk?oc=5"
-  },
-  {
-   "o": "MLQ.ai",
-   "t": "Anthropic CEO Dario Amodei backs verifiable global AI pause, pitches chip and distillation curbs to buy 'an extra year or two'",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNajZtQUhYcTJIWnY2dWJ5V2NVQUNfT09LVGVNaklFUnFnc3F5NnZEUzZhd2hpSkRvemlRTU5fLXJDWDRON2Z3M3VNNDNjbnpyRm1oYkhZRmxRY2dRQWtjc0VmQ3lsSENPVHRqVVZCblc1ZGtnZnk3MmhPYVFIRWoyRUIyRUZvbFYtbjlyNFV1TlJKSmoxQnplMFRlWkZQRzRWQlhlUW9QRGVTQXRvSm82MW0tZU1DS2toSkFtLVVNU2pZaXlNM2RnX2hQSGhtM1FEdHVjajFYWnUzQlRO?oc=5"
-  },
-  {
-   "o": "Crypto Briefing",
-   "t": "Anthropic CEO Dario Amodei admits errors in leaked AI safety draft",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53ak9BLWN1TFNSWHlhWmRfTmd6U3R5ckpfQWctS213UTBMTGdtdm1RbzFFdkw2ZmZfNjNDdUpPYmJ6Z0l4UXJGZlY0RzlHd0pqYi1WR3FYdE0tdjZmckdxUXBZYjA5UkhpY0JhRTg0dTF1WWEyOUhkUlh4dFZka1E?oc=5"
-  },
-  {
-   "o": "Invezz",
-   "t": "Anthropic cae mientras Amodei impulsa leyes que podrían frenar su crecimiento",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUFIyYVlqQUlGT2E2V0l4LTNGLTFXRjlESFE4SWVJZUVNZnZTRmxFcTNScGhjUHFZOENZRXE1RWlxVTlWODFOMldXeXByUjk4V1VUZU95aEdNbXR2MFdIdlJVUjR5YmVGX0JMakVtM2pkU0VKQVJzcXIwS3g0bktpMng1aG1hMTdQZEJLMFpTSFBOSGRxUF9qZGVGanAtckZ5QUlrWmIxdWI0dkw4UDUwcUxZZl9CTG5DemExZw?oc=5"
-  },
-  {
-   "o": "ANI News",
-   "t": "Amodei pledges Anthropic support for stronger AI safety laws, vows active role in US legislation",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVWFZeG5XRV8tQVNZNUxKZHlhVjlIXzhrTG5iUU91VGRibFQwRHpZNHBPdUdQc0dJeVc3MUIxSDJrM2RMNG5Eb1RyYVU2YzBOTUNqdlcwNHc5QmtQSGNkOVNuV3B1TnZUZ1pwZGItSlo4TXpXSWl1Y3V4NDJuaW82WVNjc0NVV0tnZHltMEZ0d0h1ZVQwajdOMUt6dVBmSDNxUURwNlFYTHQ4c29PVjAzUU5pSjVHcEMxdW5udWlOZUhaTmd1a2pnd2tnMGZ0Y250VHluU2V4VnRONTVWNnAw?oc=5"
-  },
-  {
-   "o": "Seeking Alpha",
-   "t": "Anthropic's Amodei pushes for AI guardrails, says he will be ‘very involved’ (ANT:NASDAQ)",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdVRVbEhKY19aSEpXZU0ySkF3UzBsVTdVN19kZXVHNUFibnpOS29kOHQzN0FVRTdkdmFnOVdoZHFKQ2pBRGh1YlN2aEhXQXR2N295SmxhN3Jxc2hybE0xa3BTOEJOb3ZfVkM3enVWSDdRNG1FaXozdk5lTENfRHpjekdnMWotMDFWcVk1dnVkZXpxNlMwRTVOd01iSThiZF9zRWJGODNQQzZ2TWk0clNR?oc=5"
+   "o": "24/7 Wall St.",
+   "t": "'It's Going to Be Too Late,' Morgan Stanley's Mike Wilson Just Warned Investors Waiting on the Fed. Here's What Waiting Would Have Cost a 64-Year-Old With $800,000 After the 2022 Low",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNalJZYU9ZRkdEX3FaT0ctaWcwSVhnOGZBTmxnd1VCdk5wUzhNY0M4aURETDdZUl9pRE1IX1Z0WEVsWWJGaEk5ZThLd3pHUktRSXJDV0I2SHJoRjlxaGpHWE1Eb05PVjY0LUFhTm1PSVJiSURSOVlPTWJmRkZmZnNFVWZqTEtONDhnZ1ltMFZCUEJLMGx4c2J0eTl3MUhVUDVaSFZLa29rNGZjbkU1Yk1Sdm92VVJqSmNJRjVXSUtGeUVTSGZZNF9qZ2J4NHJVOWRSTGxlVzVKMk1mYnBpUk1LUnh2R2otaDNxZ2tXMHVaWFlWQ0ZWY2o4QTVrSVdhUEp3dUtuNWpkYmZORUFESG9EMUlKVFQ4UkxQX0VlanF5LVMyN0VYdkpOTDlHZm92a1F3dm1WQWFqWm0yUGRBaFE?oc=5"
   },
   {
    "o": "Cryptonews.net",
-   "t": "Anthropic CEO Dario Amodei admits errors in leaked AI safety draft",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CY1hEdi1CLXVTTmZ0YV9NWFJCNDJQeng2dW56dzF4cS1SRFVrR2QzaVhaR2FkQW9faGdONWJRNW5LODFiUWNUU3dRYlVtTEwwd2lWaGRR?oc=5"
+   "t": "Trump Demands a ‘Giant’ Rate Cut Three Days Before a Fed Meeting Priced for a Hike",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90NnRUOUJWY2RjM3FZcnYtaVJVQUNySF80V1k3OERaOEo3d2ZFc1hzdW01bjlUWkVkOXJRV1U0clBZSlJyUmdZMnJ3ZlZtaGRnWVJMQS1hZ1c?oc=5"
+  },
+  {
+   "o": "Reuters",
+   "t": "Gold retreats from over two-week high; Fed decision in focus",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5"
+  },
+  {
+   "o": "FinancialContent",
+   "t": "Traders cut gold and Nasdaq bets before a Fed hike priced at 94%",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQay1iUjdDcWVQck5tOTdBLW1uS3R4UWxKLWg4TlhxdVh6bnJqTGw5cnlxQ0puWmM4Q2x3T3JrRHhUZWl0UzY5OTlKcnlseTRhSFF6SU1YZ3U3RWFhWm5zbVBkcmVsYU01ekxYM0xlOGVDT1RZdllOSnBma3dXYW0zci0xNlFReW45TWxYZDZ4em9oLXdjbVd3LTNLam9WMUFKM3g5ZldqRUtsVjZlZUhaalNXcjhMVk82RURTdzU4WGRSSkN1bjlfM2pqV2s1WkVLTnc?oc=5"
+  },
+  {
+   "o": "BigGo Finance",
+   "t": "Asian Stocks Waver as Nvidia Crisis Tests AI Trade Ahead of Fed Decision",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MY1RiZVpUZl96d0F6dTc3bnBRY0hRRXpsUUhpeU0tVHRZQV9pVld3TlpmQ3RuSXpXOUpIeWpZODBUUHlEeUxucjJGOWJZNjU2N3R6X2VMcTFIX1ZLYjJVcFNvOXlvWDVsWTl4NTRweG1EM2VUZUE?oc=5"
+  },
+  {
+   "o": "Traders Union",
+   "t": "Gold prices ease as Fed rate decision comes into focus",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYURSTkgzSWNlNld3a21tZ01YU2dBUk5JOHdDSFVPbHJWeFcwbkJCdS1RV3EtM0N6eEdUNWZIcm1QSHpFQ05oVkVzbVBILUdDQWh1OVRTeFRnSURQZ3ZYNkNpeGpMT25wcVN3Z2hlNWdxU1cxLWpvd1QtMnBWYjZyVnBUdjhWQXJyVDluZFJB?oc=5"
+  },
+  {
+   "o": "TradingKey",
+   "t": "Gold Retreats After Briefly Topping $3,800 as Weak Payrolls Fail to Reverse Fed Hike Expectations",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY2pwMnJIa1lJSDMwSDdQeTM3T25hT1JpdlJfYXNZNkRVWHBjZmRKb3I1U19GUTZYc3o1QWVyNXZDV1JfQnZ0cmZSdUpSajVkRUxDZGFpd05sOGVzTjFQX1dmRDYweVV0ZGlyQURXN0ZLM2kwNnB5ZDE1V1hkTk5aa0E5eWQwYTZPV1RvS2RZMjFCTWVPRC05S0FJTWVETEpwTGY4aHlUbzgzTk4xbjZnWXA2WnlMWEZ6dlVMc05lTGRKOXN0cENZODl2Q0NlSTR1OWxTSkdoeXNob3lFTjJzYQ?oc=5"
+  },
+  {
+   "o": "Investify",
+   "t": "Dollar stands tall as traders turn to the Fed",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORlRXN1JxUlRsV1lpSDVpdnkxVDh0ZmxKZlNuSU5rV3FDcFVwTExQYlJJdGpEMV96SVp5YjBKTVBvRzFYUXN3bGVQZjdobDlUVHd4cFpmUU0zeGp1d3lQZzdRT2tla1JxMXFVSjlPWE9FMFdLd3lPVk9zMXB6blVyVXU2T2hRaFU3dzFfeThjT0ExQQ?oc=5"
   }
  ],
  "en_espanol": [
-  "Anthropic cae mientras Amodei impulsa leyes que podrían frenar su crecimiento"
+  "Las bolsas asiáticas caen por dudas sobre IA y perspectivas de la Fed"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Las bolsas asiáticas caen por dudas sobre IA y perspectivas de la Fed",
+   "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-caen-por-dudas-sobre-ia-y-perspectivas-de-la-fed-3954849"
+  }
+ ]
 }
