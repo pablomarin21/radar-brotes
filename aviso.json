@@ -1,80 +1,78 @@
 {
- "ts": "2026-12-07T03:22:25+01:00",
+ "ts": "2026-12-07T06:34:25+01:00",
  "fichas": [
-  "taiwan",
-  "nvidia",
-  "ia",
+  "nifty",
+  "sensex",
+  "fed",
   "wallstreet"
  ],
  "medios": 12,
- "normal": 1.3,
- "titular": "NVIDIA Internal Controls Storm Plus AI Monetization Concerns Send Taiwan Stocks Plunging Over 2,000 Points at Open, Erasing NT$6.75 Trillion in Market Value",
- "medio": "BigGo Finance",
- "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EQm1nNXpMN0p5UlZaSGpJYjFTLTJPMlFDTnp5WG9yMGNMbU9pWU5IQ3VSMUVSVGoxVTNKQzhkY3NhMm9ma1YwTC1PbDZIdW9qa3djcG5OTzJKTWE1OWxqR2VzakNsQnNMX2VwSXZsdjBpUzdDcGc?oc=5",
+ "normal": 2.7,
+ "titular": "Sensex & Nifty 50 | Stock Market Live Updates Today: GIFT Nifty Signals Muted Start; RBI Rate Hike and Fed Policy in Focus",
+ "medio": "Trade Brains",
+ "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVFBoLTZkZ2NqWE10NXJHLW8wOGdiWjRPSWdkZ0ExT292eFQ4LWkxdUVDNmVkakhzVVJ2MzQ4Vmthb2FFYTh6SDVFLWFnVXZseE9LY2VETTYyYkZVSDF0ZkEzck5Sc0lBTDhOXzc0eHd5Uk5XY1BDcGdweW5LWTI5RXZQNzBXV2ZOWXBpaGxIemhveUZMMTJiejJWTko0M0NDSkNUVWtvaUE4TGM1UU5sRmtyQjVfTlpPdnA5dDA2NzdSeVB6OG91a1BzX3g0d0JmMDl5YnF4T3NPMzc3MktTVkgwOVRrcWhITlM2UmRVdUdUUHB5cV9VOG5tRUdRcXdITWlYRQ?oc=5",
  "titulares": [
   {
-   "o": "BigGo Finance",
-   "t": "Taiwan and U.S. Conduct Joint Probe into Transshipped AI Server Exports, Tightening China Restrictions",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GVnJjVWVpVkp1dXV2TWwzVDBPM1djZ0pjWjB0RHBraDhtS0wtTUpRQlNwd2hDeUZOeDNsZGY2VlY1MXNScnJOOXlCTXN2RWRGeHprVTNudmJtVmxjcXlUZFZRQS12NWhubkNfT3FLLUh1S3RNNFE?oc=5"
+   "o": "Trade Brains",
+   "t": "Sensex & Nifty 50 | Stock Market Live Updates Today: GIFT Nifty Signals Muted Start; RBI Rate Hike and Fed Policy in Focus",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQVFBoLTZkZ2NqWE10NXJHLW8wOGdiWjRPSWdkZ0ExT292eFQ4LWkxdUVDNmVkakhzVVJ2MzQ4Vmthb2FFYTh6SDVFLWFnVXZseE9LY2VETTYyYkZVSDF0ZkEzck5Sc0lBTDhOXzc0eHd5Uk5XY1BDcGdweW5LWTI5RXZQNzBXV2ZOWXBpaGxIemhveUZMMTJiejJWTko0M0NDSkNUVWtvaUE4TGM1UU5sRmtyQjVfTlpPdnA5dDA2NzdSeVB6OG91a1BzX3g0d0JmMDl5YnF4T3NPMzc3MktTVkgwOVRrcWhITlM2UmRVdUdUUHB5cV9VOG5tRUdRcXdITWlYRQ?oc=5"
   },
   {
-   "o": "Nasdaq",
-   "t": "Taiwan Stock Market May Open In The Red On Monday",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91YkM3Xy1rMlpISzZMQ1k5ajB1ZzFZMkRNVnlOallmV3ZSVmZib2Y2TFpQQnZ4eTg0akhEVkd3SjZnLUNNdjRTZE5xbldwdVV1T01SdDRFT3haaDBEbFM3Z0ticFZvbFJUemVXaEFOWVNMaUJ6X2lPVzVtZw?oc=5"
+   "o": "Hindustan Times",
+   "t": "Sensex, Nifty open flat after RBI's 50 bps repo rate hike; Fed decision in focus | Business News",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQXBOMlhpclc4M040OEo1a0VfM0pqaTVDdjlIRHU0SGdjSDVJSUJIX0ZZMVAxRzBILWV3Z3ZJUTF4SUJzZzBQNHQtbGRZQ2RzNnVWeExWZVhVTzBrMFkybEhkM1c2d25QTHR4d1VQajRNem9tS0Jxc296VERXOTlBZDUxUVdCODZqaUxGUDdJVkdiVWJBREJZTEROa2ExeVdmdW9iQ1pSdmtyWURIakN5YW96cm51dzNlN3ZNalVZNE9aUDJiZDNReWVJTUxVUi1uLWFN0gHYAUFVX3lxTE5MUWdoV2hFbGRuMHYwTEdCV3lQcG0yTmpfRFBuS2wtU2tMUHZpcDNpY0s3cHAyLWREQ1RUcXlPUDA1bjcxZ3F1ZFNrQ3BPTXZBQjR2X3YxaDVvUFNlWFNNYWd2bXE2OVpubjhZT0xod2lJaFp2cDRwd3JvMzUzWjVvVnVpaVU2V1BmbDQwX2NZZVdKMURwN1Bxb1JwZThOTTRLcjExYU1WS1QwUGFhUGN2QkRuaXlMRVVfeWVuRUwwdUg1YUp3T1NaRTNNTUhoVFpDQ0lfU0JxOA?oc=5"
   },
   {
-   "o": "investingLive",
-   "t": "Taiwan AI server makers pause shipments to 5 markets, but deny Nvidia ordered it",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXRkZHlkSkV3bnRXYVBxd0pqTUdHUExlV2U3U2lUc25acVR1RWxqZ3FVWUE1c1VERm4zSzRaSTNSZktfb0t5bUhRMEFvTXdnX25RR29PallkbGItZVAxUW5vbU04YW5OS3BtSFFPZElqaS1NYTdKdG5ZWWk1TWdUcDNUM3dOMWY2aXlpYXA1TjZob3hyN1JISlRfRkNaTWVqT2xXcjdRckZkbGlyQjdVeVN5MA?oc=5"
+   "o": "شبكة تواصل الإخبارية",
+   "t": "Stock Market Today: Sensex Gains 200 Points, Nifty 50 Above 25,750 Led By Banks, IT Stocks; TCS, Infosys, HCL Tech Lead",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01Y05oLUlZTExQZ1B6WlVhOXRJSHpqVmlCRHVlYUt3Q2RhMWtpdHBqWFRyZFRyVmhSQWIza0NRNkI3SGZDTlFUT0thejJOZWFHVEZB?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Nvidia Reviews Taiwan Product Shipments for US Compliance, Delays Quarterly Filing",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM1ljd3gzVDFXTXJtbkVjQkxpc2tmQ2hPSkQtZDFLUXNSWFVNelhkbHMyX3pmcEx6dFduZ1p1a1pBaW9uQ2NrTkt4WlZQaklEQ0o2Z2pLOFNCN3RQUDN2dzBFTEVFcjIxaE1FVm9TSW9ZcGRwREpKaFpVeXFZQ2EyenZudDluX2tkS2dDRGVLWmV0eDlkbkxWWHJicG9LMUN6bTZLdkNiNFBucDUyZ0EzMC1lMkZfYmFaSk00Yk1vMUhETzVIVE9lbkt2ZzJVa00?oc=5"
+   "o": "ANI News",
+   "t": "Sensex, Nifty open flat with modest gains as investors track global cues, Fed policy decision",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbWlWcHgybVBhYWM3SHRacmJQQ2dUYkZkcUJJSk5IeWZCeGdsWFphbDhiZWxoN3REeUp0RG5jVzRhN3VwSEhDZjdmZW5TMGFEVXQ1QTZzSHYwbVV0SkZ0NGlIRFBpWnpGbTgyQVZTUGdZd3FLSnEzWjRQN0lBcjFmZFpHMmYyb2lFMkgwYmNuN1VCLVNhR3EyZklCWkpGVkhtcmttbktnRTJrTjBBZG9MWmNubzFMYVNlbHZCeDZvaTNHZnNxaXNpNlVRWVhBaDJ6SVR1SEhtMjlrdw?oc=5"
   },
   {
-   "o": "NST Online",
-   "t": "Taiwan working with US to investigate transshipment of AI servers to China",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd1hxcXAyRzVvT2FvdnVKTjlWV2FNWkRvOGdFdjJsd2RTQldTeEdZVWlqZjI0UDlfcnBZOXpWb0F2Z0xUNjBTcmtNVUFaUGFkeVdsRG1GX3dMb1JkdXJhdW1la0cwaDBBUFpOSjh0WXBUYldkT0ozTXVsMGxTNVQ4cGp3c0o1TndXNDZ1YzEtUEhFVVgyWWIzWFppX3hYUVdIRWR2YVZQaTR2REtuWXNZbmdpbDdFN213ZmpsZlp2b9IBvwFBVV95cUxQd1hxcXAyRzVvT2FvdnVKTjlWV2FNWkRvOGdFdjJsd2RTQldTeEdZVWlqZjI0UDlfcnBZOXpWb0F2Z0xUNjBTcmtNVUFaUGFkeVdsRG1GX3dMb1JkdXJhdW1la0cwaDBBUFpOSjh0WXBUYldkT0ozTXVsMGxTNVQ4cGp3c0o1TndXNDZ1YzEtUEhFVVgyWWIzWFppX3hYUVdIRWR2YVZQaTR2REtuWXNZbmdpbDdFN213ZmpsZlp2bw?oc=5"
+   "o": "BusinessLine",
+   "t": "Sensex, Nifty open higher as IT stocks lead; Fed meet in focus",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV3lpdEVRV3BKNFFTdHczZDl5aEM0T3pMOExiT2dSTXdUYVVmZnVGdWJSOGpXZU04SmZKS05Tb05yMDAxRUtuLUh4bFlDZG1Yb1d1SlNXWklTalRTUDZqLWowNXBZdGIzS3RlYld5V0pRcjVfb2pDMGpOek5ROGlsd2ljWkhxUTlCYmtXNVZocHNfODFJZmlPbHhlX3U1QWV0djlPSXdnUlU1R1JwdkNtRnVtbGNMcmJBdFJpYmZ0UV9FRTjSAcoBQVVfeXFMTTVsNUNIQ3BrQ3R1YVhVV2JnTjhwZ05hWU9Id19oT0lzTVptTEZSV3Y1MWoteGNVcWQyME9ESUtDLUk0ZXd3SFVpYlZNLVpBVXhCVE80ZnNWV2phT1FKVHU2WVpnejh3YUpJQnBROWxNaGJ2MUpLUDhuYTlVaFhRT3ctLWdEa3piTDg4c3VJNmRUUGszdTRqTEw3X1U3ME1JT1ZxWG9BaE4yc0FSZ3ZiZjVoSEdLb29BdEFMOW1wZnBsekhUUVJqT0RiUQ?oc=5"
   },
   {
-   "o": "investingLive",
-   "t": "Fabricantes de servidores de IA de Taiwán pausan los envíos a 5 mercados, pero niegan que Nvidia lo ordenara",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcF8tOTZFRHJrY2pWY1dBMVpfYm1uY3NmbmpnUWx6aFhTNnpEZVFqY2hpcm5vbEViZzA5LU5nSG1TTlkyRGxUdllkNnJKLUw5WVdVajR0eldITmpPTkZFZkQ2aGw4UUMwdDQ1ZXF6TUhTUjdzeFRPWjI2dUhXU05EaDhnWW5nNlJKWVVTZ1VES01hOXhoVGFNSDJRQmtNNWF6cjllUzRWb1RJUkNLRHQyNnNsZzkteEFva0s3cG9nNWVJc1FKTFprQmRRQVh2U29CckNNQlEyT1Y0Wkt5bVRF?oc=5"
+   "o": "Kotak Neo",
+   "t": "Stock Market Update 7 December 2026: Sensex, Nifty 50 Trade Higher After Market Opening",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUTBtWVA3aDVuM3BEQ3QwYUpJb0dYRHJjYVFLNWM1MDFhTkRGTDFqT2tRVFgtSjc0MURuQlFabXp3V0RwOU5ieXZCY0xlUEc3MWNBanZtQkd6SmQ2Q1hfWDNGdnZXZkJvZ28yXzdhdXZoOWFqTDljODdqVExaaDB1QW5ZaE5BcmNIaXktOW1hOUVkYXBVWkE?oc=5"
   },
   {
-   "o": "Focus Taiwan",
-   "t": "Taiwan shares open lower",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqRmdFLTNzTGw2TmJZYXJ6WS1lakN4NnVjUHBCVUtBQWNqWFdiQ05YNzIwcThHTDUwS2hEdnV4dGxpRkRoTXhJM2hLb0NtaXZrRGsxbjk2WQ?oc=5"
+   "o": "bfsi.economictimes.indiatimes.com",
+   "t": "Sensex, Nifty open flat with modest gains as investors track global cues, Fed policy decision",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnc1N09VZWdLTTFDYlhvTWVtQkJQUWo3R0Vna2pVWk5IdEFCTHlpMXV0dVNVcnFiTnZaaWNnMjU3QUY1R052cm5UUkp0dE41ako0dFZOeHpoWUZlMUZ2NU9JS1djTEF2YzhCSzZuWnQzZDJiWWJGN0tDcUdRWnJTYUExM3dxa3BWczZBX0Y2cnY2cmQ1ZmNnRzdlS0RNNERZWVVLU3lkaHFsYzYyU1FnYjVkLTU2T2JaaUpHSE1YT2NiZGxhaVdua1VUdmVuWngwemJzYmgxSlh0MFBFNDhkUGlxU29LcnfSAewBQVVfeXFMT1JlVFJIb3Nsa0NCSHpqT1hFZzNfTTlCY3RPS0ZJWGtMTzhma3BWWTNiMEhwYkw4bGNMZ05xWHBGblJKckxiZWdkVk1CNTFNRzhXVlVYZzQ1T1JmN0ZJbnNqNDZFYVZiX2YxZXN4QkV6anVrY2cycjd3RDNETXhfa0xTR3JRbEJVNGlvUEdVMWFKN2Q2VnJYZEZ3Y0pfXy1lWk9hSGdNWEZLS3hiZ0dFSVZ4VUdZV3Z6SVBhdWZ3cXRCaU1HYi1BcGZEdnpQVHAyVG52NXNQeWRUSUYxYlpkRTNuYUI1bkdlRUdSOTI?oc=5"
   },
   {
-   "o": "investingLive",
-   "t": "Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4%",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb1RGU3I4RWNLR1Vpa2U3TUN0TmVRQ1l4S29vOVJKQXJSVTdTREc3MjBJTlN2YnRPZUdySFhsRWhRZTNQakdORTl5UWVpT0tfc0J6SHU0TFVXRkpvVDZYelZfd0dtVWZYMWhNaVoxRXZSUkI5WTRKUmhPRUR4cHlGZ3JIVU52aWRGckVwM25HUER4MFgwSFlRTVBLRlZpZW5QT0t6THdsbXZSWW9FZ00tLTRXTDlJdG54MTFmNFJzODkyTHNKRm0tUmhrWGhCRVhxT0E?oc=5"
+   "o": "Rediff MoneyWiz",
+   "t": "Indian Markets Climb: Sensex, Nifty Up on IT Stock Buying",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdHBMTXhHMzlkV2xEREJ1a0dQRDl4dkpITE9VUXVwRV9CQzZ3ejBlM2ZzQVVzYXVwaTdnNkVVWXc0dEltMXRQZnF3d3lfNGpBeElwTjBIaDVlbXRhYUFMRkNHM2M4bGZueUpxdUxJcEJPR3d1em9Od3hQNU9OMXdlMVpRSnNoSS1aUjBQNFZIcXlsOUlXSWh4eUJ6QkVTaVUzdi1YdFNTRlNoUzDSAbABQVVfeXFMT3FDSkJ4WGVNWk1wazhOeDQyUm85Nmg1QjNWYkViUVhuNmhkVkRoUC0zSDNLaXNUcDY4MjJyUGt3aTBUdGVyV1pUSGNBY2hVemxpeXBTbmY3eC1HVGotZzVoZ2cwa2Y3VTNBVVkwaExkOUJGNzZwajVzUjFmN3dMbXZRMFUxX1c3eFo0OWdXUHlxUkpCNGptZE9UMXpoblNQX3hBLXF3QmdJMmVXSGVSM3Q?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5"
+   "o": "Rediff MoneyWiz",
+   "t": "Indian Markets Climb: Sensex, Nifty Up on IT Stock Buying",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUNKQnhYZU1aTXBrOE54NDJSbzk2aDVCM1ZiRWJRWG42aGRWRGhQLTNIM0tpc1RwNjgyMnJQa3dpMFR0ZXJXWlRIY0FjaFV6bGl5cFNuZjd4LUdUai1nNWhnZzBrZjdVM0FVWTBoTGQ5QkY3NnBqNXNSMWY3d0xtdlEwVTFfVzd4WjQ5Z1dQeXFSSkI0am1kT1QxemhuU1BfeEEtcXdCZ0kyZVdIZVIzdNIBsAFBVV95cUxPcUNKQnhYZU1aTXBrOE54NDJSbzk2aDVCM1ZiRWJRWG42aGRWRGhQLTNIM0tpc1RwNjgyMnJQa3dpMFR0ZXJXWlRIY0FjaFV6bGl5cFNuZjd4LUdUai1nNWhnZzBrZjdVM0FVWTBoTGQ5QkY3NnBqNXNSMWY3d0xtdlEwVTFfVzd4WjQ5Z1dQeXFSSkI0am1kT1QxemhuU1BfeEEtcXdCZ0kyZVdIZVIzdA?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
+   "o": "Big News Network.com",
+   "t": "Sensex, Nifty open flat with modest gains as investors track global cues, Fed policy decision",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc3FyR3VlQWFGTDhWTkluMW9kNklnek9pcEctaGx3bFoxbHRuNlpWMWp5bEJFcERmc0RrTjhlam5QVm9LUHZMaGpnemN5TmI2ZDNUUmpLb2xRQXBxWEpnX0xHU01YUGk4ZW91dk1nNzZzY3BZaWdPV095bEFsSXdmLWFZN2hibVQ4TG5yVUpiX1lhZDlKUG11Nml4MzdDcGRleXh4NE12U3VGalhJd3dkNXhBQzBvX2IwZWR5VGVWNzR2ZnRJV3dlYmZBNUR5b0dKZE9z?oc=5"
   },
   {
-   "o": "Firstpost",
-   "t": "After Jensen Huang's grilling, Taiwan joins US probe into AI server diversion to China",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkpSekVRczBrcHBKeWtRcm5vcXV5UzB5Mk50X01IQm8tTUdPNmhPVkptTE9pWFhFcERsbEh0eFoyQzNwOWtndkhrQnZzVEJsczAtU19IMWFnRGZwLUMzbkVNMnBSa2syMWhqZXUxcTE1YnBUUlFLTHQ1YldCcXJfeDBPZFk2eGZXWjJIWEUxd2p3Y3ZLajNQQVE4NDdVaHUxOHhFcHBtRkZNWElfY3Rv0gGvAUFVX3lxTE9iSlJ6RVFzMGtwcEp5a1Fybm9xdXlTMHkyTnRfTUhCby1NR082aE9WSm1MT2lYWEVwRGxsSHR4WjJDM3A5a2d2SGtCdnNUQmxzMC1TX0gxYWdEZnAtQzNuRU0ycFJrazIxaGpldTFxMTVicFRSUUtMdDViV0Jxcl94ME9kWTZ4ZldaMkhYRTF3andjdktqM1BBUTg0N1VodTE4eEVwcG1GRk1YSV9jdG8?oc=5"
+   "o": "ChiniMandi",
+   "t": "Sensex, Nifty open flat with modest gains as investors track global cues, Fed policy decision",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZTJtX1Nyai16emVreEpqbEtGS3k0a0FqYndzUUpvemcxa1NqcHg4dmJlVkVlWG13bGlHdnh0UTREbFV4UjQxdDFZUEJmOVRnanpXeEczc0tRbnlYakgxaVd6bEktOHJfdXUtZzRXZDFMa0x4bnM1VjR5N0Vtekg0eHg4eC05cU1aRi16Ml9qTk5XaDhVV0VzNGlRcWd3MzFuY2pVZXZMbXdoTkd6dnRfZUcxNjFyV3FlWjhN?oc=5"
   },
   {
-   "o": "Firstpost",
-   "t": "After Jensen Huang's grilling, Taiwan joins US probe into AI server diversion to China",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWFotRVZuRml2b0xjNmhlc2lzTlFIVFRld09BLS1xY1BqU2dDS3ptR1hlUTkyeUFUMFNJcDhxd3dPUVQyRmRkaThnbzZxZU9KVm1lbFg0MXFqMUVhMWhvWWNxb3BVRkI0UUxtNl9ScW9nLTRHMlhOM2ZNdG5SNXJ2c00wRW9yS2RGZ0hKaTBhMm1aZ0EzZWxkTHhXVmZPZ0FVdVoyajlfU0FwZ9IBrwFBVV95cUxPYkpSekVRczBrcHBKeWtRcm5vcXV5UzB5Mk50X01IQm8tTUdPNmhPVkptTE9pWFhFcERsbEh0eFoyQzNwOWtndkhrQnZzVEJsczAtU19IMWFnRGZwLUMzbkVNMnBSa2syMWhqZXUxcTE1YnBUUlFLTHQ1YldCcXJfeDBPZFk2eGZXWjJIWEUxd2p3Y3ZLajNQQVE4NDdVaHUxOHhFcHBtRkZNWElfY3Rv?oc=5"
+   "o": "Moneycontrol.com",
+   "t": "Nifty IT surges 3% amid concerns over Nvidia's role in AI financing; LTM, Coforge lead gains",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQy11QjkyZms2RFJzSFp3V3dVOGlGZHNkTU9MNlRrcml2R2JyZmtwcVBrWjRnTWJXcDZqMThVTnpWbXE3T2RUX3V6Z3g4RUhxdDhrb0NRU0ZtTzBmQTMzeW8tVk9iNVAxYlE0OERONEp2ZnpkWlI4cFVwTFlKdFlONFpqdVZlcktxZWloVjAzTHRyTnV2Rkg4S0Q3aE1lVnlvZkhkd284d0h3N2pFNXdMRUx3NGk1aDBFOVlWWnJpT2U3MnhPUGpOaDlfZnhkLUdSRHp1WTFCYWRpanR6TzRKeS12dXQyc3B4WWfSAe8BQVVfeXFMTV82TlR3X00wSmpkbGFxTmsxTFBXNUdaYlA1dkVUSmpTazJwc0lwbUZJc0xnOFpwZldtSXMyTG1ENTNZREZDZWRCLVR0dUZaY0dWWTlwWlg2RUVPYVJXdFFpY21JMm91dFdUSkc1cjlNVTFQaXZrLWhXMUNtNWFjZGktaHpNX0M3dkVZam5UelZ6aG5JZ0xzdlNNRmN3UTlkMWtsRnhCaVhNYUFyeFIxQTdyaHl0d25DVkljOUh5RVVOd044Uk83aEtzQm94RFZkeGhIOUN2REYxSU9zMGRJNFRTc2l6NVFhV2pGdDFXY2s?oc=5"
   }
  ],
- "en_espanol": [
-  "Fabricantes de servidores de IA de Taiwán pausan los envíos a 5 mercados, pero niegan que Nvidia lo ordenara"
- ],
+ "en_espanol": [],
  "investing": []
 }
