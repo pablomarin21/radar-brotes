@@ -1,83 +1,82 @@
 {
- "ts": "2026-12-08T09:19:33+01:00",
+ "ts": "2026-12-08T09:40:09+01:00",
  "fichas": [
-  "bce",
-  "lane"
+  "tesla",
+  "spacex"
  ],
- "medios": 15,
- "normal": 1.3,
- "titular": "Lane, del BCE: El crecimiento de la eurozona continuará, pero a un ritmo moderado",
- "medio": "www.tmgm.com",
- "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVHZ3YTVWVU5ZaHZBaWN2eW9ZeUxxbkJfeXc1OV94OUZsLUZibW94aVRpUW10N2Z1djNITlpIQVFvb19vOGtEYXJjR0VLSmx6WTItV1FTS25YRkllNlB1aHNLN2VKOU54QnhZYnQ2b2lCdkhDcE5xakRWaDB1ci00M1Z2SlZ5aklOaklJX2Zjek9ocXFSX1RTSnhFYTQ4aXI1ekVlQUV2ZF9LeEFMMkZrbzZQUEd6RHBFUDI4X3ZmRWljWUZk?oc=5",
+ "medios": 40,
+ "normal": 12.3,
+ "titular": "Why Tesla and SpaceX Are Both Priced for Perfection and Hugely Overvalued",
+ "medio": "Investing.com",
+ "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGlROHJBNUZOeWh0ZTVVS3lqYk9uNVNQWXRYYnJyVUI4T2hMQlRyOHBhVC1nZ09NM0Z1anpBdWdFTTRQcHVsZF83WU54Um0tdU9WVGRrNndUWnFwQXdnaUhWbXNfRzNRVnJKQzFJRjRYNUVseWtrdDY4R2VJTlV5OWhTUGU1S1RRRnRqS1N1b0FMTG5zR2wtcnRtN2lJWUR2T1FQcndnMmJXYm1QMUdrMk8wZF8wV1BmT1E?oc=5",
  "titulares": [
   {
-   "o": "www.adn40.mx",
-   "t": "Agenda prospectiva: Operativo Basílica 2026 por el día de la Virgen de Guadalupe, BCE y temas clave",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb1o2SnJhNmVhWU9rdTc3V1ZCUzVCR3hwLU51d0dqbV9UTldoay00QU5VVk5uX1k0d3d2WDdlMnJubVFmbGZJWElYWEd6ZlJsMXJoaHZ0VmNpUkV4dnlqQ1FqSG5ZcUhJUklMZ2R5eDVKX1BVVG1JSWZSbWNOOUtjaHplVjhSeUZPRktGdmpaMFZMWm91VTZ2UXNiQTdyTEZvUTJvaFppMFFDX1NOTUlrNXpqLUJENjFUaG45X0t3VVg3T01HT1hMemMyUXVSTWRDOG9XQXZVMzE?oc=5"
-  },
-  {
-   "o": "Morningstar",
-   "t": "Will the ECB Raise Interest Rates Again in 2027?",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5"
-  },
-  {
-   "o": "Crisis Monitor",
-   "t": "ECB’s new leaders face twin threats: hackers and debt",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdk95aEpzLTJ5bzVwUHVFcXdvNXR4dkRRaUtZbGh2Ti1KZE1oU0tYVkRWd3VBX3VJdFdKSmRVLVZheGpXRVNXMUNtRFRTaW9TdUhNc1pGY2NibzZUSERKMkdSSkpwek1pWTFaZ1dfZ1d6cVlXc1dpbkFRc01sWU16a3N1SGJNcnB3?oc=5"
-  },
-  {
-   "o": "naiz:",
-   "t": "Reducir la inflación en plena crisis energética, el gran reto para Hernández de Cos en el BCE",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBYdkY3dzZJbDlsVFhrR1lyWlNuMXk2S1E0YUtJTzdGMzVRYlFhZE1SZUJVUEl1OHVrNFFGVVdWRmttMGctM0dtdFBBQXlZNk1Gd3U2cE9FMm5iREltbWRRRmY1ZnhWV2hFcDYzUDRwWjJTMWdmQ1NpZjg4enYybU9IVjZvQ19fc3lJd1VwV3Q2SUZybGhBeUV6MU02ZmhKQ00tYW9oeU5pbGFsMlRLaVU1aGVkbnU4LXlvVUJaWEg5UVRuS3FR0gHIAUFVX3lxTE53UUlEMUpfTGg5YU1rX0ZKSDJqcmk1b3pITnRzWW5YcDhWNDFMRTRRRS1uQXRaaFBueEZLUUZrYnY0azhYQ1FjckphcjktbVZ3QzNPZnA0TlhGeW5IRkRJeVdJWG9hR0UzTjE5OWhPTWw3bTkxcEZ1bHQzZTFuRGNyaFc2MU1PY2gwVGx2QTFDX0pmTkJFVzhsWGxBRzFkU29KM0VQQ3dLODBVTGNpSGF2NThUY3BFa3R2b3JtZVpJR0lNYlpYcTU4?oc=5"
-  },
-  {
-   "o": "naiz:",
-   "t": "Reducir la inflación en plena crisis energética, el gran reto para Hernández de Cos en el BCE",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcndoOTNRVzNJVjdvNFFkaW1TRUJtd0hKZVZ6SVU5djdmUUNqUWw2RHAwRGdSYlNYOFljZllVdHhYVXdLX0F2d015RElzNFVfNlQ5Q0x3QXRYSGZ2LVRQYVFtQy1DUENnd080ZXpxbEtRUzhHRzhyaUQyVmxjenpPcXc5YlAydGNKcDZubDJ2aWFFSmdVUy1RQmljVHFQOF9XNjZlWFNIR0hHLVliaDJraGJ6ZnBPbEdGWVNNZnl4Y3ozbkRkM0hn0gHIAUFVX3lxTE53UUlEMUpfTGg5YU1rX0ZKSDJqcmk1b3pITnRzWW5YcDhWNDFMRTRRRS1uQXRaaFBueEZLUUZrYnY0azhYQ1FjckphcjktbVZ3QzNPZnA0TlhGeW5IRkRJeVdJWG9hR0UzTjE5OWhPTWw3bTkxcEZ1bHQzZTFuRGNyaFc2MU1PY2gwVGx2QTFDX0pmTkJFVzhsWGxBRzFkU29KM0VQQ3dLODBVTGNpSGF2NThUY3BFa3R2b3JtZVpJR0lNYlpYcTU4?oc=5"
-  },
-  {
-   "o": "Bloomberg.com",
-   "t": "ECB’s Lane Says Mélenchon Debt Cancelation Would Be ‘Disaster’",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWJFMTRQcUNFZXFNUVZNQlEtdXFHYU1pNjk0WFp4VWRvTVlnYUdkOGU3aDNUTF9IQnpxWklKYkxfODI2U3pUTmRQVndVMEdaTTRXUmhXdnZ1TEE1ZVpQNlZRVTZzZnM0TG5XM0pVNzR5dDhLY1J0eGdMSkwzSE54TW03VWNsOTNDdG5NbEtkVVloeWx6dEZfTW9MN3NSTFBwdnJyZVl3dnVuNjJ2RUt1TA?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "ECB’s Lane: Eurozone growth to continue but at a moderate pace",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNkVOZVFBaUk0QU9YRkZhUk5sWmdsb0VpeDJ3QjVtTEd1NzUwdFJfYTczajNQNW1vOWxlR292Qkw3MEF5Z1g2eWFoQjVEdmZ2QTc3U1A2NEFMM28tVm42TGR4bGI4a2RXWDZzcUJGZTU3Nlp2eFpvanExcnVhYkRrNWFmZUdHdHRRLW1rRnN6X2h6YUEwOFVrYVBaMUlSN0hmUXJHSGdB?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "BCE: El crecimiento de la Eurozona continuará, pero a un ritmo moderado",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbHI3cTFaREQ2emZaeFVjVXhfanN4MmVQamlSN3VMbE54UnVJSXI1TFpzd21iQm9XNDZyTmxLQUlyUnhVT3RPZTYzMGRsOTZmLU5VcDRHdlQwNGxYVVFENWhUYlNteTBFZjAycVJLYXRTTlNSeUFnZzd0cjJVR2ZDckZfa0NkcGRGY2tnVzB3WWstamJXaDYwR0VmZmFaVXVGVXhvOUE1c0g1d2tlNzZwWQ?oc=5"
-  },
-  {
    "o": "MarketScreener España",
-   "t": "El BCE solo ayudaría a Francia si cunde el pánico en el mercado, según Lane",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSjN4QmFPQTJTVDQ5WnRRSEJ5aWJfZzEtZG5jcWNGMzhlUFFLTzhWRVo1SE5mWGNCek9DTzNvOGJ3SGJ4TnhTcnhPSk9hc2dtMHNrY0hvekVzUENiTFN5QUtOeklqdXVjRWtEQ05yeFhqcUdZaUxiYlVFSDE4RzByM1BxUGdQRTVzYWhBYWs5ZGZIdHhTWDRnX28zeXJBRXAtQWVIbnYzWWVoLWtpcnZCam5vUUFXdkdxcnZ1VkJIVHRaVG01MFJFWFpR?oc=5"
+   "t": "Tesla se desploma tras romper las negociaciones para fusionarse con SpaceX",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdEd1eGh6QjdUZEhqUjNvaWdBTFh1eTBKQ2J2Ry1BcThwVjBYR210cVFxaFVYUkZXV2ZSakh3NURySmpnTWlCSmxZdWZwRG9EMWxheFVtY0FWSnVuOXZJUVIzN3NjUUNfSHZiUi1QREdxSlZUdjhmX1R0NTZDVk5EOWxtTU1ibVpWbWc2bUlVVGVPdUJSbEptdFVBMDhPZXRDeUZ0UTdWeFZWSzF0UE9WWFJpdUdjMGtfa0RaMEp2Nmdyd0pVMnNrTmtn?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Ecb would only help France if market panics, Lane says",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMW1yS21ldTZ0blI4YnljY0xUXzlydXJmSlZ2WV9sREVIQUpycHAtNnBhQmVfeE9NUDlwR0FwdGV6UEM5bzg3OWdYUksxbFJRTmI0MnNIVy1hQ19EUnl2SzdWaEFLU0ZUd1NpMWpUbnpXc1dOTTg3V3JJYmJBeU1TRmNnTm4zOC1uYTlhN1FVQ1I0ZHI4ZElXZ3M3ekQ5UHV1cTY4WjNLUzY4Zw?oc=5"
+   "o": "스타뉴스",
+   "t": "La Gigafactoría de Tesla en Shanghái supera las 5 millones de unidades: el \"inesperado\" motivo detrás del hito",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0FVZTJjSzBmUjF1SGwzcVBmUzhNVlFXUzgzeEhjeEVLNzZETEM1NWFUQkNENVpScjNUd1BNNmFYZ3YtQWR3eEJWSUg0YW5xaTJWeDFuTjByT0xVQXZRZVZLUFJ6dDJzSW93Q1JZSkc4YzNaWHVHQTlXQzF6czQ5MHVUQQ?oc=5"
   },
   {
-   "o": "Breakingthenews.net",
-   "t": "Lane says ECB may hike rates again in December",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1d2X0ZzN1k4ZGxwNFBkeWRSSEtFaEczMHhOcl9PdUgxS1lhQWV0aFk0SUxWdUVrb3pMNnpaTWk1VlRqSW1uRnJVaDJ4Zk1oRjNycXpZM2lYb3VtNEV4SXlmc3RiaHl2QVpuVXNwajdVc1NpM1Q5QW5iWkFKSUd3OG5HR1V3WTZfTGlXRFBjRnhLQ0czbXc?oc=5"
+   "o": "El Economista",
+   "t": "Tesla y SpaceX chocaban con algo más que el precio: así descarriló la mayor fusión de la historia",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRG9EZVVjWDlIZkI5Q0VQUjFCMzJUdGlILTlfZFhHNVNDblZfeWNRNjVTR29vdW1DTklHOTdSbEo2aXJqcEdjNmJfWUhwSmg5dnJmeHhXZXRuaUwxR0poR00yS25zaHhOUGF1Nng4ZmVWVllPYW1uVlptMnItc1NrQmxkRzg5NGNUZkNkaGpycG9UdTVRSjBtS3d6N1lzTnh6c0xuckI0eVZ4aUFrQTBuNk9kVlZUM0k2ZGVFV3JtdWZ5LTc5QzFrNzBiUkRQcVhDeDVMcHpHQnp2Vk9teFRuLTJMM25uZ04zLThZejUya09vd1drRXdB?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Lane, del BCE: El crecimiento de la eurozona continuará, pero a un ritmo moderado",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVHZ3YTVWVU5ZaHZBaWN2eW9ZeUxxbkJfeXc1OV94OUZsLUZibW94aVRpUW10N2Z1djNITlpIQVFvb19vOGtEYXJjR0VLSmx6WTItV1FTS25YRkllNlB1aHNLN2VKOU54QnhZYnQ2b2lCdkhDcE5xakRWaDB1ci00M1Z2SlZ5aklOaklJX2Zjek9ocXFSX1RTSnhFYTQ4aXI1ekVlQUV2ZF9LeEFMMkZrbzZQUEd6RHBFUDI4X3ZmRWljWUZk?oc=5"
+   "o": "Investing.com",
+   "t": "Why Tesla and SpaceX Are Both Priced for Perfection and Hugely Overvalued",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGlROHJBNUZOeWh0ZTVVS3lqYk9uNVNQWXRYYnJyVUI4T2hMQlRyOHBhVC1nZ09NM0Z1anpBdWdFTTRQcHVsZF83WU54Um0tdU9WVGRrNndUWnFwQXdnaUhWbXNfRzNRVnJKQzFJRjRYNUVseWtrdDY4R2VJTlV5OWhTUGU1S1RRRnRqS1N1b0FMTG5zR2wtcnRtN2lJWUR2T1FQcndnMmJXYm1QMUdrMk8wZF8wV1BmT1E?oc=5"
+  },
+  {
+   "o": "TIKR.com",
+   "t": "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdndya0NTTVQ5V0VfenJUTlBXTE1BelUyNE9rMUtqX2Jjbl91dXNGR2xYTE9mSXd0NVhfYVhIT0FhZnFmOGtWalpBTjViNlJpYnVUU2lYRm50UUdFMGNlWm11Vm9JVmRNZEV2enY4eDE2Q0ZweVJ4aTdHYzBRU3BSTEFxZUV6NXhYVFNFQzNfTVE3eEdNbGlIaEU0WEhBa0VNbHE5YnhiSkF2OUZYZ1N4MXIwMmJWUHpnRVIyekl2aEhsZ1A3blBNN3UzMHFfYy15TGc?oc=5"
+  },
+  {
+   "o": "Startup Fortune",
+   "t": "Gemini stock jumps 10% as crypto shares shrug off the Nasdaq's Nvidia and Tesla slide",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHlpSnRDVHRhdlpWd2QyaWtoVDMySUxXbVRFRi15VnRKdThwTTNMd3ROM2pLdTI5aHZ6c0JxWWRHQ25vdHFOM0FGMmFmcmNobldsUmtpQmhQVDNaaHl3ZVB6RVVZektGS1J5TWdOTzg4ckdLSE1rU0ZNZmZ0ckFnTmpHdDd6R1NWa1Y0cXNUZ3BDMjhPMDR6bFViaWxubVpPbkYtTDJlNnRrZ3piQTM1cw?oc=5"
+  },
+  {
+   "o": "Drive",
+   "t": "Had your eye on a Tesla Model Y? The MGS6 EV might change your mind",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUwwQzdSZnZ0OWV6R1hMRzhsa0NOUnE0SUl5SjNtdm9jUVAyYUQyX1hNT3B0cm9hVWZPSTNTUEttUUpSVFVJd0VJUUFRUjltcV9nSFM0aXQweWtmTXZwZkZpTlczSGhEUVFNbnRZaG1TWUFwWm9NWmp1VlZjRkJDcUs2V3B5Q3k2SHFySENIdkh3YWdfYnZTU0d0SGlXcDlLenR6TzRHaWNlZ0lL?oc=5"
+  },
+  {
+   "o": "Tenemos Noticias",
+   "t": "Tesla y SpaceX chocaban con algo más que el precio: así descarriló la mayor fusión de la historia",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa3A4OWZKZTAtcFc3dy05YnRjbkszckRYTExmR011dmI4YmRjc20zNTUwYTdaaVM3MlpYdzdkZXdBZzdOWEh5Y2F0M0NHcjNQVE9tbDIzallEZ1J6bU5lczZqc2JteERNM3k4SG9yd09IWGFDak9XNTJkV01ydGZ0cVJJY09zLXJ5TXFEbW9yQ3ZLMVlJd2NyQUtzdHVnTTFYeEhTUExDUlhLaDNPWHFCTmhzbXhoRm9vbWJiWDV0clhNMm9IV2NGOEw0Umx3eVhJVWlHLUM5R01lLWpPc24yOVBkcjZQUTJ3ZWR3dGVyd29SNDQ?oc=5"
+  },
+  {
+   "o": "diariolavanguardia.com",
+   "t": "Tesla se presentó en el país: los elogios de Javier Milei y el confuso mensaje de Elon Musk desde un avión",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZEtLMmo1T1VuSUg4dlc1QzlpMnFkTGR6WXppZ1pUSVUyVFFEUGxsMVFwQTU4U0hITmc2ZC1HTDB5ZzZRQ1EwYzB3VkFYVVRTQ1hVZ1ViSXVhTUNHRlAxWWtFUVJPdEtJdjluaHlkOWV1cVVDQU1pdXFQUmtRQmppX3I5d21VbFNfNW1LeG9oWE5RUGRiMUFWMmJIN1JEUVhNWWlWd3ZrcGZGQnk3aGUwU2xQM2oxM2lWeHFuTzFBS1dGeTRFbllQRzNBei0tQWFVbGljRlM4WkJhbjRuVVpGcnNZVHE5ckNyWVhyWWFNaw?oc=5"
+  },
+  {
+   "o": "CEO Economy",
+   "t": "Tesla-SpaceX merger talks collapse as Tesla stock sinks, erasing $175 billion",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFg2NFdOdEhtdC1LVGxQX0hDUlZmSVItYTJzWHNuSmdRTVZ4VjlqSnRoN2JsX0tjbDAyTWxUQnB5TkZXU1NMd3U3Y1pwRnNyYmZiQkFORTB3c21KbmF6TXBTT0NPVFdUaXlxdUVMQkhYNklGSUdmYUFvQTdZVEtrTnprbTREVC1FVkdOZEFPMTFZYWVCQzdDc0JhYnZMQmRwNzc0?oc=5"
+  },
+  {
+   "o": "TradingKey",
+   "t": "Finalizan las conversaciones de fusión entre Tesla y SpaceX: tres escenarios de valoración para TSLA tras la pérdida de 168.000 millones de dólares en capitalización bursátil en un solo día",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeG1GOXdqYWRwdTVzQ3pmcGxuNmZ0ZE9pNUlCZ0xpazlrRlpycjZGdzJIVlAtbDdyczBSWkpBYm9FZ3JXblBjUjk1b1VsRU5nX09oTWN5NUpiVEdNZEs5OFptVlhZSy14YU5vRG8xcmYtM0g5cTJJRVk5UTZsQXpaejluR1dPYXE2QU9DcThLaEJkQTUyY3BqblRTWUpqMU1EYy1ZNno4ZThWNUNPOHRMQlA3OWFCdTJJcnN6MGhTZ1ZtSjBXZnZMMVlNQzUyZl9CdzdzUFRnX2tGaTdU?oc=5"
+  },
+  {
+   "o": "qz.com",
+   "t": "Nasdaq, S&P 500 open lower on AI growth concerns as Tesla falls",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIS21TMkxJRTlvQVNhTV9DNzNlQ3NRODFkbXJENHdWTFNibGplVFRFWFJ6UlFINHo2NXY0S2xGN1l0QmlKZXV2WVZTX2ZiOEhiVE50SHBvSzhwYjNIRHRaTTFmVU1oVEQ5OUUtY3NzYw?oc=5"
   }
  ],
  "en_espanol": [
-  "Agenda prospectiva: Operativo Basílica 2026 por el día de la Virgen de Guadalupe, BCE y temas clave",
-  "BCE: El crecimiento de la Eurozona continuará, pero a un ritmo moderado",
-  "Lane, del BCE: El crecimiento de la eurozona continuará, pero a un ritmo moderado",
-  "El BCE solo ayudaría a Francia si cunde el pánico en el mercado, según Lane",
-  "El BCE, partidario de subir tipos, según el economista jefe"
+  "Tesla se desploma tras romper las negociaciones para fusionarse con SpaceX",
+  "Tesla y SpaceX rompen las negociaciones de fusión por diferencias en la valoración",
+  "El \"negocio del siglo\" de Elon Musk fracasa, y las acciones de SpaceX y Tesla se desploman.",
+  "Dow Jones pierde un 0,7%: Wall Street sufre por la IA y el desplome de Tesla de un 10%",
+  "Tesla y SpaceX chocaban con algo más que el precio: así descarriló la mayor fusión de la historia"
  ],
- "investing": [],
- "escalada": true
+ "investing": []
 }
