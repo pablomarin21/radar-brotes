@@ -1,83 +1,86 @@
 {
- "ts": "2026-12-07T02:59:35+01:00",
+ "ts": "2026-12-08T01:41:21+01:00",
  "fichas": [
   "fed",
-  "oro"
+  "ia"
  ],
- "medios": 20,
- "normal": 3.4,
- "titular": "Gold and Silver Prices Today: Bullion Market Recovers Ahead of US Fed Decision, What Investors Should Watch",
- "medio": "theopenpress.in",
- "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB0ck5sN1d5VzR3aVVMM0VfbnZDcUhvOURvMkZZa1NsSFI2S05NN2V3bUh5TUw1SkFiRWpwelZ0Y2JWcUZqcm03TUduYjFXd183TDVLUlBINHpUS1JSSW5ocE54b2g4UTBOSlhUeUU5ZWQ3XzFuRUs0b0w3QVM?oc=5",
+ "medios": 35,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Los futuros de las acciones de EE.UU. caen por incertidumbre en IA y la Fed",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZWxmZUVmSHBWZzhPbGFrWVBEbkhDZUdnZzFYS05HQWQyWUcwT1BEcTZ1NmV3S2FlMy1ZeXJCTVJJTHEzMzZYMGZ0MHNZS0NqaUc2RzVudUgzZVhrbHlOaXRFX3ZOZUJQSVVqUmJCdWhzdDBDVVQtMm5IZVo4ZEFWcHExUDdURF9IWlJoVnVYM1dySkluamxQeUtpaDAzdWlPcV8wQWFFcVlqN1ZnQmFkUHFJOVBKcnRySXlXNUM1LThSNXVBZDY3MA?oc=5",
  "titulares": [
   {
-   "o": "JournalArta",
-   "t": "Broadcom, Adobe and Anthropic shares in focus as Fed decision looms",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUWVZa0ZVTzR6WGhEaHluZ2dUaVJ0Z1ZNOEtZRWc3THdxclJoR25ycV9wSTUwQXdpVTNvLWlIQjEzbGRDZVZWcEMzVDdEQllpaEdVZmNrblg3QVBrOFA4Q1pfZWJXaF9EdDFuU1lUTGlfN3RzMXB3aDZsb1Z6QnBRUXR6ZEFabEJjbWRVb0VPbW90RWx1?oc=5"
+   "o": "Investing.com España",
+   "t": "Los futuros de las acciones de EE.UU. caen por incertidumbre en IA y la Fed",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZWxmZUVmSHBWZzhPbGFrWVBEbkhDZUdnZzFYS05HQWQyWUcwT1BEcTZ1NmV3S2FlMy1ZeXJCTVJJTHEzMzZYMGZ0MHNZS0NqaUc2RzVudUgzZVhrbHlOaXRFX3ZOZUJQSVVqUmJCdWhzdDBDVVQtMm5IZVo4ZEFWcHExUDdURF9IWlJoVnVYM1dySkluamxQeUtpaDAzdWlPcV8wQWFFcVlqN1ZnQmFkUHFJOVBKcnRySXlXNUM1LThSNXVBZDY3MA?oc=5"
   },
   {
-   "o": "Reuters",
-   "t": "Indian shares set to open higher after policy day gains; Fed in focus",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODROUGJWeHRmaGE4WHI0R01kUzA3NzlrVFpMYmk0YWdIS1dCVDJJaWt0RWt4MFcxb3hhaWhLcHpzZVo4RmlWaGh4eWZOMjJ3dHdyRlNlSEpDVDFpM0NYZ2lWc2VrQU5wNGFnV3lTb1NVZkxudTAzWEo5Wk9sM3dBTE5neWs4NU9XYlB0SzcyVUZIR2lLUjJITUM5dTAyWVdCc3NsSkhWUmhmd0ppR1RR?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Futuros de EE.UU. bajan por incertidumbre en IA y la Fed - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV3J2T183NnQ3Nmk1MnQ0WUtuemJHS1NWalZGVVhiV3VaeEMtY1ZnWUlRcDZRYTc4WUtaanUyX0QwQUtUS3ltaGFGeUJ5VkdITUJ1Q2RQQkxnVkF3VTlVZURXbTNtR2JyNlE3ZW1TOXZKbUpTRGNTV1g3djhORnlBQjc2TkVBbUlIMUlpWi1JS3ItZHA0b1hKTGgyZUF3WVoyQTdWcXRoWG15Smw3VFhV?oc=5"
+  },
+  {
+   "o": "Investing.com",
+   "t": "U.S. stock futures edge lower as AI uncertainty, Fed jitters persist",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDM0bGNEYk13MEVXcURXb1lyc0ZTSGc5WjV6dUZzX09nSHVCbjlIQU5VT3BGU3Fsb1ljc2lBOHpBZVllYTNiel9Gd2t6ZkpMckhYY0dRdUViYlF3SkxrZFc0UDA2d0pHUFhkQUs1RlgyT3ZyM3pLYnBpWVA4eF94aTBqYkROeXduWjg3VXI3bXJtU3ZEc3FVaTZlMWcycUc0N01BLTl6d1N0bHNFcjdrX0NqSU54OG9HTnlyeVhZOA?oc=5"
+  },
+  {
+   "o": "The Globe and Mail",
+   "t": "Gold Prices Up 4% Last Week | Will the Fed Stop Gold and Silver Prices? Metals Minute Phil Streible",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPc2F5MGVhcnI5cDBsRmFBMXNCR0xla3Z4bUZ1d1FFRzZtYnBLQlRkTXpvdTNfMlJ5T2dLVG9LT0FtVmhxTHBocVR3Yl9lT0l6THN4d0dxMXpLR01vcWVoaVN3UU1uM3A3SlB6MkpuUWZvQVVLVDVnd0s4SEJxOS1LVl9vYVFPbE1yQU9kSWowemd5NjFhMzNQRTNyQUdQaDdCRUNMRC1jMno3Z1IyMTFzdUpLWExVU3BCcXJwckd5bkk0SXZtclF6TTExTWtvUkZNUkRWaW5OWVYyT3RwUkFZR1ZnWGVveW02Vjg4SzdERjQ0aGtNdHhZRjU2UWQyWDNnbUNTb3MxU2hXMWtyRHA5WUpMVnk?oc=5"
+  },
+  {
+   "o": "www.tmgm.com",
+   "t": "1.0850: Euro maintains gains above this level ahead of expected Fed rate hike",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONWZyaGtNMVl6dHkydW9FaDVHYzZBTHJhdlR2Q3NFaGk0RFZMM3JNQkdHdF82SW4zQ291VFhpVTJWLThYNDZlbldWSktfYzBaaEY4eGFYOGRmLVZRa1lqMk8zR0pnS3dHRkh5dWhmZkdoRlVyZ09GT0Ntb3NtNjBtQ3BuZXVBd2FFOFZHX0hXRmFFZUk5Mkk4MjB5Tmg3ckRnSE4zTTdwU0p4Y1NBRmFjRHdmeDViZFhYdXIwS1B5SGRrUjQ?oc=5"
+  },
+  {
+   "o": "Wisevoter",
+   "t": "US 10-Year Treasury Yield Falls Ahead of Fed Decision",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SaDRkTzNsQ2kwSnFQU1hWa2F3NGxRZEVSa1RNU3JZYlZxcms3ZUtHMUNsRWYtbUF6SEFJUVIwYU1wQ2pLN1J4Xzl5SW8xVWR3TXk2ZURNMW10ZVRtNzB6cFR4VS1wRUFPTU5YZlRwU3N5TVFUZEcySE9nSkQ4NTg?oc=5"
+  },
+  {
+   "o": "marketscreener.com",
+   "t": "Gold holds steady as investors await Fed decision",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdEpOSHdhbUw0VmpXcE9HaUpFR2daMUZHUW5rcDIwTXVUWEVyT2loUGNQNWRHNEFKeUloS3RVTFpjTmttcXNNSXpBT2pVVFExOWxfZ2phb3FrYldkN1kzc2kxSUVjYTlYZ1B5dFZLOGgyZmJOZ1FOVXBGZGhybHo4NHBGWGkzTVRxc25rSnJkQ0Q0Z012XzJZMGdTdDIycjlyc2I2TA?oc=5"
   },
   {
    "o": "FXStreet",
-   "t": "Canadian Dollar edges down against US Dollar at start of BoC-Fed policy week",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1E5VXhXWFZ3RHlCZW9uRkRBR1E1b250eEZIRUZJSDNPc0xaVWFwVlQ2c3RwRlpxRVBfdm1KSFJpeGJZRmVWNEZUM0dlT1EyV1hPVktOUVZ2U0V2V2FnUmlqRUZBZGtIdkxQZzZ6RUdsYU9lSHdQOUNpMDZESUJpNmxJTXYtaDZTM0pJWHVvS1h6VXZ2clA0VG85aTBGTEhfcW9DRUNqX19UNG1xY3lCR0Q4cUI4X3JNNHhn?oc=5"
+   "t": "El Euro mantiene las ganancias por encima de 1.0850 a la espera de una probable subida de tasas de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcUp4YUlwTVJNTm9ranU2OGREN1R2ZFN6NWhyRENMcHVoVGRZbks5c2lUV0JvOG9VenUyelRGNHQ1TWJieEJSenc2R2RjUm45amJ3NWNZZ2FXb19mSFhaYURRZGxFd2E2T2pNUUxnTDhFT1NmQTNVbXVzOWFqcy1WdjM4NHVVX2dPTEpSV3g5M3FjaGxicWRUZGo4Wi1PRjN0dXNfSkRLeF9velBEWVRDVkQ3RWF5d0dpTjRnbkhnU3ZjVE85ZmlvMkJQOWlDTkt4QnNxblRRWUJMRnE5Qmhz?oc=5"
+  },
+  {
+   "o": "FXStreet",
+   "t": "Euro holds gains above 1.0850 ahead of likely Fed rate hike",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlkyZjRpUkI4N0tZRUJxaE5PY09yZ2dmSHRuS1ZDNlhnN0xWWU1MTi1Ma1NoRmRMRTgzRXQzVkhOMlQ3Q0gyaXRpRHU5aF9kWFlIVUZzeFB4WnRSUXFZZW1IS2dEQXhTSDNfZUVmdnR0ckRpbUo5R3BHbDdxNzVfdUR3blQ5Q01SZVV0eFI4Sm1wclBEWlBHdWVMaTVSYU1lbmlZ?oc=5"
   },
   {
    "o": "TradingView",
-   "t": "Indian shares set to open higher after policy day gains; Fed in focus",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObUJsdUtoNXBQejNPa2tpVkltc3Y4Zzc5X1N4ck9TNkxvOC1MeXZYVTJVcE9QSGVrcXRwb0NKM1JCTllqQ3cxTlhlN1NWTWV6b0tGWGdaOTB4QVV0d2RKZ1p2bkt1NnBZcHpBeFozRkdNbWNzTEE5ZUhEbVFfSXJwVWRxZlQ5NXFlUkUyOWtHLUExNTJRN2c1bDI3RDlEeXFnbDZSQWJMWDloSTFVV2ljakVOS0NDdzUxMXJnbXliemhKeEtKUE8yRzBaRXZndWM1Y2p0Vg?oc=5"
-  },
-  {
-   "o": "24/7 Wall St.",
-   "t": "'It's Going to Be Too Late,' Morgan Stanley's Mike Wilson Just Warned Investors Waiting on the Fed. Here's What Waiting Would Have Cost a 64-Year-Old With $800,000 After the 2022 Low",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNalJZYU9ZRkdEX3FaT0ctaWcwSVhnOGZBTmxnd1VCdk5wUzhNY0M4aURETDdZUl9pRE1IX1Z0WEVsWWJGaEk5ZThLd3pHUktRSXJDV0I2SHJoRjlxaGpHWE1Eb05PVjY0LUFhTm1PSVJiSURSOVlPTWJmRkZmZnNFVWZqTEtONDhnZ1ltMFZCUEJLMGx4c2J0eTl3MUhVUDVaSFZLa29rNGZjbkU1Yk1Sdm92VVJqSmNJRjVXSUtGeUVTSGZZNF9qZ2J4NHJVOWRSTGxlVzVKMk1mYnBpUk1LUnh2R2otaDNxZ2tXMHVaWFlWQ0ZWY2o4QTVrSVdhUEp3dUtuNWpkYmZORUFESG9EMUlKVFQ4UkxQX0VlanF5LVMyN0VYdkpOTDlHZm92a1F3dm1WQWFqWm0yUGRBaFE?oc=5"
-  },
-  {
-   "o": "Cryptonews.net",
-   "t": "Trump Demands a ‘Giant’ Rate Cut Three Days Before a Fed Meeting Priced for a Hike",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90NnRUOUJWY2RjM3FZcnYtaVJVQUNySF80V1k3OERaOEo3d2ZFc1hzdW01bjlUWkVkOXJRV1U0clBZSlJyUmdZMnJ3ZlZtaGRnWVJMQS1hZ1c?oc=5"
-  },
-  {
-   "o": "Reuters",
-   "t": "Gold retreats from over two-week high; Fed decision in focus",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5"
-  },
-  {
-   "o": "FinancialContent",
-   "t": "Traders cut gold and Nasdaq bets before a Fed hike priced at 94%",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQay1iUjdDcWVQck5tOTdBLW1uS3R4UWxKLWg4TlhxdVh6bnJqTGw5cnlxQ0puWmM4Q2x3T3JrRHhUZWl0UzY5OTlKcnlseTRhSFF6SU1YZ3U3RWFhWm5zbVBkcmVsYU01ekxYM0xlOGVDT1RZdllOSnBma3dXYW0zci0xNlFReW45TWxYZDZ4em9oLXdjbVd3LTNLam9WMUFKM3g5ZldqRUtsVjZlZUhaalNXcjhMVk82RURTdzU4WGRSSkN1bjlfM2pqV2s1WkVLTnc?oc=5"
-  },
-  {
-   "o": "BigGo Finance",
-   "t": "Asian Stocks Waver as Nvidia Crisis Tests AI Trade Ahead of Fed Decision",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MY1RiZVpUZl96d0F6dTc3bnBRY0hRRXpsUUhpeU0tVHRZQV9pVld3TlpmQ3RuSXpXOUpIeWpZODBUUHlEeUxucjJGOWJZNjU2N3R6X2VMcTFIX1ZLYjJVcFNvOXlvWDVsWTl4NTRweG1EM2VUZUE?oc=5"
+   "t": "Gold holds steady as investors await Fed decision",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONHROZnAzeVRwRlFUNTlUS3JrcDQ1ZUlJR2g0Wm15VjFxU28wbE9kVzlTTHdOQklVdHFvdFZWQ3NqU3R4SzdhZm8talVTWGRLQWpkZVF5VGwzSWJTeTdzQkR1eUdBQmtyQnE3eTU5N0ZMUlk4Wk5waENQWkNoUjdteWRRT0lvdW5zVHVZM1hid0ExQVVjWEV4Y1NuYV8yZGF2dkZFYTNpZWZZN1czZThPWFFrV1htaW9kMUJB?oc=5"
   },
   {
    "o": "Traders Union",
-   "t": "Gold prices ease as Fed rate decision comes into focus",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYURSTkgzSWNlNld3a21tZ01YU2dBUk5JOHdDSFVPbHJWeFcwbkJCdS1RV3EtM0N6eEdUNWZIcm1QSHpFQ05oVkVzbVBILUdDQWh1OVRTeFRnSURQZ3ZYNkNpeGpMT25wcVN3Z2hlNWdxU1cxLWpvd1QtMnBWYjZyVnBUdjhWQXJyVDluZFJB?oc=5"
+   "t": "U.S. stocks set for Boeing data, AutoZone earnings and Fed survey focus",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZVlSUGNsMXVscnMxNG1aekMxZjlFS0JsSDFHUzJVV0xwT09tZkRmWGNVT2pyQU9tc09iTFhtUG5WX0taZnNBMUdKRE9mTUVPSXllQ3JCTlYzN09nMHJWLUJ1UHI3amNpTVBvZDZhcm9xelFZOXFybWlCanRRZ01PbWpTQUtyWEpfOHhUYWJmaHhxdw?oc=5"
   },
   {
-   "o": "TradingKey",
-   "t": "Gold Retreats After Briefly Topping $3,800 as Weak Payrolls Fail to Reverse Fed Hike Expectations",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY2pwMnJIa1lJSDMwSDdQeTM3T25hT1JpdlJfYXNZNkRVWHBjZmRKb3I1U19GUTZYc3o1QWVyNXZDV1JfQnZ0cmZSdUpSajVkRUxDZGFpd05sOGVzTjFQX1dmRDYweVV0ZGlyQURXN0ZLM2kwNnB5ZDE1V1hkTk5aa0E5eWQwYTZPV1RvS2RZMjFCTWVPRC05S0FJTWVETEpwTGY4aHlUbzgzTk4xbjZnWXA2WnlMWEZ6dlVMc05lTGRKOXN0cENZODl2Q0NlSTR1OWxTSkdoeXNob3lFTjJzYQ?oc=5"
-  },
-  {
-   "o": "Investify",
-   "t": "Dollar stands tall as traders turn to the Fed",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORlRXN1JxUlRsV1lpSDVpdnkxVDh0ZmxKZlNuSU5rV3FDcFVwTExQYlJJdGpEMV96SVp5YjBKTVBvRzFYUXN3bGVQZjdobDlUVHd4cFpmUU0zeGp1d3lQZzdRT2tla1JxMXFVSjlPWE9FMFdLd3lPVk9zMXB6blVyVXU2T2hRaFU3dzFfeThjT0ExQQ?oc=5"
+   "o": "BigGo Finance",
+   "t": "Morgan Stanley Bets Fed Meeting Will Be the Santa Rally's Catalyst, Turns Bullish on Semiconductors for First Time in Six Months",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JcW55czUxdnJueUhYRU1ZNTc5X0ZHMTZnbFFkSERucFUxZEhObXBtdk9WOWY2NXFxazVqcVpoaVUtX2ZSX1dFc3ZBNGctWVlsWWFaTGJlbl9DbE9pc2M2aVFMU05lNDNwM01DTE5ZYm93MV9PUGc?oc=5"
   }
  ],
  "en_espanol": [
-  "Las bolsas asiáticas caen por dudas sobre IA y perspectivas de la Fed"
+  "Los futuros de las acciones de EE.UU. caen por incertidumbre en IA y la Fed",
+  "Futuros de EE.UU. bajan por incertidumbre en IA y la Fed - Investing.com México",
+  "El Euro mantiene las ganancias por encima de 1.0850 a la espera de una probable subida de tasas de la Fed"
  ],
  "investing": [
   {
-   "t": "Las bolsas asiáticas caen por dudas sobre IA y perspectivas de la Fed",
-   "link": "https://es.investing.com/news/stock-market-news/las-bolsas-asiaticas-caen-por-dudas-sobre-ia-y-perspectivas-de-la-fed-3954849"
+   "t": "Los futuros de las acciones de EE.UU. caen por incertidumbre en IA y la Fed",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZWxmZUVmSHBWZzhPbGFrWVBEbkhDZUdnZzFYS05HQWQyWUcwT1BEcTZ1NmV3S2FlMy1ZeXJCTVJJTHEzMzZYMGZ0MHNZS0NqaUc2RzVudUgzZVhrbHlOaXRFX3ZOZUJQSVVqUmJCdWhzdDBDVVQtMm5IZVo4ZEFWcHExUDdURF9IWlJoVnVYM1dySkluamxQeUtpaDAzdWlPcV8wQWFFcVlqN1ZnQmFkUHFJOVBKcnRySXlXNUM1LThSNXVBZDY3MA?oc=5"
   }
  ]
 }
