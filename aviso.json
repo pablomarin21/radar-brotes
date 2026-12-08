@@ -1,82 +1,82 @@
 {
- "ts": "2026-12-08T09:40:09+01:00",
+ "ts": "2026-12-08T10:02:35+01:00",
  "fichas": [
-  "tesla",
-  "spacex"
+  "ibex",
+  "fed"
  ],
- "medios": 40,
- "normal": 12.3,
- "titular": "Why Tesla and SpaceX Are Both Priced for Perfection and Hugely Overvalued",
- "medio": "Investing.com",
- "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGlROHJBNUZOeWh0ZTVVS3lqYk9uNVNQWXRYYnJyVUI4T2hMQlRyOHBhVC1nZ09NM0Z1anpBdWdFTTRQcHVsZF83WU54Um0tdU9WVGRrNndUWnFwQXdnaUhWbXNfRzNRVnJKQzFJRjRYNUVseWtrdDY4R2VJTlV5OWhTUGU1S1RRRnRqS1N1b0FMTG5zR2wtcnRtN2lJWUR2T1FQcndnMmJXYm1QMUdrMk8wZF8wV1BmT1E?oc=5",
+ "medios": 15,
+ "normal": 1.7,
+ "titular": "El Ibex y Europa rebotan pese a las caídas en Wall Street y con la mira en la Fed",
+ "medio": "MarketScreener España",
+ "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaVBDMC1jRHBZZWdyTGFLbzRUaDJyXzVySTFKRnVpUkNOR0V4LU10U2pQS0ZpSzE0RHBZZGt6SFBLX29xQktseFJwYTJsQzV0bnZsZkdvZEQtaTU2bjU4YTFuZTFjVjNVbDZjcndFZ1ZGNnZRbGZjS2dJSTdGTEt0UHR1OXNLaGRzSGlBSlNYQTJYUkpuVENNV3NRNVUzRUp4QUVPVkdHSXlibEJHOXFyTVQ5ZkJNUS1pUjE2bnZ0a0pVb19tV0g2c01XT0FITHViekZF?oc=5",
  "titulares": [
   {
+   "o": "Expansión",
+   "t": "Ibex 35 hoy, la Bolsa en Directo | El Ibex agradece la tregua",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjZrdTl1YU5USWNudnJ2YV93THFEdWg0bjRtQ0VoTE5uN3JnYWlmYURDRXdfeVctODN4ZmtwU2VVQUs5aUNVanFJX1YwOVFPemNkcjhMRy05ZHRZVWNuVDFmLWRoR2VDVVdrNzdUbjVIOEpTcE1xZnBCVEJHM2dXN2o4dGk0eDFUMDA40gGLAUFVX3lxTE9CcUo5VEt4N3lGLTZzNFhBempPSGxnbHp2TktFanRETlpIM2tQQ0NOYWZrZDFsSFVxaVB1R0lRZ2VfQ2pvNXdOd2lkOVZpbFJkX1FWRHkwaFV4U0ZoQUdnY0ZVV1JsblBRZV9fbzlTNGZnSHRFX21zQ1R4MmZ1VVNzbHV3bEdjaFVIYUE?oc=5"
+  },
+  {
+   "o": "Merca2.es",
+   "t": "Repsol, Rovi y las energéticas sostienen al Ibex 35 por encima de los 19.500 puntos",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zMkZmdzBfRl9CWFZEQndOT0tPVTg4V19saDZtVDZMMVBlUWRkTHlkOV9mdlBLbGZiSURKemdsV2M2RzNDNG15YUlZcHIyM0taWUYwbXgyRzdzNGJRdHJNV2w2dXNTUlYzN3NmY0kyd0lVUnUwV1BhTFdIdmhteTg?oc=5"
+  },
+  {
+   "o": "El Confidencial",
+   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex registra leves subidas, pese al tropezón que sufrió Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalRhZ0ZPWFEtN3V6N04tME9tRjZQRFpwR3BRck9PcnJCaFlVUVMybEZrZVM1OFdoSndxbmxHcEFlVHMxS3hPM0YxTFY5WUZqWDRnN2o3bXVsLVFRWXVNVUJmOUVFbFl2Q01Dc2ZxVUhNX2JtYVNqS2JjcGtiU0lqaFltQ2UxclU0ZkpmQ3lBMVJjYjhW?oc=5"
+  },
+  {
+   "o": "Estrategias de Inversión",
+   "t": "El Ibex 35 se anima y supera los 19.600 puntos con la mirada puesta en la Fed",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQXE2ajVJT0pDRTdPZ0FFU2VBYXVORnFrbDh5TS0yMVllUjh1eDZERjRHOFZHUVZLNmtOT1dBQ1cyMHNQUjBvUnRrX043aTRMQURGX295QXNDUndqalE0bUJNc0N2RDVyLVd3eG1CblNKZEhzbm5Db0V1R0NBbDhTZUEzazNYSXE1TGtuYkw5bjY2QmdueXlhRTVaYXVQTkhJYTVjRURIZlJrLWRmV0VyOGk1Z3NKV2VaZXhGNFZEbTZMSWVTQ19JbnpR0gGjAUFVX3lxTE1uRmxlUndmTzQ0RFhXU0U0U1hXcE4wS3owM3dJUlkzRkxHMUVUM1hDRGQ5Y095ZkltMDl1UWNqTDlvLWFOQTNfeko2TDF5QkdHajNQcE55bUlxclJEZDE1TnlLaEx0RUNTRnpvTVR5SHh0QklSdF9YNGgwUjhsSEIyeG1SY08tQTZ5NXE3SGNKa2NWb0xDeGtpUmhzTlBzU2dYTmM?oc=5"
+  },
+  {
+   "o": "Merca2.es",
+   "t": "El Ibex 35 cierra con un alza del 0,16% y consolida los 19.500 puntos con Puig, Endesa y Cellnex al frente",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JU3R2X3Q4b0VsdHVLOEtwWmdrajItZGFHa1lqcXR5UXRscUNiUl9mMDNIemlwcmtVSkVlZk1TWldLWnpVZjdHb2VMS1V3SHZrX0ZQZ0MxUzNCbFU1d3pLeWNRNWt3SGhCZWdYZy1IbzI4eGZuYmhiSElR?oc=5"
+  },
+  {
    "o": "MarketScreener España",
-   "t": "Tesla se desploma tras romper las negociaciones para fusionarse con SpaceX",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdEd1eGh6QjdUZEhqUjNvaWdBTFh1eTBKQ2J2Ry1BcThwVjBYR210cVFxaFVYUkZXV2ZSakh3NURySmpnTWlCSmxZdWZwRG9EMWxheFVtY0FWSnVuOXZJUVIzN3NjUUNfSHZiUi1QREdxSlZUdjhmX1R0NTZDVk5EOWxtTU1ibVpWbWc2bUlVVGVPdUJSbEptdFVBMDhPZXRDeUZ0UTdWeFZWSzF0UE9WWFJpdUdjMGtfa0RaMEp2Nmdyd0pVMnNrTmtn?oc=5"
+   "t": "El Ibex y Europa rebotan pese a las caídas en Wall Street y con la mira en la Fed",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaVBDMC1jRHBZZWdyTGFLbzRUaDJyXzVySTFKRnVpUkNOR0V4LU10U2pQS0ZpSzE0RHBZZGt6SFBLX29xQktseFJwYTJsQzV0bnZsZkdvZEQtaTU2bjU4YTFuZTFjVjNVbDZjcndFZ1ZGNnZRbGZjS2dJSTdGTEt0UHR1OXNLaGRzSGlBSlNYQTJYUkpuVENNV3NRNVUzRUp4QUVPVkdHSXlibEJHOXFyTVQ5ZkJNUS1pUjE2bnZ0a0pVb19tV0g2c01XT0FITHViekZF?oc=5"
   },
   {
-   "o": "스타뉴스",
-   "t": "La Gigafactoría de Tesla en Shanghái supera las 5 millones de unidades: el \"inesperado\" motivo detrás del hito",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0FVZTJjSzBmUjF1SGwzcVBmUzhNVlFXUzgzeEhjeEVLNzZETEM1NWFUQkNENVpScjNUd1BNNmFYZ3YtQWR3eEJWSUg0YW5xaTJWeDFuTjByT0xVQXZRZVZLUFJ6dDJzSW93Q1JZSkc4YzNaWHVHQTlXQzF6czQ5MHVUQQ?oc=5"
+   "o": "Negocios.com",
+   "t": "El IBEX 35 se juega el rally de Navidad esta semana",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXRQemI1M2ozNUlKdHNsX0p1LWdSeGh2NTZTMC1jWEN4YkFfRm1WMVN5ZTZQTVFmdURpMzdjVXhfUmhCVU9hMk5CRUtaMEVKYWFzWTdIazNsNjFCa2J0c3VCWEFBQktkODhRLUJ0YnNmV3RHXzd6dWpSVXRwMndGSTVXRGlNYTdKMzAzSE5fMjBUa0NlVkpqV0FPeG9BNUNZdkJkR9IBqgFBVV95cUxQVXF6SEYwUTJOaDNXcC1mMmxFc2YtVVNXSVFveXNfUmpvbUZGUTFPam4tdXJ6TzBmeGowSXJfbmRlbUtCanJTclRiRmh4QWkzemUwX1NyTjZWUHYxRVQ4aUl6WTJfN3RRaWRsRVI2TktBTjF1MThhR3RseEl4NS1ESDQ0clJWZGZLNUp6TGU0YUxMR1ZCR211MFBGWWtSSEQySVFyMjNXU0tlZw?oc=5"
   },
   {
-   "o": "El Economista",
-   "t": "Tesla y SpaceX chocaban con algo más que el precio: así descarriló la mayor fusión de la historia",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQRG9EZVVjWDlIZkI5Q0VQUjFCMzJUdGlILTlfZFhHNVNDblZfeWNRNjVTR29vdW1DTklHOTdSbEo2aXJqcEdjNmJfWUhwSmg5dnJmeHhXZXRuaUwxR0poR00yS25zaHhOUGF1Nng4ZmVWVllPYW1uVlptMnItc1NrQmxkRzg5NGNUZkNkaGpycG9UdTVRSjBtS3d6N1lzTnh6c0xuckI0eVZ4aUFrQTBuNk9kVlZUM0k2ZGVFV3JtdWZ5LTc5QzFrNzBiUkRQcVhDeDVMcHpHQnp2Vk9teFRuLTJMM25uZ04zLThZejUya09vd1drRXdB?oc=5"
+   "o": "TradingView",
+   "t": "El IBEX 35 sube con la mirada puesta en la Fed y la volatilidad tecnológica",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByNGFFcjlOeW1NaWhZUmVsRENzZzd0UHNWdGNBOHFNaWhWbEtaWmI1NHl2VnRTUExCZGN0bk9NTmF3ZEl4QWd4dTMzSnFDaUFpdlQxV3l6Q2tRS1pVdUdGb0lFaWh6eVZRT3VBRU1JT0dNOW56TnF3?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Why Tesla and SpaceX Are Both Priced for Perfection and Hugely Overvalued",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGlROHJBNUZOeWh0ZTVVS3lqYk9uNVNQWXRYYnJyVUI4T2hMQlRyOHBhVC1nZ09NM0Z1anpBdWdFTTRQcHVsZF83WU54Um0tdU9WVGRrNndUWnFwQXdnaUhWbXNfRzNRVnJKQzFJRjRYNUVseWtrdDY4R2VJTlV5OWhTUGU1S1RRRnRqS1N1b0FMTG5zR2wtcnRtN2lJWUR2T1FQcndnMmJXYm1QMUdrMk8wZF8wV1BmT1E?oc=5"
+   "o": "MarketScreener España",
+   "t": "El IBEX 35 sube con la mirada puesta en la Fed y la volatilidad tecnológica",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWVfS2hGRHgzeFVnakU5UFVfeTlTRWo5OEhhMHBsTDNmX0p5Rm9FVjZyLXhlR1AxbTlqREI2OXZHOUliY3FQS3lYMGZqLWd6M1NYZ3lUbWFmWXJDQ2V2eUdLSWVHaHJvYWZRTmxPbEdFX1JiVDdSSUwxemZhR180UFdhSkVIT0laSHdsdnN5RVNTVzZ3Y0ctMzg2QkxCOWJBaldzaVZjR1NCdzR6a0g0T0ZGbDE0YXhldENPdGUxV1BoNmNOc1YybXRxdw?oc=5"
   },
   {
-   "o": "TIKR.com",
-   "t": "Musk Says Some Called Tesla’s Semi “Impossible.” Its Factory Now Aims for 50,000 a Year. Paccar Should Pay Attention",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdndya0NTTVQ5V0VfenJUTlBXTE1BelUyNE9rMUtqX2Jjbl91dXNGR2xYTE9mSXd0NVhfYVhIT0FhZnFmOGtWalpBTjViNlJpYnVUU2lYRm50UUdFMGNlWm11Vm9JVmRNZEV2enY4eDE2Q0ZweVJ4aTdHYzBRU3BSTEFxZUV6NXhYVFNFQzNfTVE3eEdNbGlIaEU0WEhBa0VNbHE5YnhiSkF2OUZYZ1N4MXIwMmJWUHpnRVIyekl2aEhsZ1A3blBNN3UzMHFfYy15TGc?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "IBEX 35 rises with focus on Fed and tech volatility",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVg4aHJSbUgydTFoaXNnUGhPcl9fa1BQVFpzMkRUNkw3WHk0MEI3RHpkRVJocXYzaGZFY3I0Zy1zbWtMWW5fenYyeUFIZU1RS29DQUtkWERJbXJ5c1F6VjctRnY3c2E5V2xvWkowWmpyNUVHbUh3RUxFVkNuRDI2NEh2cXcxX0hNRGo0b1MyOG1CVWdCYzdxOUwzLTRwSS1WMHVMdENQYw?oc=5"
   },
   {
-   "o": "Startup Fortune",
-   "t": "Gemini stock jumps 10% as crypto shares shrug off the Nasdaq's Nvidia and Tesla slide",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdHlpSnRDVHRhdlpWd2QyaWtoVDMySUxXbVRFRi15VnRKdThwTTNMd3ROM2pLdTI5aHZ6c0JxWWRHQ25vdHFOM0FGMmFmcmNobldsUmtpQmhQVDNaaHl3ZVB6RVVZektGS1J5TWdOTzg4ckdLSE1rU0ZNZmZ0ckFnTmpHdDd6R1NWa1Y0cXNUZ3BDMjhPMDR6bFViaWxubVpPbkYtTDJlNnRrZ3piQTM1cw?oc=5"
+   "o": "Merca2.es",
+   "t": "El Ibex 35 se mantiene plano ante la Fed con las dudas contables de Nvidia en el foco",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNHRKLVFwUG52LW1JOW56VUI5QjhZTXJ6eXgydG5FMnB2LTFOaXRwaE5ZMXBNeVJlX3lnYlZEQXVaMHo3ZnFtc1J0MUl6VTdSVHN5ZUlMR3BidGpqZGdUQnNKLS1IWkdlWGxnUHQ1ekt0N3JjS1JqNlpmaDNFOUxKbXd3?oc=5"
   },
   {
-   "o": "Drive",
-   "t": "Had your eye on a Tesla Model Y? The MGS6 EV might change your mind",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQUwwQzdSZnZ0OWV6R1hMRzhsa0NOUnE0SUl5SjNtdm9jUVAyYUQyX1hNT3B0cm9hVWZPSTNTUEttUUpSVFVJd0VJUUFRUjltcV9nSFM0aXQweWtmTXZwZkZpTlczSGhEUVFNbnRZaG1TWUFwWm9NWmp1VlZjRkJDcUs2V3B5Q3k2SHFySENIdkh3YWdfYnZTU0d0SGlXcDlLenR6TzRHaWNlZ0lL?oc=5"
-  },
-  {
-   "o": "Tenemos Noticias",
-   "t": "Tesla y SpaceX chocaban con algo más que el precio: así descarriló la mayor fusión de la historia",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa3A4OWZKZTAtcFc3dy05YnRjbkszckRYTExmR011dmI4YmRjc20zNTUwYTdaaVM3MlpYdzdkZXdBZzdOWEh5Y2F0M0NHcjNQVE9tbDIzallEZ1J6bU5lczZqc2JteERNM3k4SG9yd09IWGFDak9XNTJkV01ydGZ0cVJJY09zLXJ5TXFEbW9yQ3ZLMVlJd2NyQUtzdHVnTTFYeEhTUExDUlhLaDNPWHFCTmhzbXhoRm9vbWJiWDV0clhNMm9IV2NGOEw0Umx3eVhJVWlHLUM5R01lLWpPc24yOVBkcjZQUTJ3ZWR3dGVyd29SNDQ?oc=5"
-  },
-  {
-   "o": "diariolavanguardia.com",
-   "t": "Tesla se presentó en el país: los elogios de Javier Milei y el confuso mensaje de Elon Musk desde un avión",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZEtLMmo1T1VuSUg4dlc1QzlpMnFkTGR6WXppZ1pUSVUyVFFEUGxsMVFwQTU4U0hITmc2ZC1HTDB5ZzZRQ1EwYzB3VkFYVVRTQ1hVZ1ViSXVhTUNHRlAxWWtFUVJPdEtJdjluaHlkOWV1cVVDQU1pdXFQUmtRQmppX3I5d21VbFNfNW1LeG9oWE5RUGRiMUFWMmJIN1JEUVhNWWlWd3ZrcGZGQnk3aGUwU2xQM2oxM2lWeHFuTzFBS1dGeTRFbllQRzNBei0tQWFVbGljRlM4WkJhbjRuVVpGcnNZVHE5ckNyWVhyWWFNaw?oc=5"
-  },
-  {
-   "o": "CEO Economy",
-   "t": "Tesla-SpaceX merger talks collapse as Tesla stock sinks, erasing $175 billion",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFg2NFdOdEhtdC1LVGxQX0hDUlZmSVItYTJzWHNuSmdRTVZ4VjlqSnRoN2JsX0tjbDAyTWxUQnB5TkZXU1NMd3U3Y1pwRnNyYmZiQkFORTB3c21KbmF6TXBTT0NPVFdUaXlxdUVMQkhYNklGSUdmYUFvQTdZVEtrTnprbTREVC1FVkdOZEFPMTFZYWVCQzdDc0JhYnZMQmRwNzc0?oc=5"
-  },
-  {
-   "o": "TradingKey",
-   "t": "Finalizan las conversaciones de fusión entre Tesla y SpaceX: tres escenarios de valoración para TSLA tras la pérdida de 168.000 millones de dólares en capitalización bursátil en un solo día",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeG1GOXdqYWRwdTVzQ3pmcGxuNmZ0ZE9pNUlCZ0xpazlrRlpycjZGdzJIVlAtbDdyczBSWkpBYm9FZ3JXblBjUjk1b1VsRU5nX09oTWN5NUpiVEdNZEs5OFptVlhZSy14YU5vRG8xcmYtM0g5cTJJRVk5UTZsQXpaejluR1dPYXE2QU9DcThLaEJkQTUyY3BqblRTWUpqMU1EYy1ZNno4ZThWNUNPOHRMQlA3OWFCdTJJcnN6MGhTZ1ZtSjBXZnZMMVlNQzUyZl9CdzdzUFRnX2tGaTdU?oc=5"
-  },
-  {
-   "o": "qz.com",
-   "t": "Nasdaq, S&P 500 open lower on AI growth concerns as Tesla falls",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIS21TMkxJRTlvQVNhTV9DNzNlQ3NRODFkbXJENHdWTFNibGplVFRFWFJ6UlFINHo2NXY0S2xGN1l0QmlKZXV2WVZTX2ZiOEhiVE50SHBvSzhwYjNIRHRaTTFmVU1oVEQ5OUUtY3NzYw?oc=5"
+   "o": "Europa Press",
+   "t": "El Ibex 35 abre con una subida del 0,62% y conquistando los 19.600 puntos",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1VwbkV5UVRjZUVvWVV6ckVUeXppVTZBSzF4eXlHN3RHa1R4VWl2dmRkMmpBX1dlRlpfN0hUdlZUU183d20yazd6QjBwdjFwVU53WUZpRmpUQ1RIdmo3VGRfdFBQMVNTWHhQVEVTRThmSmRhTHhNWlplQnNTbWZoWXZWTjVOckg4SV9zNm1ydkg1WS1VWVhsVWk2bkpsTDhkX1RYWUt3TGFONGRLSVVTVlRCTDdnOWNBb29fYTBoZ25yU05IZ0RB?oc=5"
   }
  ],
  "en_espanol": [
-  "Tesla se desploma tras romper las negociaciones para fusionarse con SpaceX",
-  "Tesla y SpaceX rompen las negociaciones de fusión por diferencias en la valoración",
-  "El \"negocio del siglo\" de Elon Musk fracasa, y las acciones de SpaceX y Tesla se desploman.",
-  "Dow Jones pierde un 0,7%: Wall Street sufre por la IA y el desplome de Tesla de un 10%",
-  "Tesla y SpaceX chocaban con algo más que el precio: así descarriló la mayor fusión de la historia"
+  "Repsol, Rovi y las energéticas sostienen al Ibex 35 por encima de los 19.500 puntos",
+  "El Ibex 35 cierra con un alza del 0,16% y consolida los 19.500 puntos con Puig, Endesa y Cellnex al frente",
+  "El IBEX 35 se juega el rally de Navidad esta semana",
+  "El Ibex y Europa rebotan pese a las caídas en Wall Street y con la mira en la Fed",
+  "Bolsa e Ibex 35 hoy, en directo | El Ibex registra leves subidas, pese al tropezón que sufrió Wall Street"
  ],
  "investing": []
 }
