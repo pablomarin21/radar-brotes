@@ -1,76 +1,76 @@
 {
- "ts": "2026-12-08T03:17:21+01:00",
+ "ts": "2026-12-08T08:53:35+01:00",
  "fichas": [
-  "president",
-  "trump",
+  "silver",
   "fed",
-  "vivienda"
+  "ahead",
+  "reclaims"
  ],
- "medios": 15,
- "normal": 5.0,
- "titular": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
- "medio": "KCRA",
- "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWpyMjl6blh1bHoyOHFpa09vaHJaVVlMb2RwSmZmMGVsUkI1LXJRMlF0c216WHdvc0xoc3lDSjJQZDFaNDJQdDEyQ1FabHRITDI0THpQZkdGbHVNZFAzQ1BRVmNLZ3hENWFWSVU0XzFEbkNQZ0lUdVFZLXdxTjkyMk4xbEx2QXZWLUp1WFRNUTVRQWswZ0NxRTNsYlRxLUxrRlgzN184VVhfdk9SZThtMUxTOThDcXVQVU05MEtEcjlFYkc3aVN5eTZnc3l3QQ?oc=5",
+ "medios": 12,
+ "normal": 3.7,
+ "titular": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
+ "medio": "Investing.com",
+ "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDlaLWZwbVFMV1V5SDNQSGowTW5kME9WdG0xaDJsbFlydXlSS3hKN0hrakxhTXFQRVhkdDA5aU94LWc4Q1hnZUF4S1o2Y2FSWVhGT19nZDlsaU9hZUVuVThKT0xybVo1dU9YMl95SlJuMXYzZnh0MFFGcjJhc2pDWmJWXzVwZEROUGtTZkZPVkpOZUNpODRYUUtB?oc=5",
  "titulares": [
   {
-   "o": "Modern Ghana",
-   "t": "NVIDIA stock slide worsens even as Vice President Vance supports Huang",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwUHRkSlUweTk2V1l2WmZVTDJWbjJhNFlyZVdhVEkxdTdKWDJ3QVBXbVBxaUNYRlkyRmQ1Q25GZHE5aTBXeUtYdlJoV1ByQ2ltUEZqRFNKcno1czJ5QjNJ0gFcQVVfeXFMTm10QUtSUHNfcmNPZ2k2ZG4wZ2tuVnZrWmIwTFhYX0hXWV8xQjNwSGNUV0YzQ2xPeXhzWnJlRkxzTW5WeFQ1SEtzcENtUlNFU1E4SWdpczRwQk9rOWY?oc=5"
+   "o": "Analytics Insight",
+   "t": "Silver Prices Today: White Metal Rises 1% as Investors Watch Fed Move",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXy1PeWw1b1hNdGVZSU80ajJNcE1mTjZYZEFZcTNkVTV6N1JrRWNVQm5aSGpHQjhzcHpNb3NCU3FxSlBGSklFdVNFU1lkR3lkNXh5QkdldTZONnFGSHJXREd6QU5JcWFOcHBBZFNxSG9iSVVvbUMyNlFsamV4NkZDRTE2MXJ0eHgzZ1Rzd3VnTVZsQzdKeTQtMk9sTDhPdVB2UlM2aEp1Tm9qbnpxQU9JS0VVQmxtQzBaSnpn0gHIAUFVX3lxTFBJMi1JSThnTDR6RkdRZE5LM2IyWU5TRllfNzVaQnRMandDcVhDTzhzVk5fV0pwOV9XTDg3djl2ajViaGpaQjJPeDgyNHdYUmRlN3YxVWNfMnAzSEpDZGhlUklFa3I0aFZTNG5obnllZWk1UTF4T3pvYmlMVHk3aEF1QkxCemZCMnRpcmtYRDNmRUJHSTV0d3pRVmtzR1RyelNDWnp4T21YODBDYmRwYUExSmZkcngtTUFUN2szSGcxN1l4eGxUOWVf?oc=5"
   },
   {
-   "o": "Modern Ghana",
-   "t": "NVIDIA stock slide worsens even as Vice President Vance supports Huang",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tdEFLUlBzX3JjT2dpNmRuMGdrblZ2a1piMExYWF9IV1lfMUIzcEhjVFdGM0NsT3l4c1pyZUZMc01uVnhUNUhLc3BDbVJTRVNROElnaXM0cEJPazlm0gFcQVVfeXFMTm10QUtSUHNfcmNPZ2k2ZG4wZ2tuVnZrWmIwTFhYX0hXWV8xQjNwSGNUV0YzQ2xPeXhzWnJlRkxzTW5WeFQ1SEtzcENtUlNFU1E4SWdpczRwQk9rOWY?oc=5"
+   "o": "Dailyhunt",
+   "t": "Silver Prices Today: White Metal Rises 1% as Investors Watch Fed Move",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOFN0OHJlVTFjQ3R3alpUVExQZFhRbE02V3pxN05WSWFGZlBQa3dkZHFKbkZ6RTZGYzlUaTc0MVNSc29ta0tkQVk3dHc2Ykd1NjBvSUVTLTNhdWlyQnVpX3RSZE1fTW02RTM4Ml9BUVhOaElBRUhPTk1na3cyUWZEaEZrMmtrQzZranVnbjRfVzkzNnE1VFNwYkFKV3Z3ZVh2aE5weXNWd0FfSUdDSzQwbkVJM3lMX0tUak9NVDdLYXh4blpJaTVjYTFkTGNCOVNROHVXbGdXc25Ha3VESUhwM0NlTVIxeThXYjVHX0pQeXFwbTQ?oc=5"
   },
   {
-   "o": "MyNewsLA.com",
-   "t": "The Living Desert Names Chris Pfefferkorn as New President, CEO",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMlFJdUhtWFdiZ2tMcGFKTm85OWszNk1GallhQjRfb2ZfVUNwRVFKcUNtdU4tbHFSRjY4UDRWRlBVS3lVejVZamJPbmh4X0Jab09vcUpDUVZjS2xaMEZFQ1JpWDlOYmNUOFpuZjR1REVxWlJwaDZQMnRNTms0RHZXTUk0aHoxYmdpalFpQ0ZDT0laUFpSUXZjY2dqandkOWhQMkR2UGMwc28?oc=5"
+   "o": "theopenpress.in",
+   "t": "Gold and Silver Prices Live Update December 2026: Gold Pauses Near Two-Week High Ahead of US Fed Decision",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFFleEpJVVpfWTV6SjFHNWx1LTBTMENTTkwydG5HV0VfVXNuM1FnellUMEhKZjltc09obGUxRU01OEo3eFlxS0VGR1dHU1dyMExZLXNaUVFVdXdKd21HTVNiaVIwVFZ0SU1GS0YwREp0UktONTJpMUYyVzlFSmoxTFc1M1c?oc=5"
   },
   {
-   "o": "KCRA",
-   "t": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcWpyMjl6blh1bHoyOHFpa09vaHJaVVlMb2RwSmZmMGVsUkI1LXJRMlF0c216WHdvc0xoc3lDSjJQZDFaNDJQdDEyQ1FabHRITDI0THpQZkdGbHVNZFAzQ1BRVmNLZ3hENWFWSVU0XzFEbkNQZ0lUdVFZLXdxTjkyMk4xbEx2QXZWLUp1WFRNUTVRQWswZ0NxRTNsYlRxLUxrRlgzN184VVhfdk9SZThtMUxTOThDcXVQVU05MEtEcjlFYkc3aVN5eTZnc3l3QQ?oc=5"
+   "o": "Business Today",
+   "t": "Gold At $3,830, Silver At $50? Anuj Gupta Decodes Key Levels Ahead Of Fed Meet",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWFQ5emJPb1kzSU5fNGFiTGZETXJhbTlyLVVhTmFoby1mWGExUFg5UmJtNnZBdkMyQkF1SnRTcml0M0VsSUc4MUJWNE1tSmg1SWowemxBaGVjVy1ld21LMGRaaWxYYi1qQ0x1WGtFckJQbUtCYl9idmJzbnBFT1drVHB3TVRLYjAzTE1QNTlFWEY5bDhfVThONTFVeGlfRGZUcGR4NUxFbnNEWVlMOUxDSXpLSW5mZXVXOXRhOXpLTFdwcEo2MHZJZHpHSlhpcjNWY3lBNmtDUThFSUp5X1d6aUln?oc=5"
   },
   {
-   "o": "WGAL",
-   "t": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYng3bWpUcVRzd1RmaEN2a2NyYURLbktsenhiMXladWlpdzZUZ1RHR0ZGSkdCZTI5NEhNZ3N5YXpsYnRLdG8zSjRvcmcwMGlodFQ5Q0M4ckVWOENEYVpSZkFpbzhzS3RsNDh4MHUyVGxwc3gxVVFVbEFVQUlvcVVMRHJkTlVGX2YyNVV5QmNJTVUxV3pjVVlEaUQ4a1BESkhPWng2WXdsaDFNQ1hLZHhEMEZCd1FYeldFbFBEdUtEOFVqOV9ienF4cDBLS3dXdw?oc=5"
+   "o": "Investing.com UK",
+   "t": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXBxYXpnWnFMNzN6ZEZVaG9OaWhGaGo1c1g2MzZGTkpqY3Jya090cjVjMkN2NHRQYzAwd0NvcHJHSmFnZy1PU3BRT1d6NWVKQjBXYXd6RUJPclM5a2VQSnMtejdZcHAyYzFTU2pqNnZoT0g0cnZNemVqVEo4eU82WlhnSFlXMVNYQWRYTm1BSnppbHRzTTMtNg?oc=5"
   },
   {
-   "o": "WCVB",
-   "t": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbjVWR0g2cTJUTjhVcnExVHg2R1lnWjJwbVNqWEtBZ1RNSmswNFhoSk4yQUFRa3haZXZCNjRaeUVZWHFFLU5YNTFPSDNJaGlDQWhTWE9SZGg4dGJPeDBET0stZlVDbGduWmdmUTJBUGhZdXh4VnZNSmdoZ1hXSHA2UllEaTlJaThuRmNZRm9SbHpGRVNTUGRweGotS01kVFI5ZlhMbElzWF8xNGFKQWRBV0w3S3hfTUxQRnFxc2pERE9jakJwRk9jZHUtQUtRZw?oc=5"
+   "o": "Investing.com",
+   "t": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDlaLWZwbVFMV1V5SDNQSGowTW5kME9WdG0xaDJsbFlydXlSS3hKN0hrakxhTXFQRVhkdDA5aU94LWc4Q1hnZUF4S1o2Y2FSWVhGT19nZDlsaU9hZUVuVThKT0xybVo1dU9YMl95SlJuMXYzZnh0MFFGcjJhc2pDWmJWXzVwZEROUGtTZkZPVkpOZUNpODRYUUtB?oc=5"
   },
   {
-   "o": "WLWT",
-   "t": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNlZ6SXhaS09VczZJU205VVNoaDNsQXBxMFVRelM4ckZzLWc5eVVLZFNheE1XZWhIU3VLdF9BbDNncE16TTR2RXpzY2RXSUhPWE1mTEFueE1zZWtUWEJIWWVJNnYtS1Zoa3RjcWFZcnR6X2x4ZmdxOF84S0VwVzRqTmNINTlPUzQzcnFESzNoVnhhVVM1aVVrbmtUYTZJYTRkYjF0ckhRczU3ZHIyM0d3Y2t5R0N1MXcwRk1WbjY3UE56MHZKMHNpcUlIbXAwZw?oc=5"
+   "o": "Investing.com India",
+   "t": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUU5hZGtpVnFOMUlFLWdfeVNWUlVEUmpuZnF3eThsOVozc0F1WTZVaC1KZ0pOWXM2QV9zNjRyMUlPZEZGRkJlcHN6S05RZlo3U2R0U2IxcVlNNU5FYkZLMXY3X3RTTlVQMUw5NU5UMFF5WFExSzZHUGR0cmNpbndVOEQtY0lXa29TdEs4SDZhV3Iwd3JtWm9zVQ?oc=5"
   },
   {
-   "o": "KOCO",
-   "t": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQzZ2TlJNSmN6Y29iWkladFZXcmNGMVBCLWJzaDV2YmpZNUZqUlFLSzg1allqVzNCcnlybUo4Yjg5dURCOUk3ZjNETENrNUJQX3ZkZkVlMjlLamRLQ3huOW5mWElEanNBVGdHQk82RFZ0dmdram9OM2NibnBBUW0wSlNqaGM4OHJzdUtiT2h2UnNnY0pYN0U4M2UtaDJ1OUcyQUtaaEFtMzIyUXVGZWpRcjNQSG1jdGx6X2xlVlltN3M5bk5zeU43RUF3Wm5Rdw?oc=5"
+   "o": "Investing.com Canada",
+   "t": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0ItX2F3NDEyOTliQ3JXS1AtQV9HQ3ZBY21LM25uSzNGNl9HNmNfVEFWS2dQanpvMzhGbmVSLXpUSWoyaVBFc0J0bDkzaXphQnQzVERaNUp2Y1g5bzFub21aRmNNcVJBODlZQ1dLWkQ3LVE5Rlk5bk1BX0ZldWlJZGZRTHZIajZjclpjRThsNDlTRE5JNHY0Ng?oc=5"
   },
   {
-   "o": "Patch",
-   "t": "Living Desert Zoo Names Chris ﻿Pfefferkorn As Next President and CEO",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZktNeGh1REdUTEFBUVNMUGRueURGWjFqNkxWcjBXOV81SDdCNWxBRnBmLVJYY24wQl9wOFdfVUhaa3BwQnBHUGR0dXMzWWFtM2JhRmZCYlJqVmtmMzJEbzE4aVRsRXRZMk0ycVE4WGtFclFoNWw5NU45dHZ2bkp3TlVHRXpfMnFGYzJTVnRnN0NTc3RNWFdtdDNsQmdVTVEtdmfSAbwBQVVfeXFMTVRPcFJWSC1NalA2V0FMbGl4eEhoaFcxd0YzMlNLeGlNUDlDQ3JBdW9lRC0yeVFZWDNJUTk0UmViNHdjcVJtWDBMSDJTT2gzS0JWbUZzall4ZzdjUkR1c1V1MXNHN29sWW16anh4U3l4Vm5HVHlWSUlZOE9wNFc2djNCdGhrVnBWQ3FnbE11V1RsZEJJa1h0S2FDNm0tcTd3MkhVQlQ3Nkt5UWtzNmNoLVUwTHVXb0czaEM3aE4?oc=5"
+   "o": "Investing.com Nigeria",
+   "t": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUE5ZXZfWnZFb0psU1BEZW5rMVJZQ1BmQnYzbDdYbjNseWRGVzhHcEMwYWNzYTlTSEJURTdueE1UQnFzUU9uemZVTHVwV1p6azE3azh3TVlaY3gxY283SlI2Q0g5ZnVhUGxMUV9lc3cxRWxCSGx1LXFrSEFFa083T0NEdEs2bndieE4xUl8xelJVdFpV?oc=5"
   },
   {
-   "o": "WTAE",
-   "t": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRFRobHNEUnNXeXBqTmk5dDNJdV8xM29VUEJZWVpvN1I1ZDRSaEdCb2lsYkh3WjhZS1dfZ2o5bV9nNnlza2o3OTNuNHFlaEV3cUJ3VmxVME1pVlIxMmEya3lyUVE5dmlJbGNoQzVMY3BBeGNGYnlZTnRwaDlyM05BN0JHSmtqa0hrNkFSUXo1bzA3eDhBYXV0TWNDb0RvbkcxTzhvVWM3WTQzdksxSUo0enYxdU5Qc0dkVUFOeURQeTdCZ3p3UEliSXR6VGE3dw?oc=5"
+   "o": "FXStreet",
+   "t": "Silver Price Forecast: XAG/USD jumps to near $45.85 in countdown to Fed’s policy",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczRJWWxqYXNJak1mZGF2dzA2V1N5UDZWc1NvQU1YVE9vLTlYdE4zM1JESTdwLV84U0NJekg5Q3ptUDdzYXFjc245YUVCYWxmbXJxMXN6NmtOZFBNTUhVeDJ4XzNIOENVNHBPbmVneDFrVE13SmlNSy1KYmZuTEZKcmtaMkZ5TVJHRkdoZEtQMmI2ejJOU2JKaUZnaC1icWdHQnFmMWlEaGFKTnczS3VCbkhUX0Ruei13cHBJ?oc=5"
   },
   {
-   "o": "khbs",
-   "t": "President Trump wants the Fed to cut interest rates. Here's why mortgage rates could rise instead",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWXcwQUJ6dmc0Q0NDNXFSME5YRU1ya2xXSEF2Q1UzQWwwVGY4TE9VNnVIeEVoSVZfRm1LN2RGZ0ZvOUdWZmlMWlpuUEJlSzdVQ1hmRWZrOFRzcDJBclNjUjMyejhnM2xaaU83aGZqcXB6U0Q3SW5MTzNxWnQ3cnp3TE5SWVhqNFRuODE3OWZNY2lxajRjcUhCT1ROMTZaS0o5ZXdFRS0yOWhnTkFLQUlRWm9jUFN3eTMtT2ZHTjBFNTZPMFR2Y2V1TGtzZGg1Rnoz?oc=5"
+   "o": "شبكة تواصل الإخبارية",
+   "t": "Silver Price Forecast: XAG/USD jumps to near $45.85 in countdown to Fed’s policy | FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4d1FOLXAyUlY1NUZTZGRDSElGRzdCQ21iUWRtVG9GUFZGMzdWQ29lUnRqR2ZYR29jS2Y0emQwel9Mc3ZVazh2N2JsLUFEN09ra05r?oc=5"
   },
   {
-   "o": "WBAL News Radio",
-   "t": "President Trump wants the Fed to cut interest rates. Here’s why mortgage rates could rise instead",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbUV6ZFZXa2Z3Ny1DN0tqVld2SE5MeF90RERoTEVDLTA0c2VtR08wTTRaMGZlMmJqY0xFVjRzRERBbnAtazl4SjJrNkhiUkNVY0RyTFdMWHZkdGhlMThPUHNMMWU5cF9zQy1nWlVpMm1CWnIzQWFNUFotY2w1Vjl5QmZ1YWRLUHBuVGJIak50cjR3WVY1RUoyOWFBYmNNRXFVV3RkS2d2YlNTUno5ZzV1TUZpUHRIV0E?oc=5"
+   "o": "TradingPedia",
+   "t": "Silver Rebounds Toward $46 as Traders Brace for Fed Decision",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmxFekpmUl9LU0tYRTFoWVVQZm1PM3ZwTzEzYUFJUHpxbThNem82cjZKajZ0Qk5JVnJsb3NVaHlueUV1azNOUDJFSnI2bElxRHdVZ21rc1M4RUtma2lYWVJrS0VTeDlHQmRHWW5RWm5PSjlVUjZNZDh2NHQwSUZ6VGhLU1lwUThUS1AzMXVyQmF6dFhqTkp0OVo5d2RjTmRPcFE?oc=5"
   }
  ],
  "en_espanol": [],
