@@ -1,88 +1,78 @@
 {
- "ts": "2026-12-08T10:35:47+01:00",
+ "ts": "2026-12-08T11:02:28+01:00",
  "fichas": [
-  "inflacion",
-  "unido",
-  "navidad",
-  "reino"
+  "merger",
+  "tesla",
+  "spacex",
+  "musk"
  ],
  "medios": 12,
- "normal": 0,
- "red": "investing",
- "titular": "La inflación en los supermercados del Reino Unido sube al 3,2% antes de Navidad",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-los-supermercados-del-reino-unido-sube-al-32-antes-de-navidad-93CH-3956818",
+ "normal": 1.7,
+ "titular": "Anthony Pompliano Says Elon Musk's Absence From Negotiating Table May Have Doomed Tesla-SpaceX Merger—ARK",
+ "medio": "Benzinga",
+ "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPOEpwcmZFRHZ0dnUyUk8xS3B0cHlWMEdUS3JGbmdmc2NJa25DRVIxUVpJMWh3N2xZM2pWQTF2WlFhY2NxZ2NuTnBDSEpEWTBHMFRVa0xFcG9qUklpZ2tSaVExUjllZ0t0aEQ2V3ZCTjNTdlFpNUhiWUhUTlpHZWt2Zk95Y2xIdHQzSEZmZDZKS3U1WnNvaDlPVFFoRHNHLTRlUnI3M3ppbmNfRGFwS1FybV9xRTR0czliMENRUEhiR05ZX1JUc2F0NUcwckYzdWhhR0xNU1VOY2Q4OE1tRmxqbWdNSjFPMmVWMjkwbUZCVXdETk1xRWRZa0JGZGVPM0ZTbDcydG1zb3NVS0lUWTJVakVTSm1TTzItZ0IzV2d2UDRVeG9VTy1pek55MURiWWVFd2M4anpZWU9LS2xCSDZLbHVwWGY?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "La inflación en los supermercados del Reino Unido sube al 3,2% antes de Navidad",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-los-supermercados-del-reino-unido-sube-al-32-antes-de-navidad-93CH-3956818"
+   "o": "Technology Org",
+   "t": "Tesla Stock Falls as SpaceX Merger Talks End",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXBIa25oa2JoZGVTT04zOVFjS01MMEVIWURxZ3RxY2FLV1ltMmt6Vjg1WUF4eUtJRlg0bVZyQWh6ZGFwR1o0ZFlmOUNlUWdaajhqS1lyVjNFcW9UcnI3X0lYTDF1dEtzbHEyRGhyNFhpR1U5bUFUQnMyM1h4UkhDMWF3ZnVzemw1X0d6bjhTSEZkZkdIRHJpVmhfM2lpdw?oc=5"
   },
   {
-   "o": "The Economic Times",
-   "t": "Fed set to raise interest rates again as inflation concerns intensify",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQajB0dThNODFSclpmcW5FNkxCSWxjT1JQSnFLWGh0ZVJlbjAzRmFQbUdFcEFTR05nRU5hc0doTzRXc0NJUmxmdkxJMWxyODh1TlNEb21lV29leGhWaXRTbEJHbDliY1luc1lxNjJBU25FbUJHdFprSy1faW5RcVhmdy01Z2hmZFFITWd3SlEyZmVWU2FNU2VnTkNJTldzUnoxemo2QUloejZMNXM5MUlKWmE0QnBsdkQ3SFBDZU8zTmE5bDVtTlVoZmJrc1lUd2RtbkVaTk0yLW4tbUhoWnlTNFYya2NHUHZUbXI40gHkAUFVX3lxTE1lSjRqSFNuZGlEN1ZpczkyRklqNXo3ZGpieDdfRTk4RkNjZFlORWo2WUdrM1VoR2pCd19VX1NPc2lFLWNXRmdIUFVBVU9EY01BdXpodnlBWUF5a3VNTEd0TDJTMlNsN1pXWm1IWWttX1dwb2d0MDlmb1I2dkUwVFRDY1ZRN2hzanJ0SVFKYzRSZ2Y4VGJEUnliV3VYc1NsZ1hlMUp1bFZiWk9NS1E1UjExNDZ4a0RKQVdRWTR2YnZzY1RYekhsbHo5ckcwV3ZlQUNiQzlLSU4tc1J5Q0lMWEM4dHZXZw?oc=5"
+   "o": "FXLeaders",
+   "t": "Tesla Suffers Double-Digit Sell-Off After Calling Off Blockbuster SpaceX Merger Talks",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQVFURnVzcllMOEQ2NHA4aWdXR2trZ21pSGZlSGMyS1J1a3NSMGZ0U0ktYXZfT3JKLTk0SUo2RTZ4V2JvTVcxalA3dzRGQ3NhOTNaNW5ISGpFdUFZcmRCaTRUbzREUnNRZ3ZMWGJtbUxoNElrc29tYUhrUTVrMjdGbXlmSjR1cnp5eUtOOTJ6MS1PN2ZMSDRKMnNuTUlLTVNUME9tNWt2Rl9qMzRnRGNGYjlMeHFyNkFyWmVsQnhvN3ItSHhiV0tj?oc=5"
   },
   {
-   "o": "The Economic Times",
-   "t": "Fed set to raise interest rates again as inflation concerns intensify",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVGY3U0NYbXZDOWV3c1pEQW80N19lb1VtUG53UUI0Q0FNclNocnI4ODUyam1HMGxvQnNsRmkwTDZIT0tnRk9IbVo3d1V1Q0tOM05IRHdBUkQ0M0IxdXppdUMtQU05T2VURWd4WlVwOEtuYmljREwyRlBZaFNiZENLUzl6UVpLT0hIMExkaFZLQ1lrOUJoSG5OSXVjSWNNWGt5cnZlNmlvOGhJZTI1X2tmbkNxV1drbnROTWdiSVo3dlNRZUZqQnpPQ25lRWRTUmZ6UXFHUVJEN2hoaHA4V1Z30gHkAUFVX3lxTE1lSjRqSFNuZGlEN1ZpczkyRklqNXo3ZGpieDdfRTk4RkNjZFlORWo2WUdrM1VoR2pCd19VX1NPc2lFLWNXRmdIUFVBVU9EY01BdXpodnlBWUF5a3VNTEd0TDJTMlNsN1pXWm1IWWttX1dwb2d0MDlmb1I2dkUwVFRDY1ZRN2hzanJ0SVFKYzRSZ2Y4VGJEUnliV3VYc1NsZ1hlMUp1bFZiWk9NS1E1UjExNDZ4a0RKQVdRWTR2YnZzY1RYekhsbHo5ckcwV3ZlQUNiQzlLSU4tc1J5Q0lMWEM4dHZXZw?oc=5"
+   "o": "Benzinga",
+   "t": "Anthony Pompliano Says Elon Musk's Absence From Negotiating Table May Have Doomed Tesla-SpaceX Merger—ARK",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPOEpwcmZFRHZ0dnUyUk8xS3B0cHlWMEdUS3JGbmdmc2NJa25DRVIxUVpJMWh3N2xZM2pWQTF2WlFhY2NxZ2NuTnBDSEpEWTBHMFRVa0xFcG9qUklpZ2tSaVExUjllZ0t0aEQ2V3ZCTjNTdlFpNUhiWUhUTlpHZWt2Zk95Y2xIdHQzSEZmZDZKS3U1WnNvaDlPVFFoRHNHLTRlUnI3M3ppbmNfRGFwS1FybV9xRTR0czliMENRUEhiR05ZX1JUc2F0NUcwckYzdWhhR0xNU1VOY2Q4OE1tRmxqbWdNSjFPMmVWMjkwbUZCVXdETk1xRWRZa0JGZGVPM0ZTbDcydG1zb3NVS0lUWTJVakVTSm1TTzItZ0IzV2d2UDRVeG9VTy1pek55MURiWWVFd2M4anpZWU9LS2xCSDZLbHVwWGY?oc=5"
   },
   {
-   "o": "Canal Sur",
-   "t": "De Cos se compromete a luchar con contundencia contra la inflación en la economía europea",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSUQwaEJ5c3NDQzRvR0Raa1FFNE9ZX1NTVkZBc0VZSnBBbWRySUZrVXMzcFdhRG1PRlppNVBOZjRFVl9RYXpNUl83RE1Qd1BwZl9mYUtxRUtQeUd0WmpHMWlYZWZJTG9paVV5QW4wWUpNOEpXU1R0TndRVFFJWXRNai1td2xTZEx0cjhxaGtJTDRmZ2FPNzItU0oxSnVYaVFv?oc=5"
+   "o": "36Kr",
+   "t": "Elon Musk's Century-Defining Merger Collapsed: How His Own Team Led to Its Demise",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FMUcxRmcyN1ZGX2drVnQxMk8yaFYxNHBncDJTSlhBczduSTFwTGx3dDdwRmVwVHFacnk2SElhV09iYTBlRTB1c1Juc0ltaUs5SkFJ?oc=5"
   },
   {
-   "o": "www.tokenpost.com",
-   "t": "JPMorgan Sees Fed Prioritizing Inflation Until Unemployment Tops 4.5%",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iS3VIbFlFekpfUGVhNUV4Zm9LenVrdmRMQlBVLV9peW1ad0Z1TVFCSlpLaGFLc19Jc3ZteDREUEU0OTZuRWlWaWxOZlBkVmI0R1V3RHM1OU12TjA?oc=5"
+   "o": "매일경제",
+   "t": "As Tesla's Valuation Bubble Deflates, Merger Prospects Stay Alive",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1COVFiQmdxMTJBNUNXTTV5T2JxN0w5UklUQ3ZNM2k2OXlnNTB4eGRMT0ZsTmdXNXR3YWNvdUotXzNNdngxZmpUbzFZbXF5TUE?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Gold steady ahead of Fed rate call, US inflation data",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGZJTmVad0xmd2tIeHFOVGs1cjRVTzd5RnJsZHU0TWNZUG43cG5hMW43R1NYNWROQ2pJUTliQWFoZ3JIOEZDRExNb2M0NFlObW5yWjhnUmozYVRrc3U2dmctTE5ydEhQd2s1LVZLcmlMNWtjUENCdUxabWxnR2lNZGo5YkRKZmhJVEUwMEoyV184Z2xNZWYtQklCQVV0SkU0b21xZkN1Y2ZtRVQ3bFNHUGpDcEoxaHVZWUJ5V295OA?oc=5"
+   "o": "KeepTrack",
+   "t": "Tesla and SpaceX Call Off Merger Talks",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NRFA5VGhiaWFSRVNTNEI3UjRGUmdSSFFET2xIMjRGTkg4dDJ4WThGVmRYeUY0WlhTX0JpczBKRzVYM1dXSEhKU29ZMDNoOG8zRFFfVkZSN1I5eDRURWYxWFA1OHhDNDQ?oc=5"
   },
   {
-   "o": "La Propuesta Digital",
-   "t": "Canasta familiar llega a RD$50,503.64 en noviembre, mientras inflación retorna al rango meta",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOV9YN3RsWVZnT2ZBd0RxS211eWlObFlBSEpBRk45NGhrRmpNZmxjYlhycGE0WUlFZGZwd0tLY0RwcGxGMllHd2lmeG5TWmlDeUNvblljYk1jbUpSZFVFZ2VRVmFYUG13YnF3bnlpRVREQlc3WldibWNWYl8zMXN0eHRxV2hDRWd4VjRJOVZ6Qms5MXpULWVNZGNiMUlsX0NIc3RrOXpSX01EckRpS29YOEhtRW9rZTlNVVZR?oc=5"
+   "o": "SBS 뉴스",
+   "t": "Why Musk, Holding 80% of Voting Rights, Couldn't Merge Them... Tesla-SpaceX Merger Falls Through",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44dWZFT1U2Qy1KZDhFSlR5Q2V2WG1EeWJYTlg1a0NwdmV2Y2lMdGpjWlpXbGptcmdVVGt6S2dSUjNzeUJFbmx1VkM5aTlDQW9OSFRyZ0VtS0YzVzQtTVVvYjI1N1YyWG1xczBhYjB30gFmQVVfeXFMT0VEaXFzRUlJS25sRmowanhlekRNdFJ3bXpodnlmSnVoeWxRdl8tQXU3YkM4REl1T0xONlZUczNhQXh4Vy1vWGtrSWhwYTRCUVJ5cU5sOC0tZXhSb1BzSzNCVWNVcy1n?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "US CPI Preview: Will Inflation Tip the Scales on a Fed Rate Hike Next Month?",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZXhCSUF0MjV2NzgxeHpLZ0pDRm51a1VhRWNJN3NGa1ZVdUNrenhxRDFYeFdQaHZqLVlUN3BUQ1VOVThVN19YQTE2VTBoZmRXQ3lVNmZfZHBRNTg1WXQ3YnhqdTRhNERMdHVLb2lodzFTcnd6bEZfSlpBY1V0Z0JXb2NWTG9OWGRrR2k2V25xUjBaR216WlZzZDd0LW0yM04zNm9BSUl5RS1WYWhoZjZTQ1hiZmxZam9kRkYw?oc=5"
+   "o": "Hypebeast",
+   "t": "Tesla and SpaceX Call Off Merger Talks Over Valuation Disagreements",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV0RPU0ctQ1Y0VU5vTWVxS25LSXBZWUo0Y2UtdDlscXBXZV9laGJqeGtXYnhweHFacldHNF9WNjM1N0NndDZpeGw1dzhPbWJzTnpTZFl4VEdJQWdHRXNNTjMyVFdjMXRWQmFuNUNnOWY1RDY4MjZ6WDdybExkNXVHcHZKM1JQSnlmdU9pZFFFRWtmTGxTYk01Z3JFRjdwMUt4Wml1Uzdn?oc=5"
   },
   {
-   "o": "FOX 2 Detroit",
-   "t": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFpyRU9NZ3RWeDlySEtpTnFxMTNHUVo5OWNYamV2STQ5WndEQjFIZHRRT0hDMDhTN01FMF9WOFRicDBkeU11X3BtLUxIXzFaQmRadTl1aFZyR0V0VDhUWVBKN2dvQ2t0QmszbC1zR0lPX0Juc1luSEVZdnJnWlMwX3RHN0xSNUR2T0NpNzJ5Q3Y5akxwUTlWM0wzLUhsR3AyakVkM3Q4NG9RZk81RWc?oc=5"
+   "o": "The Region",
+   "t": "HPB Completes €15 Million Croatia Banka Acquisition and Merger",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzl0Q19fdHVzWDRTSnN6MnlTMEMzQjV6SURwZlpSbEhJelVhak5UaTlneHZrVEZTcHVvTW5ITWRBdEJyQTlLeFZLeU5yd01IamZyZl9Hc2RDY2xZaVVrY2hNd3RxU0tpUVlmRnFZeU84QVd4SDhTOWNHUE9EdENLc1Nub1RWZE9HLTF0VnItM2N5M1hucTNxekhaY1NYMXY2b0VF?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "RBA Hits Pause, But Inflation Battle Is Far From Over",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-08/insight-with-haslinda-amin-12-8-2026-video"
+   "o": "The European Sting",
+   "t": "Commission adopts new EU Merger Guidelines",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDZEZFFSV3FGZWh1UE5MTDVFbXFlcVllcm55X2VleWR4QzMwZkhCbElLUHNtSHZLRlUtQWNtMGNNbFhNQ3BVRGpjaVVTbWw2YjBJS0djOEtUYllLRFY3cTUwVUtBX1BidzFFVlNJM180WThFR0lhcFdqQU5BRDRPMlBId2REanM?oc=5"
   },
   {
-   "o": "LiveNOW from FOX",
-   "t": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGcyZ3hrWENHNTRZQktQUUtaZG40Nzc0V0l3YjN5dzN5RmphamNLdUR3SzFIeDNCZ01QVnAtN2kzZzhReFhnV3lZMTNQVnBvZzA3UDVnT0dsUHRVWW02dG5yYmFUUGRKcU9QTXFpdnZPMExzQ0tfZWg2TkpIVEw0ME5MaWs0YjU0cjFJV29vUWJFaWNNblp3NXFOV3ZEVHphVHpTb1lZQXFKTWZB?oc=5"
+   "o": "People.com",
+   "t": "Potential 11-Figure Deal for Elon Musk Falls Through After SpaceX and Tesla Merger Scrapped",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGctNWMxTUgydmwyaE5XaDlwX21LbGtYUUwyNnRLb2NxVUJIbHRTam1IMjJ1am96VTNSLW1oQUFReFRTRW1XeTFtNHMwV2JIaERRbGZCSlRwSk4xMmlGYzcxMFYyRmpvRDBKOTdydEJpalJJQWh3aGhFNmRPTEVxcExqdVEydE1ZTE9HNGhDYVJYR04wblhaaWxQYlJxLVV4Z3kxMzg2RzNZYkg2N0c1QVUzcVh3eEhwcW1F?oc=5"
   },
   {
-   "o": "Breitbart News",
-   "t": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzNhMEYwYWFDUzUxYTFvRUUtLUpZMXItZ001dDY0VXYyZjladERxLXEzQUFsazNSZ1N0aS1wbVJwZ0lvN1Y5WjN1dmpkeVV4S0xSWFhDYlFWV0xxOEo0YWdleTZSSGJSOTBrQzJNX3hEY3E5RzJCSlJiZ2pyTE9Db2hTX3ZYOXZVVVZ1QnE5Q1p3ODlMV0tNcVJYYlc5VVdzSVFoZkZjeFg0ZnRicUtKS1FrQQ?oc=5"
+   "o": "شبكة تواصل الإخبارية",
+   "t": "Potential 11-Figure Deal for Elon Musk Falls Through After SpaceX and Tesla Merger Scrapped",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96V2EwRndVcVlaNVZfVEZ6Zkd5VVRLNXpxNjFXam1UMkhyU0Qtb1lvVkJPc3pyOUxpV25UbElKd1NyRGNZMHR1T295Vm9tb0I4UFVv?oc=5"
   }
  ],
- "en_espanol": [
-  "La inflación en los supermercados del Reino Unido sube al 3,2% antes de Navidad",
-  "De Cos se compromete a luchar con contundencia contra la inflación en la economía europea",
-  "Canasta familiar llega a RD$50,503.64 en noviembre, mientras inflación retorna al rango meta"
- ],
- "investing": [
-  {
-   "t": "La inflación en los supermercados del Reino Unido sube al 3,2% antes de Navidad",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-los-supermercados-del-reino-unido-sube-al-32-antes-de-navidad-93CH-3956818"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
