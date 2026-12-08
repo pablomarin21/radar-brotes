@@ -1,78 +1,83 @@
 {
- "ts": "2026-12-08T08:53:35+01:00",
+ "ts": "2026-12-08T09:19:33+01:00",
  "fichas": [
-  "silver",
-  "fed",
-  "ahead",
-  "reclaims"
+  "bce",
+  "lane"
  ],
- "medios": 12,
- "normal": 3.7,
- "titular": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
- "medio": "Investing.com",
- "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDlaLWZwbVFMV1V5SDNQSGowTW5kME9WdG0xaDJsbFlydXlSS3hKN0hrakxhTXFQRVhkdDA5aU94LWc4Q1hnZUF4S1o2Y2FSWVhGT19nZDlsaU9hZUVuVThKT0xybVo1dU9YMl95SlJuMXYzZnh0MFFGcjJhc2pDWmJWXzVwZEROUGtTZkZPVkpOZUNpODRYUUtB?oc=5",
+ "medios": 15,
+ "normal": 1.3,
+ "titular": "Lane, del BCE: El crecimiento de la eurozona continuará, pero a un ritmo moderado",
+ "medio": "www.tmgm.com",
+ "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVHZ3YTVWVU5ZaHZBaWN2eW9ZeUxxbkJfeXc1OV94OUZsLUZibW94aVRpUW10N2Z1djNITlpIQVFvb19vOGtEYXJjR0VLSmx6WTItV1FTS25YRkllNlB1aHNLN2VKOU54QnhZYnQ2b2lCdkhDcE5xakRWaDB1ci00M1Z2SlZ5aklOaklJX2Zjek9ocXFSX1RTSnhFYTQ4aXI1ekVlQUV2ZF9LeEFMMkZrbzZQUEd6RHBFUDI4X3ZmRWljWUZk?oc=5",
  "titulares": [
   {
-   "o": "Analytics Insight",
-   "t": "Silver Prices Today: White Metal Rises 1% as Investors Watch Fed Move",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXy1PeWw1b1hNdGVZSU80ajJNcE1mTjZYZEFZcTNkVTV6N1JrRWNVQm5aSGpHQjhzcHpNb3NCU3FxSlBGSklFdVNFU1lkR3lkNXh5QkdldTZONnFGSHJXREd6QU5JcWFOcHBBZFNxSG9iSVVvbUMyNlFsamV4NkZDRTE2MXJ0eHgzZ1Rzd3VnTVZsQzdKeTQtMk9sTDhPdVB2UlM2aEp1Tm9qbnpxQU9JS0VVQmxtQzBaSnpn0gHIAUFVX3lxTFBJMi1JSThnTDR6RkdRZE5LM2IyWU5TRllfNzVaQnRMandDcVhDTzhzVk5fV0pwOV9XTDg3djl2ajViaGpaQjJPeDgyNHdYUmRlN3YxVWNfMnAzSEpDZGhlUklFa3I0aFZTNG5obnllZWk1UTF4T3pvYmlMVHk3aEF1QkxCemZCMnRpcmtYRDNmRUJHSTV0d3pRVmtzR1RyelNDWnp4T21YODBDYmRwYUExSmZkcngtTUFUN2szSGcxN1l4eGxUOWVf?oc=5"
+   "o": "www.adn40.mx",
+   "t": "Agenda prospectiva: Operativo Basílica 2026 por el día de la Virgen de Guadalupe, BCE y temas clave",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQb1o2SnJhNmVhWU9rdTc3V1ZCUzVCR3hwLU51d0dqbV9UTldoay00QU5VVk5uX1k0d3d2WDdlMnJubVFmbGZJWElYWEd6ZlJsMXJoaHZ0VmNpUkV4dnlqQ1FqSG5ZcUhJUklMZ2R5eDVKX1BVVG1JSWZSbWNOOUtjaHplVjhSeUZPRktGdmpaMFZMWm91VTZ2UXNiQTdyTEZvUTJvaFppMFFDX1NOTUlrNXpqLUJENjFUaG45X0t3VVg3T01HT1hMemMyUXVSTWRDOG9XQXZVMzE?oc=5"
   },
   {
-   "o": "Dailyhunt",
-   "t": "Silver Prices Today: White Metal Rises 1% as Investors Watch Fed Move",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQOFN0OHJlVTFjQ3R3alpUVExQZFhRbE02V3pxN05WSWFGZlBQa3dkZHFKbkZ6RTZGYzlUaTc0MVNSc29ta0tkQVk3dHc2Ykd1NjBvSUVTLTNhdWlyQnVpX3RSZE1fTW02RTM4Ml9BUVhOaElBRUhPTk1na3cyUWZEaEZrMmtrQzZranVnbjRfVzkzNnE1VFNwYkFKV3Z3ZVh2aE5weXNWd0FfSUdDSzQwbkVJM3lMX0tUak9NVDdLYXh4blpJaTVjYTFkTGNCOVNROHVXbGdXc25Ha3VESUhwM0NlTVIxeThXYjVHX0pQeXFwbTQ?oc=5"
+   "o": "Morningstar",
+   "t": "Will the ECB Raise Interest Rates Again in 2027?",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLUdaVmtPdk1XeWpKTjg5UmNUV2xETHFYRWNrUHI4bU9nYzRXalYwczBsalFPZzRqUzlOemV2ak9udUYzWjVIemg5bHUtdGJ0c0M2RnhPR0o4aUFTWXhudVpLSXVmQXVMSmZORFU2MnhhLWw3QUh0SjFBdEM3NzlJenlnQ1ctTDZ4X0ZqTEVR?oc=5"
   },
   {
-   "o": "theopenpress.in",
-   "t": "Gold and Silver Prices Live Update December 2026: Gold Pauses Near Two-Week High Ahead of US Fed Decision",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFFleEpJVVpfWTV6SjFHNWx1LTBTMENTTkwydG5HV0VfVXNuM1FnellUMEhKZjltc09obGUxRU01OEo3eFlxS0VGR1dHU1dyMExZLXNaUVFVdXdKd21HTVNiaVIwVFZ0SU1GS0YwREp0UktONTJpMUYyVzlFSmoxTFc1M1c?oc=5"
+   "o": "Crisis Monitor",
+   "t": "ECB’s new leaders face twin threats: hackers and debt",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdk95aEpzLTJ5bzVwUHVFcXdvNXR4dkRRaUtZbGh2Ti1KZE1oU0tYVkRWd3VBX3VJdFdKSmRVLVZheGpXRVNXMUNtRFRTaW9TdUhNc1pGY2NibzZUSERKMkdSSkpwek1pWTFaZ1dfZ1d6cVlXc1dpbkFRc01sWU16a3N1SGJNcnB3?oc=5"
   },
   {
-   "o": "Business Today",
-   "t": "Gold At $3,830, Silver At $50? Anuj Gupta Decodes Key Levels Ahead Of Fed Meet",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWFQ5emJPb1kzSU5fNGFiTGZETXJhbTlyLVVhTmFoby1mWGExUFg5UmJtNnZBdkMyQkF1SnRTcml0M0VsSUc4MUJWNE1tSmg1SWowemxBaGVjVy1ld21LMGRaaWxYYi1qQ0x1WGtFckJQbUtCYl9idmJzbnBFT1drVHB3TVRLYjAzTE1QNTlFWEY5bDhfVThONTFVeGlfRGZUcGR4NUxFbnNEWVlMOUxDSXpLSW5mZXVXOXRhOXpLTFdwcEo2MHZJZHpHSlhpcjNWY3lBNmtDUThFSUp5X1d6aUln?oc=5"
+   "o": "naiz:",
+   "t": "Reducir la inflación en plena crisis energética, el gran reto para Hernández de Cos en el BCE",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBYdkY3dzZJbDlsVFhrR1lyWlNuMXk2S1E0YUtJTzdGMzVRYlFhZE1SZUJVUEl1OHVrNFFGVVdWRmttMGctM0dtdFBBQXlZNk1Gd3U2cE9FMm5iREltbWRRRmY1ZnhWV2hFcDYzUDRwWjJTMWdmQ1NpZjg4enYybU9IVjZvQ19fc3lJd1VwV3Q2SUZybGhBeUV6MU02ZmhKQ00tYW9oeU5pbGFsMlRLaVU1aGVkbnU4LXlvVUJaWEg5UVRuS3FR0gHIAUFVX3lxTE53UUlEMUpfTGg5YU1rX0ZKSDJqcmk1b3pITnRzWW5YcDhWNDFMRTRRRS1uQXRaaFBueEZLUUZrYnY0azhYQ1FjckphcjktbVZ3QzNPZnA0TlhGeW5IRkRJeVdJWG9hR0UzTjE5OWhPTWw3bTkxcEZ1bHQzZTFuRGNyaFc2MU1PY2gwVGx2QTFDX0pmTkJFVzhsWGxBRzFkU29KM0VQQ3dLODBVTGNpSGF2NThUY3BFa3R2b3JtZVpJR0lNYlpYcTU4?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORXBxYXpnWnFMNzN6ZEZVaG9OaWhGaGo1c1g2MzZGTkpqY3Jya090cjVjMkN2NHRQYzAwd0NvcHJHSmFnZy1PU3BRT1d6NWVKQjBXYXd6RUJPclM5a2VQSnMtejdZcHAyYzFTU2pqNnZoT0g0cnZNemVqVEo4eU82WlhnSFlXMVNYQWRYTm1BSnppbHRzTTMtNg?oc=5"
+   "o": "naiz:",
+   "t": "Reducir la inflación en plena crisis energética, el gran reto para Hernández de Cos en el BCE",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcndoOTNRVzNJVjdvNFFkaW1TRUJtd0hKZVZ6SVU5djdmUUNqUWw2RHAwRGdSYlNYOFljZllVdHhYVXdLX0F2d015RElzNFVfNlQ5Q0x3QXRYSGZ2LVRQYVFtQy1DUENnd080ZXpxbEtRUzhHRzhyaUQyVmxjenpPcXc5YlAydGNKcDZubDJ2aWFFSmdVUy1RQmljVHFQOF9XNjZlWFNIR0hHLVliaDJraGJ6ZnBPbEdGWVNNZnl4Y3ozbkRkM0hn0gHIAUFVX3lxTE53UUlEMUpfTGg5YU1rX0ZKSDJqcmk1b3pITnRzWW5YcDhWNDFMRTRRRS1uQXRaaFBueEZLUUZrYnY0azhYQ1FjckphcjktbVZ3QzNPZnA0TlhGeW5IRkRJeVdJWG9hR0UzTjE5OWhPTWw3bTkxcEZ1bHQzZTFuRGNyaFc2MU1PY2gwVGx2QTFDX0pmTkJFVzhsWGxBRzFkU29KM0VQQ3dLODBVTGNpSGF2NThUY3BFa3R2b3JtZVpJR0lNYlpYcTU4?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDlaLWZwbVFMV1V5SDNQSGowTW5kME9WdG0xaDJsbFlydXlSS3hKN0hrakxhTXFQRVhkdDA5aU94LWc4Q1hnZUF4S1o2Y2FSWVhGT19nZDlsaU9hZUVuVThKT0xybVo1dU9YMl95SlJuMXYzZnh0MFFGcjJhc2pDWmJWXzVwZEROUGtTZkZPVkpOZUNpODRYUUtB?oc=5"
-  },
-  {
-   "o": "Investing.com India",
-   "t": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUU5hZGtpVnFOMUlFLWdfeVNWUlVEUmpuZnF3eThsOVozc0F1WTZVaC1KZ0pOWXM2QV9zNjRyMUlPZEZGRkJlcHN6S05RZlo3U2R0U2IxcVlNNU5FYkZLMXY3X3RTTlVQMUw5NU5UMFF5WFExSzZHUGR0cmNpbndVOEQtY0lXa29TdEs4SDZhV3Iwd3JtWm9zVQ?oc=5"
-  },
-  {
-   "o": "Investing.com Canada",
-   "t": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0ItX2F3NDEyOTliQ3JXS1AtQV9HQ3ZBY21LM25uSzNGNl9HNmNfVEFWS2dQanpvMzhGbmVSLXpUSWoyaVBFc0J0bDkzaXphQnQzVERaNUp2Y1g5bzFub21aRmNNcVJBODlZQ1dLWkQ3LVE5Rlk5bk1BX0ZldWlJZGZRTHZIajZjclpjRThsNDlTRE5JNHY0Ng?oc=5"
-  },
-  {
-   "o": "Investing.com Nigeria",
-   "t": "Silver Reclaims Its VC PMI Means Ahead of the Fed",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMUE5ZXZfWnZFb0psU1BEZW5rMVJZQ1BmQnYzbDdYbjNseWRGVzhHcEMwYWNzYTlTSEJURTdueE1UQnFzUU9uemZVTHVwV1p6azE3azh3TVlaY3gxY283SlI2Q0g5ZnVhUGxMUV9lc3cxRWxCSGx1LXFrSEFFa083T0NEdEs2bndieE4xUl8xelJVdFpV?oc=5"
+   "o": "Bloomberg.com",
+   "t": "ECB’s Lane Says Mélenchon Debt Cancelation Would Be ‘Disaster’",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeWJFMTRQcUNFZXFNUVZNQlEtdXFHYU1pNjk0WFp4VWRvTVlnYUdkOGU3aDNUTF9IQnpxWklKYkxfODI2U3pUTmRQVndVMEdaTTRXUmhXdnZ1TEE1ZVpQNlZRVTZzZnM0TG5XM0pVNzR5dDhLY1J0eGdMSkwzSE54TW03VWNsOTNDdG5NbEtkVVloeWx6dEZfTW9MN3NSTFBwdnJyZVl3dnVuNjJ2RUt1TA?oc=5"
   },
   {
    "o": "FXStreet",
-   "t": "Silver Price Forecast: XAG/USD jumps to near $45.85 in countdown to Fed’s policy",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczRJWWxqYXNJak1mZGF2dzA2V1N5UDZWc1NvQU1YVE9vLTlYdE4zM1JESTdwLV84U0NJekg5Q3ptUDdzYXFjc245YUVCYWxmbXJxMXN6NmtOZFBNTUhVeDJ4XzNIOENVNHBPbmVneDFrVE13SmlNSy1KYmZuTEZKcmtaMkZ5TVJHRkdoZEtQMmI2ejJOU2JKaUZnaC1icWdHQnFmMWlEaGFKTnczS3VCbkhUX0Ruei13cHBJ?oc=5"
+   "t": "ECB’s Lane: Eurozone growth to continue but at a moderate pace",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNkVOZVFBaUk0QU9YRkZhUk5sWmdsb0VpeDJ3QjVtTEd1NzUwdFJfYTczajNQNW1vOWxlR292Qkw3MEF5Z1g2eWFoQjVEdmZ2QTc3U1A2NEFMM28tVm42TGR4bGI4a2RXWDZzcUJGZTU3Nlp2eFpvanExcnVhYkRrNWFmZUdHdHRRLW1rRnN6X2h6YUEwOFVrYVBaMUlSN0hmUXJHSGdB?oc=5"
   },
   {
-   "o": "شبكة تواصل الإخبارية",
-   "t": "Silver Price Forecast: XAG/USD jumps to near $45.85 in countdown to Fed’s policy | FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4d1FOLXAyUlY1NUZTZGRDSElGRzdCQ21iUWRtVG9GUFZGMzdWQ29lUnRqR2ZYR29jS2Y0emQwel9Mc3ZVazh2N2JsLUFEN09ra05r?oc=5"
+   "o": "FXStreet",
+   "t": "BCE: El crecimiento de la Eurozona continuará, pero a un ritmo moderado",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbHI3cTFaREQ2emZaeFVjVXhfanN4MmVQamlSN3VMbE54UnVJSXI1TFpzd21iQm9XNDZyTmxLQUlyUnhVT3RPZTYzMGRsOTZmLU5VcDRHdlQwNGxYVVFENWhUYlNteTBFZjAycVJLYXRTTlNSeUFnZzd0cjJVR2ZDckZfa0NkcGRGY2tnVzB3WWstamJXaDYwR0VmZmFaVXVGVXhvOUE1c0g1d2tlNzZwWQ?oc=5"
   },
   {
-   "o": "TradingPedia",
-   "t": "Silver Rebounds Toward $46 as Traders Brace for Fed Decision",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmxFekpmUl9LU0tYRTFoWVVQZm1PM3ZwTzEzYUFJUHpxbThNem82cjZKajZ0Qk5JVnJsb3NVaHlueUV1azNOUDJFSnI2bElxRHdVZ21rc1M4RUtma2lYWVJrS0VTeDlHQmRHWW5RWm5PSjlVUjZNZDh2NHQwSUZ6VGhLU1lwUThUS1AzMXVyQmF6dFhqTkp0OVo5d2RjTmRPcFE?oc=5"
+   "o": "MarketScreener España",
+   "t": "El BCE solo ayudaría a Francia si cunde el pánico en el mercado, según Lane",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSjN4QmFPQTJTVDQ5WnRRSEJ5aWJfZzEtZG5jcWNGMzhlUFFLTzhWRVo1SE5mWGNCek9DTzNvOGJ3SGJ4TnhTcnhPSk9hc2dtMHNrY0hvekVzUENiTFN5QUtOeklqdXVjRWtEQ05yeFhqcUdZaUxiYlVFSDE4RzByM1BxUGdQRTVzYWhBYWs5ZGZIdHhTWDRnX28zeXJBRXAtQWVIbnYzWWVoLWtpcnZCam5vUUFXdkdxcnZ1VkJIVHRaVG01MFJFWFpR?oc=5"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "Ecb would only help France if market panics, Lane says",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMW1yS21ldTZ0blI4YnljY0xUXzlydXJmSlZ2WV9sREVIQUpycHAtNnBhQmVfeE9NUDlwR0FwdGV6UEM5bzg3OWdYUksxbFJRTmI0MnNIVy1hQ19EUnl2SzdWaEFLU0ZUd1NpMWpUbnpXc1dOTTg3V3JJYmJBeU1TRmNnTm4zOC1uYTlhN1FVQ1I0ZHI4ZElXZ3M3ekQ5UHV1cTY4WjNLUzY4Zw?oc=5"
+  },
+  {
+   "o": "Breakingthenews.net",
+   "t": "Lane says ECB may hike rates again in December",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON1d2X0ZzN1k4ZGxwNFBkeWRSSEtFaEczMHhOcl9PdUgxS1lhQWV0aFk0SUxWdUVrb3pMNnpaTWk1VlRqSW1uRnJVaDJ4Zk1oRjNycXpZM2lYb3VtNEV4SXlmc3RiaHl2QVpuVXNwajdVc1NpM1Q5QW5iWkFKSUd3OG5HR1V3WTZfTGlXRFBjRnhLQ0czbXc?oc=5"
+  },
+  {
+   "o": "www.tmgm.com",
+   "t": "Lane, del BCE: El crecimiento de la eurozona continuará, pero a un ritmo moderado",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVHZ3YTVWVU5ZaHZBaWN2eW9ZeUxxbkJfeXc1OV94OUZsLUZibW94aVRpUW10N2Z1djNITlpIQVFvb19vOGtEYXJjR0VLSmx6WTItV1FTS25YRkllNlB1aHNLN2VKOU54QnhZYnQ2b2lCdkhDcE5xakRWaDB1ci00M1Z2SlZ5aklOaklJX2Zjek9ocXFSX1RTSnhFYTQ4aXI1ekVlQUV2ZF9LeEFMMkZrbzZQUEd6RHBFUDI4X3ZmRWljWUZk?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Agenda prospectiva: Operativo Basílica 2026 por el día de la Virgen de Guadalupe, BCE y temas clave",
+  "BCE: El crecimiento de la Eurozona continuará, pero a un ritmo moderado",
+  "Lane, del BCE: El crecimiento de la eurozona continuará, pero a un ritmo moderado",
+  "El BCE solo ayudaría a Francia si cunde el pánico en el mercado, según Lane",
+  "El BCE, partidario de subir tipos, según el economista jefe"
+ ],
+ "investing": [],
+ "escalada": true
 }
