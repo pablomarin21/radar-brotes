@@ -1,82 +1,88 @@
 {
- "ts": "2026-12-08T10:02:35+01:00",
+ "ts": "2026-12-08T10:35:47+01:00",
  "fichas": [
-  "ibex",
-  "fed"
+  "inflacion",
+  "unido",
+  "navidad",
+  "reino"
  ],
- "medios": 15,
- "normal": 1.7,
- "titular": "El Ibex y Europa rebotan pese a las caídas en Wall Street y con la mira en la Fed",
- "medio": "MarketScreener España",
- "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaVBDMC1jRHBZZWdyTGFLbzRUaDJyXzVySTFKRnVpUkNOR0V4LU10U2pQS0ZpSzE0RHBZZGt6SFBLX29xQktseFJwYTJsQzV0bnZsZkdvZEQtaTU2bjU4YTFuZTFjVjNVbDZjcndFZ1ZGNnZRbGZjS2dJSTdGTEt0UHR1OXNLaGRzSGlBSlNYQTJYUkpuVENNV3NRNVUzRUp4QUVPVkdHSXlibEJHOXFyTVQ5ZkJNUS1pUjE2bnZ0a0pVb19tV0g2c01XT0FITHViekZF?oc=5",
+ "medios": 12,
+ "normal": 0,
+ "red": "investing",
+ "titular": "La inflación en los supermercados del Reino Unido sube al 3,2% antes de Navidad",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-los-supermercados-del-reino-unido-sube-al-32-antes-de-navidad-93CH-3956818",
  "titulares": [
   {
-   "o": "Expansión",
-   "t": "Ibex 35 hoy, la Bolsa en Directo | El Ibex agradece la tregua",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjZrdTl1YU5USWNudnJ2YV93THFEdWg0bjRtQ0VoTE5uN3JnYWlmYURDRXdfeVctODN4ZmtwU2VVQUs5aUNVanFJX1YwOVFPemNkcjhMRy05ZHRZVWNuVDFmLWRoR2VDVVdrNzdUbjVIOEpTcE1xZnBCVEJHM2dXN2o4dGk0eDFUMDA40gGLAUFVX3lxTE9CcUo5VEt4N3lGLTZzNFhBempPSGxnbHp2TktFanRETlpIM2tQQ0NOYWZrZDFsSFVxaVB1R0lRZ2VfQ2pvNXdOd2lkOVZpbFJkX1FWRHkwaFV4U0ZoQUdnY0ZVV1JsblBRZV9fbzlTNGZnSHRFX21zQ1R4MmZ1VVNzbHV3bEdjaFVIYUE?oc=5"
+   "o": "Investing.com España",
+   "t": "La inflación en los supermercados del Reino Unido sube al 3,2% antes de Navidad",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-los-supermercados-del-reino-unido-sube-al-32-antes-de-navidad-93CH-3956818"
   },
   {
-   "o": "Merca2.es",
-   "t": "Repsol, Rovi y las energéticas sostienen al Ibex 35 por encima de los 19.500 puntos",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zMkZmdzBfRl9CWFZEQndOT0tPVTg4V19saDZtVDZMMVBlUWRkTHlkOV9mdlBLbGZiSURKemdsV2M2RzNDNG15YUlZcHIyM0taWUYwbXgyRzdzNGJRdHJNV2w2dXNTUlYzN3NmY0kyd0lVUnUwV1BhTFdIdmhteTg?oc=5"
+   "o": "The Economic Times",
+   "t": "Fed set to raise interest rates again as inflation concerns intensify",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQajB0dThNODFSclpmcW5FNkxCSWxjT1JQSnFLWGh0ZVJlbjAzRmFQbUdFcEFTR05nRU5hc0doTzRXc0NJUmxmdkxJMWxyODh1TlNEb21lV29leGhWaXRTbEJHbDliY1luc1lxNjJBU25FbUJHdFprSy1faW5RcVhmdy01Z2hmZFFITWd3SlEyZmVWU2FNU2VnTkNJTldzUnoxemo2QUloejZMNXM5MUlKWmE0QnBsdkQ3SFBDZU8zTmE5bDVtTlVoZmJrc1lUd2RtbkVaTk0yLW4tbUhoWnlTNFYya2NHUHZUbXI40gHkAUFVX3lxTE1lSjRqSFNuZGlEN1ZpczkyRklqNXo3ZGpieDdfRTk4RkNjZFlORWo2WUdrM1VoR2pCd19VX1NPc2lFLWNXRmdIUFVBVU9EY01BdXpodnlBWUF5a3VNTEd0TDJTMlNsN1pXWm1IWWttX1dwb2d0MDlmb1I2dkUwVFRDY1ZRN2hzanJ0SVFKYzRSZ2Y4VGJEUnliV3VYc1NsZ1hlMUp1bFZiWk9NS1E1UjExNDZ4a0RKQVdRWTR2YnZzY1RYekhsbHo5ckcwV3ZlQUNiQzlLSU4tc1J5Q0lMWEM4dHZXZw?oc=5"
   },
   {
-   "o": "El Confidencial",
-   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex registra leves subidas, pese al tropezón que sufrió Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalRhZ0ZPWFEtN3V6N04tME9tRjZQRFpwR3BRck9PcnJCaFlVUVMybEZrZVM1OFdoSndxbmxHcEFlVHMxS3hPM0YxTFY5WUZqWDRnN2o3bXVsLVFRWXVNVUJmOUVFbFl2Q01Dc2ZxVUhNX2JtYVNqS2JjcGtiU0lqaFltQ2UxclU0ZkpmQ3lBMVJjYjhW?oc=5"
+   "o": "The Economic Times",
+   "t": "Fed set to raise interest rates again as inflation concerns intensify",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVGY3U0NYbXZDOWV3c1pEQW80N19lb1VtUG53UUI0Q0FNclNocnI4ODUyam1HMGxvQnNsRmkwTDZIT0tnRk9IbVo3d1V1Q0tOM05IRHdBUkQ0M0IxdXppdUMtQU05T2VURWd4WlVwOEtuYmljREwyRlBZaFNiZENLUzl6UVpLT0hIMExkaFZLQ1lrOUJoSG5OSXVjSWNNWGt5cnZlNmlvOGhJZTI1X2tmbkNxV1drbnROTWdiSVo3dlNRZUZqQnpPQ25lRWRTUmZ6UXFHUVJEN2hoaHA4V1Z30gHkAUFVX3lxTE1lSjRqSFNuZGlEN1ZpczkyRklqNXo3ZGpieDdfRTk4RkNjZFlORWo2WUdrM1VoR2pCd19VX1NPc2lFLWNXRmdIUFVBVU9EY01BdXpodnlBWUF5a3VNTEd0TDJTMlNsN1pXWm1IWWttX1dwb2d0MDlmb1I2dkUwVFRDY1ZRN2hzanJ0SVFKYzRSZ2Y4VGJEUnliV3VYc1NsZ1hlMUp1bFZiWk9NS1E1UjExNDZ4a0RKQVdRWTR2YnZzY1RYekhsbHo5ckcwV3ZlQUNiQzlLSU4tc1J5Q0lMWEM4dHZXZw?oc=5"
   },
   {
-   "o": "Estrategias de Inversión",
-   "t": "El Ibex 35 se anima y supera los 19.600 puntos con la mirada puesta en la Fed",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQXE2ajVJT0pDRTdPZ0FFU2VBYXVORnFrbDh5TS0yMVllUjh1eDZERjRHOFZHUVZLNmtOT1dBQ1cyMHNQUjBvUnRrX043aTRMQURGX295QXNDUndqalE0bUJNc0N2RDVyLVd3eG1CblNKZEhzbm5Db0V1R0NBbDhTZUEzazNYSXE1TGtuYkw5bjY2QmdueXlhRTVaYXVQTkhJYTVjRURIZlJrLWRmV0VyOGk1Z3NKV2VaZXhGNFZEbTZMSWVTQ19JbnpR0gGjAUFVX3lxTE1uRmxlUndmTzQ0RFhXU0U0U1hXcE4wS3owM3dJUlkzRkxHMUVUM1hDRGQ5Y095ZkltMDl1UWNqTDlvLWFOQTNfeko2TDF5QkdHajNQcE55bUlxclJEZDE1TnlLaEx0RUNTRnpvTVR5SHh0QklSdF9YNGgwUjhsSEIyeG1SY08tQTZ5NXE3SGNKa2NWb0xDeGtpUmhzTlBzU2dYTmM?oc=5"
+   "o": "Canal Sur",
+   "t": "De Cos se compromete a luchar con contundencia contra la inflación en la economía europea",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSUQwaEJ5c3NDQzRvR0Raa1FFNE9ZX1NTVkZBc0VZSnBBbWRySUZrVXMzcFdhRG1PRlppNVBOZjRFVl9RYXpNUl83RE1Qd1BwZl9mYUtxRUtQeUd0WmpHMWlYZWZJTG9paVV5QW4wWUpNOEpXU1R0TndRVFFJWXRNai1td2xTZEx0cjhxaGtJTDRmZ2FPNzItU0oxSnVYaVFv?oc=5"
   },
   {
-   "o": "Merca2.es",
-   "t": "El Ibex 35 cierra con un alza del 0,16% y consolida los 19.500 puntos con Puig, Endesa y Cellnex al frente",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JU3R2X3Q4b0VsdHVLOEtwWmdrajItZGFHa1lqcXR5UXRscUNiUl9mMDNIemlwcmtVSkVlZk1TWldLWnpVZjdHb2VMS1V3SHZrX0ZQZ0MxUzNCbFU1d3pLeWNRNWt3SGhCZWdYZy1IbzI4eGZuYmhiSElR?oc=5"
-  },
-  {
-   "o": "MarketScreener España",
-   "t": "El Ibex y Europa rebotan pese a las caídas en Wall Street y con la mira en la Fed",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaVBDMC1jRHBZZWdyTGFLbzRUaDJyXzVySTFKRnVpUkNOR0V4LU10U2pQS0ZpSzE0RHBZZGt6SFBLX29xQktseFJwYTJsQzV0bnZsZkdvZEQtaTU2bjU4YTFuZTFjVjNVbDZjcndFZ1ZGNnZRbGZjS2dJSTdGTEt0UHR1OXNLaGRzSGlBSlNYQTJYUkpuVENNV3NRNVUzRUp4QUVPVkdHSXlibEJHOXFyTVQ5ZkJNUS1pUjE2bnZ0a0pVb19tV0g2c01XT0FITHViekZF?oc=5"
-  },
-  {
-   "o": "Negocios.com",
-   "t": "El IBEX 35 se juega el rally de Navidad esta semana",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUXRQemI1M2ozNUlKdHNsX0p1LWdSeGh2NTZTMC1jWEN4YkFfRm1WMVN5ZTZQTVFmdURpMzdjVXhfUmhCVU9hMk5CRUtaMEVKYWFzWTdIazNsNjFCa2J0c3VCWEFBQktkODhRLUJ0YnNmV3RHXzd6dWpSVXRwMndGSTVXRGlNYTdKMzAzSE5fMjBUa0NlVkpqV0FPeG9BNUNZdkJkR9IBqgFBVV95cUxQVXF6SEYwUTJOaDNXcC1mMmxFc2YtVVNXSVFveXNfUmpvbUZGUTFPam4tdXJ6TzBmeGowSXJfbmRlbUtCanJTclRiRmh4QWkzemUwX1NyTjZWUHYxRVQ4aUl6WTJfN3RRaWRsRVI2TktBTjF1MThhR3RseEl4NS1ESDQ0clJWZGZLNUp6TGU0YUxMR1ZCR211MFBGWWtSSEQySVFyMjNXU0tlZw?oc=5"
+   "o": "www.tokenpost.com",
+   "t": "JPMorgan Sees Fed Prioritizing Inflation Until Unemployment Tops 4.5%",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iS3VIbFlFekpfUGVhNUV4Zm9LenVrdmRMQlBVLV9peW1ad0Z1TVFCSlpLaGFLc19Jc3ZteDREUEU0OTZuRWlWaWxOZlBkVmI0R1V3RHM1OU12TjA?oc=5"
   },
   {
    "o": "TradingView",
-   "t": "El IBEX 35 sube con la mirada puesta en la Fed y la volatilidad tecnológica",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByNGFFcjlOeW1NaWhZUmVsRENzZzd0UHNWdGNBOHFNaWhWbEtaWmI1NHl2VnRTUExCZGN0bk9NTmF3ZEl4QWd4dTMzSnFDaUFpdlQxV3l6Q2tRS1pVdUdGb0lFaWh6eVZRT3VBRU1JT0dNOW56TnF3?oc=5"
+   "t": "Gold steady ahead of Fed rate call, US inflation data",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRGZJTmVad0xmd2tIeHFOVGs1cjRVTzd5RnJsZHU0TWNZUG43cG5hMW43R1NYNWROQ2pJUTliQWFoZ3JIOEZDRExNb2M0NFlObW5yWjhnUmozYVRrc3U2dmctTE5ydEhQd2s1LVZLcmlMNWtjUENCdUxabWxnR2lNZGo5YkRKZmhJVEUwMEoyV184Z2xNZWYtQklCQVV0SkU0b21xZkN1Y2ZtRVQ3bFNHUGpDcEoxaHVZWUJ5V295OA?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "El IBEX 35 sube con la mirada puesta en la Fed y la volatilidad tecnológica",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWVfS2hGRHgzeFVnakU5UFVfeTlTRWo5OEhhMHBsTDNmX0p5Rm9FVjZyLXhlR1AxbTlqREI2OXZHOUliY3FQS3lYMGZqLWd6M1NYZ3lUbWFmWXJDQ2V2eUdLSWVHaHJvYWZRTmxPbEdFX1JiVDdSSUwxemZhR180UFdhSkVIT0laSHdsdnN5RVNTVzZ3Y0ctMzg2QkxCOWJBaldzaVZjR1NCdzR6a0g0T0ZGbDE0YXhldENPdGUxV1BoNmNOc1YybXRxdw?oc=5"
+   "o": "La Propuesta Digital",
+   "t": "Canasta familiar llega a RD$50,503.64 en noviembre, mientras inflación retorna al rango meta",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOV9YN3RsWVZnT2ZBd0RxS211eWlObFlBSEpBRk45NGhrRmpNZmxjYlhycGE0WUlFZGZwd0tLY0RwcGxGMllHd2lmeG5TWmlDeUNvblljYk1jbUpSZFVFZ2VRVmFYUG13YnF3bnlpRVREQlc3WldibWNWYl8zMXN0eHRxV2hDRWd4VjRJOVZ6Qms5MXpULWVNZGNiMUlsX0NIc3RrOXpSX01EckRpS29YOEhtRW9rZTlNVVZR?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "IBEX 35 rises with focus on Fed and tech volatility",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQVg4aHJSbUgydTFoaXNnUGhPcl9fa1BQVFpzMkRUNkw3WHk0MEI3RHpkRVJocXYzaGZFY3I0Zy1zbWtMWW5fenYyeUFIZU1RS29DQUtkWERJbXJ5c1F6VjctRnY3c2E5V2xvWkowWmpyNUVHbUh3RUxFVkNuRDI2NEh2cXcxX0hNRGo0b1MyOG1CVWdCYzdxOUwzLTRwSS1WMHVMdENQYw?oc=5"
+   "o": "Investing.com",
+   "t": "US CPI Preview: Will Inflation Tip the Scales on a Fed Rate Hike Next Month?",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZXhCSUF0MjV2NzgxeHpLZ0pDRm51a1VhRWNJN3NGa1ZVdUNrenhxRDFYeFdQaHZqLVlUN3BUQ1VOVThVN19YQTE2VTBoZmRXQ3lVNmZfZHBRNTg1WXQ3YnhqdTRhNERMdHVLb2lodzFTcnd6bEZfSlpBY1V0Z0JXb2NWTG9OWGRrR2k2V25xUjBaR216WlZzZDd0LW0yM04zNm9BSUl5RS1WYWhoZjZTQ1hiZmxZam9kRkYw?oc=5"
   },
   {
-   "o": "Merca2.es",
-   "t": "El Ibex 35 se mantiene plano ante la Fed con las dudas contables de Nvidia en el foco",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNHRKLVFwUG52LW1JOW56VUI5QjhZTXJ6eXgydG5FMnB2LTFOaXRwaE5ZMXBNeVJlX3lnYlZEQXVaMHo3ZnFtc1J0MUl6VTdSVHN5ZUlMR3BidGpqZGdUQnNKLS1IWkdlWGxnUHQ1ekt0N3JjS1JqNlpmaDNFOUxKbXd3?oc=5"
+   "o": "FOX 2 Detroit",
+   "t": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZFpyRU9NZ3RWeDlySEtpTnFxMTNHUVo5OWNYamV2STQ5WndEQjFIZHRRT0hDMDhTN01FMF9WOFRicDBkeU11X3BtLUxIXzFaQmRadTl1aFZyR0V0VDhUWVBKN2dvQ2t0QmszbC1zR0lPX0Juc1luSEVZdnJnWlMwX3RHN0xSNUR2T0NpNzJ5Q3Y5akxwUTlWM0wzLUhsR3AyakVkM3Q4NG9RZk81RWc?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "El Ibex 35 abre con una subida del 0,62% y conquistando los 19.600 puntos",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1VwbkV5UVRjZUVvWVV6ckVUeXppVTZBSzF4eXlHN3RHa1R4VWl2dmRkMmpBX1dlRlpfN0hUdlZUU183d20yazd6QjBwdjFwVU53WUZpRmpUQ1RIdmo3VGRfdFBQMVNTWHhQVEVTRThmSmRhTHhNWlplQnNTbWZoWXZWTjVOckg4SV9zNm1ydkg1WS1VWVhsVWk2bkpsTDhkX1RYWUt3TGFONGRLSVVTVlRCTDdnOWNBb29fYTBoZ25yU05IZ0RB?oc=5"
+   "o": "Bloomberg",
+   "t": "RBA Hits Pause, But Inflation Battle Is Far From Over",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-08/insight-with-haslinda-amin-12-8-2026-video"
+  },
+  {
+   "o": "LiveNOW from FOX",
+   "t": "‘No real inflation’: Trump says prices going down, calls for Fed to lower interest rate",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTGcyZ3hrWENHNTRZQktQUUtaZG40Nzc0V0l3YjN5dzN5RmphamNLdUR3SzFIeDNCZ01QVnAtN2kzZzhReFhnV3lZMTNQVnBvZzA3UDVnT0dsUHRVWW02dG5yYmFUUGRKcU9QTXFpdnZPMExzQ0tfZWg2TkpIVEw0ME5MaWs0YjU0cjFJV29vUWJFaWNNblp3NXFOV3ZEVHphVHpTb1lZQXFKTWZB?oc=5"
+  },
+  {
+   "o": "Breitbart News",
+   "t": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzNhMEYwYWFDUzUxYTFvRUUtLUpZMXItZ001dDY0VXYyZjladERxLXEzQUFsazNSZ1N0aS1wbVJwZ0lvN1Y5WjN1dmpkeVV4S0xSWFhDYlFWV0xxOEo0YWdleTZSSGJSOTBrQzJNX3hEY3E5RzJCSlJiZ2pyTE9Db2hTX3ZYOXZVVVZ1QnE5Q1p3ODlMV0tNcVJYYlc5VVdzSVFoZkZjeFg0ZnRicUtKS1FrQQ?oc=5"
   }
  ],
  "en_espanol": [
-  "Repsol, Rovi y las energéticas sostienen al Ibex 35 por encima de los 19.500 puntos",
-  "El Ibex 35 cierra con un alza del 0,16% y consolida los 19.500 puntos con Puig, Endesa y Cellnex al frente",
-  "El IBEX 35 se juega el rally de Navidad esta semana",
-  "El Ibex y Europa rebotan pese a las caídas en Wall Street y con la mira en la Fed",
-  "Bolsa e Ibex 35 hoy, en directo | El Ibex registra leves subidas, pese al tropezón que sufrió Wall Street"
+  "La inflación en los supermercados del Reino Unido sube al 3,2% antes de Navidad",
+  "De Cos se compromete a luchar con contundencia contra la inflación en la economía europea",
+  "Canasta familiar llega a RD$50,503.64 en noviembre, mientras inflación retorna al rango meta"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "La inflación en los supermercados del Reino Unido sube al 3,2% antes de Navidad",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-los-supermercados-del-reino-unido-sube-al-32-antes-de-navidad-93CH-3956818"
+  }
+ ]
 }
