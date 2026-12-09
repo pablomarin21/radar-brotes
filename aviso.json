@@ -1,85 +1,89 @@
 {
- "ts": "2026-12-09T01:51:13+01:00",
+ "ts": "2026-12-09T02:12:13+01:00",
  "fichas": [
-  "fed",
-  "nvidia"
+  "samsung",
+  "modexus",
+  "solutions",
+  "electronics"
  ],
- "medios": 83,
- "normal": 0,
- "red": "investing",
- "titular": "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd3laV25yeWtVaDNJQ0ZqeG8tS05EaHkwN1Z4dVhfaDBqZ2FIajFURnZjVEtKcy1xYnZRTlBLY1Z2THkzNWltNmRXanNqU2I1TmNoalRsaG5hZXFxN0dZbmZ6aWRzeE9VX2hrZFo3VGU0WjA3TEdzOEJyUDlyR3c1N1dIQWhYYjFoWGdRejVuTnNZOW9Ja3dqbG1FRm5CdlZsaXJGa0E2OGwtaWZibXZab2cyMWs5VkdpSzlMM3dCY1NrNXpwd01RQzJWWG9mMUJxS0E?oc=5",
+ "medios": 12,
+ "normal": 0.7,
+ "titular": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
+ "medio": "Reuters",
+ "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5",
  "titulares": [
   {
+   "o": "Bloomberg",
+   "t": "Samsung to Buy Modexus for $14.5 Billion in Data Center Push",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push"
+  },
+  {
    "o": "Investing.com España",
-   "t": "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd3laV25yeWtVaDNJQ0ZqeG8tS05EaHkwN1Z4dVhfaDBqZ2FIajFURnZjVEtKcy1xYnZRTlBLY1Z2THkzNWltNmRXanNqU2I1TmNoalRsaG5hZXFxN0dZbmZ6aWRzeE9VX2hrZFo3VGU0WjA3TEdzOEJyUDlyR3c1N1dIQWhYYjFoWGdRejVuTnNZOW9Ja3dqbG1FRm5CdlZsaXJGa0E2OGwtaWZibXZab2cyMWs5VkdpSzlMM3dCY1NrNXpwd01RQzJWWG9mMUJxS0E?oc=5"
+   "t": "Samsung adquiere Modexus Solutions por 14.500 millones de dólares para refrigeración con IA",
+   "link": "https://es.investing.com/news/stock-market-news/samsung-adquiere-modexus-solutions-por-14500-millones-de-dolares-para-refrigeracion-con-ia-3958242"
   },
   {
-   "o": "Investing.com",
-   "t": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmp1U2g4bmxPdHlRR1NBempORFFBRGFSczUzWGtNUndmbmxxbWt5NXdMTUVuemFzejFFY2E5UW1iZ3gyaUhDVkptZnVpeVp1OEpDNS00VFdpMWtEYW9iMnNQUUVOdEhqV2hRMmZRYzhXTmpYZEQySVNRY2NKZkxLN1pZZ2ZkdXk3dHJpVlM1YXRjUEh6TGQ2dVk5NHdfZFBHR0M1UUkxZzBXT3FOb1VCUG50QUpVelZ2WDFz?oc=5"
+   "o": "CNBC",
+   "t": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMTNlX0NJbk5jRUN6eTMzREFGREtMbi03WXZVanptY0xScGxKRjB3NjlzQ0Fwd0RTX2VwOU1wQThCdUg0aW4yMEhNQkFYcVJiU3V0WDhsSFNtU0dIa3FfTkhJSXg3X1lUQjlkUFNCZFdSVFJfZmdzQkd4Ym1xM055Ri1n0gGHAUFVX3lxTE9XZmFIVXZXNExIWGx6R3VVaGVzdnNoTU5kbWZxRk5VREt3dmoxRHJyWTlNN3ROeHRxeWlCclRpZHA1MnVBVTBHeWsxbkV6ckxHWi1vdUJWa0hhVVRIbVVYTHFzLW1HWVhFRnRDYkc2amlsOUF4aWh4Q3FJVEFVb0VDeWZCNVlycw?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXJxbV9lSEwzd25MME1XVnJNX09QMGw1UnlyU0ZBdnFRTGpYMzFKam9EOTJDYkY0NXJMWndKM05RWlZaVmliLWRpcXBmTy1oM3hOMndzS3lCOTJlYVE2cWJiNTExTHhadUVvQl9vT1FkeU5CaDFCUmQyeU5BZTViMkZsWjhDY3pzeGFJYXV3clI3MlNlSFkyWVk1T2NiY0k3cG1lOWh5VnY0aFMwbzJfOEJRRzNsdE8yY0E?oc=5"
+   "o": "CNBC",
+   "t": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+   "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
   },
   {
-   "o": "The Dark Side Of The Boom",
-   "t": "Asia First Look: The Fed Hike Is Old News, the Flight Path Isn't",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRS1ieFFqVVFISXhyQWVFS0xqX2hxc1dMdkRmRmJFYk5tUExqVnl6QWdYazhaU2x5V3lYYWJTNm1OU1ROWVBweGRGYkcweFFpczVQbm1TSlBKM2I4enMwekVFUW1zaHVRMS1wcU9kaDdfUUJmdWhEdDJjX0hPS1NWVm5idEFYQQ?oc=5"
+   "o": "재경일보",
+   "t": "Samsung Electronics adquiere el 100% de las acciones de Modexus; supera el récord de Harman",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXTlNwYnZ5YTZxa2dQSGZNX3ZyRnd5RG9sdjFUNEJBdGdLZFJKXzhmNERzeW1VODZZeTFGQnlIdTZDbXpPRXYxZEFoUm5PaXI0UkpfNmY0b3RjMjVzNVg3MFp3?oc=5"
   },
   {
-   "o": "NST Online",
-   "t": "Ringgit opens slightly higher vs US dollar ahead of Fed rate decision",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOXy05M1NoX0VyTWdxdTdtUF9oT1NieGRPZ0xRTk8tdDVfd1hwcVFOekg2S3dRYkdPWEpHblk5OTJ0MlVMd3FMa3FwdjVjSUtRU3dVVFVrS1FIZ0llbFc3UUJtX1M3Y0otVk45dVV1TF91SUlGOVA3RGNMNEV5dUhSUVBadXlHWjZobm5xUU80SXpQYzBoM2RDb1FjYjdJU20ybDNGUUpaMmVzNXJDMTBmdmtQLVJYNXA5TW1zMW0yONIBxAFBVV95cUxOZ2lBX3NyX2REc3l5TmFwTVFPdlhCZHo2NkxmREVtR2VBUE90ZDRwMWtFckhVVlVjaUtDa242bE5BU1pmSzFrcEFDVUJGUUt3MGRWLWNySVNXcU1PelNfNHhpYzQ3T3JOOTVESkFzVmFfWmhwMjdSTGxTeS1SSHQyanF4WHN3QjQ5bVRnZ3BXUUQ0NWUteWtoQnk5cFlIRWFEQUpNaHpBUFZyampIdDhBSTZCVU5HTFNPcnZITEl2VnIzOUZj?oc=5"
+   "o": "Reuters",
+   "t": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW9GTThRcjN1WUxKd0hqbk1Bb0c4TUR4Z1dpWUJ3aGZXNm5lYzk5V3RpdGpRYjZMbXJsUWdQR2NndS1TbWdBYUo1Zi10Y3haUEExM3FYb3RzSzJ2UEVMemNhc3ZoVlo0LTRKNEozdXNVMmQ3akRkb09CMFdyNmFuUU1sWnZReVZ3RFJ4Wm91UUdoV2NCOFgtNFhLSnBPZm1pOTJLazJ1ZlNMVGlmSEE?oc=5"
   },
   {
-   "o": "매일경제",
-   "t": "Fed 0.25-Point Rate Hike 95% Likely as Markets Eye Next Year's Dot Plot",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCRUctZVNSaFJ0OEg3N01rWjJVVjJYekV1ZWFoNjBPSXNBQnNmM2E2M1NHalVibThFdElETWdSN1BwMU9MYXBHUVM2UjZBRzQ?oc=5"
+   "o": "Centre Daily Times",
+   "t": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9vQnFSQlBQV2RadEhPZWVtVEh6WmUtWU5icUNvRkRzT282bXRIQjg3eHg2ZEFLWG4tUzRYQURDWi0yX3NVUWJQT1BaUmhyamVmaEtIYkZhSWh2dDZHVC0wTGFERnVxYjJBSDRrUW43SWE?oc=5"
   },
   {
-   "o": "www.tokenpost.com",
-   "t": "Hawkish Fed outlook and slower AI spending threaten further semiconductor losses",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZWHhCUnpyMzVIdnBCQ3Z1eFBHUVRXRmEwMG5fVENfdHI2Z0FISjdKTU9LOXRya1VVVkNrNXpCM3plZVU4VWZoN1RkVFlsbWJrNHFlMXNvd3RUZw?oc=5"
+   "o": "Miami Herald",
+   "t": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SRk1tX1FXS2plNVhBMm1MTVM3Zm1YbTV5RVE1Qk1hQUFXRW1xTXdwSEhna3IxalhkVlg2RTE1S05VZXhZeHNOc2htZXMwR203M2lQaWxhUEFNYzFJTGFXQ0VjZEJPM2M4Z0tReE51enU?oc=5"
   },
   {
-   "o": "Crypto Briefing",
-   "t": "Trump urges Fed to establish world’s lowest interest rates for US growth",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONXRpRHJMbWZxR3lmdWVEeU9UbUNlOWdOT0dMRkJWbUZUNk54NG5oS2JnVWtqbkJvdFpyaWRBNGFua3hhcURVc3dkLWZaZlhKU19MQ0hYN1NtYkd6dnFHX081MjU5TWZKTnhNcks4Nno0QWlmLUF5SW1XMXpqZldqVm9zOXY3TEZLM0RadDduR2VhQVdBU0pRQzFQM29IcEox?oc=5"
+   "o": "TradingView",
+   "t": "Datos clave: Acuerdo de $14.5 mil millones entre Samsung y Modexus: suben las acciones y los precios de la DRAM, y hay conversaciones sobre HBM",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2RUtWN0tHdGpFazRkZWxPaDhzSTJCWFh0RGJVMm1BTi1jV01NcXBLekRaSTdpT2dfb0dQOWZZV0Y4SUN0eDJrUDBBd1p0WnpHaU1XcFExWmFWNTVkRGpmejdKQkY4UU1qdk1jNg?oc=5"
   },
   {
-   "o": "Free Malaysia Today",
-   "t": "Ringgit opens slightly higher ahead of Fed rate decision",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUM2d2JTQnlwZXExaWI5eFZILVNodGRMQzFkeFhsc1ZfN3ZyYm9ZTjhQYWsxOVgySXRxclZ1d1lvajZYR2paNmE2YlNuYk1FSVVYeGF5dDhkSHBMcXRBT2p2MUZPUXpkWEY4UE96dmNRdU1FdFE1MnVuU3oyUkM0ZjdsWC1OMWxma3EyLTg3a1ZDMzd2d20wcHV2cENxVFd4SUROOVhpVE10czV5MjgyN1JUSmRUZm11bWlz?oc=5"
+   "o": "TradingKey",
+   "t": "Las acciones de Japón, Corea del Sur abren a la baja; el Kospi cae más de un 1%, Samsung, SK Hynix bajan más de un 2%, Kioxia retrocede más de un 3%",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjZlOFZoRDNxOVExRzkySHlnSkdJQkNGZ2dwUGppWXNmLXdRQVRPUFE1eXpYUUxfbVdoNUY0SEpkbFVlQWp1ckV6Qkx0bHBlTzdlNy1ldEpia2hBMzF0RHR1aWNjNTdId0dKaG1uTlJPSUUtbFVwM0tIbVNoWUtDWXNIUm5fVHU4TnFJc0dES2VzMzZRTWlwRlROZnpfZXJXcTFFZHk5Nmw5Q1dWVFIwVnFLc3IzYWd6aTRrQ1B4MmZFMjgzVWU4dEJNbDBYelFCbTc5Ri03dXh4Zw?oc=5"
   },
   {
-   "o": "www.tokenpost.com",
-   "t": "Trump Urges Fed to Pursue World’s Lowest Interest Rates",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hQWU2Zm5FdUdQOG04Y3JvUmVoXzU3SDcwMnRRZG5TMmg0b2p2eVotdVROZzZGSFVqVHZBQWFoNXpINlIwWlI1RjFHbXIxTGVzLV8yOFk2YVI0UzA?oc=5"
+   "o": "The Tech Buzz",
+   "t": "Samsung Bets $14.5B on AI Cooling With Modexus Buyout",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbU9CRlRrZUpuRzFzN2t1M2s0Nkp0RDQ3VXFLVTdKQzlvYjhmN0RfR3huUDhQaTF6amZPTV90bjZuNkdMZ1dfSHdtSlEtRjViMEtLYmxBeUVtZ2pfOFZUR2xoQ3pub2czODJRMlljS043OXFjTVZBNVdySTJEZnB3ajdHUElWVy1WcjFSMTBB?oc=5"
   },
   {
-   "o": "FXStreet",
-   "t": "El Euro se mantiene plano por encima de 1.0850 a la espera de la decisión de tasas de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNekNWeG5uYjBwclN1NDhfOWQ5X3k5VGtBLWZscXRVUm1IWUxPTzVnWFVUUTdSRy1Kd3pnRVJtQXhPM3lFMERhc2k4Mk1kS0x2SFlzLVhqLUZhdkJXSVdKWkdWa05YNHlUVGk2UFRRSlBCaUZ0Wi1IQ1BqZnRlQXpzM1dERl91eUpJVHRNaTQ0elMybWVpQzV4M0pmV3JpVjJwNVctTG91S0xpVUhGUFR3blN1X0NCaHMtVVBvQkdMUVJ6Z1M2ZmxtWTlNYWhPMXJW?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "Euro flatlines above 1.0850 as traders await Fed rate decision",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlYzUVNsRUxFaEw3V0NOOUhDQVh3VHkxS0JmTFdISDBwNjBDNmluT0xqMU9tbENWQ21YcWlxelpMbHAzaEwyX0hYZXpYUUxoQTM4WVlBUXlHdlpQNkJINXNyTXQzb0U0ZS05em5OVDduMEJiNW52X0tDMkNCd3dWSmJHWU5UZ1pWNHVsdVdWWUxqQ21LRWRDN1VySkpUcm52SDh5Ql9TOA?oc=5"
+   "o": "BigGo Finance",
+   "t": "South Korea's KOSPI Plunges 1.6% to 5,240 Level; Samsung Electronics' ₩19 Trillion Acquisition Fails to Lift Chip Sentiment",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54a2kxeG0tMGY4ejBlRGxnZVZ6aXJVVWJLWHdqOXpQOHdRdTdUdzR6QXVxc2VIRUFyNWV0cWVDd0xXcDg0SUlMLTVsSWNPd1BXc0V1bEc0T2hqNzdPemF4YWRZaFRyeWp6dmFRYzZFdERDNHlqQkE?oc=5"
   }
  ],
  "en_espanol": [
-  "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
-  "El Euro se mantiene plano por encima de 1.0850 a la espera de la decisión de tasas de la Fed"
+  "Samsung adquiere Modexus Solutions por 14.500 millones de dólares para refrigeración con IA",
+  "Samsung Electronics adquiere el 100% de las acciones de Modexus; supera el récord de Harman",
+  "Datos clave: Acuerdo de $14.5 mil millones entre Samsung y Modexus: suben las acciones y los precios de la DRAM, y hay conversaciones sobre HBM",
+  "Las acciones de Japón, Corea del Sur abren a la baja; el Kospi cae más de un 1%, Samsung, SK Hynix bajan más de un 2%, Kioxia retrocede más de un 3%",
+  "GTA VI llega a los Samsung Smart TV antes de tener versión oficial para PC"
  ],
  "investing": [
   {
-   "t": "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd3laV25yeWtVaDNJQ0ZqeG8tS05EaHkwN1Z4dVhfaDBqZ2FIajFURnZjVEtKcy1xYnZRTlBLY1Z2THkzNWltNmRXanNqU2I1TmNoalRsaG5hZXFxN0dZbmZ6aWRzeE9VX2hrZFo3VGU0WjA3TEdzOEJyUDlyR3c1N1dIQWhYYjFoWGdRejVuTnNZOW9Ja3dqbG1FRm5CdlZsaXJGa0E2OGwtaWZibXZab2cyMWs5VkdpSzlMM3dCY1NrNXpwd01RQzJWWG9mMUJxS0E?oc=5"
+   "t": "Samsung adquiere Modexus Solutions por 14.500 millones de dólares para refrigeración con IA",
+   "link": "https://es.investing.com/news/stock-market-news/samsung-adquiere-modexus-solutions-por-14500-millones-de-dolares-para-refrigeracion-con-ia-3958242"
   }
  ]
 }
