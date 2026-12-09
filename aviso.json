@@ -1,78 +1,85 @@
 {
- "ts": "2026-12-08T11:02:28+01:00",
+ "ts": "2026-12-09T01:51:13+01:00",
  "fichas": [
-  "merger",
-  "tesla",
-  "spacex",
-  "musk"
+  "fed",
+  "nvidia"
  ],
- "medios": 12,
- "normal": 1.7,
- "titular": "Anthony Pompliano Says Elon Musk's Absence From Negotiating Table May Have Doomed Tesla-SpaceX Merger—ARK",
- "medio": "Benzinga",
- "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPOEpwcmZFRHZ0dnUyUk8xS3B0cHlWMEdUS3JGbmdmc2NJa25DRVIxUVpJMWh3N2xZM2pWQTF2WlFhY2NxZ2NuTnBDSEpEWTBHMFRVa0xFcG9qUklpZ2tSaVExUjllZ0t0aEQ2V3ZCTjNTdlFpNUhiWUhUTlpHZWt2Zk95Y2xIdHQzSEZmZDZKS3U1WnNvaDlPVFFoRHNHLTRlUnI3M3ppbmNfRGFwS1FybV9xRTR0czliMENRUEhiR05ZX1JUc2F0NUcwckYzdWhhR0xNU1VOY2Q4OE1tRmxqbWdNSjFPMmVWMjkwbUZCVXdETk1xRWRZa0JGZGVPM0ZTbDcydG1zb3NVS0lUWTJVakVTSm1TTzItZ0IzV2d2UDRVeG9VTy1pek55MURiWWVFd2M4anpZWU9LS2xCSDZLbHVwWGY?oc=5",
+ "medios": 83,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd3laV25yeWtVaDNJQ0ZqeG8tS05EaHkwN1Z4dVhfaDBqZ2FIajFURnZjVEtKcy1xYnZRTlBLY1Z2THkzNWltNmRXanNqU2I1TmNoalRsaG5hZXFxN0dZbmZ6aWRzeE9VX2hrZFo3VGU0WjA3TEdzOEJyUDlyR3c1N1dIQWhYYjFoWGdRejVuTnNZOW9Ja3dqbG1FRm5CdlZsaXJGa0E2OGwtaWZibXZab2cyMWs5VkdpSzlMM3dCY1NrNXpwd01RQzJWWG9mMUJxS0E?oc=5",
  "titulares": [
   {
-   "o": "Technology Org",
-   "t": "Tesla Stock Falls as SpaceX Merger Talks End",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXBIa25oa2JoZGVTT04zOVFjS01MMEVIWURxZ3RxY2FLV1ltMmt6Vjg1WUF4eUtJRlg0bVZyQWh6ZGFwR1o0ZFlmOUNlUWdaajhqS1lyVjNFcW9UcnI3X0lYTDF1dEtzbHEyRGhyNFhpR1U5bUFUQnMyM1h4UkhDMWF3ZnVzemw1X0d6bjhTSEZkZkdIRHJpVmhfM2lpdw?oc=5"
+   "o": "Investing.com España",
+   "t": "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd3laV25yeWtVaDNJQ0ZqeG8tS05EaHkwN1Z4dVhfaDBqZ2FIajFURnZjVEtKcy1xYnZRTlBLY1Z2THkzNWltNmRXanNqU2I1TmNoalRsaG5hZXFxN0dZbmZ6aWRzeE9VX2hrZFo3VGU0WjA3TEdzOEJyUDlyR3c1N1dIQWhYYjFoWGdRejVuTnNZOW9Ja3dqbG1FRm5CdlZsaXJGa0E2OGwtaWZibXZab2cyMWs5VkdpSzlMM3dCY1NrNXpwd01RQzJWWG9mMUJxS0E?oc=5"
   },
   {
-   "o": "FXLeaders",
-   "t": "Tesla Suffers Double-Digit Sell-Off After Calling Off Blockbuster SpaceX Merger Talks",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQVFURnVzcllMOEQ2NHA4aWdXR2trZ21pSGZlSGMyS1J1a3NSMGZ0U0ktYXZfT3JKLTk0SUo2RTZ4V2JvTVcxalA3dzRGQ3NhOTNaNW5ISGpFdUFZcmRCaTRUbzREUnNRZ3ZMWGJtbUxoNElrc29tYUhrUTVrMjdGbXlmSjR1cnp5eUtOOTJ6MS1PN2ZMSDRKMnNuTUlLTVNUME9tNWt2Rl9qMzRnRGNGYjlMeHFyNkFyWmVsQnhvN3ItSHhiV0tj?oc=5"
+   "o": "Investing.com",
+   "t": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORmp1U2g4bmxPdHlRR1NBempORFFBRGFSczUzWGtNUndmbmxxbWt5NXdMTUVuemFzejFFY2E5UW1iZ3gyaUhDVkptZnVpeVp1OEpDNS00VFdpMWtEYW9iMnNQUUVOdEhqV2hRMmZRYzhXTmpYZEQySVNRY2NKZkxLN1pZZ2ZkdXk3dHJpVlM1YXRjUEh6TGQ2dVk5NHdfZFBHR0M1UUkxZzBXT3FOb1VCUG50QUpVelZ2WDFz?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "Anthony Pompliano Says Elon Musk's Absence From Negotiating Table May Have Doomed Tesla-SpaceX Merger—ARK",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPOEpwcmZFRHZ0dnUyUk8xS3B0cHlWMEdUS3JGbmdmc2NJa25DRVIxUVpJMWh3N2xZM2pWQTF2WlFhY2NxZ2NuTnBDSEpEWTBHMFRVa0xFcG9qUklpZ2tSaVExUjllZ0t0aEQ2V3ZCTjNTdlFpNUhiWUhUTlpHZWt2Zk95Y2xIdHQzSEZmZDZKS3U1WnNvaDlPVFFoRHNHLTRlUnI3M3ppbmNfRGFwS1FybV9xRTR0czliMENRUEhiR05ZX1JUc2F0NUcwckYzdWhhR0xNU1VOY2Q4OE1tRmxqbWdNSjFPMmVWMjkwbUZCVXdETk1xRWRZa0JGZGVPM0ZTbDcydG1zb3NVS0lUWTJVakVTSm1TTzItZ0IzV2d2UDRVeG9VTy1pek55MURiWWVFd2M4anpZWU9LS2xCSDZLbHVwWGY?oc=5"
+   "o": "Investing.com India",
+   "t": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXJxbV9lSEwzd25MME1XVnJNX09QMGw1UnlyU0ZBdnFRTGpYMzFKam9EOTJDYkY0NXJMWndKM05RWlZaVmliLWRpcXBmTy1oM3hOMndzS3lCOTJlYVE2cWJiNTExTHhadUVvQl9vT1FkeU5CaDFCUmQyeU5BZTViMkZsWjhDY3pzeGFJYXV3clI3MlNlSFkyWVk1T2NiY0k3cG1lOWh5VnY0aFMwbzJfOEJRRzNsdE8yY0E?oc=5"
   },
   {
-   "o": "36Kr",
-   "t": "Elon Musk's Century-Defining Merger Collapsed: How His Own Team Led to Its Demise",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FMUcxRmcyN1ZGX2drVnQxMk8yaFYxNHBncDJTSlhBczduSTFwTGx3dDdwRmVwVHFacnk2SElhV09iYTBlRTB1c1Juc0ltaUs5SkFJ?oc=5"
+   "o": "The Dark Side Of The Boom",
+   "t": "Asia First Look: The Fed Hike Is Old News, the Flight Path Isn't",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRS1ieFFqVVFISXhyQWVFS0xqX2hxc1dMdkRmRmJFYk5tUExqVnl6QWdYazhaU2x5V3lYYWJTNm1OU1ROWVBweGRGYkcweFFpczVQbm1TSlBKM2I4enMwekVFUW1zaHVRMS1wcU9kaDdfUUJmdWhEdDJjX0hPS1NWVm5idEFYQQ?oc=5"
+  },
+  {
+   "o": "NST Online",
+   "t": "Ringgit opens slightly higher vs US dollar ahead of Fed rate decision",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOXy05M1NoX0VyTWdxdTdtUF9oT1NieGRPZ0xRTk8tdDVfd1hwcVFOekg2S3dRYkdPWEpHblk5OTJ0MlVMd3FMa3FwdjVjSUtRU3dVVFVrS1FIZ0llbFc3UUJtX1M3Y0otVk45dVV1TF91SUlGOVA3RGNMNEV5dUhSUVBadXlHWjZobm5xUU80SXpQYzBoM2RDb1FjYjdJU20ybDNGUUpaMmVzNXJDMTBmdmtQLVJYNXA5TW1zMW0yONIBxAFBVV95cUxOZ2lBX3NyX2REc3l5TmFwTVFPdlhCZHo2NkxmREVtR2VBUE90ZDRwMWtFckhVVlVjaUtDa242bE5BU1pmSzFrcEFDVUJGUUt3MGRWLWNySVNXcU1PelNfNHhpYzQ3T3JOOTVESkFzVmFfWmhwMjdSTGxTeS1SSHQyanF4WHN3QjQ5bVRnZ3BXUUQ0NWUteWtoQnk5cFlIRWFEQUpNaHpBUFZyampIdDhBSTZCVU5HTFNPcnZITEl2VnIzOUZj?oc=5"
   },
   {
    "o": "매일경제",
-   "t": "As Tesla's Valuation Bubble Deflates, Merger Prospects Stay Alive",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1COVFiQmdxMTJBNUNXTTV5T2JxN0w5UklUQ3ZNM2k2OXlnNTB4eGRMT0ZsTmdXNXR3YWNvdUotXzNNdngxZmpUbzFZbXF5TUE?oc=5"
+   "t": "Fed 0.25-Point Rate Hike 95% Likely as Markets Eye Next Year's Dot Plot",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCRUctZVNSaFJ0OEg3N01rWjJVVjJYekV1ZWFoNjBPSXNBQnNmM2E2M1NHalVibThFdElETWdSN1BwMU9MYXBHUVM2UjZBRzQ?oc=5"
   },
   {
-   "o": "KeepTrack",
-   "t": "Tesla and SpaceX Call Off Merger Talks",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NRFA5VGhiaWFSRVNTNEI3UjRGUmdSSFFET2xIMjRGTkg4dDJ4WThGVmRYeUY0WlhTX0JpczBKRzVYM1dXSEhKU29ZMDNoOG8zRFFfVkZSN1I5eDRURWYxWFA1OHhDNDQ?oc=5"
+   "o": "www.tokenpost.com",
+   "t": "Hawkish Fed outlook and slower AI spending threaten further semiconductor losses",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZWHhCUnpyMzVIdnBCQ3Z1eFBHUVRXRmEwMG5fVENfdHI2Z0FISjdKTU9LOXRya1VVVkNrNXpCM3plZVU4VWZoN1RkVFlsbWJrNHFlMXNvd3RUZw?oc=5"
   },
   {
-   "o": "SBS 뉴스",
-   "t": "Why Musk, Holding 80% of Voting Rights, Couldn't Merge Them... Tesla-SpaceX Merger Falls Through",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44dWZFT1U2Qy1KZDhFSlR5Q2V2WG1EeWJYTlg1a0NwdmV2Y2lMdGpjWlpXbGptcmdVVGt6S2dSUjNzeUJFbmx1VkM5aTlDQW9OSFRyZ0VtS0YzVzQtTVVvYjI1N1YyWG1xczBhYjB30gFmQVVfeXFMT0VEaXFzRUlJS25sRmowanhlekRNdFJ3bXpodnlmSnVoeWxRdl8tQXU3YkM4REl1T0xONlZUczNhQXh4Vy1vWGtrSWhwYTRCUVJ5cU5sOC0tZXhSb1BzSzNCVWNVcy1n?oc=5"
+   "o": "Crypto Briefing",
+   "t": "Trump urges Fed to establish world’s lowest interest rates for US growth",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONXRpRHJMbWZxR3lmdWVEeU9UbUNlOWdOT0dMRkJWbUZUNk54NG5oS2JnVWtqbkJvdFpyaWRBNGFua3hhcURVc3dkLWZaZlhKU19MQ0hYN1NtYkd6dnFHX081MjU5TWZKTnhNcks4Nno0QWlmLUF5SW1XMXpqZldqVm9zOXY3TEZLM0RadDduR2VhQVdBU0pRQzFQM29IcEox?oc=5"
   },
   {
-   "o": "Hypebeast",
-   "t": "Tesla and SpaceX Call Off Merger Talks Over Valuation Disagreements",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV0RPU0ctQ1Y0VU5vTWVxS25LSXBZWUo0Y2UtdDlscXBXZV9laGJqeGtXYnhweHFacldHNF9WNjM1N0NndDZpeGw1dzhPbWJzTnpTZFl4VEdJQWdHRXNNTjMyVFdjMXRWQmFuNUNnOWY1RDY4MjZ6WDdybExkNXVHcHZKM1JQSnlmdU9pZFFFRWtmTGxTYk01Z3JFRjdwMUt4Wml1Uzdn?oc=5"
+   "o": "Free Malaysia Today",
+   "t": "Ringgit opens slightly higher ahead of Fed rate decision",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRUM2d2JTQnlwZXExaWI5eFZILVNodGRMQzFkeFhsc1ZfN3ZyYm9ZTjhQYWsxOVgySXRxclZ1d1lvajZYR2paNmE2YlNuYk1FSVVYeGF5dDhkSHBMcXRBT2p2MUZPUXpkWEY4UE96dmNRdU1FdFE1MnVuU3oyUkM0ZjdsWC1OMWxma3EyLTg3a1ZDMzd2d20wcHV2cENxVFd4SUROOVhpVE10czV5MjgyN1JUSmRUZm11bWlz?oc=5"
   },
   {
-   "o": "The Region",
-   "t": "HPB Completes €15 Million Croatia Banka Acquisition and Merger",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzl0Q19fdHVzWDRTSnN6MnlTMEMzQjV6SURwZlpSbEhJelVhak5UaTlneHZrVEZTcHVvTW5ITWRBdEJyQTlLeFZLeU5yd01IamZyZl9Hc2RDY2xZaVVrY2hNd3RxU0tpUVlmRnFZeU84QVd4SDhTOWNHUE9EdENLc1Nub1RWZE9HLTF0VnItM2N5M1hucTNxekhaY1NYMXY2b0VF?oc=5"
+   "o": "www.tokenpost.com",
+   "t": "Trump Urges Fed to Pursue World’s Lowest Interest Rates",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hQWU2Zm5FdUdQOG04Y3JvUmVoXzU3SDcwMnRRZG5TMmg0b2p2eVotdVROZzZGSFVqVHZBQWFoNXpINlIwWlI1RjFHbXIxTGVzLV8yOFk2YVI0UzA?oc=5"
   },
   {
-   "o": "The European Sting",
-   "t": "Commission adopts new EU Merger Guidelines",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeDZEZFFSV3FGZWh1UE5MTDVFbXFlcVllcm55X2VleWR4QzMwZkhCbElLUHNtSHZLRlUtQWNtMGNNbFhNQ3BVRGpjaVVTbWw2YjBJS0djOEtUYllLRFY3cTUwVUtBX1BidzFFVlNJM180WThFR0lhcFdqQU5BRDRPMlBId2REanM?oc=5"
+   "o": "FXStreet",
+   "t": "El Euro se mantiene plano por encima de 1.0850 a la espera de la decisión de tasas de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNekNWeG5uYjBwclN1NDhfOWQ5X3k5VGtBLWZscXRVUm1IWUxPTzVnWFVUUTdSRy1Kd3pnRVJtQXhPM3lFMERhc2k4Mk1kS0x2SFlzLVhqLUZhdkJXSVdKWkdWa05YNHlUVGk2UFRRSlBCaUZ0Wi1IQ1BqZnRlQXpzM1dERl91eUpJVHRNaTQ0elMybWVpQzV4M0pmV3JpVjJwNVctTG91S0xpVUhGUFR3blN1X0NCaHMtVVBvQkdMUVJ6Z1M2ZmxtWTlNYWhPMXJW?oc=5"
   },
   {
-   "o": "People.com",
-   "t": "Potential 11-Figure Deal for Elon Musk Falls Through After SpaceX and Tesla Merger Scrapped",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbGctNWMxTUgydmwyaE5XaDlwX21LbGtYUUwyNnRLb2NxVUJIbHRTam1IMjJ1am96VTNSLW1oQUFReFRTRW1XeTFtNHMwV2JIaERRbGZCSlRwSk4xMmlGYzcxMFYyRmpvRDBKOTdydEJpalJJQWh3aGhFNmRPTEVxcExqdVEydE1ZTE9HNGhDYVJYR04wblhaaWxQYlJxLVV4Z3kxMzg2RzNZYkg2N0c1QVUzcVh3eEhwcW1F?oc=5"
-  },
-  {
-   "o": "شبكة تواصل الإخبارية",
-   "t": "Potential 11-Figure Deal for Elon Musk Falls Through After SpaceX and Tesla Merger Scrapped",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96V2EwRndVcVlaNVZfVEZ6Zkd5VVRLNXpxNjFXam1UMkhyU0Qtb1lvVkJPc3pyOUxpV25UbElKd1NyRGNZMHR1T295Vm9tb0I4UFVv?oc=5"
+   "o": "FXStreet",
+   "t": "Euro flatlines above 1.0850 as traders await Fed rate decision",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYlYzUVNsRUxFaEw3V0NOOUhDQVh3VHkxS0JmTFdISDBwNjBDNmluT0xqMU9tbENWQ21YcWlxelpMbHAzaEwyX0hYZXpYUUxoQTM4WVlBUXlHdlpQNkJINXNyTXQzb0U0ZS05em5OVDduMEJiNW52X0tDMkNCd3dWSmJHWU5UZ1pWNHVsdVdWWUxqQ21LRWRDN1VySkpUcm52SDh5Ql9TOA?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
+  "El Euro se mantiene plano por encima de 1.0850 a la espera de la decisión de tasas de la Fed"
+ ],
+ "investing": [
+  {
+   "t": "Los futuros de las acciones caen antes de la decisión de la Fed y el caso Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd3laV25yeWtVaDNJQ0ZqeG8tS05EaHkwN1Z4dVhfaDBqZ2FIajFURnZjVEtKcy1xYnZRTlBLY1Z2THkzNWltNmRXanNqU2I1TmNoalRsaG5hZXFxN0dZbmZ6aWRzeE9VX2hrZFo3VGU0WjA3TEdzOEJyUDlyR3c1N1dIQWhYYjFoWGdRejVuTnNZOW9Ja3dqbG1FRm5CdlZsaXJGa0E2OGwtaWZibXZab2cyMWs5VkdpSzlMM3dCY1NrNXpwd01RQzJWWG9mMUJxS0E?oc=5"
+  }
+ ]
 }
