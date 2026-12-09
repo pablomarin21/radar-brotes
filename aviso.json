@@ -1,78 +1,82 @@
 {
- "ts": "2026-12-10T00:01:06+01:00",
+ "ts": "2026-12-10T00:22:06+01:00",
  "fichas": [
-  "next",
-  "fed",
-  "vivienda",
-  "rates"
+  "broadcom",
+  "ia"
  ],
- "medios": 20,
- "normal": 6.3,
- "titular": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
- "medio": "fox21online.com",
- "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2txSzl5Wk83UzhkUDBZZERQaHZfYlBIWXNNS1RkVnVNVUlIVHZPdG9WWTY4OGw3ZEd2bHFYdWpFTnR4anFsRk1OZzhreVYtdS10eVJpVy1WeVl5OUVEb1hUVDVxdVBucVZ3aFZNWndndl9LdGhWZjVBd19CbEJrRlZZYXllQzFoMWJKU2hSY3p2RjFkWEJCUTE5bzc4eThpaVh0LXJZY2RKMVFXdm9Ld3FuNVVvM0pqbWtLTDdHUTlXMDc4ME00NlV1ZTdUSERoODBiYU5aZEdpV1FhWFdvXzBLakJYT3M?oc=5",
+ "medios": 21,
+ "normal": 4.0,
+ "titular": "Resultados de Broadcom del 4T del año fiscal 2026: los semiconductores de IA impulsan un crecimiento de los ingresos del 97%",
+ "medio": "TradingKey",
+ "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HYkpULTc0QVEyUzVRc2ZHVXhQNnhiZHdmal9sNDBrbmpva0YzSURsM0FUdVI1SEJFekl5WHlMSkhBb0JWQUhaUlJkS0M3ZEtReW9wdkYwaHNvMXZ1QW1mWGhwRUc?oc=5",
  "titulares": [
   {
-   "o": "fox21online.com",
-   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2txSzl5Wk83UzhkUDBZZERQaHZfYlBIWXNNS1RkVnVNVUlIVHZPdG9WWTY4OGw3ZEd2bHFYdWpFTnR4anFsRk1OZzhreVYtdS10eVJpVy1WeVl5OUVEb1hUVDVxdVBucVZ3aFZNWndndl9LdGhWZjVBd19CbEJrRlZZYXllQzFoMWJKU2hSY3p2RjFkWEJCUTE5bzc4eThpaVh0LXJZY2RKMVFXdm9Ld3FuNVVvM0pqbWtLTDdHUTlXMDc4ME00NlV1ZTdUSERoODBiYU5aZEdpV1FhWFdvXzBLakJYT3M?oc=5"
+   "o": "Investing.com",
+   "t": "Broadcom earnings beat by $0.08, revenue topped estimates",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMmxSaldTR1Ewck1IaHQzS1hvNjVoNWc5NWpTd1hhN25SejJVcDdaV0FTZWhsbVNlbE10a2NKaVBMdzZLTjVhZmV5ZENfWkVCUHRVYUEwNjVCaFljWVNiZ0p0VXJFem1RaTYzU2xlUE1nRnNYOWlibGlTZldQcU9kUjBjR2ZocVpoNDY5NUlkWklxSFZZa3F1SzR5WC1TaFBtQlFZZA?oc=5"
   },
   {
-   "o": "TPI Media Group",
-   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON19UckdZNFlCd2FiY1lPZ19vcEhPZ1o1VzhPamdJOWhFRGhyUDNNODBIUFVKd05IU2lHU2ZMaXBqdGlTSkd5M3VpV05PSlJuV3NrY2s5aGNWc1R4T2dDRlVFQ3ZrYlB6YVoxdWlubFdoZEdqVllDNFBYamhZckxhXzhsR3N3VGozd090VnZUMmgyU0k1dUFwZUVZa21lUW45Q05FSy16LTRDSEUxR3plMXkzNUZlWmV4YmE3Mmp4V2x0R3Rtd01meEE2clc0OW5RZnpHUmdnZ3hPc3RzalhWNUlmRUtWZmM1clE?oc=5"
-  },
-  {
-   "o": "Marietta Daily Journal",
-   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike? | Lifestyle | mdjonline.com",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRUp2U0FOTTNGNm1jVFVfV2VjM2VWSkIzdjhTck5ySzRPWlg2Z3A1b1NjMEZvSm9tU1FwZUN5V0hJcmRVSS1yLVB1SHE4UlhPT3Y3SEk2WlRHZHg4SEZNbC1ndGZuQXpOVGxaSnFMWWxiTUpRN3BJTW8yR2FEOS05NUItNjBmNDVnMFk4NXJiUVR4V3p4N0FEYmxfSHNfN3ktT1VMUnQydmJ2c1lfU1pGM0ZCSmZoN3kwNERZUFFqdXhBRGxxMEtFaEdYdFJFMmcxd2xwUlNCRndTakdaMmxHNU9vMFpPcDg?oc=5"
+   "o": "TradingKey",
+   "t": "Resultados de Broadcom del 4T del año fiscal 2026: los semiconductores de IA impulsan un crecimiento de los ingresos del 97%",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HYkpULTc0QVEyUzVRc2ZHVXhQNnhiZHdmal9sNDBrbmpva0YzSURsM0FUdVI1SEJFekl5WHlMSkhBb0JWQUhaUlJkS0M3ZEtReW9wdkYwaHNvMXZ1QW1mWGhwRUc?oc=5"
   },
   {
    "o": "marketscreener.com",
-   "t": "S&P 500 Flat After Fed Signals Additional Hikes Next Year",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTRVR1pXZF9iNlRyX2xYWXFwd1lhTjZCcXhQT2Q0S1ctX0xlTGpSUkNraDNNWHhXVUxyYV9KUmRnUTRRQUptTnUyd29ndXl2UndvTDRFc1NUV3B0VDltdHJTeE5rUWdhbzVZenJ2WFc2RV9KQ1AyTm8xSjd3U0otUWFjdlphNXczTDMwU1JsYnJ4YTA4bzloTkJ3RW9JTWh2SFcwRVpaU2o2a3FqQlQ4?oc=5"
+   "t": "Earnings Flash (AVGO) Broadcom Posts Fiscal Q4 Revenue $35.4B, vs. FactSet Est of $34.89B",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFpoV25sSHJiN1ozSEswaXpvbWt0LUpDSXRySWxLVWVsQUY2OE1FRjZMTkx3OE1BMWhzVVFVcjN5UVkwNlBKRUloZnR1Njh1Yl9DMU1vRVR4OXhKeDcyQUVVSVB0U1F3LUtxOVk0ZS0yVWM4UTc1em55T1MxdWtoLXdMbloyOEhHaDBXdXoyZUhkeEhKYkgyUklhREZTaUZTX1JlN2NFSTRqeWozU09PSFc4NjFYREwzajBUWEVoVmMtSGVldHF5MWVBVlNzXzlCTEE?oc=5"
   },
   {
-   "o": "Seeking Alpha",
-   "t": "December FOMC: The Fed Just Set Up Wall Street's Next Rally (SPX)",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQTFJVlk2a2MxOVJVUWJmWmhKcGJqN0J6Nm1FUGpsbzQ4T2tRZnZkZWtscGtwa3NpeV8xWTZNOERiZWVkaGlBYnoyYmxFR1FlQzU1ZkNYZ1ZSZHZrYjVwRkxMNllWSGFxcWFzbUtqVzVPc1Iyd21CSWtTNW0yMXFDQjdMcGlNT1RKUmJnamtIM1ZkNGJxeUVaY1FWTDUwSEJiY1dZY2doY1U1dV8wRlR6SVhwSjNDLVhk?oc=5"
+   "o": "MarketScreener España",
+   "t": "Flash de resultados (AVGO): Broadcom registra unos ingresos de 35.400 millones USD en su cuarto trimestre fiscal, frente a los 34.890 millones previstos por FactSet",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVHhhMnBqQmlSSFpOV1JkN1dhdDlXZy10V1N6Y2FsazFhN2ROelFVeGVndXVhbTR1eGp0YktuaE9PdkV1VHA2dEM5Ri1HYlpRbVFOR29OMDZ1UTZfNGIzYmxabk9qYUtLMklpVk5ERV94eUl6X3JBM0tTaHQ3ekRaNnlSWWUwMWp5N1BEM3VwUEM2cVFFOFJvWTNqYjBwTm5oaVFRcEhhRml6Q3N0NjhJNFg0T3BMMi1KWEtPRTVXNHAtTjNYTDJkSW1PZThLWi1TYVgzdEZfMkdPOUh2a1dhbFRNZTZCbjl5?oc=5"
   },
   {
-   "o": "Seeking Alpha",
-   "t": "December FOMC: The Fed Just Set Up Wall Street's Next Rally (SPX)",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb1FPR0lPZzdXNmt6SnFGSS1qb0IxRFNnUTFZNlhPSF9tbDhLekFtSUFEaGhHLV9kX3dpWWxOclZISnNhUDBOcVFvajc0VVNjM1ZXRzllT2NsMHBQUUlnU1JTbllueUo1YUV2V3ZPVVlDeTJKT0ZuRkpBRjdrck1JLTFkM1RVR2N5aEdlQ01kRFpFcHVfSFNkMlA0UWtuVjQ?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Broadcom Fiscal Q4 Adjusted Earnings, Revenue Rise; Guides Q1",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWFSTksxUWRZUXliZjFQVmI3a2dyc0NmbDc4NGNFWUdqcU1GbE5jMzlmbnA1MDBmaVliQ1drQ0Z4bEVUbERoVnNBaDBYdlAtbVo3UENUQzc2OXBBQTVpV3FDdnViNFVhdmRiZ1ZmNVl2eFJ1cUphejNmVHR3VmZHeEdrd1h1LUdGOUk1bWJ6am5xOWJQNTYtNWcxcEZwZmpUMzdQTml0SGwzb09Sb19qRkZn?oc=5"
   },
   {
-   "o": "TIKR.com",
-   "t": "Eastman Chemical or Avient: The One Dividend Stock I’d Hold for the Next 10 Years",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlhHVTZZV0RHbFVudnRaNEJsUVVKMF9oeGFFMW52SXNUOGVyY1E1dTRvX3FSam5XQmtGbHUtOHZxb1hMSm5SOHoxb3gxZDJWcDlNM2kxM0trQmNjR01feWpiRTZ3dDFtb0JycFlkeUFZamxESjFYSkg4cjRoQ3NqLVlkTG1iTWF3aW9qQ0xCd2ZlSHZmb2NqRzV1RTVJSGxXb2xrYlVyNi0?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Earnings Flash (AVGO) Broadcom Posts Fiscal Q4 Adjusted EPS $3.91, vs. FactSet Est of $3.83",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXFPaUkwbzMzdlBpeHplR2dac2MzbnJ5LTh6SWx4cXVpOEpPdW03ZkhfNFZJQUN6WUZvZlR2SUhjekpqZHgwMTVWRmNqQWRJc1hJdnA2bUU1NTZncFRublFqNU56elJWQ3ZNYWpYZEZUN0FuYU91ZDlOb2RaYm5ROFpFenZfWG9hZC1wU0dZck1EV3NWN0dCYWlPRElWU3V3ZGk2b251b0I0MmRQVG0zUk53aXVYQTdZOGM5NjN3TWpRbXdfeTREbXYwaHFsUVZQZlNIYw?oc=5"
   },
   {
-   "o": "Reader's Digest",
-   "t": "Amazon Just Expanded Same-Day Grocery Delivery to Over 3,000 Cities—Here’s How to Get It for Your Next Order",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VOFRaa29vOFhUNlVXeFIxYnY5Tnd3MW5qOGNORTBxWTBVZ0VWZWZkekQ2bjRib3Azcm1YX1Vmb3F3VjVWdWFrZVB4SUVObW5GM2JHVEJsTnh3WVNjX1JaVkNWN3dYWkZMdGszcA?oc=5"
+   "o": "MarketScreener España",
+   "t": "Flash de resultados (AVGO): Broadcom registra un beneficio por acción ajustado de 3,91 USD en el cuarto trimestre fiscal, frente a los 3,83 USD previstos por FactSet",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMnZUT3NYMXhLSm1oZ2ZObWZZQ0RCQzJNNmg5UnNldEdwdHFBZWkwMEZObnhGMWVabDEtUWlIckxhMGRqd0hXNEd3X2dPVDB5bkJ2QU1saDQyV2h5OThlSFdWUGNVWVgwa3g2QTdad2I2enV5bi0za3V6RkVEVWF2Q2lZYmhMRGZrMHRNc25NSHJHUEc4VENMTEJZX0dzSnV3bHVlaHpNbktyTnE2aHRYWDJIVl9tZGJBdjI1MG5vUk9CbThkMi0wU2N5X3FaUXJUd2xiSWVnZWdVdFNTdEQ3MUVkbm0xN0cy?oc=5"
   },
   {
-   "o": "Barron's",
-   "t": "Chipotle Stock Is Making a Comeback. Its Next Challenge Is Turning Traffic Into Profit.",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMVFBYzdtbnNTLUxWN3BuRWpvVmVoNVhaSE9qaGNpaGFsUF9EOWhycHljNXlmaW56MFZlSmVodEwwbGRaUHRtSEgySk43dUU1OHNzUGVOSHFYYVVNNGtZRFlkQWtmZmY2VElSQjV5dlVtYS1IM3h4RVk1aE9IZ1BXTzJMaDA3Zzha?oc=5"
+   "o": "Reuters",
+   "t": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5"
   },
   {
-   "o": "wyomingnewsnow.tv",
-   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWE5IbGdYc3NKSEU4WmxjYklMRE5aZFJacVU1a29UdlJZU282ekpUWXp4WkppYWNWdXJIMXp0cnBEcURESm5NbjRPVGxGUWtta2UxRG9EWVdlS1dGWV9zTjNqVDBRSHo4d1NtajViR1hyM1h2U01fbVpIZFl4aGpBdjJwUE9Idzdua3pVU1I2S2w0VWd0a3FwOVdZUV9WY2F3M1N2WmxuWkR3Q1h3bnNzaGVFdnZ0aGVENVR5WjFvQVRBeWxxYXNIcTZXUld1UEtCZVNSTXRJQjdFdEdOeGkzSlg4SWNPYThIbWc?oc=5"
+   "o": "Investor's Business Daily",
+   "t": "Futures: Nvidia 10-Q, Broadcom Key After Stocks Rally Off Fed Lows",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5"
   },
   {
-   "o": "Iosco County News Herald",
-   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRld6TkpBUnlTbFJOT3FoVG8xYTk5dDZNaWxhMTE5V1RQdmw3bGNBU254OWJWWjlBeklxRnR6NE5PZDEzSzFIZ3FuY1hBLWcycWwyZ0V1b0pzVTYyUXlObzlva1d2XzBMb2tOTXNJZHVFQ0pDaUl4STdWQ2FkWjJiRG9KUklQVjdfYmFfM3RzU0Q?oc=5"
+   "o": "Bolsamania",
+   "t": "Broadcom eleva su beneficio un 85% en el trimestre gracias al impulso de la IA",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORkxnVkRGX1lwVUl5X0V0LU5pVURqeEYwMFZmZW44VXlDR0JhMm82ejRJX0xNZExKamNLSk1xWHlXakFnUWgzVUVzajllUW9fR1lIX2Y0ZlpoeGF4RHV2NjdjeEZuQzJiQ2k4SVQwbjUyR2VfQ2E4UWdESjMtRXN4Vl83NmlQOHE5djdRRzIzN3g2UHVrMnZoVWpIc2xWeGRUWVBCQk85WExtUXo3ME53SG9oRHVKOFUxVlVIZ0g4SjlsUGlWOHfSAcsBQVVfeXFMTjV0WVJ4M2hjV2FDNi1QZG1ISG1odGxxQ3dXQ21ObDl5b1JzZzNSTHdRRDVrRXpnSUE1ZzQ4MUI3cHQ5NFNQbWVBTllRQW5SeGEydnA1WGxWZUJCcEsySFhoZ05tbVRJUW9kZm9OZXhvQ0NmaUJKRnpoQ0hzTXo2UWZjMmNIdU9SeXNyTDJiV1VEZjF0aldtVGo1WmZUR0JHeDl6Mm5hMGpVVHU4VFVGRTlRQ1E1SzQyMEo5U1VxMHdKVVZOY1dwYUxBY3c?oc=5"
   },
   {
-   "o": "The Mountaineer",
-   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbGlKcVVtRWZyQ0dPcjF4ZGVTNENUWWZiUi1VY0gzR1U0RTRCOW9YQVY1bFpwemVHSWRXLThEZXV1S3hRNGtoQU9URVR1ZElUNXlZejJDb0Z0ZGZMU0tkTF9wTG9YQWx6ZU9KOE1hUm1ITm1DNXRpZDBKXzUtOUdYcW50Z1kyQXZiSDZJZ2cyazV4NzFfT3JqcjdpM2xCYTRjYWNWX2Q0a3NDV3ZwblJiMjQxU1hZSkFDeTk0Q1hIaXAzb3p4R2xnU1dtTldSUmdad3NTTUJ2dm9xSDA4cTVkZ1YyUWd0VWViUmRF?oc=5"
+   "o": "Investor's Business Daily",
+   "t": "Broadcom Tops Q4 Targets, Continues Quickening Growth Streak",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNG81UmJqeFZpeHViVExodlVXa1g5QlIzR1ZrYmZoUDVmTTJZNVZfTzczS1BEM0d2VVJPTmFqck9rVkFmSkdtS1RNaHh5cFVpZzFWTl9OUVBjLXlxVWpPUWlWMUJYTy1Id1l3SzJuaTc1a0M5bnRLNlYtTkZ0RGhIOXJ5cGZKNHgyamhGeUUzNA?oc=5"
+  },
+  {
+   "o": "Startup Fortune",
+   "t": "Broadcom's $38.7 billion forecast beats Wall Street after a rough month for its stock",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTVoNXZvRjBSMWZnM2JuQTd5bjRmMWx6WERHNGxXcWwtajBfV2dNVng3bm1xM3RhYWNqcjlkLVhaTmVnYndwOTJRYzZZTVlaRHVpLTM4aWNGVkdyWWxueWg0NnI2T3dtNUs1dlVWLUpRNHdVQk1HYlVmbU9kY1RRWW1wb0I4UDhWSEpMa2ZXcnU1S3NUT1hHdEIxVzkxU1VJLXQ0WTdZYXJNQmRUelJF?oc=5"
   }
  ],
- "en_espanol": [],
+ "en_espanol": [
+  "Flash de resultados (AVGO): Broadcom registra unos ingresos de 35.400 millones USD en su cuarto trimestre fiscal, frente a los 34.890 millones previstos por FactSet",
+  "Resultados de Broadcom del 4T del año fiscal 2026: los semiconductores de IA impulsan un crecimiento de los ingresos del 97%",
+  "Flash de resultados (AVGO): Broadcom registra un beneficio por acción ajustado de 3,91 USD en el cuarto trimestre fiscal, frente a los 3,83 USD previstos por FactSet",
+  "Broadcom eleva su beneficio un 85% en el trimestre gracias al impulso de la IA",
+  "Por qué el trimestre récord de Broadcom deja en duda su objetivo de 115 mil millones de dólares en IA"
+ ],
  "investing": []
 }
