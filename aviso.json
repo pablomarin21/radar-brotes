@@ -1,76 +1,75 @@
 {
- "ts": "2026-12-09T04:36:23+01:00",
+ "ts": "2026-12-09T04:57:23+01:00",
  "fichas": [
-  "interest",
-  "fed",
+  "cnbc",
   "trump",
-  "rates"
+  "fed"
  ],
  "medios": 12,
- "normal": 2.7,
- "titular": "Trump Pressures Fed, Demands U.S. Have World's Lowest Interest Rates",
- "medio": "news.sbs.co.kr",
- "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EcENDN2Faa3NvVGRTTU1JZjZDb2MyQ0otRmhtbXZGS25kYlJiM2dlaTJqbExEN3FGU1RCUVhubmp0UTl1cjExaTRDN0RmSnRQbXZ6NmFtLWxlaUU5SFFZWG4wV2tfaFlxdlRmSDN3?oc=5",
+ "normal": 1.0,
+ "titular": "Trump aide emails Fed board members seeking rate cuts, CNBC reports By Reuters",
+ "medio": "Investing.com",
+ "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONEg3czhqVWZNY0xncE5pSHhhLVBDX3I0Z0s2VzJFMURuQktlQzBnek9QWGxnTDBXQ05iZ3FwMEpuekxiM2NrTlhKazJYVTNVUkdTUm9xNy1LbE1iME84XzBkNi1aVjVpdzdlX2RvTFNRblBORzBIR0ZRY1VUQ3NjbFJvQmRWZVEzbjVoV2VxYTVibkR6bkhvM3hwY1lsRDJkSFBWMFRzQ0JZTzA1RXRNeEJSMXY5eXNMVXc?oc=5",
  "titulares": [
   {
-   "o": "Kalkine",
-   "t": "Tiger Metallogeny Shareholders Approve 40% Equity Interest Acquisition in Cash Horse (M) Sdn Bhd",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaU1UeUpkZU42bHhFcGN2ZVNqU2tXM01MbzdHaGlUam9waUNwdDdTOTBROVY2c3NFWVJVZG4xLVNqZG9Zc0FZcUktbUlYUVNXNGROc0NxNkg3Q0xIaENGN2lXbzl6VTl0bW1pRkRUUW9DOWhpelVhRmpIdkRNQnZybUx3RGRNNlJGdzF5eC1pWDRGeHhSS0VHckFqWDNtU0xvWHNlUWVHNE85TVZMRG0wNVM3Z0MyTEFMdVVnem1QUGVNWTY5ZFlDdEphaXI1VmRK?oc=5"
+   "o": "富途牛牛",
+   "t": "CNBC’s prominent financial commentator criticizes Jensen Huang’s Senate testimony; slashes NVIDIA holdings by over one-third",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORzFaRjg0OE5TeFRKVW5jc21CdFlQR2VFakF6OUFRdnZqQmVrVWpjQy0tclVZUkhnNUttaGJINnREbDUyMEYwZFc1N2dFR3NVbUd6X01UQVN6TS1ZdXZ5NG1jb3BteENZd3JpYk1WZmt4YVNvRV9IcTdfVmlHZXdhejNQa3BSWEFCMFNiQ196Qk9tVW83cjJFRkF6ckdzVlFjRUdKMTlyZlVNX2w1ZkZyRXpKZDA?oc=5"
   },
   {
-   "o": "news.sbs.co.kr",
-   "t": "Trump Pressures Fed, Demands U.S. Have World's Lowest Interest Rates",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NSWg4SjFSX2dvQ3k5TVVWeVpwMS1pblpmT0tYY3BiWHc5Y1Y4OHI2YmpfaW56N1JOeU9HZW5UNS03VmlpMFRjaHgzWWs5N1VyZk9zM3ljVFVVVXB4ZjRpNWhGbl93UQ?oc=5"
+   "o": "TradingView",
+   "t": "News by CNBC TV18 on TradingView, 2026-12-09 — cnbctv:7650cf4e3094b:0",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tYU1hT2tQTWtWaFI1Z1FETlRaZ3kwMFp4TG1EZUx6LUoxWXd2ZTdYY0ExTXN4VldTYVZkYUhCWGRLV1JFWFB3QjFfN25GeGZzZDBwQ1ZSR2xEcC1McEMwRkJxZFlBZkU?oc=5"
   },
   {
-   "o": "news.sbs.co.kr",
-   "t": "Trump Pressures Fed, Demands U.S. Have World's Lowest Interest Rates",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EcENDN2Faa3NvVGRTTU1JZjZDb2MyQ0otRmhtbXZGS25kYlJiM2dlaTJqbExEN3FGU1RCUVhubmp0UTl1cjExaTRDN0RmSnRQbXZ6NmFtLWxlaUU5SFFZWG4wV2tfaFlxdlRmSDN3?oc=5"
+   "o": "marketscreener.com",
+   "t": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOR2Frb0RPZ2ZsMmQwbE1obGlSSEdIQ3BmRWJ4YjZLUzk0ZmI0Nm9sU2hRbFZNc3VqQU9meC1LTDFQVnhvOTJLOEEzeVRMX3NvTFA5ZUtGSTlWRmNuZUtFUUI0VFozRU03czQzbG16Y24ycFJGa2xyRXVza2VhSlM4RmlLWmtIOTI0NEFESGwyUmZHMHl6Ykt3ZGZnVTFjOThnV0VzQXNHWXBDcUVqZ0tRYzEzV2dCX2s0WjZv?oc=5"
   },
   {
-   "o": "Kalkine",
-   "t": "Elixir Energy Issues 56.9 Million Shares to Acquire 51% Interest in ATP2077 Diona Sub-block",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbEFqeXBlc053bGlPUEx6WkNuVGxHeDFlcFZlT3RYbjRzM0xlZGxkQnFsaHM3UG1zaGx5bjJZdS1DMll5ZldydzJ3bnNabWFjY09WTG1VNnhyU2h5NDNjVGM4V053d2tTNE5iQy1VOFZQSVcta0VkUEhlVkx2QTBkU0hsSVRhNEdFRUJ0eUNWdERtOTY4Z1lpVDg4ZWFpUk1RYlN3Z2QyM2xrZ1RoSkVGYWNvY1BrR0RBUzlheXE4Y0NjVmZvRndrRXpTYw?oc=5"
+   "o": "Yahoo",
+   "t": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQmg3YTV3YXUyVkhvQU1keFlORUxRSnN2Uy1LRUV5ajRmVXpWc0ZCbHo0alN3bnRFTzg5aEY0cEhUSkxBT05URmZkampldU9ldG1LSThCUTlnTG8tVUIwa1c2aUp0RzVyRVhNU2hZZjNNS2xYczN4QmhBM0EyN1dYTTRhd2tPcF8xS0VjQ1ZGRXc?oc=5"
   },
   {
-   "o": "WEEX",
-   "t": "Bitget UEX Daily Report | Federal Reserve to Announce Interest Rate Decision Tonight; Synopsys Shares Rise About 7% After Earnings Report; SEC Plans to Update Crypto Asset Broker Rules (December 9, 2026)",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQakhJNmtsT1JjSlBRVFBmWUlsS3JINW5TX3FTQ0k2TjdhR2hoMWEwOXRTc3dlS2Q0SHNQalFIazBybkR1eXA1SGJsR2tvWWR3VUplenZSeTltUV9QZ0VTb25vNWxhc1BSZzJmTmZIWi1Gamk4S2tfZTB1QnVGc2lUNDB4SXYxT2diY1F6bTducWU5WEtEejZ2b1dmNmotX3FtQVhncTRKQXF3ZlBfbGtoazcwcGVzcm10SGRxZEZWMDlFZHNMbnl6d0ZONXBUbGs0NU90YnZLdGxCMzhVSnYxeF9lZjg0S1BiWE5uZm9HWnRKbDN5bkZjQW5lNUpQWURrQkhiMDJ6WHFEa3VrNzd2bUU3a2I1WWVhYlJoWVdqUnRRNDdVRUdPUTVjLUVraHIzcFZsc0xmelZ0eGowclQzSTdMZ04wY0NUSzRSZlNfUnhpME1YLUNRaVF1bWxSVDdDY09kUlpNTTlXQWtqaFE?oc=5"
+   "o": "US News Money",
+   "t": "Trump Aide Emails Fed Board Members Seeking Rate Cuts, CNBC Reports",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNblhaRW82MVhLX0R2QnFGcFgwRXJmdndNS3Q0cVpfT2RnTFJvam9tRG8yQmxkelpITnJwTWFaM3VaYlhkUjhpT1cwQndmT2F3S0EwNmxOQlJWZGFRT1J0OVBuN09fRm1EV3dUWU5zY2luSFJpMVZGUkhQWkctWGNVVE1ETHJ4azZDVzk2U213SVpRRENreURLM0xEaDJDb1AzQ0FGVExSV043UEZubkFhbGw3SXdoeHRBWVRTeXVubEpJYTRJ?oc=5"
   },
   {
-   "o": "kaohoon international",
-   "t": "Trump Calls for World’s Lowest US Interest Rates Ahead of Fed Decision",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBrdzVjRHB0cnBuTnozZk40cnBaVjVnUjhwQUFkSHlweG5aTFB1YzFnRVpFbjl4NlhhbUd1V0NxMGNnV19IV0s4VE1SSHBTYnlWTlUza19tdXZUd2RScW4zN0Q0Yw?oc=5"
+   "o": "StreetInsider",
+   "t": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLTNNbnJqVWt6V3NfZ0dyLUFabEx3WlRTT09CVTJIZmt0eXNLNnV3R3NYWTFsNm52WUlhSExtUmRGY2diclYtUUJHTGZraS1GcUl0OENWQWt3ekxuQUI1cDNFd3RsWWljdW9kbllHa2xXVHc4SHA4ZDJpd25fUmk1WmEtUGM2UHB3a29hdzY4UkJ3bzZmaDJnM1Bwdm1CbmxhTEdjRGZ4N3F2UFB3eXRYNzBlaEViLTZGcmZ5ZGx3?oc=5"
   },
   {
-   "o": "News18",
-   "t": "US Fed Meeting Today: Will Kevin Warsh Hike Interest Rates On December 9? Check Date, Time In India And Exp",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNMU1TMFJVRnMxckxyZlhPNkh6cHVQVkN1VUdBLUxQX2hRNVhvR0UyeTlIZy1GWlRKRnJ1Vm9sc0J2Ujk5eHdvNkNaZEdfcDlaS0E1TDczUXpZLUpSQXhoaEFGQzNXX0VnV0pXdGxNdjlnUGpUS280OHl6RloxZGoxNVBWLU9yZzBhTVVId3BHaHd1Qzh0WVEyb2p5WmtRNmV4cVhZbmdLdmRhNVZ5LTVsMUJORnAtR21pLWZLNWFuYlo3cFI4WXRXeUlSVGtYeUZCeDBoZHdVZDd4TkhkZktCSWtQa3hTT0ZUUExsUmQ4UXlmeFhlR0kzNUxwa9IBgAJBVV95cUxOS2JRWHB6cmRraVBXMVlsaFhHSldSRkl0OFhGWC0td2ZCOERNbzVsdDhqT29BY0lPeW1ZQXNOSzlFQi1JSWtHaUhjRTVraVFJVm5qMF9fTHEzN2JHOHJGekgzeUF4dkJsR1hwTEZDRjRsV3ZrTzl0MjFoWDlTVjZEV3ZzelN4MWhsRVFFX0R1WnVDZ2tvLWRWRlBhNVM0cmRZaHZBRWV5ZGt2Z3htbEExU3V2YVpNV1RuM1EwTEgyaW5FMFpFTzZETV9jbVZWWHpvdEJrV2FsUnQ4anI0djE0NlRGb2IxeURmdUhBOXFULWdxc2ZCTUxsUndYS3gxX2hE?oc=5"
+   "o": "The Mighty 790 KFGO",
+   "t": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVE9UZ2RJZUFudExzbjJ2WWpZeDZ6WFkwa3ZKM01Xa3ZJYWhNVGhYMEw5Yi14WlZVdXdrSVc1bVpHV2l3dU0xbEI1aFFMazhtTmlkMHpTd05jNWNaSHhmWjNhQTNuYjFTZkEwWDVXZHo1RGZpb29Cd2dLTWQtSmdmQnFWNlhLWG11dmlLSmhlcGdPTEwxYjVjNlhjZw?oc=5"
   },
   {
-   "o": "London Insider",
-   "t": "Each Interest Rate Point Costs America $660 Billion, Trump Warns As Fed Prepares To Hike Again",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGVaRnc1c1FtcEg0QWExb2FnbVlZYl9nY0o2d0gwcFl3TTBaaHhHNHJNMlZMWUtIZzBTczdkaE9sTkVaRkpPT0VJZExlUk9uU293YlR3bXhMMVNKV081cHh2MFBtQ1VkRWRZWmJQNDlReGFUVE9zT01EbUhkWWZTanpZem9WUXpyNWl0ckl3SmVKSzY4aHlSV0pyRHY2M1dIZ0hUcjJZUzBZR2dsYkFidk9pT21Gc3F2SEpxRzRB?oc=5"
+   "o": "WHTC",
+   "t": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd1VEZjZ4a1JQbVE3TUZ6cXZxeUxxREozeUpxN2M2VTVPYlhwemp4VnFYa0pRUDJMd29McmlWbWpKV2lKTVI2Si01eTVXOXIzblZrWjlrVUpsT0lUa3otN1N2TFV0MjVXWVl3cE5IYm0wU3hVYXNFYi1KZmRKOURyME1IZkhQeVRfQmhyQXNicmlySkU3MnR4dVhwOA?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Garretty Sees Fed Cautious on 2027 Interest Rate Outlook",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-09/garretty-sees-fed-cautious-on-2027-interest-rate-outlook-video"
+   "o": "Miami Herald",
+   "t": "Trump aide emails Fed board members seeking rate cuts, CNBC reports",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTlBncFl6ZTR6THlQNkVZdUpvUWcxSEdPOTRjVjI2NUtoeHBORDU4XzRfM0llMlVhc3RCYTFKekJ2TzctalpMZVc3bnB6eEdBN0Z2QkdKWWRrQVRDVUNjVmdxTzBpVDU4V2h0MEl1S04zY2s1VmplVDd2akVKU3lJeTZ3?oc=5"
   },
   {
-   "o": "Bloomberg.com",
-   "t": "Watch Garretty Sees Fed Cautious on 2027 Interest Rate Outlook",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW82RnE3U1R2SVlVYVVKX1hTV2lZQnB0cTFLOEp0Z1hta2xfbnA1NG9aNnFTdHNtZER0MG5YVXJVU1BuTGJyTGJUek1aZVFtcjdrX3lLYnlJeEhERm1nSy1feTJjdXFIWnpRQkx3b24wcTd1SFJNQWVBdGJCUEUtQWp1SHY3cFJKR1lBYl9MTmFsb2ZaUjFDQ3RLenJVcDZ4Q2tYcmpKd0pXU2FKenNjOA?oc=5"
+   "o": "Inquisitr",
+   "t": "Natalie Harp emails Federal Reserve governors on Trump's rate demand, CNBC reports",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XRHRMZUtKaEQ4S1ZMNzlXTi0zcFNwZUxkSFpRRU5iX2l5UXAtVE42ZGZtSFM3VVRlU0otbnhsX0plZjdhUjlDUDd6bTRnaVcyQjJjelZjUUFIYkQ2XzlCRFdLMFk5VERIdEVUTWc2U1ZXaEVQVWhDem1B?oc=5"
   },
   {
-   "o": "Deccan Chronicle",
-   "t": "Global Stocks Fall Ahead of US Federal Reserve's Interest Rate Decision",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0NRWGRpeDlYZllWNTBIcl94c21NYklPOU9Cd0EyUTVNUC1MYW12N2dWVjdxNFc1SGdMckgtT2w0bUtKVy1OY2R5NWR3V2FXRmJ1Ylc2TU9SUzNqNkxTd1dtMWJHVEhRejZxVlN1aTZpLW12TGpkVDY3WFBqRERtYmNjcXVZMDNEVlRWSDJNdFQ4UmFjdU80ejk0NXlzd0JkZklNNFBzcnJ5U2RmUkh0VWoyV2tHOVJRRHpr0gHAAUFVX3lxTE04WTJtc2hULXZvajVGZW4xZmtPRkdJQlBmTzY3QkRzNnBTdnlvTE5wQkQ0aDRsalItUkxnRE80SDlCdXN2aGRyTUpOMUVmcUdQbjFDVUFVQmlRQmdMWkY4SGVlTVVwN045RFIwN3h4WUV6WlVrdkMwQUJIRDZ6S212NEthcFIwaWRtWTl0WW94RExVWk1zYUZlaUY3SDNKaFhTa3B1S1kxWllteGlJTGcyWWFjM3lnN2FIRkNrYm1lbA?oc=5"
+   "o": "Investing.com",
+   "t": "Trump aide emails Fed board members seeking rate cuts, CNBC reports By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONEg3czhqVWZNY0xncE5pSHhhLVBDX3I0Z0s2VzJFMURuQktlQzBnek9QWGxnTDBXQ05iZ3FwMEpuekxiM2NrTlhKazJYVTNVUkdTUm9xNy1LbE1iME84XzBkNi1aVjVpdzdlX2RvTFNRblBORzBIR0ZRY1VUQ3NjbFJvQmRWZVEzbjVoV2VxYTVibkR6bkhvM3hwY1lsRDJkSFBWMFRzQ0JZTzA1RXRNeEJSMXY5eXNMVXc?oc=5"
   },
   {
-   "o": "Wisevoter",
-   "t": "Trump Aide Natalie Harp Emails Federal Reserve Board Members Seeking Lower Interest Rates",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWlZhcDktQ19XUjIwMGFCeGpPUG44cXpGaGRyTEtIS3VyMWttVGdPb0pGRTNqbW4wXzBEOE8xYmQ2c0F2V0VDUVcwS3EtR1RtY2ZBcVYyaVptdEE0WWNzVjdoX0tDbzRFa0Z5SGphV0RUWE9XTEU1Q1NfaEg1eEtZYTJyUjZ4Y183M3dmdEhZYjNzZw?oc=5"
+   "o": "The Defiant",
+   "t": "Trump Aide Pressed Fed Governors for Rate Cuts: CNBC",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcUZNdnViRzhBd09KbnJsLVZUV0xUeWNranVldU91NDlTZUlMNTFoOGNVVXZkcWVJcGs4dFhQbFpxTTZ0V2pKM29RZVlfRW5HN29MUEJ5dVVwTlExWlVES1VySUY5NHF4TUJ3djNaWTV4NkVJZjQzc0otaU02aDNIR3hPdE51bDROQXZFWHQ2WVR3ckJV?oc=5"
   }
  ],
  "en_espanol": [],
