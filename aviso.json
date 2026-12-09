@@ -1,87 +1,85 @@
 {
- "ts": "2026-12-09T02:36:13+01:00",
+ "ts": "2026-12-09T04:12:23+01:00",
  "fichas": [
-  "apple",
-  "store",
-  "app"
+  "rbnz",
+  "fed",
+  "dollar"
  ],
- "medios": 28,
- "normal": 0,
- "red": "investing",
- "titular": "Apple alerta de fallos en App Store, música y streaming de TV",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/apple-alerta-de-fallos-en-app-store-musica-y-streaming-de-tv-3958292",
+ "medios": 13,
+ "normal": 1.0,
+ "titular": "New Zealand Dollar rallies after RBNZ's 25 bps rate hike as USD bulls await Fed decision",
+ "medio": "FXStreet",
+ "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNREhBSW1icjd6Si15M0FOblY0QzlMMzkweFNLTUJQd1dzVHJrWU5MSGsweEFfaG5reHBSWjVFR3pxQ25WRkRYdEVLQWk0cHpJR004cS1UeVlUSVRWRG5LcUViN2NqUWJObmxRcS15Tm50ZnVrSFhYVmtXZi16RjN4VEFxcjVFR2xNQjlJaGRXYXl0Nm9TUkJHaGVOLVl1V09DZFo3dzRwWWowYkExNUNYT3Z6RkN2QzktZ2MyNFhXRTBtd1dnLUxwYVNn?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Apple alerta de fallos en App Store, música y streaming de TV",
-   "link": "https://es.investing.com/news/stock-market-news/apple-alerta-de-fallos-en-app-store-musica-y-streaming-de-tv-3958292"
+   "o": "FXStreet",
+   "t": "New Zealand Dollar rallies after RBNZ's 25 bps rate hike as USD bulls await Fed decision",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNREhBSW1icjd6Si15M0FOblY0QzlMMzkweFNLTUJQd1dzVHJrWU5MSGsweEFfaG5reHBSWjVFR3pxQ25WRkRYdEVLQWk0cHpJR004cS1UeVlUSVRWRG5LcUViN2NqUWJObmxRcS15Tm50ZnVrSFhYVmtXZi16RjN4VEFxcjVFR2xNQjlJaGRXYXl0Nm9TUkJHaGVOLVl1V09DZFo3dzRwWWowYkExNUNYT3Z6RkN2QzktZ2MyNFhXRTBtd1dnLUxwYVNn?oc=5"
   },
   {
-   "o": "The Washington Post",
-   "t": "Apple TV app - Top Movies",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYWtHY01yNk1vd195b2JjRTFqWWc3R1ZnN19LT1NjSHNBMFduenBzNHZnSEdyVVFCMzNKNjVnMC0zT0FvT1hZdTI5U3p1VndBdWFmZVNNaEo1N0dqUmdmMnpsbEc4VzZ6U184d3k2Vk9GZVVveDJ2eXdlaGJUVlNlSTZzRjdDVV93NUpxa3phVzFnMjZvYTBHa3llNUNKNWZYXzRreHRRR3QzWmZEcjJQTlNTa21kQnlWXzFUZ095QnByY0xiR29JN0YtejlQQQ?oc=5"
-  },
-  {
-   "o": "Investing.com Canada",
-   "t": "Apple flags outages in App Store, music and TV streaming By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTEpYbGVFbjFXMHZEVjFUc0V6R3d2RVdudy1KUmM2aXl1QTE5ZHRFbFU1STJkbWp2TEdlSFpGdmV1am9iVHFHMnZEanZubGZpTTVoNWcxNHlvQVhZeTU2bTVobUJIRjNUaXpvbkxLOTZOdHBOLVdra3JYempDQWlPa1BKeDJMcGhETzMybDZjNVJEM2NEYXBFOFppWHlsSElRcmd1NW1qVGZvTGUyMFRhYw?oc=5"
-  },
-  {
-   "o": "Investing.com Australia",
-   "t": "Apple flags outages in App Store, music and TV streaming By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGlOdVN4bzdwMGhzQXZpYTAxT21YaVJuWkZuOGpqTkN4QlhxQU9nSjk4RUNhNWhLbGVhd3NqbW1xeklNalhqbVFpb3JEY3J3aFFDVzkzQkowdVl6TXAtbEV5MmRveGF2eDY0bjRBN2NnbFFONmRzOWpmQXVoWEtqbWF0UUJJQmtVbWdYUFVudzg4VDMwQnhNSG1oZl8xT1RteHY0azdjZkowZnVyYmtwbA?oc=5"
-  },
-  {
-   "o": "Investing.com Nigeria",
-   "t": "Apple flags outages in App Store, music and TV streaming By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSm1Pb0ZPdlZKM19SMmJDY0ZzMjVnMmZyNEFEWGljT0o4NF92UnpXR3o2NzB4ODhfRWoyNExkbmNhREs5YnJUWlBBcTZqeS10TVZnWm9YOXNfNzJxanRUOWFJb0xFcW1FUnRpd2lyOW9fQU51UTFrZG45ZThpOUJMVVA0MW9aaG5jN2p6ODZXVGJOekV3amZpY1B2VURxNEFCcF9Semw3S0hDcWJzcUJDVw?oc=5"
-  },
-  {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Apple reporta fallas en App Store, Music y streaming de TV - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUXo0LUxqeEdULV9EN3VER1Y5aGJMdFRpNlJUaFdzZG5veXpPUlVqZ2FMYk1IdFNmRWVXeFFObVF0dWJJUERzRWFJT3RibHU5ZTlrTXI4MHdEQUpWRmR2RHdlTXN0YmxxTF9vLVlLSGZBZjY5aWstLS10amFiNThkT3JWRFJmVktHXy1JUEZqWnFIeXZ5ZnRmMHRFVWFDSlpwdkxERTREdElZZ3FKLUNRNW9iSQ?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Apple flags outages in App Store, music and TV streaming",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORlRjMVpsWFBZcW9iVGdwVm9oN2otNVlrSElySWxUT2E2UmQzdW5MbzlsNWQwUUZGd2p5RWxPWGEycTZHckplejUycXctWnVHSTVYMGJKc0c0OHZRZHRDYzQ2ZkVwMXJmbHEyRDBLSFl0aTJMdnJDNTh0Mmkwck5oZVQ0YXJlczRDNmdkS2ZRUXdQTHB1djZ5c2w5bnBrTTFEeXNvcGFiNFNHZkRUMzhRbVp3?oc=5"
-  },
-  {
-   "o": "Investing.com UK",
-   "t": "Apple flags outages in App Store, music and TV streaming By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDdPZDBHRGpnV2ZEbEF1dEcybnhMSkxZMXgyMnA4eTZzbjRLR2tyS3F6LUV1Mkc1QVdzUi1NNUR4b3lZU0l2T3FWRDEtRmZsVkNTRWpDMWJKUGJJRmFoOW9ock5xcnRVT2dUcGtqWkFfOGc4TlFZdXFMSHc3eHhyV0dNQjdLR3pVYWlDV3RlT3JDMmpqcFZaMEdfdWFFVWs3RDNDNEZsV0dXeUdOQXFtYQ?oc=5"
+   "o": "FXStreet",
+   "t": "El Dólar neozelandés repunta tras la subida de tasas de 25 puntos básicos del RBNZ",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNaUlsTjQyWGV4U2RGaU9xWUZCNE5HQjVEOWhsa1U1Uy1lTlQ1b0tpNlk3Mkh1RzY0R1NxbnU4cnpaVEFBMEJkeWdJWmhHelRvYWZhcmpmbkY0STlrdTN4UzJTclBsdFQ2aFBNejhrQkt5am5SWHZYdkNCTG01ek10VHhyX2hUeUZtaEkwMmphdzJPZEFyVURZSFdZbXRBT0ZOT0JhRFdRanRzakJYaF9wdWswSDdPUXRlb3ZrcjZZTFY3Wm8tNXJQODlfc3VUNGliZnhILXhvWXJRSUpxQ3RHQ09DUEhaeDFaWXgzRmViN3RVTFRtQVdjUC1FQzZWSWdreHNDMkpabU5yMTZGQ1JfOGlWMjg4VlliVDB2OQ?oc=5"
   },
   {
    "o": "Investing.com España",
-   "t": "Apple alerta de fallos en App Store, música y streaming de TV",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTTczVEZFS2lvZTV3VEZ4OGV1N1IxNExpWVFWenlsMGZaTkQ3VWVPMkh4bE90eUdpdEJiVTJNYlhrU0JYNXY1elVPN0dIajk3MDdXX1hjcU9fZkxueGRvZmJXQjRTTEFuNGYzM01rb2VVdVZtbUl5OXNreldzVXJaOFpzcU53c0JZUkNvRGJEcWIxMTZoZ0c1aHZlX1c2ZENzNERzQ1JoUU5fbENGWXFycmVpRm45U2s?oc=5"
+   "t": "El RBNZ sube los tipos ante la persistencia de riesgos inflacionarios",
+   "link": "https://es.investing.com/news/economy-news/el-rbnz-sube-los-tipos-ante-la-persistencia-de-riesgos-inflacionarios-3958294"
   },
   {
-   "o": "9to5Mac",
-   "t": "iOS 27 makes a great change to Apple Pay on iPhone",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcURhWVlhdHotbzF6TjdrVkFVQXZtbGZyVnptVzFYb1lQNGE4WWJTRUI3cjA3amRrS1hhUkx5WXpGM2J6SnVtM2VJTFlybVdXWHpIRUtuTEZYQVBISzJfMTJTajZEWE16VW1MM2JZb19ISVR1SGFuYVJVc3ZxNUdEbjRRUW1sSVJNU2tzcGZ1VHBYZw?oc=5"
+   "o": "TradingView",
+   "t": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUVFBakZ5QUxpWFF3TVgwWS0tRDJKUnZRZGloclkzU2lFd0xsQ1ZyN0JhM3d0TzRBSGxKNTRMWmRtUjRob2JxcGJRN3ZkMkhmYTFwT2s5anhPQUl3c002SWlxRVNDOW9XTzNPd2o3SXk4S1M0UlRCY1o1NVVJTGZXQS1MNFVrR0NFWHZJcDJXVEs2MXFnR3g1cWNuckh6b2FDNTY4enVKMDdyQTN2V0JiWUJ1Z0tjMXRvZTZFRklBSUd6SDhaTVY0M2V6V2swdWlKbWczdlEtQnpaeV9i?oc=5"
   },
   {
-   "o": "AppleInsider",
-   "t": "Apple services outage impacts Apple Music, Apple TV & App Store",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3I1blgxc0JPX1V5YnV5MUNHMktTTWxWZjhPdGdTb1F0cjRVVDhaMWp6TkRJT0lWMXhwQmhLWlI0M0tUV1dobWp6dVlhVGtjLVR4aTBBeWpfVm1qTzU4Yktob1ptLWFHaFRlQTVzUVFCUndWOGxCUHZjUkROanNaS1FxVzAtMkVIZ2NNUVhmUy1aVnZtUzhBemRneTRJdnl0d01HRFhn?oc=5"
+   "o": "marketscreener.com",
+   "t": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNLVpXVzZPVkprblJpbmdYOUoxQ0otTWtxSV9CVWN2dS10ZlV5STRjWkRLVWQyekZidnJvYVBDMlV4U0IwN0JLYUt1Z25hQUswTzVmUXBSY1pnb3c1ejM2bmZCSWVDSGtZMVBMR1lVSUZyNm9Ca3p0Qkd5UTdpQi1OdGRQOTRPMEZhTmdfQW9TRnJTSWxNNEFGeHZHek92V1pWOHplRVk1c2dMUWlFNUFuS2lEdkc0ZkI2LTd0YlRNQjZDMDZ6eFE?oc=5"
   },
   {
-   "o": "The Apple Post",
-   "t": "Apple Music, Apple TV and App Store down? Apple outage hits multiple services",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW1kRkNpUmlZUGhuNU5FSzIzSzVweGlBY2UweUJ5NXhqRlhOaVV5MEtaZjVNTE1RdGl4NlBtR051RVRLa09xYnhjVE1xZHNlT2RYUFFKdW5wZmtOYXlVNjVycU9oM1lfYXl3cFpoS3R0TGJsMEpjM0tPeVlSYkpVdnVIRHF2bzhROEF0T250UzNEVU5OXzFWSC10b0hlbURHMGZDdmxRY21yd0dNN09BTlBpdWotNlcwSHQzaDdrUdIBxAFBVV95cUxQdUxId1EwejJWNlNrbFlrSlZ2RU1UUjlfZnA0UTd2bV9kZXFJRHJoQ3lMM2ZCSExMLUVnVUY1TlRPcG14bjVlaHB2WUZEb2JRbDcyYlllQUxhZzZ4dEhHWjE3ZWUxX05ybEdlZ0t1YXFKSFJlU3JhaUJ5VmZEWDZmUVFGVzdqTW90QlhtUUp5VVBzQUVINHRJZWM5Zk5mdThNdWNVZDVJc0FNOWU0N2l2VWUtTkFZWnF5SHdfd25WTktMZEdp?oc=5"
+   "o": "The Lufkin Daily News",
+   "t": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPV19kLWZjMHQtcDFpMmNkaFlwdnRxUmQtUmY4U0hDUk85aFprX0ZPZ1k1RFdneklQdFliOHhLNUVqLUlOX3ExMzhiMXRsT2VTWG15VmwxY3ZsYjExLU1hNW03VklvS08zdnhOX3FQelc1Q2VJSjljT3N5VzhXQVRBSmRyV1ZMSm9ReGhyVWhtQnQtdWpyVUQ3MkcyV0lyanl4cXJMQ0FEYjhvbGJqanU1Z0dpelBWY0VPaEg2Zlhvc0I3N1ptV2tjZlptM2RkWVlNX0JaR0x3bVdleVdELUJlb2p1eFdsUE1FQ3RrZmlKbnVIeGRWN1poaHhpYzhzWjJsYlRlRA?oc=5"
+  },
+  {
+   "o": "Reuters",
+   "t": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5"
+  },
+  {
+   "o": "Global Banking & Finance Review",
+   "t": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeFR5UmxVZ1kwUFhNbEF3WnBDZDNuVmZqYUx4YURPNGIwd1dYWmFSMGZmN1Vscl95M0hueERLb3pDV08tM0ItQlZZc1lRWE5SbEtyV0JwaTFIVE5pNDZwYzg4dGpZcHJLdHZ2ek1QRl8wQWIxODZSQnBBd1d5SXRiYS1kTkdhc19RN2hFVmpGSHY5R3B6amFSM2Yxd1RIdDdJZUlj?oc=5"
+  },
+  {
+   "o": "marketscreener.com",
+   "t": "New Zealand shares little changed after RBNZ rate hike; Australian stocks fall",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYzlKbHk4N0JKSEZhMklDVmR1UXcxMTlPZGNKYVh0ZXRUM1RiTjVGQms1akJZd0lxa0VMMjJTMTMyZTl2NzJpSGV5b0E0dVVpOExJNEhLM1ZwQlN3WjZaWHJrb0htdFZkREtQZEFCWHZ6TkFxVzZJOE1VZlhrNndfb2NBV3UzRFNTV3hoMU16SE5YXy1sbHp4S1pzbXlxbGlNbDVXbnZDV3h0UVM2WmlVSkxnZ2JCcDE2a1FxX3lUZFA4V2R3MHNiNVFB?oc=5"
+  },
+  {
+   "o": "KELO-AM",
+   "t": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike - KELO-AM",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNG1VVHpLRlhlOGxiMzhqNXZkbVYwejlTWEZuSWJ5X0dFSEVlLUpidVFUNTc0YjNCUGhCZ1BfRnk4MHpLQ1FSSHZmR0hjTGFoWURPcUM4QXd5ZGF3YmxWbGVnU3AyZkVENXA0TzBzemQ0UG0tZEhURlgwMlRNZV9NMnNJeFpXcDBlRGMwcHBabVRMelhnc0hfbHZKOG9ZbV9OOTN6RndR?oc=5"
+  },
+  {
+   "o": "WKZO",
+   "t": "Dollar near 21-month high ahead of Fed decision, kiwi jumps after RBNZ hike",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWdyMVFQOWQwc2o1VU44NEFZY3BXQndBMTBTUi01TjhETDRTZzUxMHJzOFFPSXItUXBZVF83RzZuamc1djhDS2JENmdFaXNkOC1TZ1RFZVZ3SzFZbGs0UDVIRGNRV3kydXFFNUtibmZVTENVVkN1cmdpc3FpaEJ5c3FMNHJzQ0wyODI0T2FjcWVHYTBGUnR2VmlfLVFjUDlzRTNjcGxn?oc=5"
+  },
+  {
+   "o": "BigGo Finance",
+   "t": "Dollar Holds Near 21-Month Peak as Fed Decision Looms; Kiwi Climbs on RBNZ Hike",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PYmllblFaY1BNOElLWmM2RjI2QWRZajZsOFdqbmMxZ3YxT1RtS1V0OC03cG1RWjBnVFVITFZCRkFjNW1hVlZ5ZDh4Q3BqaEpGVWJJZ1FEVVlhYjhxMW1lbGhVNWZXU3JHV1ZmLVNzbGozd0UtbVE?oc=5"
   }
  ],
  "en_espanol": [
-  "Apple alerta de fallos en App Store, música y streaming de TV",
-  "Apple reporta fallas en App Store, Music y streaming de TV - Investing.com México",
-  "Apple alerta de fallos en App Store, música y streaming de TV"
+  "El Dólar neozelandés repunta tras la subida de tasas de 25 puntos básicos del RBNZ",
+  "El RBNZ sube los tipos ante la persistencia de riesgos inflacionarios"
  ],
  "investing": [
   {
-   "t": "Apple alerta de fallos en App Store, música y streaming de TV",
-   "link": "https://es.investing.com/news/stock-market-news/apple-alerta-de-fallos-en-app-store-musica-y-streaming-de-tv-3958292"
+   "t": "El RBNZ sube los tipos ante la persistencia de riesgos inflacionarios",
+   "link": "https://es.investing.com/news/economy-news/el-rbnz-sube-los-tipos-ante-la-persistencia-de-riesgos-inflacionarios-3958294"
   }
  ]
 }
