@@ -1,87 +1,78 @@
 {
- "ts": "2026-12-09T09:39:39+01:00",
+ "ts": "2026-12-10T00:01:06+01:00",
  "fichas": [
+  "next",
   "fed",
-  "donde"
+  "vivienda",
+  "rates"
  ],
- "medios": 162,
- "normal": 0,
- "red": "investing",
- "titular": "Dónde invertir según la decisión de tipos de la Fed de hoy",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZTZWOGlrMDI3VnJXRU9RMzhxeUpCRUVCM2ZuM1FpMWNfNXlwb09uUlZkU0RkLVAwTEdPNnItdlctQU51a3NKUTFTTllOMy1GS3RSdjRHTm1WazlGRnpSSDhsZm55dkVfZFhwS2pQMzBFS0dRQ0dxdnA5NHJDZFZPUlg4MTU2UlltaHFhNnV4bHpqbFlNc2IybHVBWmdWRGdxeUJERUhMaHZTS3QxMzFHaVVFUlQ?oc=5",
+ "medios": 20,
+ "normal": 6.3,
+ "titular": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
+ "medio": "fox21online.com",
+ "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2txSzl5Wk83UzhkUDBZZERQaHZfYlBIWXNNS1RkVnVNVUlIVHZPdG9WWTY4OGw3ZEd2bHFYdWpFTnR4anFsRk1OZzhreVYtdS10eVJpVy1WeVl5OUVEb1hUVDVxdVBucVZ3aFZNWndndl9LdGhWZjVBd19CbEJrRlZZYXllQzFoMWJKU2hSY3p2RjFkWEJCUTE5bzc4eThpaVh0LXJZY2RKMVFXdm9Ld3FuNVVvM0pqbWtLTDdHUTlXMDc4ME00NlV1ZTdUSERoODBiYU5aZEdpV1FhWFdvXzBLakJYT3M?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Dónde invertir según la decisión de tipos de la Fed de hoy",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZTZWOGlrMDI3VnJXRU9RMzhxeUpCRUVCM2ZuM1FpMWNfNXlwb09uUlZkU0RkLVAwTEdPNnItdlctQU51a3NKUTFTTllOMy1GS3RSdjRHTm1WazlGRnpSSDhsZm55dkVfZFhwS2pQMzBFS0dRQ0dxdnA5NHJDZFZPUlg4MTU2UlltaHFhNnV4bHpqbFlNc2IybHVBWmdWRGdxeUJERUhMaHZTS3QxMzFHaVVFUlQ?oc=5"
+   "o": "fox21online.com",
+   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU2txSzl5Wk83UzhkUDBZZERQaHZfYlBIWXNNS1RkVnVNVUlIVHZPdG9WWTY4OGw3ZEd2bHFYdWpFTnR4anFsRk1OZzhreVYtdS10eVJpVy1WeVl5OUVEb1hUVDVxdVBucVZ3aFZNWndndl9LdGhWZjVBd19CbEJrRlZZYXllQzFoMWJKU2hSY3p2RjFkWEJCUTE5bzc4eThpaVh0LXJZY2RKMVFXdm9Ld3FuNVVvM0pqbWtLTDdHUTlXMDc4ME00NlV1ZTdUSERoODBiYU5aZEdpV1FhWFdvXzBLakJYT3M?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "What a Fed rate hike could mean for your savings and credit card balance",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnc5NXFJaWNGb0x0V3ZzQTJVMnFNenAyRlFjUlhETHdYUElJRk1aT21CYnd4alFSY01VdzNhbnVfODhONFdjVGN6Q1RCSUw0NEZhSURjVE5qel9STXlYNWtBRWFoWldoSWc3MXZLQ1lfaWNNcnRMUGo3ZmpveUt3bzUxVWI4MGg0VDBIbTRjeEJoeVBjRUxxeEpuNVo0MVE4MzUyaThwSXpNOURZMkZPLQ?oc=5"
+   "o": "TPI Media Group",
+   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxON19UckdZNFlCd2FiY1lPZ19vcEhPZ1o1VzhPamdJOWhFRGhyUDNNODBIUFVKd05IU2lHU2ZMaXBqdGlTSkd5M3VpV05PSlJuV3NrY2s5aGNWc1R4T2dDRlVFQ3ZrYlB6YVoxdWlubFdoZEdqVllDNFBYamhZckxhXzhsR3N3VGozd090VnZUMmgyU0k1dUFwZUVZa21lUW45Q05FSy16LTRDSEUxR3plMXkzNUZlWmV4YmE3Mmp4V2x0R3Rtd01meEE2clc0OW5RZnpHUmdnZ3hPc3RzalhWNUlmRUtWZmM1clE?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "Qué implica una subida de tipos de la Fed para tus ahorros y saldo de tarjeta",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1JYeDJGWmhmNjFUQ0t6TUJVLXJmUG5ZVmt0RVJvcFRrSUhia3BINDUtUWhNakRZVVFlMW0yc2FTdnBJRmM5Mmh3N09WTllOSUpGQWVnTmJSVHVraVFkLXVPc2xCRXoxTVE5cWNpeGlTOEZZYkFXa29TX3JyNW1rTk5GdWthTFRwc1FMT2JuUjdwQ0NSR3hCeW82RTN6Q2dOSWt2aVl0NHBzX3ZpOHJoTUhtS252TGhHLWd2Sw?oc=5"
+   "o": "Marietta Daily Journal",
+   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike? | Lifestyle | mdjonline.com",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRUp2U0FOTTNGNm1jVFVfV2VjM2VWSkIzdjhTck5ySzRPWlg2Z3A1b1NjMEZvSm9tU1FwZUN5V0hJcmRVSS1yLVB1SHE4UlhPT3Y3SEk2WlRHZHg4SEZNbC1ndGZuQXpOVGxaSnFMWWxiTUpRN3BJTW8yR2FEOS05NUItNjBmNDVnMFk4NXJiUVR4V3p4N0FEYmxfSHNfN3ktT1VMUnQydmJ2c1lfU1pGM0ZCSmZoN3kwNERZUFFqdXhBRGxxMEtFaEdYdFJFMmcxd2xwUlNCRndTakdaMmxHNU9vMFpPcDg?oc=5"
   },
   {
-   "o": "Investing.com Nigeria",
-   "t": "London’s FTSE 100 edges up near record territory ahead of Fed",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcUlUN0M5T2JOSzVfdVN5VU9Nc19EenlJdHdBSW5RTVhHalVWSFdZeEZwQ1Q3V2FJOTRyU2IyWjktQ3BTTkYxTzhpUmRQNGNjS3lZNldEaU84VERySWZLdWs3Rk10cXRWLUpHeDBydlp3dDFkYnpzYThkSmFtQ1JXdFBNcG9NWldRdGQ0WjRlZmY4ekdOZ3JxTnpNVnZEdWlYOW8weWhJVWRoYkc1b1k4dmJGN2kzUlU?oc=5"
+   "o": "marketscreener.com",
+   "t": "S&P 500 Flat After Fed Signals Additional Hikes Next Year",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTRVR1pXZF9iNlRyX2xYWXFwd1lhTjZCcXhQT2Q0S1ctX0xlTGpSUkNraDNNWHhXVUxyYV9KUmRnUTRRQUptTnUyd29ndXl2UndvTDRFc1NUV3B0VDltdHJTeE5rUWdhbzVZenJ2WFc2RV9KQ1AyTm8xSjd3U0otUWFjdlphNXczTDMwU1JsYnJ4YTA4bzloTkJ3RW9JTWh2SFcwRVpaU2o2a3FqQlQ4?oc=5"
   },
   {
-   "o": "富途牛牛",
-   "t": "Hawkish expectations for the Federal Reserve may be nearing their peak, with the market having already priced in subsequent rate hikes.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3VkS0dRMThkOXg2M0p4SHpWUF9XODNRdVpGUnBKbnZvS1p3bDhnQVVDYVJYdVJXQXZLUXdaT29aX0ZWVDFRdmpIMDlxTGxjeXZWWWpWcldLNGtBTXFwclZuY0FNcGVUanFfcjhkdHVzbVNTT1FKS3JVMjJCM1IycnBpUVBPS0lSd1NTRjRqNEEyRE9JY1FRTmhVd1phY2doMmRkNXVvVVZZTFBP?oc=5"
+   "o": "Seeking Alpha",
+   "t": "December FOMC: The Fed Just Set Up Wall Street's Next Rally (SPX)",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQTFJVlk2a2MxOVJVUWJmWmhKcGJqN0J6Nm1FUGpsbzQ4T2tRZnZkZWtscGtwa3NpeV8xWTZNOERiZWVkaGlBYnoyYmxFR1FlQzU1ZkNYZ1ZSZHZrYjVwRkxMNllWSGFxcWFzbUtqVzVPc1Iyd21CSWtTNW0yMXFDQjdMcGlNT1RKUmJnamtIM1ZkNGJxeUVaY1FWTDUwSEJiY1dZY2doY1U1dV8wRlR6SVhwSjNDLVhk?oc=5"
   },
   {
-   "o": "www.suaralandak.co.id",
-   "t": "Fed Faces Dollar Weakness as Rate Projections Lag Markets",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NYnhvaWJwVE1MZWFkWHFKczF4SFE2b2FhT2NnaHVRSDZNVS1aVDZHcm5WTGJGdmtueFE1amRtcUMyNm1CcEdFd1FyQmxXbkZKelh4ZVV1UUJFMG85eHNZUGtDZUszMEo5NU9SdHhJc1VXbkJsN0lpaw?oc=5"
+   "o": "Seeking Alpha",
+   "t": "December FOMC: The Fed Just Set Up Wall Street's Next Rally (SPX)",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb1FPR0lPZzdXNmt6SnFGSS1qb0IxRFNnUTFZNlhPSF9tbDhLekFtSUFEaGhHLV9kX3dpWWxOclZISnNhUDBOcVFvajc0VVNjM1ZXRzllT2NsMHBQUUlnU1JTbllueUo1YUV2V3ZPVVlDeTJKT0ZuRkpBRjdrck1JLTFkM1RVR2N5aEdlQ01kRFpFcHVfSFNkMlA0UWtuVjQ?oc=5"
   },
   {
-   "o": "TradingPedia",
-   "t": "Gold Wavers Near $3,750 as Markets Await Fed Signal",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSC1VR3E2OFlSMnhKYnRCWnJFcWM1ZHVUNkZ2SXA4SngwalFtWDFtLVM1X2RkeEZmYXBQREN1aUExRUhZVEN1QTZWdE1qM04xeE5MTWY0TXdxSUhRck9NNUdiU2NxZHdzOWJJVzJjNWQ1bmc2dEJHZXUtemRpUjNSNWp3Z3JnUmx6ZUhzcmIwM3JhMzRT?oc=5"
+   "o": "TIKR.com",
+   "t": "Eastman Chemical or Avient: The One Dividend Stock I’d Hold for the Next 10 Years",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMlhHVTZZV0RHbFVudnRaNEJsUVVKMF9oeGFFMW52SXNUOGVyY1E1dTRvX3FSam5XQmtGbHUtOHZxb1hMSm5SOHoxb3gxZDJWcDlNM2kxM0trQmNjR01feWpiRTZ3dDFtb0JycFlkeUFZamxESjFYSkg4cjRoQ3NqLVlkTG1iTWF3aW9qQ0xCd2ZlSHZmb2NqRzV1RTVJSGxXb2xrYlVyNi0?oc=5"
   },
   {
-   "o": "Free Press Kashmir",
-   "t": "US should have world’s lowest interest rates, Trump tells Federal Reserve",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRmdoVll6bmQtM240bUN5X1Nqc3pTelRjSWZwaXlmOUptTUxwaEpnY1N1eTRVdWNfMENCakc3VHhhcDJKTWZLMjItNjBnVlFiTDdleHBoUFA4NFJKZnJjM0ZLTl9Db3ZVeXV4NzJ3aVp3QVQ1ZW90cXB2SlYzWnkweDZEWDRmTlRxMTVVV2NEYm5nNl9ENUk0MDRjMWluc01xcXg1UlpIRVFDU25XenlvSFA2RdIBuAFBVV95cUxOVy1ab0xFaFZyanJqcU53a3lYQVIyQlpNZUVKODBhZngwM2lzOEYzZTNmM3BzMFhRUzltWm9VVVV3ZEViMzd1dGhzcDR4TXBtRFNJWUtETlMza2dPMHV0MEZrZWpES3V1VUdaUG5qZXpzeEQ1dFFOMHh6ckFmSEJxbE5uYTlMOXFqaHU3SS1LR19yNUtOdWtEbUp6bTZJRDdKNUlpcEhXQk5INU9LaGNldEJXX21QSXJJ?oc=5"
+   "o": "Reader's Digest",
+   "t": "Amazon Just Expanded Same-Day Grocery Delivery to Over 3,000 Cities—Here’s How to Get It for Your Next Order",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VOFRaa29vOFhUNlVXeFIxYnY5Tnd3MW5qOGNORTBxWTBVZ0VWZWZkekQ2bjRib3Azcm1YX1Vmb3F3VjVWdWFrZVB4SUVObW5GM2JHVEJsTnh3WVNjX1JaVkNWN3dYWkZMdGszcA?oc=5"
   },
   {
-   "o": "Livemint",
-   "t": "Gold prices near ₹1.30 lakh, silver at ₹1.58 lakh: Bullion could rally tonight despite US Fed rate hike, expert says",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYUhiUXMzb1RUdHN3MzhXN1RmNGd1RThSWG1PVC1qa3I1b1pfSkFrLWItVGpYZko3T1pDSXh2Qlg1bVJrdF9jVmFCdXFBcnU5aFJzOWwxN1NWck92QTFNQ184OXBmWURaOWJfZHhBM0doWWp2Q3o0MmxieV8tYVpTS0MzY1N1ejJramE2dFhzbU9kenJLSHZ1SDJNcU1mTk9Ea3hPa1pBY1FQZXZYYi1lUnNNdDFOTnRkV2p4dUFRX0l0OFBRYVNVTEt0NTZPcTFfZ2hxd245QllVQi1pbzQ0aHNpOXVXQVpqLXlndk5kQVg0NERpQ1hkSDlfWXo4cUtGUV92ZkYyRXA5ZVHSAZACQVVfeXFMTkRFdUlIblh3ZTVVSXd5T1FhQ0k5UnNtZnZkQmQ2RjRXbjdvRGdVSVpRMjBqd2RLTWFVWHBFaVVCUXNTendHZTVuMTNKbXZRYm16U21mN3YzNTAtT0N5NldtODNEb1NfZng5S2MwQjZYRlRuX21PUHBJXzlIMzczUVNxY0p4MUxNNkxHelRHOU1kWGNKUExRQmRnNlV0WlA1X01ZNFgwdVlXLVBucGtmRl9xRUxHM0hfSkRpeXV6UW9mbHVWamZXQmtNYnFjbXlnTDVqTGF5QVNjNEh1U1Z3RTFxRUN5cWVIZ01JVWZUVkdCazdyaVc4bktJeW9xYUtFN21ZamJtdmwtaUdjcVNyRWg?oc=5"
+   "o": "Barron's",
+   "t": "Chipotle Stock Is Making a Comeback. Its Next Challenge Is Turning Traffic Into Profit.",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMVFBYzdtbnNTLUxWN3BuRWpvVmVoNVhaSE9qaGNpaGFsUF9EOWhycHljNXlmaW56MFZlSmVodEwwbGRaUHRtSEgySk43dUU1OHNzUGVOSHFYYVVNNGtZRFlkQWtmZmY2VElSQjV5dlVtYS1IM3h4RVk1aE9IZ1BXTzJMaDA3Zzha?oc=5"
   },
   {
-   "o": "El Boletín",
-   "t": "Las bolsas europeas buscan recuperar terreno antes de la última decisión de tipos de la Fed del año",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaF9Saml3YTlMLWtvTU5ETmszaUdKWlh1RGxxNTlDblExOVVWbVpnTEtVZXJERHo0OEtZbUExVmhNRzBVNFdqd1FhN0RDY21BanlXSTZPNGlFVlNrdnZzTVVGalhDR1ZCZExZclNxU0RmZzFSTklfY0dIVkR4aTdxdG9jTU15Q3B2ZUtyVUxrTXczYU90eUIxQXNwNkFhSDFncTNRY2VzTTN1WmJRb2F4N0lrRldHY3RxbW9ZSkp3c21qMDQw0gHKAUFVX3lxTE1LUzFEQnJKNE5ZVWZpdWExQllObFlVaGd2NmVqd2VwU1ZfakdGSzBNUzdRQTZaYW5wQlpkdE0xVjBXZkdnSXNOU1h0dzNxSEVOVDRDeFVmeWU2ZWt0TUNYMnVqbl9MOHIzaURqdEVRMi1MQ0pmaE04WE1zRlpjbHRvTlhlMWRPb0Nid1p6NXBZVlJxdVF6eXZYWU4ydTA0X2E2OUp0em1GOFkxdlN6VjQ3aF9nX1otZkdzTGV5bXhDN2ZiWnZYWFNaOGc?oc=5"
+   "o": "wyomingnewsnow.tv",
+   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWE5IbGdYc3NKSEU4WmxjYklMRE5aZFJacVU1a29UdlJZU282ekpUWXp4WkppYWNWdXJIMXp0cnBEcURESm5NbjRPVGxGUWtta2UxRG9EWVdlS1dGWV9zTjNqVDBRSHo4d1NtajViR1hyM1h2U01fbVpIZFl4aGpBdjJwUE9Idzdua3pVU1I2S2w0VWd0a3FwOVdZUV9WY2F3M1N2WmxuWkR3Q1h3bnNzaGVFdnZ0aGVENVR5WjFvQVRBeWxxYXNIcTZXUld1UEtCZVNSTXRJQjdFdEdOeGkzSlg4SWNPYThIbWc?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "London’s FTSE 100 edges up near record territory ahead of Fed",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWlRSnRPLTVXUHR6czlYYnhsTWhhTmotMy1sc3g4OHV2el9GT0JpdTN4dl9WNE45V1hmbE9vXzNTREgwNXlZM0l5MkpiQjVoWWNldThRbnJCXzJXVE5aLW5DRGgwYk5UZ0EzaGhnejRHMy1tRUJEN1gyY2lPdFhTS1VsSlZzQWpLeGItWnVIVVdJOVBCa2docmdnVDNmT3NQemlvbUk0anJ5MUZVVnM1OU9hMWY1c2M?oc=5"
+   "o": "Iosco County News Herald",
+   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRld6TkpBUnlTbFJOT3FoVG8xYTk5dDZNaWxhMTE5V1RQdmw3bGNBU254OWJWWjlBeklxRnR6NE5PZDEzSzFIZ3FuY1hBLWcycWwyZ0V1b0pzVTYyUXlObzlva1d2XzBMb2tOTXNJZHVFQ0pDaUl4STdWQ2FkWjJiRG9KUklQVjdfYmFfM3RzU0Q?oc=5"
   },
   {
-   "o": "El Cronista",
-   "t": "Milei habilitó la recompra de deuda, voló el mercado y el riesgo país perforó un piso: ahora la Fed acecha",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ054UF9YZTlMemp5bURlX3kzUG9tZ3QwYzhCRC0yT2UybUNJTnFxUE1sQWdHc3FtOU1HTlZObS1RWElZSFVfQjlWMlN3MmdSWGQ2cHZ3emtuMkV1cE9WdGRrQTdiS0lUT3NnLVdxSkFrWVBrTVBHYWlwaVVoNWpPckluZjM4UjdQa3JtSDFLcXRxM1o3cTZRMm9DNmsxbVQ2aGdlUzdPRHFhTXpsYWxUOFNqOHVlNEJtUkxoYWFYbXpCVi1GQmlmTEdiek5aQXVuUFBwMWpLZUZ2akhnUmRXWlNR0gH8AUFVX3lxTFBFdnE0bG1xSUJCbkpuNW5JNGcwQUpvTjRiWjNsbDFFM1g1M3FvZmRuSlpFNEdrZzl6Zkp4bUtQcWQyUFY1V1JiV3VQbFpoanl2YXNsZ2w5RFFVcDN0WWdCRUZEWVVTNFJkNUE0UVItSm93RDZ2RFJ5SUNCOHBJVFpJb3Byd1d5aHcxREJER1FVX2ZNVjNPejRnZzRDVXVNeGt3LVRwYVVQVWFHZC1XVk9DSU9zSTk4WVhZTFh0UjZRc1BmOWhTcm9YQmhjV29sQnpvUzZBMkprQV9OVzlNY2RPc3owd3FReHQ2dTVRcHpiY2hLX2U5TW5kMHNxVQ?oc=5"
+   "o": "The Mountaineer",
+   "t": "What’s Next for Mortgage Rates in 2027 After Latest Fed Hike?",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbGlKcVVtRWZyQ0dPcjF4ZGVTNENUWWZiUi1VY0gzR1U0RTRCOW9YQVY1bFpwemVHSWRXLThEZXV1S3hRNGtoQU9URVR1ZElUNXlZejJDb0Z0ZGZMU0tkTF9wTG9YQWx6ZU9KOE1hUm1ITm1DNXRpZDBKXzUtOUdYcW50Z1kyQXZiSDZJZ2cyazV4NzFfT3JqcjdpM2xCYTRjYWNWX2Q0a3NDV3ZwblJiMjQxU1hZSkFDeTk0Q1hIaXAzb3p4R2xnU1dtTldSUmdad3NTTUJ2dm9xSDA4cTVkZ1YyUWd0VWViUmRF?oc=5"
   }
  ],
- "en_espanol": [
-  "Dónde invertir según la decisión de tipos de la Fed de hoy",
-  "Qué implica una subida de tipos de la Fed para tus ahorros y saldo de tarjeta",
-  "Las bolsas europeas buscan recuperar terreno antes de la última decisión de tipos de la Fed del año",
-  "Milei habilitó la recompra de deuda, voló el mercado y el riesgo país perforó un piso: ahora la Fed acecha"
- ],
- "investing": [
-  {
-   "t": "Dónde invertir según la decisión de tipos de la Fed de hoy",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZTZWOGlrMDI3VnJXRU9RMzhxeUpCRUVCM2ZuM1FpMWNfNXlwb09uUlZkU0RkLVAwTEdPNnItdlctQU51a3NKUTFTTllOMy1GS3RSdjRHTm1WazlGRnpSSDhsZm55dkVfZFhwS2pQMzBFS0dRQ0dxdnA5NHJDZFZPUlg4MTU2UlltaHFhNnV4bHpqbFlNc2IybHVBWmdWRGdxeUJERUhMaHZTS3QxMzFHaVVFUlQ?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
