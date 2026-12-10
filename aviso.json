@@ -1,89 +1,60 @@
 {
- "ts": "2026-12-10T05:40:19+01:00",
+ "ts": "2026-12-10T06:55:34+01:00",
  "fichas": [
-  "broadcom",
-  "samsung",
-  "hynix",
-  "micron"
+  "petroleo",
+  "china",
+  "iran"
  ],
- "medios": 12,
+ "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "Las acciones de SK Hynix y Samsung suben al calor del rally de Micron y Broadcom",
+ "titular": "China enfrenta la mayor caída de demanda de petróleo ante guerra con Irán",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMnhOVzUweDVJbVp2VHlfdEhiSThGUmNQMlY3TlotR0EzRXlRbnh4TVRDSWZjUHhzbURYeG5fRVU2YXNoTDhQQ0Rwd1dQbklFSUthdVVNS3VEaDd4aG56SWlmN1VHOGRuLXVFc24zMC1pc1ZubFFsMFNCQy1nVmtINmc0T3o0MnR6RDBIM21uR080ZWZEYW1qV2JldHhPaGQ0QTliRzJLNi1DSUVUR05tRkxseGk2Q29KUTMxd0VmWGNKM0ZhVU00Ukx2bW5QWHZHOVE?oc=5",
+ "link": "https://es.investing.com/news/stock-market-news/china-enfrenta-la-mayor-caida-de-demanda-de-petroleo-ante-guerra-con-iran-93CH-3960112",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Las acciones de SK Hynix y Samsung suben al calor del rally de Micron y Broadcom",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMnhOVzUweDVJbVp2VHlfdEhiSThGUmNQMlY3TlotR0EzRXlRbnh4TVRDSWZjUHhzbURYeG5fRVU2YXNoTDhQQ0Rwd1dQbklFSUthdVVNS3VEaDd4aG56SWlmN1VHOGRuLXVFc24zMC1pc1ZubFFsMFNCQy1nVmtINmc0T3o0MnR6RDBIM21uR080ZWZEYW1qV2JldHhPaGQ0QTliRzJLNi1DSUVUR05tRkxseGk2Q29KUTMxd0VmWGNKM0ZhVU00Ukx2bW5QWHZHOVE?oc=5"
+   "t": "China enfrenta la mayor caída de demanda de petróleo ante guerra con Irán",
+   "link": "https://es.investing.com/news/stock-market-news/china-enfrenta-la-mayor-caida-de-demanda-de-petroleo-ante-guerra-con-iran-93CH-3960112"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones de SK Hynix y Samsung suben por rally de Micron y Broadcom - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVhTU3c5ak84YUt1aE9SbWIxd3ZkS3VkYUNYRjFPYWJWbng1QkpDS2RPNlNTV191a3BDMTJObXprdDhPU0pqZ1VHLUJlOWE5YkhuekY2ZVpDemZvUW9VNkYydUJ2cEhaZnNxdUpmWllQYjRSWk5Ec3F1TnN1dnJGMnJwSWUyN1lFX3FFaUw1UjVBY2E4elZ2VUsxNncwelJHTktPU1Y5ZE5lTFJxUmZGbG9TcEtFRWdsZ1lYck1WeE8?oc=5"
+   "o": "Free Press Journal",
+   "t": "Crude Oil Prices Hover Near $90 As Rising US Inventories, Fed Rate Hike Offset Persian Gulf Supply Risks",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ29QUmRaZ0tBUGlBVXB2SHkxNW9mTFBQLV9vc3M4QnJSelZtRWFhQU1vbmJFVnBMRkhzeFRJLWhWNVNKOS12UkEyMWI0UXB6eTJ0MUJSa3NvZVh6bENfb0VWOFJvM0FoU1Fqa2tzSS1hTnBYaG9NYmxmMDlHSGhWVkVHUVNsVW4tbGtOYUUzS1dwc1hEbnVNek1tS2FDc3dTTHAySDZqa241UHJHV0xoY1NCUTlOY2duU1lsOGdjaERjNklXZUVmcHpXT3Z3RUVPaWRpVm91RnhjQ1HSAeABQVVfeXFMTS1CVGo1dXpnbEdfMVd0NzA0aFdRRGN0cUNwdk5TUWh2alkxbG5ISkQxSGtuUkw0Z19Mekg0eVNjUVJReVh2SE43VURUbWpnRVJ4d3FfREs3LWpuWU9aSGpYWHprLTh5bG9sRm9UV3IzYUt3LUg3TE4weURTQmt2NU1ZeHNra3JETXZGTEhOTG8zaFdCQkpiTW5UTktxaXVzejd0NkRha2tPNTdlQkhFVVYySXVuTUtITGlveTR5bnlTUUNwNHpWbXJlTi15NTF3Zlg2djhjTDFjZl9OeEo4VmM?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbFpkTFhaQzBTMUFramNVcDdDV2d3c2h3VkZOTXQtaHQ1NTZmVXdPLXh4dVpQMjF5UVZTZWFWQ010dUhjNlFwOWJoVHB6ZnlidjhYb1NYdXFZNXJJR2tPUnhlS1p1N1c4Z3ZHRkpXbGw2MG0yeS16NkhSNHExckVmc2NHNUFhTlZKZkNHeVk0RDNPcDNBLTY5SmhuRVJ0M3EyZksxZ0FYYnVLZUR0XzlnMDdQXzE1MHRRc1F5d3g3Y1hSaGM?oc=5"
+   "o": "New York Post",
+   "t": "Trump goes scorched earth over California coastal protections in showdown over oil drilling, SpaceX",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmdQTjFxR1UyVjNrREU3X3BqVmkySUJPQ2JqRWUtRWZsTzVpSzB4UzBBRUdvV0dTN0FoOXVkWXhQYkU4VXZSTVVSamR1eW5xVVZvWjNzLTlLZUV0c20xQzVnWjN6MnNqRDYzT2JUX2d4UGpZdmpsUVp1cTZUS2RkVUc0SEx1dWUzX2NJWUVobzJLMGNKV0pSeThWTDJWTWc3bFVEbG5vSnM1LURhVGhpU09mbW9wR2l0WURvQUFGRlo4ZmpHbVZNU0M3Ukg?oc=5"
   },
   {
-   "o": "TipRanks",
-   "t": "Broadcom (AVGO) vs. Micron (MU): Which AI Chip Stock Looks Stronger After Broadcom’s Earnings Beat?",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTExvdnRyeHM0MTJxdDhBc0xkYzFDX3hUa3pwRy1PWXdWc1lsNWVjT3I0ZG9xeXQtcEJiOTZzY3FLNkZtdFRfZGVwSzRCZElTYjRrMVN6TFFYOFdlbkNQQzBtQko5VEJNT0lLOEZ2TFo1ajd3R2pDM0NVSGp1RmNaVlhFcDczeVZpWDZMM1ZVbVpRMU1IUHNLYURwMVJnTnNTcEFpMGxEMnVwdC1ONGxYci0xQzdUdzdiUmtQUmt3?oc=5"
+   "o": "Free Press Journal",
+   "t": "Rupee Climbs To 92.46 Against US Dollar, Easing Oil Prices And Foreign Inflows Cushion Fed Rate Hike Impact",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTmhrWmdMZEd0azZPYkhYYUtBRWlCTWQ5RGwzOGUtR1J4VW1oanprdWR6dlgzYTY2V3hsdVNkYTZ6aTh6M0dqeV9ROUtXRTVYNTZkU2oyTTYySW5pYnBXck5iMjJXWFlkZHFoWTA0X3VlQWhad3FMcEpOVm1GMHRJanFHZTEtY0pDVW51TVFfMHdqWnZKMXBfeXBhTWtwU0xadmlVVzNlV09TNHc2c2xGRFVQa1lWX2NmUlNBQkdyV3BTeHF0VFpyUUV0NzRVQ3pUTlo1VDJsb2szMnBEcXBR0gHkAUFVX3lxTFBwLTNVajFZY0ZzR3ZWVkdmWjVqblkxNGdLcXQxeGVYLUplSjNVZVh0NmtQVmJSU1RmTDlKa0c5WXNjRkgwdGs2SV9ELVBPR3gxN3BWMUNVSGp4NlNneWd1TmF3eFlZcXp2Smw0dEVyTFRYdFNKMHk2TXBRRzc3alZwWnEtRFcxOUluN1hPdXpqaldTWTJ3RC1wUzdVQmppNEl3dFJJc1lmbldzLU54WG92Y0JERVAtcU93YWVaeW9QbW9mZEFCc1FEajIwVjVyZXNuQkwxQTVOa2w1dW9iQ0tVUUZFSQ?oc=5"
   },
   {
-   "o": "tmgm.com",
-   "t": "Asian stock markets capitalize on Broadcom’s upgraded guidance, ignore hawkish Fed policy",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbEJydkZlT0dLNDRpUWFtUmtTblQtMm1RU19VNHZOdUw4Y1ZLTlM2Ym5qd3lsd0ZxSUIwNFRIeHo2MHJkLWRubXdFZHZJaUxLR21zUHF2QkdYRE4xZ2xXaEk4RDdrZE85T1R2UVFhVlpZZlYxNndJMUZPcWNkdjBlTGc2U0hNSldKSE15SUlCaU13Rm9HWXYtZGVHSC1mOUdxSHRuaXpxT2FoN3Nhb2l3cVdCdW5lTXRZTWdDcXc0ODhZVlJqUVNSOF9IV1pCNEs4RHpnMmU1MGFiM0l4c01OUkhqV2JjRFV4?oc=5"
+   "o": "1470 & 100.3 WMBD",
+   "t": "US says California coastal agency biased against SpaceX, oil; suspends funding",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPamdRUEMxTUlCSXF4RmNRaGhPNlRfaVhzTEVmNEkzZENVNWMwU202SXVkSkRNbl9tYV8xMjZGZE5GVjAxTVVFRXZZeWdKYk1HVEs1RFFSQUkxV2dLLTVVSUdUMHJZeEFzYVpTdjlCUUxta0xoRU55d2trbnBITk02SnBZTDJFOG0xZ0loUkdBbmszMV9QTTc3ZGpkdVhzbkp6alpmVzdtT2xibnNsTXI0?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Broadcom’s upgraded guidance lifts Asian stock markets despite hawkish Fed policy",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnVyY0dDSVNEYkF2LVR3c2VYNngweWZIaGREbVN0QTJZdFBWQTFJY3lYY1RnUkJFUXZ5aWtpakhkSkxUX0M4ZF9hM2k5UkRaLThYNm9ua09XbFNDd29LX0Vlc2RFRlA1eHZlU1U2YlVTdDFyeTBxeWdFSU9MTkc0cHAwb3o3ZE5waVU2dlpkM2d0anRBMWo0czhxa082MGl0bDQyV1QzY0ljX2tXZ3A3NmpTY3pBWERaRXE2N1U0ek0zdFMxWVZVanZGMXBMTzAyWjh4aUI4MHRRZ00yUVBHa1pHY1ZxaTU0U1E?oc=5"
+   "o": "FlipItMoney",
+   "t": "Oil steadies on supply outlook; gold slides 2% amid Fed rate expectations",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVDVwMVh1U25KN1NtR3pETFE4WWtaWWtqMEZPQzcxc05ZV3VPTlFqdThCRWlRY0N1a09fRXRsdDZQUmpWVG9wbW56aHpBLTBUYjhNNmxIajF0ODN3eHJTaEVUMExuc290OXpjbmJtRUlxSWRtRjgxYmhHNkVOR2l3b1hGVWJSbTFlVDlIUnVldUhHSDZfZzZubkd2d0dCZTA?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Asian stock markets capitalize on Broadcom’s upgraded guidance, ignore hawkish Fed policy",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeFJWUGlkMzRicENKcnI4cURHa2k1cl9JRTZlbWllbER3X3BsZ3pHMHlTOHo2Q3JsN2xmUS1PVkZ3bmVBbnRwY0FHc0VpOUNYam9HZVhkNk5Vc1lfc2d1WUNwLTRUUHg4ZWI0R2NncHZaNkZabkpOTW9tWFBqbXZKRE55dFlRVmIyVnhoaVRNV2ctUlNzN0I0Wk8yeXRLc2VVUnlvd0NYQVZTUGNKMWJjWU44aGVKZWhUaVRKRHZpdmx6bzNtMmVBaW1kYS1kM2RteDhGRWdpR0x5VGlNcUc0UncyRl81dUNqNzdBRA?oc=5"
-  },
-  {
-   "o": "TradingKey",
-   "t": "Los resultados de Broadcom muestran que los ingresos por chips de IA se disparan un 245%, ¿desafían los ASIC personalizados a las GPU de Nvidia?",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXFHaTlCbkV0UVlnVkJlXzRpNE1TNFNQLThhOTZORU10N2ctd2dnT1ZTX3ZXSWg4ZXZJZW95RVpsMHdKQnZSUTN1U0c0dmQwUUJCcG52TVZWaTJTMk9BWS1lbFhOMVpQbExMT3d6d3dWbW9Ic3o3TTlaX3dPOGJienpNZzdUZ3F5M1RMdmtNcVdNSkxGckIwWmp5NkZsaTN0NFZBb1lCM3VVbS1NeWV3bzVVdi1MSzhOQTZHbTFySTVzN0duZHlkWTl1YTlicU9QUU5B?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "Los mercados bursátiles asiáticos aprovechan la mejora de las previsiones de Broadcom e ignoran la política de línea dura de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOU0R5YTFSN2t4UHpYM3h3UnNwaklGTTdpdUlid09qcnR2Q2Q1d0VMRzBJT0hsZ0dtNmZwQl9WRkZxSDJHNDEwNzlyYy1iWVlqd28wbG1jYXlRMGVvUWZKSWloWldOZWoxRG9pSl80c1Qxb01KbnZTRXpSTjQwUUZ1d1lhZjlNd25PTUMzUzJwYkFfa2RBYWdWVU5UT2hiWjk4NENaaGZMeFRvOGtyTXh0ZlJuMXpua0NCYnUyVlZOYjBLWE1PY21aRUE5cFhSVUZnUFNkMVAwN0dZeVRQc2FNalVsVnQ0Y3RKTmVwMUIxb2Rwd3RHM3BVZkpYLTFIU3ExaXBiTG9NUzlremM?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "Asian stock markets capitalize on Broadcom’s upgraded guidance, ignore hawkish Fed policy",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOenJ6c01uaHVjODlkV1NoMDhJTGtfYjAzc2JVLUkzU2ZSMVU4RlA1bDR0czF6OEZ1a3FmZXZDQW1xNFZYa0hvSUk0bkRFNm4wYjJBcFhUdlNOR1lPM3o2cVUzdHV5Ni1nOHI4NThRRngxN25yY2NxQVZjMFJLMGlaUmxfZlNobXIzaDhxNi11WXdqb0pyaXJMWllvRGE1TWdweW5aeDRoRmoxM0RacjBqS3VvM3F1aHRzWDlxc3pTYXJJUmRaT2ZfY2h3?oc=5"
-  },
-  {
-   "o": "Business Standard",
-   "t": "Asian stocks rise as Fed hikes rates, Nvidia and Broadcom lift sentiment",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYTdDZm12S0owenRyNTFfbE1aWlU5RFVyTnhpaFJQUk9WVHQ0RUxEQXF6VWRlODBsZklCQnBFXzVidkNjOFhiUHhXaU40V0VfNUVNd1h4cHplRmdFdXozNldVOUpNQ2JMS0NMYW92cDhuQnlzSGIxWnhGY0FJdFFyVkFBS1o4LWk1SVItczBkMmdiN1NDa1V6WDJhZy1VbXRobjNONTRZbng3RUgyUjZVUmVRTXlJenROR1hRZzdHazNTbkRRS0lvdnhQWmhxb055b0ozWdIB2gFBVV95cUxQaDJIRHJNSEVLT0ExSkRVU1lnVmRhZnN0TXFyWFJuamltUGVEMUtsQ2VsUzRURGp3QU1uaFM4S1AzdGJEM3JWT2dHM3NWRGN5dWFQQnFMYzRyNkJvREw1Z3ZRVjRNVXk5NUtiV2lqLXl6TFZpSHphYXJkRG1STHhfb1RERjlLdXlkeUlyNGJVclRVd0d2dlRuOWNVdVhOdzVST1JQd1RWbXNOcXRtTmlDT1RITlprNTV5OHh4TEdzaUtJVkxwQjQ3WjFpbUV0QW4wVlNaUzNzSkpTZw?oc=5"
-  },
-  {
-   "o": "Superpower Daily",
-   "t": "Broadcom beats earnings forecasts as AI chip revenue jumps 245% to $22.3 billion",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXpTYzJjRjFxYXJmWmlXUEllR0lLR2JqOXdRTi1ialVLa2dmT2R2dWZBM1p3U2FnWjdlNnBRY0E4VDFhdDJIRzhlY0JUR3cwcWxFaUVDVFpERW1pMlR0NDAya1A0Zk1PQ3pYRno0cEo4UEtYSjNHelgxYlFLMW5jQ3VFV1RaOXBVQUFTaUxPdW95NWRfYmU5NF9iaDAwY3F2SWgwTlBGbEtsOUtmSkVtYmtB?oc=5"
+   "o": "Bloomberg",
+   "t": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war"
   }
  ],
  "en_espanol": [
-  "Las acciones de SK Hynix y Samsung suben al calor del rally de Micron y Broadcom",
-  "Acciones de SK Hynix y Samsung suben por rally de Micron y Broadcom - Investing.com México",
-  "Los resultados de Broadcom muestran que los ingresos por chips de IA se disparan un 245%, ¿desafían los ASIC personalizados a las GPU de Nvidia?",
-  "Los mercados bursátiles asiáticos aprovechan la mejora de las previsiones de Broadcom e ignoran la política de línea dura de la Fed"
+  "China enfrenta la mayor caída de demanda de petróleo ante guerra con Irán"
  ],
  "investing": [
   {
-   "t": "Las acciones de SK Hynix y Samsung suben al calor del rally de Micron y Broadcom",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMnhOVzUweDVJbVp2VHlfdEhiSThGUmNQMlY3TlotR0EzRXlRbnh4TVRDSWZjUHhzbURYeG5fRVU2YXNoTDhQQ0Rwd1dQbklFSUthdVVNS3VEaDd4aG56SWlmN1VHOGRuLXVFc24zMC1pc1ZubFFsMFNCQy1nVmtINmc0T3o0MnR6RDBIM21uR080ZWZEYW1qV2JldHhPaGQ0QTliRzJLNi1DSUVUR05tRkxseGk2Q29KUTMxd0VmWGNKM0ZhVU00Ukx2bW5QWHZHOVE?oc=5"
+   "t": "China enfrenta la mayor caída de demanda de petróleo ante guerra con Irán",
+   "link": "https://es.investing.com/news/stock-market-news/china-enfrenta-la-mayor-caida-de-demanda-de-petroleo-ante-guerra-con-iran-93CH-3960112"
   }
  ]
 }
