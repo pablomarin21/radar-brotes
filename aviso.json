@@ -1,86 +1,91 @@
 {
- "ts": "2026-12-10T02:34:19+01:00",
+ "ts": "2026-12-10T05:19:19+01:00",
  "fichas": [
-  "inflacion",
-  "fed",
-  "oro"
+  "nscale",
+  "anthropic"
  ],
- "medios": 33,
- "normal": 0,
- "red": "investing",
- "titular": "El oro cotiza mixto mientras la Fed señala más subidas de tipos y los inversores esperan el IPC",
+ "medios": 13,
+ "normal": 2.3,
+ "titular": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcVAyMjJUd2R2cDM2azB2bXNrTWhUR3FkRGozSGg4M0wwdTZGYzkwcWg5dVNiR1B1Q2F4RnlBODMwMllRbjYxeXZQOHk4UkFOaGF5a0hQdXpMN0JzTjQyQktDTDZLdDdGRGwyUWVnbV9mWllycGxSQmFGT3VXYTRBbzl4Q3ljRXpxZVZxYkthamhQeXVkY3BDS29tTk9HNTkzS2YtMUx6bkFTU3hvZmY3OWVEZElFQkk2S0ZseEREenNjbHB5YXl0YVhzUF9BQzdDY1JsajNvODBDNlQzYlNOaE1PMHRNUQ?oc=5",
+ "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb2lDbWthb3BlWWlnVFpyQWduVHQyU2JxVE9qMHlIbzk5X2dESVZRM3g0Mk0zSjRqZk9udUxVdGYzc3Utazg3MVBZS3FLWGVjM290ckotNi12STdqeTJlSkZIRTVEbWVPNktpbDZzWVNBaHZ4QzRxXzJHX3lFRkpWR3RObGUycHh1dXBnSmZSRGtZWVRaMm9nc0JueFBkd2MxLUpIaHN1SkdMYU56OExFeDBtZVk1dERCamtYRFp0OWZjcjdWRlFaUHFpYVlOX3Ry?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "El oro cotiza mixto mientras la Fed señala más subidas de tipos y los inversores esperan el IPC",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcVAyMjJUd2R2cDM2azB2bXNrTWhUR3FkRGozSGg4M0wwdTZGYzkwcWg5dVNiR1B1Q2F4RnlBODMwMllRbjYxeXZQOHk4UkFOaGF5a0hQdXpMN0JzTjQyQktDTDZLdDdGRGwyUWVnbV9mWllycGxSQmFGT3VXYTRBbzl4Q3ljRXpxZVZxYkthamhQeXVkY3BDS29tTk9HNTkzS2YtMUx6bkFTU3hvZmY3OWVEZElFQkk2S0ZseEREenNjbHB5YXl0YVhzUF9BQzdDY1JsajNvODBDNlQzYlNOaE1PMHRNUQ?oc=5"
+   "o": "CoinDesk",
+   "t": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPckFlVDV1UHg1bndsZmxrMTlJdk5NVU56MGNMS0FaOTA3c090WUppR194MkJGRWU3S1dHWnlCQUlmdXhaNDAtdUtZdU9lX3pqQml1TDhUUVRiTXJNc1hfN0hkSzMyS2ltOFgzcGlDTkN2RnpBaTFqVnN4eE1HLUhMVEd2Q3lZdVN4c3poa3pOeHJneVozVi1wQUF0TW1qaEZtczJVcUFWVkpOal95b0NSWmQwNjBsSjlyTWdtYjEwQWNMUDVJaWVleUJXVk5mUW8yWEZ5Sk5Oc0Y?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Oro mixto: Fed señala más alzas de tasas; inversores esperan IPC - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNnp2cGRMbjRrMVF5bDRBaHBnWEhkZU5OenYtdzc2U1ZQWVl4QUp0bXF0eVNMYWU4Qzk0d0twY1A2VDV5QkxrTU8yVHE4QjZYYk16dXlESzBBSDNXMHB6TVVKbW53eFFoRnZ0V1htQ0FCUlQ2U2tvTUVucnJuUnMxSnZTd0lVbG1nTk5sMXctN1ZJQkdnQ1diYnlFWFRpaW9OREpEbjlMTnh3NzZMTDB4SmVqQ2NoRDJxaWc?oc=5"
+   "o": "Investing.com España",
+   "t": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb2lDbWthb3BlWWlnVFpyQWduVHQyU2JxVE9qMHlIbzk5X2dESVZRM3g0Mk0zSjRqZk9udUxVdGYzc3Utazg3MVBZS3FLWGVjM290ckotNi12STdqeTJlSkZIRTVEbWVPNktpbDZzWVNBaHZ4QzRxXzJHX3lFRkpWR3RObGUycHh1dXBnSmZSRGtZWVRaMm9nc0JueFBkd2MxLUpIaHN1SkdMYU56OExFeDBtZVk1dERCamtYRFp0OWZjcjdWRlFaUHFpYVlOX3Ry?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
+   "link": "https://es.investing.com/news/stock-market-news/nscale-pausa-temporalmente-la-construccion-de-su-centro-de-datos-para-anthropic-3960052"
   },
   {
    "o": "Investing.com",
-   "t": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUEd0UXQyZjl2bHF2eURoYTE4cGVXbEFNYnZMNHRCVEpMSU1PTTJfaGJwR3FzM2lVTnEzR1NyYk5aREFxT1VOQ2lrd2RaZ1pRbW4yN1hLOEExRkdNM1pvZHRqQUZXZ09LcmFDN0NncUtoUldDUGJVOHV1Nnc1Q1RVcnBJVW5JSUtGVGllY1UwTEJoQ2duYl8wR0RQVHJRZFFiMGx5UVE1aHhnV29wSTBZUXlIY09qUzhZWmFUekVCWV9TWWRET3BVUDBZb29mZw?oc=5"
+   "t": "Nscale to temporarily pause construction of Anthropic data centre",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcVVPN2hWTjFMWnRURHhqR3lhY1lobmoxZ29qOXZFUHpnbzA3RFpGR1VXbWlmSVJncnJlYjZVRUJiNlVvT2o1b0MwcHM3aXptVmNONEloRUxBNE13bTE4elNyZGw2OEhuajdBNS1yeHhkU29uLWJGa3JwY3JKVjNiZGdTV1JERGEyblB5RFF4M056QTV6OEtpUGpuVE14RVQyeUw4ZTU2MEFNV21YemZLb0pjOG5BTFNFSzd2YWR2dw?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Warsh Shrugs Off Trump and Delivers Strong Message on Inflation",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1NZc3BGaExHdl9uUGI1LTdUdjE1OXU3a083U2RFLU9pTzN0alpkOU5ZSXZkd3ZEZWJsbGg5MnI2S2J3R3NQZWV0SnlDanRSQ2E1eWtmbUllNG5zQjRMTDcwNXFPOUVMMWNWakV4azlmeUpxUzZ4aTZfSk50UlI4SzRhU05lOF85R0VMXzExZ0RtVTk1LWkyTVU1UXdIaXhiYjBERnBxVmdQVS1Ld1VZSWtma0c?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Nscale pausa construcción de centro de datos de Anthropic - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3VZMXQ1TDM1am00Ui1DejhLcXFaNkR5WUNRYVk1eDZVdXhhenB6c0pCQkozb2RrMEVTWG1JLV9YMUlEdEFOMjgxdlJ3c1Q3SGZIdUZYMUlLR2Z5VGE1b0g2c3B6T1VVNWxhQjh4X29wOElSQUVDSTBMbGdGWDM0cV94cXQwalNmd1Rrdk9MNDJ5b0NTdjBCTkFiNjQzZ0ZTSjU1ZTdLdy1LWlFyWXBpN05IQQ?oc=5"
   },
   {
-   "o": "شبكة تواصل الإخبارية",
-   "t": "Tech Stocks Wipe Out Post-Fed Slump Ahead Of Key Inflation Data",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94NUlmVXZMeHRRVkh3cGgxMkhyeUR3NU14UkJ1TEpDbVU5VHB3MXd2QVBSVGJtWWl5aXcxZU5yRk5nOUdjSUhkZjBaSWJoeXF0NS1v?oc=5"
+   "o": "remio",
+   "t": "Nscale Ends Anyscale Acquisition Plans",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13ejFhYzdqUFMwY19TLUtVcW1OWHE5Z2NHMElheHU4ZHFzSFI1cFhmbWlyTDBJY3d2cjI0MWRScXJ4cHdMRW8wYXVtRHN1aHQ0SVh1ZkluVHZXSEJTRkh2OTlOYTdLLUtTUkJUZmpiZ1dJUQ?oc=5"
   },
   {
-   "o": "FXStreet",
-   "t": "Euro fails near 1.0900 as USD stalls post-FOMC slide ahead of US CPI report",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXlDdXB4X3hfMHlOcnd0c3JpYU1TQkthUTlHZ1FTRFZsWmZ4dW5VMlQ0c0ZuNm95QnBmS0RWSWVKaGg4eUMzeXJBVnZOTWVISDhUaVoyMlBpMFBXYV9QT1J1cnlVb2dDbXM5TWUwOHpEY3VtazVIdnRZbVNBcnJXUGpqd3VkMXB5dWVuUExEeUlKSks1N1NOZUg1dE5ySnlWUGxzdXlMTkxNaGI0dk1mT1JLTndhTGhk?oc=5"
+   "o": "Investing.com Nigeria",
+   "t": "Nscale to temporarily pause construction of Anthropic data centre By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUmIzQ3I4ZWhBaHREazBBRFd2bFhfRGNsNmJhamt6ZVJvQ1daQmtRZ05tV0ticUtMX0FPcEVwcmp5ZlVLM1ZUUUxjVjBMZEY1dXB3c3BpWUZuT25MU283SjEwNF9TeF9va0wyR0hIMTdjenFab3pnVFI5UERjZ1ZjQlZTSkJVMHZ6dWY5cm8tbWhlcnpnNnNOeE82cENCSlRBb2JqTU9QTXRnZkNDczMwV1h3d3B3eE9IYkRFenln?oc=5"
   },
   {
-   "o": "NDTV Profit",
-   "t": "Tech Stocks Wipe Out Post-Fed Slump Ahead Of Key Inflation Data",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPak84RkRmR0piNnRQYU5XeTNBb2NNWGtLN0R5QkwtRVoyMFhhZEIwM3FWLVhrRWlVQ29Cd1hQTTlpbG50TkpKNjY4eEtCTGQyS0JGYU9mLVV5OTU0Mk9IUEN2S19lb3FYdVZQbGJFMmUxQ2VwWTRGX0tMVjJUZUYyRmc2UXRSNHN6Ujl3NENlRTI5dmdnaFU2MEpXcXVhcjY4TUxaMXJ4Z2pxR03SAbMBQVVfeXFMTU9BNG5OendmYi1selZkeXdrc21FdlZDVGYzQ3RmTGN0UzllbTdpV3Q4NV84MFlhcDZYbnExcUxQYlFMMFYyek91Z1Bla3NWdGt6S05pLWE1WGYzUVh1eG1LSmhuYkhXbHJkTVBMSXhBUlp4d05DU0FsaC1WOGNtNlR3WXdUcjkxZzMyeUs2T0xTc1pUV1dyQmNxVnpadk1ydTg3cWZ1SDJsakstUHBrWE5ObHM?oc=5"
+   "o": "Cryptonews.net",
+   "t": "La británica Nscale suspende las obras del centro de datos de 45.000 millones de dólares para Anthropic y provoca caídas en los mercados de riesgo",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54alJla0Rla256UUZGc0w4S0s3bnVfTUtXSnFpbWtxSlN2OHMtbDR4OEdIeU8tTnVnX1ByN0x1Vjk0NUU0YXZrTHhYUWFxaHZsd0RJOTVoMUljMWJi?oc=5"
   },
   {
-   "o": "NDTV Profit",
-   "t": "Tech Stocks Wipe Out Post-Fed Slump Ahead Of Key Inflation Data",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPak84RkRmR0piNnRQYU5XeTNBb2NNWGtLN0R5QkwtRVoyMFhhZEIwM3FWLVhrRWlVQ29Cd1hQTTlpbG50TkpKNjY4eEtCTGQyS0JGYU9mLVV5OTU0Mk9IUEN2S19lb3FYdVZQbGJFMmUxQ2VwWTRGX0tMVjJUZUYyRmc2UXRSNHN6Ujl3NENlRTI5dmdnaFU2MEpXcXVhcjY4TUxaMXJ4Z2pxR00?oc=5"
+   "o": "Cryptonews.net",
+   "t": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vUDA5ejI4TUo5RDUzQk1GUzl4WmRaYlZKRzBuWFdtdVU4aGM2NW96a2JYMktWY0dHV3Q4azlzVkVjV1djS1RxbU5MLWZVQ0tVVExQb0l4R1k?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Below 1.3050: British Pound slips as Fed lifts rates, with US CPI inflation data due",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbDhIOXliOUxHYjQwa052d01WVVcwaVF0VnlSR3dpbHM5N3F2bGJvVjVYT2ZDaV94SHh0MmltWVR4eTY3UWtuSUw4NHh3bEdveV91RUhDSUZaU1VjRXVseG1lZWVyZTM4UVl2dW9rOGk5b3N2T0Nsc3ZEVzk4MGJxMEdQdmZsTEFZR2l3TGc0ak1yakZBU3V2THJ2eTV6UWhVNENDbnhQN2VIcTRSRWtEazhrY0NwanRaUEZEdEMwRE5YZ0Jkem1OaG9NYURmMEhZMldkY1dseGdqSjRNVzVaelhB?oc=5"
+   "o": "The Edge Malaysia",
+   "t": "Nscale pauses work on Anthropic data centre after cash crunch",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14UTRNQ1hiaERtZ3ZfZV9aRFg2cklaOG9sZTVSSXhCV1pTa3hFYzJzRlpjeDU4Sy1acF9ndmlZZzY4alN3Q0R2RW9aZXFHaUhx?oc=5"
   },
   {
    "o": "investingLive",
-   "t": "US CPI preview: the 3 numbers that could decide a January Fed hike after Wednesday's move",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVhUU3EzU2hZRTJLbG5VbFhzSEZxNnk4VjIwbTlUUUdjNS1oSVpnbHp5eEg3dzNfVmtkb1d0VGNsMWRybm55VWswOU9sSEszZERJWjNsT3U5M2djR20zamZCbjFIVzZUdVpLTmp5cGl1QTFiZ2ZSMVBjNmRGUzFCeUxFbVNXQ015eTZSSFhQNnp5enRjWjl1aDVsa0gtMGlRb2QzZ1NINUE4Q0hjdUZKazdsOXVBTVZJQW9ibQ?oc=5"
+   "t": "Nscale suspende la construcción de Monarch y abandona el acuerdo de $1.650 millones con Anyscale ante la crisis de liquidez en IA",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNT1lIM1gwM20zR2hQcFo2Z1VnSWRrV0RrTnFrNXMxQXJ0TEQ2UldlclZRanJrN2lpVFVIY2tDM1cxLXh5aVh5dGJKUjNrTWlQdlRNbm0tX3FxSG9tQlhGa1lJQjMxU19aRmU4NU5JMVJFVENLc19wUF8tUjY1Nk1fMjMzaUpKYTRYRTJjU201UERuaDJoZU1DNEdrY1haS2loQ0lhbG8wRW1xY1ZaczZsaUpRUnlDbDE2eDIwY2VSRDF0WnRaci1zSFFaUzNoNFBmNTdWZ0pvOUpWM0c5bHpza2RHWDJNMThMLWxOV2ZvQ0RlNy1JYWlGUHJ2X3R6OF9PVDZEQ2ZSSFBXdlAwREV6OU9fWDhMdUR0R0x1VA?oc=5"
   },
   {
-   "o": "The Japan Times",
-   "t": "Fed raises rates and sees more hikes coming; Warsh says inflation too high",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1ZhZ3ozUUtBQ3c4MWd4QmFyQndyM180ekRUS2FzcTVHQUd2Mzk3SXZaaTNwZzY4ZU5sVXBOaVl6UUpIelFxLXBiRmMzUmZZZzNnQm5sdkZKRU1pR1J4S2JWSF9fU2pteTVxcEdNUlJzZTRPUTNYUktjemNvd0dSRjJ3Vy1la09JM0tJMnhFYnIxQQ?oc=5"
-  },
-  {
-   "o": "nationwideradiojm.com",
-   "t": "US Fed hikes interest rates in effort at curbing inflation",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObTJLUUJza2JDc2ZnLUx1NF9iVlJmeXFHaHNJT0ZZQVpWa19YN0NQemtrTHVEY05QblYtTDQ5UEdEakd4eFlQVzBZd081V2wyQmdGeE1zYV9fQXMyZk1CdHlraWE3NmY1ajBOOU5aWnRyUGJodl9BTnozVjljLXEyVkVkOWxWd0Y1YkNwcHNXMldWbEk?oc=5"
+   "o": "BigGo Finance",
+   "t": "Nscale Halts Work at $45 Billion Anthropic Site as Financing Stalls",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80eE8wWTIzU0F0VWg3dDVWRzhSNVNmRlM4R2NKS2pIdzM2VHNpNEo4dUsyRHlJSVk5VkZNYkVIVnVhS19PM2w2dkVmcF9UcUZxaXQ2RHpxN2tTaVNBU29RWFRLTHRBdjIyTnNkQWZhT19EaEVzN2c?oc=5"
   }
  ],
  "en_espanol": [
-  "El oro cotiza mixto mientras la Fed señala más subidas de tipos y los inversores esperan el IPC",
-  "Oro mixto: Fed señala más alzas de tasas; inversores esperan IPC - Investing.com México"
+  "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
+  "Nscale pausa construcción de centro de datos de Anthropic - Investing.com México",
+  "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
+  "La británica Nscale suspende las obras del centro de datos de 45.000 millones de dólares para Anthropic y provoca caídas en los mercados de riesgo",
+  "Nscale suspende la construcción de Monarch y abandona el acuerdo de $1.650 millones con Anyscale ante la crisis de liquidez en IA"
  ],
  "investing": [
   {
-   "t": "El oro cotiza mixto mientras la Fed señala más subidas de tipos y los inversores esperan el IPC",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcVAyMjJUd2R2cDM2azB2bXNrTWhUR3FkRGozSGg4M0wwdTZGYzkwcWg5dVNiR1B1Q2F4RnlBODMwMllRbjYxeXZQOHk4UkFOaGF5a0hQdXpMN0JzTjQyQktDTDZLdDdGRGwyUWVnbV9mWllycGxSQmFGT3VXYTRBbzl4Q3ljRXpxZVZxYkthamhQeXVkY3BDS29tTk9HNTkzS2YtMUx6bkFTU3hvZmY3OWVEZElFQkk2S0ZseEREenNjbHB5YXl0YVhzUF9BQzdDY1JsajNvODBDNlQzYlNOaE1PMHRNUQ?oc=5"
+   "t": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb2lDbWthb3BlWWlnVFpyQWduVHQyU2JxVE9qMHlIbzk5X2dESVZRM3g0Mk0zSjRqZk9udUxVdGYzc3Utazg3MVBZS3FLWGVjM290ckotNi12STdqeTJlSkZIRTVEbWVPNktpbDZzWVNBaHZ4QzRxXzJHX3lFRkpWR3RObGUycHh1dXBnSmZSRGtZWVRaMm9nc0JueFBkd2MxLUpIaHN1SkdMYU56OExFeDBtZVk1dERCamtYRFp0OWZjcjdWRlFaUHFpYVlOX3Ry?oc=5"
+  },
+  {
+   "t": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
+   "link": "https://es.investing.com/news/stock-market-news/nscale-pausa-temporalmente-la-construccion-de-su-centro-de-datos-para-anthropic-3960052"
   }
  ]
 }
