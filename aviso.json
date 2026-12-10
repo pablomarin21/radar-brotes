@@ -1,82 +1,86 @@
 {
- "ts": "2026-12-10T00:22:06+01:00",
+ "ts": "2026-12-10T02:34:19+01:00",
  "fichas": [
-  "broadcom",
-  "ia"
+  "inflacion",
+  "fed",
+  "oro"
  ],
- "medios": 21,
- "normal": 4.0,
- "titular": "Resultados de Broadcom del 4T del año fiscal 2026: los semiconductores de IA impulsan un crecimiento de los ingresos del 97%",
- "medio": "TradingKey",
- "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HYkpULTc0QVEyUzVRc2ZHVXhQNnhiZHdmal9sNDBrbmpva0YzSURsM0FUdVI1SEJFekl5WHlMSkhBb0JWQUhaUlJkS0M3ZEtReW9wdkYwaHNvMXZ1QW1mWGhwRUc?oc=5",
+ "medios": 33,
+ "normal": 0,
+ "red": "investing",
+ "titular": "El oro cotiza mixto mientras la Fed señala más subidas de tipos y los inversores esperan el IPC",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcVAyMjJUd2R2cDM2azB2bXNrTWhUR3FkRGozSGg4M0wwdTZGYzkwcWg5dVNiR1B1Q2F4RnlBODMwMllRbjYxeXZQOHk4UkFOaGF5a0hQdXpMN0JzTjQyQktDTDZLdDdGRGwyUWVnbV9mWllycGxSQmFGT3VXYTRBbzl4Q3ljRXpxZVZxYkthamhQeXVkY3BDS29tTk9HNTkzS2YtMUx6bkFTU3hvZmY3OWVEZElFQkk2S0ZseEREenNjbHB5YXl0YVhzUF9BQzdDY1JsajNvODBDNlQzYlNOaE1PMHRNUQ?oc=5",
  "titulares": [
   {
+   "o": "Investing.com España",
+   "t": "El oro cotiza mixto mientras la Fed señala más subidas de tipos y los inversores esperan el IPC",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcVAyMjJUd2R2cDM2azB2bXNrTWhUR3FkRGozSGg4M0wwdTZGYzkwcWg5dVNiR1B1Q2F4RnlBODMwMllRbjYxeXZQOHk4UkFOaGF5a0hQdXpMN0JzTjQyQktDTDZLdDdGRGwyUWVnbV9mWllycGxSQmFGT3VXYTRBbzl4Q3ljRXpxZVZxYkthamhQeXVkY3BDS29tTk9HNTkzS2YtMUx6bkFTU3hvZmY3OWVEZElFQkk2S0ZseEREenNjbHB5YXl0YVhzUF9BQzdDY1JsajNvODBDNlQzYlNOaE1PMHRNUQ?oc=5"
+  },
+  {
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Oro mixto: Fed señala más alzas de tasas; inversores esperan IPC - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNnp2cGRMbjRrMVF5bDRBaHBnWEhkZU5OenYtdzc2U1ZQWVl4QUp0bXF0eVNMYWU4Qzk0d0twY1A2VDV5QkxrTU8yVHE4QjZYYk16dXlESzBBSDNXMHB6TVVKbW53eFFoRnZ0V1htQ0FCUlQ2U2tvTUVucnJuUnMxSnZTd0lVbG1nTk5sMXctN1ZJQkdnQ1diYnlFWFRpaW9OREpEbjlMTnh3NzZMTDB4SmVqQ2NoRDJxaWc?oc=5"
+  },
+  {
    "o": "Investing.com",
-   "t": "Broadcom earnings beat by $0.08, revenue topped estimates",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMmxSaldTR1Ewck1IaHQzS1hvNjVoNWc5NWpTd1hhN25SejJVcDdaV0FTZWhsbVNlbE10a2NKaVBMdzZLTjVhZmV5ZENfWkVCUHRVYUEwNjVCaFljWVNiZ0p0VXJFem1RaTYzU2xlUE1nRnNYOWlibGlTZldQcU9kUjBjR2ZocVpoNDY5NUlkWklxSFZZa3F1SzR5WC1TaFBtQlFZZA?oc=5"
+   "t": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUEd0UXQyZjl2bHF2eURoYTE4cGVXbEFNYnZMNHRCVEpMSU1PTTJfaGJwR3FzM2lVTnEzR1NyYk5aREFxT1VOQ2lrd2RaZ1pRbW4yN1hLOEExRkdNM1pvZHRqQUZXZ09LcmFDN0NncUtoUldDUGJVOHV1Nnc1Q1RVcnBJVW5JSUtGVGllY1UwTEJoQ2duYl8wR0RQVHJRZFFiMGx5UVE1aHhnV29wSTBZUXlIY09qUzhZWmFUekVCWV9TWWRET3BVUDBZb29mZw?oc=5"
   },
   {
-   "o": "TradingKey",
-   "t": "Resultados de Broadcom del 4T del año fiscal 2026: los semiconductores de IA impulsan un crecimiento de los ingresos del 97%",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HYkpULTc0QVEyUzVRc2ZHVXhQNnhiZHdmal9sNDBrbmpva0YzSURsM0FUdVI1SEJFekl5WHlMSkhBb0JWQUhaUlJkS0M3ZEtReW9wdkYwaHNvMXZ1QW1mWGhwRUc?oc=5"
+   "o": "Bloomberg",
+   "t": "Warsh Shrugs Off Trump and Delivers Strong Message on Inflation",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1NZc3BGaExHdl9uUGI1LTdUdjE1OXU3a083U2RFLU9pTzN0alpkOU5ZSXZkd3ZEZWJsbGg5MnI2S2J3R3NQZWV0SnlDanRSQ2E1eWtmbUllNG5zQjRMTDcwNXFPOUVMMWNWakV4azlmeUpxUzZ4aTZfSk50UlI4SzRhU05lOF85R0VMXzExZ0RtVTk1LWkyTVU1UXdIaXhiYjBERnBxVmdQVS1Ld1VZSWtma0c?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Earnings Flash (AVGO) Broadcom Posts Fiscal Q4 Revenue $35.4B, vs. FactSet Est of $34.89B",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORFpoV25sSHJiN1ozSEswaXpvbWt0LUpDSXRySWxLVWVsQUY2OE1FRjZMTkx3OE1BMWhzVVFVcjN5UVkwNlBKRUloZnR1Njh1Yl9DMU1vRVR4OXhKeDcyQUVVSVB0U1F3LUtxOVk0ZS0yVWM4UTc1em55T1MxdWtoLXdMbloyOEhHaDBXdXoyZUhkeEhKYkgyUklhREZTaUZTX1JlN2NFSTRqeWozU09PSFc4NjFYREwzajBUWEVoVmMtSGVldHF5MWVBVlNzXzlCTEE?oc=5"
+   "o": "شبكة تواصل الإخبارية",
+   "t": "Tech Stocks Wipe Out Post-Fed Slump Ahead Of Key Inflation Data",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94NUlmVXZMeHRRVkh3cGgxMkhyeUR3NU14UkJ1TEpDbVU5VHB3MXd2QVBSVGJtWWl5aXcxZU5yRk5nOUdjSUhkZjBaSWJoeXF0NS1v?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Flash de resultados (AVGO): Broadcom registra unos ingresos de 35.400 millones USD en su cuarto trimestre fiscal, frente a los 34.890 millones previstos por FactSet",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVHhhMnBqQmlSSFpOV1JkN1dhdDlXZy10V1N6Y2FsazFhN2ROelFVeGVndXVhbTR1eGp0YktuaE9PdkV1VHA2dEM5Ri1HYlpRbVFOR29OMDZ1UTZfNGIzYmxabk9qYUtLMklpVk5ERV94eUl6X3JBM0tTaHQ3ekRaNnlSWWUwMWp5N1BEM3VwUEM2cVFFOFJvWTNqYjBwTm5oaVFRcEhhRml6Q3N0NjhJNFg0T3BMMi1KWEtPRTVXNHAtTjNYTDJkSW1PZThLWi1TYVgzdEZfMkdPOUh2a1dhbFRNZTZCbjl5?oc=5"
+   "o": "FXStreet",
+   "t": "Euro fails near 1.0900 as USD stalls post-FOMC slide ahead of US CPI report",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOXlDdXB4X3hfMHlOcnd0c3JpYU1TQkthUTlHZ1FTRFZsWmZ4dW5VMlQ0c0ZuNm95QnBmS0RWSWVKaGg4eUMzeXJBVnZOTWVISDhUaVoyMlBpMFBXYV9QT1J1cnlVb2dDbXM5TWUwOHpEY3VtazVIdnRZbVNBcnJXUGpqd3VkMXB5dWVuUExEeUlKSks1N1NOZUg1dE5ySnlWUGxzdXlMTkxNaGI0dk1mT1JLTndhTGhk?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Broadcom Fiscal Q4 Adjusted Earnings, Revenue Rise; Guides Q1",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWFSTksxUWRZUXliZjFQVmI3a2dyc0NmbDc4NGNFWUdqcU1GbE5jMzlmbnA1MDBmaVliQ1drQ0Z4bEVUbERoVnNBaDBYdlAtbVo3UENUQzc2OXBBQTVpV3FDdnViNFVhdmRiZ1ZmNVl2eFJ1cUphejNmVHR3VmZHeEdrd1h1LUdGOUk1bWJ6am5xOWJQNTYtNWcxcEZwZmpUMzdQTml0SGwzb09Sb19qRkZn?oc=5"
+   "o": "NDTV Profit",
+   "t": "Tech Stocks Wipe Out Post-Fed Slump Ahead Of Key Inflation Data",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPak84RkRmR0piNnRQYU5XeTNBb2NNWGtLN0R5QkwtRVoyMFhhZEIwM3FWLVhrRWlVQ29Cd1hQTTlpbG50TkpKNjY4eEtCTGQyS0JGYU9mLVV5OTU0Mk9IUEN2S19lb3FYdVZQbGJFMmUxQ2VwWTRGX0tMVjJUZUYyRmc2UXRSNHN6Ujl3NENlRTI5dmdnaFU2MEpXcXVhcjY4TUxaMXJ4Z2pxR03SAbMBQVVfeXFMTU9BNG5OendmYi1selZkeXdrc21FdlZDVGYzQ3RmTGN0UzllbTdpV3Q4NV84MFlhcDZYbnExcUxQYlFMMFYyek91Z1Bla3NWdGt6S05pLWE1WGYzUVh1eG1LSmhuYkhXbHJkTVBMSXhBUlp4d05DU0FsaC1WOGNtNlR3WXdUcjkxZzMyeUs2T0xTc1pUV1dyQmNxVnpadk1ydTg3cWZ1SDJsakstUHBrWE5ObHM?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Earnings Flash (AVGO) Broadcom Posts Fiscal Q4 Adjusted EPS $3.91, vs. FactSet Est of $3.83",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOXFPaUkwbzMzdlBpeHplR2dac2MzbnJ5LTh6SWx4cXVpOEpPdW03ZkhfNFZJQUN6WUZvZlR2SUhjekpqZHgwMTVWRmNqQWRJc1hJdnA2bUU1NTZncFRublFqNU56elJWQ3ZNYWpYZEZUN0FuYU91ZDlOb2RaYm5ROFpFenZfWG9hZC1wU0dZck1EV3NWN0dCYWlPRElWU3V3ZGk2b251b0I0MmRQVG0zUk53aXVYQTdZOGM5NjN3TWpRbXdfeTREbXYwaHFsUVZQZlNIYw?oc=5"
+   "o": "NDTV Profit",
+   "t": "Tech Stocks Wipe Out Post-Fed Slump Ahead Of Key Inflation Data",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPak84RkRmR0piNnRQYU5XeTNBb2NNWGtLN0R5QkwtRVoyMFhhZEIwM3FWLVhrRWlVQ29Cd1hQTTlpbG50TkpKNjY4eEtCTGQyS0JGYU9mLVV5OTU0Mk9IUEN2S19lb3FYdVZQbGJFMmUxQ2VwWTRGX0tMVjJUZUYyRmc2UXRSNHN6Ujl3NENlRTI5dmdnaFU2MEpXcXVhcjY4TUxaMXJ4Z2pxR00?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Flash de resultados (AVGO): Broadcom registra un beneficio por acción ajustado de 3,91 USD en el cuarto trimestre fiscal, frente a los 3,83 USD previstos por FactSet",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMnZUT3NYMXhLSm1oZ2ZObWZZQ0RCQzJNNmg5UnNldEdwdHFBZWkwMEZObnhGMWVabDEtUWlIckxhMGRqd0hXNEd3X2dPVDB5bkJ2QU1saDQyV2h5OThlSFdWUGNVWVgwa3g2QTdad2I2enV5bi0za3V6RkVEVWF2Q2lZYmhMRGZrMHRNc25NSHJHUEc4VENMTEJZX0dzSnV3bHVlaHpNbktyTnE2aHRYWDJIVl9tZGJBdjI1MG5vUk9CbThkMi0wU2N5X3FaUXJUd2xiSWVnZWdVdFNTdEQ3MUVkbm0xN0cy?oc=5"
+   "o": "www.tmgm.com",
+   "t": "Below 1.3050: British Pound slips as Fed lifts rates, with US CPI inflation data due",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbDhIOXliOUxHYjQwa052d01WVVcwaVF0VnlSR3dpbHM5N3F2bGJvVjVYT2ZDaV94SHh0MmltWVR4eTY3UWtuSUw4NHh3bEdveV91RUhDSUZaU1VjRXVseG1lZWVyZTM4UVl2dW9rOGk5b3N2T0Nsc3ZEVzk4MGJxMEdQdmZsTEFZR2l3TGc0ak1yakZBU3V2THJ2eTV6UWhVNENDbnhQN2VIcTRSRWtEazhrY0NwanRaUEZEdEMwRE5YZ0Jkem1OaG9NYURmMEhZMldkY1dseGdqSjRNVzVaelhB?oc=5"
   },
   {
-   "o": "Reuters",
-   "t": "Broadcom forecasts first-quarter revenue above estimates on AI demand",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5"
+   "o": "investingLive",
+   "t": "US CPI preview: the 3 numbers that could decide a January Fed hike after Wednesday's move",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTVhUU3EzU2hZRTJLbG5VbFhzSEZxNnk4VjIwbTlUUUdjNS1oSVpnbHp5eEg3dzNfVmtkb1d0VGNsMWRybm55VWswOU9sSEszZERJWjNsT3U5M2djR20zamZCbjFIVzZUdVpLTmp5cGl1QTFiZ2ZSMVBjNmRGUzFCeUxFbVNXQ015eTZSSFhQNnp5enRjWjl1aDVsa0gtMGlRb2QzZ1NINUE4Q0hjdUZKazdsOXVBTVZJQW9ibQ?oc=5"
   },
   {
-   "o": "Investor's Business Daily",
-   "t": "Futures: Nvidia 10-Q, Broadcom Key After Stocks Rally Off Fed Lows",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFZ2cnQ1dlY2QzZSNFJoSVFpVzNkQ3RzbXY3VmtKYjNqaU54dTNoYU5GVE9yOEs5UUdVZ3lhS3R2SXJReWxqLTFXTHJZTFlaam55RWE5TVZFQXlUcmtOeERfa0xFeUJ4R2sxLUs3RDBvRG9saGFfd3RPX1JwSDVzdlc2WkVuMUx4RXBxU1VJMDlVWE5zS2VNVnY3RjdNZUduVWpSZXFxMkRwODhnNDRWUERxdko5RTZOVDBoWUk1Tkl5WHZjby1B?oc=5"
+   "o": "The Japan Times",
+   "t": "Fed raises rates and sees more hikes coming; Warsh says inflation too high",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV1ZhZ3ozUUtBQ3c4MWd4QmFyQndyM180ekRUS2FzcTVHQUd2Mzk3SXZaaTNwZzY4ZU5sVXBOaVl6UUpIelFxLXBiRmMzUmZZZzNnQm5sdkZKRU1pR1J4S2JWSF9fU2pteTVxcEdNUlJzZTRPUTNYUktjemNvd0dSRjJ3Vy1la09JM0tJMnhFYnIxQQ?oc=5"
   },
   {
-   "o": "Bolsamania",
-   "t": "Broadcom eleva su beneficio un 85% en el trimestre gracias al impulso de la IA",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORkxnVkRGX1lwVUl5X0V0LU5pVURqeEYwMFZmZW44VXlDR0JhMm82ejRJX0xNZExKamNLSk1xWHlXakFnUWgzVUVzajllUW9fR1lIX2Y0ZlpoeGF4RHV2NjdjeEZuQzJiQ2k4SVQwbjUyR2VfQ2E4UWdESjMtRXN4Vl83NmlQOHE5djdRRzIzN3g2UHVrMnZoVWpIc2xWeGRUWVBCQk85WExtUXo3ME53SG9oRHVKOFUxVlVIZ0g4SjlsUGlWOHfSAcsBQVVfeXFMTjV0WVJ4M2hjV2FDNi1QZG1ISG1odGxxQ3dXQ21ObDl5b1JzZzNSTHdRRDVrRXpnSUE1ZzQ4MUI3cHQ5NFNQbWVBTllRQW5SeGEydnA1WGxWZUJCcEsySFhoZ05tbVRJUW9kZm9OZXhvQ0NmaUJKRnpoQ0hzTXo2UWZjMmNIdU9SeXNyTDJiV1VEZjF0aldtVGo1WmZUR0JHeDl6Mm5hMGpVVHU4VFVGRTlRQ1E1SzQyMEo5U1VxMHdKVVZOY1dwYUxBY3c?oc=5"
-  },
-  {
-   "o": "Investor's Business Daily",
-   "t": "Broadcom Tops Q4 Targets, Continues Quickening Growth Streak",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNG81UmJqeFZpeHViVExodlVXa1g5QlIzR1ZrYmZoUDVmTTJZNVZfTzczS1BEM0d2VVJPTmFqck9rVkFmSkdtS1RNaHh5cFVpZzFWTl9OUVBjLXlxVWpPUWlWMUJYTy1Id1l3SzJuaTc1a0M5bnRLNlYtTkZ0RGhIOXJ5cGZKNHgyamhGeUUzNA?oc=5"
-  },
-  {
-   "o": "Startup Fortune",
-   "t": "Broadcom's $38.7 billion forecast beats Wall Street after a rough month for its stock",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLTVoNXZvRjBSMWZnM2JuQTd5bjRmMWx6WERHNGxXcWwtajBfV2dNVng3bm1xM3RhYWNqcjlkLVhaTmVnYndwOTJRYzZZTVlaRHVpLTM4aWNGVkdyWWxueWg0NnI2T3dtNUs1dlVWLUpRNHdVQk1HYlVmbU9kY1RRWW1wb0I4UDhWSEpMa2ZXcnU1S3NUT1hHdEIxVzkxU1VJLXQ0WTdZYXJNQmRUelJF?oc=5"
+   "o": "nationwideradiojm.com",
+   "t": "US Fed hikes interest rates in effort at curbing inflation",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObTJLUUJza2JDc2ZnLUx1NF9iVlJmeXFHaHNJT0ZZQVpWa19YN0NQemtrTHVEY05QblYtTDQ5UEdEakd4eFlQVzBZd081V2wyQmdGeE1zYV9fQXMyZk1CdHlraWE3NmY1ajBOOU5aWnRyUGJodl9BTnozVjljLXEyVkVkOWxWd0Y1YkNwcHNXMldWbEk?oc=5"
   }
  ],
  "en_espanol": [
-  "Flash de resultados (AVGO): Broadcom registra unos ingresos de 35.400 millones USD en su cuarto trimestre fiscal, frente a los 34.890 millones previstos por FactSet",
-  "Resultados de Broadcom del 4T del año fiscal 2026: los semiconductores de IA impulsan un crecimiento de los ingresos del 97%",
-  "Flash de resultados (AVGO): Broadcom registra un beneficio por acción ajustado de 3,91 USD en el cuarto trimestre fiscal, frente a los 3,83 USD previstos por FactSet",
-  "Broadcom eleva su beneficio un 85% en el trimestre gracias al impulso de la IA",
-  "Por qué el trimestre récord de Broadcom deja en duda su objetivo de 115 mil millones de dólares en IA"
+  "El oro cotiza mixto mientras la Fed señala más subidas de tipos y los inversores esperan el IPC",
+  "Oro mixto: Fed señala más alzas de tasas; inversores esperan IPC - Investing.com México"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "El oro cotiza mixto mientras la Fed señala más subidas de tipos y los inversores esperan el IPC",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcVAyMjJUd2R2cDM2azB2bXNrTWhUR3FkRGozSGg4M0wwdTZGYzkwcWg5dVNiR1B1Q2F4RnlBODMwMllRbjYxeXZQOHk4UkFOaGF5a0hQdXpMN0JzTjQyQktDTDZLdDdGRGwyUWVnbV9mWllycGxSQmFGT3VXYTRBbzl4Q3ljRXpxZVZxYkthamhQeXVkY3BDS29tTk9HNTkzS2YtMUx6bkFTU3hvZmY3OWVEZElFQkk2S0ZseEREenNjbHB5YXl0YVhzUF9BQzdDY1JsajNvODBDNlQzYlNOaE1PMHRNUQ?oc=5"
+  }
+ ]
 }
