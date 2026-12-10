@@ -1,91 +1,89 @@
 {
- "ts": "2026-12-10T05:19:19+01:00",
+ "ts": "2026-12-10T05:40:19+01:00",
  "fichas": [
-  "nscale",
-  "anthropic"
+  "broadcom",
+  "samsung",
+  "hynix",
+  "micron"
  ],
- "medios": 13,
- "normal": 2.3,
- "titular": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
+ "medios": 12,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las acciones de SK Hynix y Samsung suben al calor del rally de Micron y Broadcom",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb2lDbWthb3BlWWlnVFpyQWduVHQyU2JxVE9qMHlIbzk5X2dESVZRM3g0Mk0zSjRqZk9udUxVdGYzc3Utazg3MVBZS3FLWGVjM290ckotNi12STdqeTJlSkZIRTVEbWVPNktpbDZzWVNBaHZ4QzRxXzJHX3lFRkpWR3RObGUycHh1dXBnSmZSRGtZWVRaMm9nc0JueFBkd2MxLUpIaHN1SkdMYU56OExFeDBtZVk1dERCamtYRFp0OWZjcjdWRlFaUHFpYVlOX3Ry?oc=5",
+ "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMnhOVzUweDVJbVp2VHlfdEhiSThGUmNQMlY3TlotR0EzRXlRbnh4TVRDSWZjUHhzbURYeG5fRVU2YXNoTDhQQ0Rwd1dQbklFSUthdVVNS3VEaDd4aG56SWlmN1VHOGRuLXVFc24zMC1pc1ZubFFsMFNCQy1nVmtINmc0T3o0MnR6RDBIM21uR080ZWZEYW1qV2JldHhPaGQ0QTliRzJLNi1DSUVUR05tRkxseGk2Q29KUTMxd0VmWGNKM0ZhVU00Ukx2bW5QWHZHOVE?oc=5",
  "titulares": [
   {
-   "o": "CoinDesk",
-   "t": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPckFlVDV1UHg1bndsZmxrMTlJdk5NVU56MGNMS0FaOTA3c090WUppR194MkJGRWU3S1dHWnlCQUlmdXhaNDAtdUtZdU9lX3pqQml1TDhUUVRiTXJNc1hfN0hkSzMyS2ltOFgzcGlDTkN2RnpBaTFqVnN4eE1HLUhMVEd2Q3lZdVN4c3poa3pOeHJneVozVi1wQUF0TW1qaEZtczJVcUFWVkpOal95b0NSWmQwNjBsSjlyTWdtYjEwQWNMUDVJaWVleUJXVk5mUW8yWEZ5Sk5Oc0Y?oc=5"
-  },
-  {
    "o": "Investing.com España",
-   "t": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb2lDbWthb3BlWWlnVFpyQWduVHQyU2JxVE9qMHlIbzk5X2dESVZRM3g0Mk0zSjRqZk9udUxVdGYzc3Utazg3MVBZS3FLWGVjM290ckotNi12STdqeTJlSkZIRTVEbWVPNktpbDZzWVNBaHZ4QzRxXzJHX3lFRkpWR3RObGUycHh1dXBnSmZSRGtZWVRaMm9nc0JueFBkd2MxLUpIaHN1SkdMYU56OExFeDBtZVk1dERCamtYRFp0OWZjcjdWRlFaUHFpYVlOX3Ry?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
-   "link": "https://es.investing.com/news/stock-market-news/nscale-pausa-temporalmente-la-construccion-de-su-centro-de-datos-para-anthropic-3960052"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Nscale to temporarily pause construction of Anthropic data centre",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcVVPN2hWTjFMWnRURHhqR3lhY1lobmoxZ29qOXZFUHpnbzA3RFpGR1VXbWlmSVJncnJlYjZVRUJiNlVvT2o1b0MwcHM3aXptVmNONEloRUxBNE13bTE4elNyZGw2OEhuajdBNS1yeHhkU29uLWJGa3JwY3JKVjNiZGdTV1JERGEyblB5RFF4M056QTV6OEtpUGpuVE14RVQyeUw4ZTU2MEFNV21YemZLb0pjOG5BTFNFSzd2YWR2dw?oc=5"
+   "t": "Las acciones de SK Hynix y Samsung suben al calor del rally de Micron y Broadcom",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMnhOVzUweDVJbVp2VHlfdEhiSThGUmNQMlY3TlotR0EzRXlRbnh4TVRDSWZjUHhzbURYeG5fRVU2YXNoTDhQQ0Rwd1dQbklFSUthdVVNS3VEaDd4aG56SWlmN1VHOGRuLXVFc24zMC1pc1ZubFFsMFNCQy1nVmtINmc0T3o0MnR6RDBIM21uR080ZWZEYW1qV2JldHhPaGQ0QTliRzJLNi1DSUVUR05tRkxseGk2Q29KUTMxd0VmWGNKM0ZhVU00Ukx2bW5QWHZHOVE?oc=5"
   },
   {
    "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Nscale pausa construcción de centro de datos de Anthropic - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ3VZMXQ1TDM1am00Ui1DejhLcXFaNkR5WUNRYVk1eDZVdXhhenB6c0pCQkozb2RrMEVTWG1JLV9YMUlEdEFOMjgxdlJ3c1Q3SGZIdUZYMUlLR2Z5VGE1b0g2c3B6T1VVNWxhQjh4X29wOElSQUVDSTBMbGdGWDM0cV94cXQwalNmd1Rrdk9MNDJ5b0NTdjBCTkFiNjQzZ0ZTSjU1ZTdLdy1LWlFyWXBpN05IQQ?oc=5"
+   "t": "Acciones de SK Hynix y Samsung suben por rally de Micron y Broadcom - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVhTU3c5ak84YUt1aE9SbWIxd3ZkS3VkYUNYRjFPYWJWbng1QkpDS2RPNlNTV191a3BDMTJObXprdDhPU0pqZ1VHLUJlOWE5YkhuekY2ZVpDemZvUW9VNkYydUJ2cEhaZnNxdUpmWllQYjRSWk5Ec3F1TnN1dnJGMnJwSWUyN1lFX3FFaUw1UjVBY2E4elZ2VUsxNncwelJHTktPU1Y5ZE5lTFJxUmZGbG9TcEtFRWdsZ1lYck1WeE8?oc=5"
   },
   {
-   "o": "remio",
-   "t": "Nscale Ends Anyscale Acquisition Plans",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13ejFhYzdqUFMwY19TLUtVcW1OWHE5Z2NHMElheHU4ZHFzSFI1cFhmbWlyTDBJY3d2cjI0MWRScXJ4cHdMRW8wYXVtRHN1aHQ0SVh1ZkluVHZXSEJTRkh2OTlOYTdLLUtTUkJUZmpiZ1dJUQ?oc=5"
+   "o": "Investing.com",
+   "t": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbFpkTFhaQzBTMUFramNVcDdDV2d3c2h3VkZOTXQtaHQ1NTZmVXdPLXh4dVpQMjF5UVZTZWFWQ010dUhjNlFwOWJoVHB6ZnlidjhYb1NYdXFZNXJJR2tPUnhlS1p1N1c4Z3ZHRkpXbGw2MG0yeS16NkhSNHExckVmc2NHNUFhTlZKZkNHeVk0RDNPcDNBLTY5SmhuRVJ0M3EyZksxZ0FYYnVLZUR0XzlnMDdQXzE1MHRRc1F5d3g3Y1hSaGM?oc=5"
   },
   {
-   "o": "Investing.com Nigeria",
-   "t": "Nscale to temporarily pause construction of Anthropic data centre By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUmIzQ3I4ZWhBaHREazBBRFd2bFhfRGNsNmJhamt6ZVJvQ1daQmtRZ05tV0ticUtMX0FPcEVwcmp5ZlVLM1ZUUUxjVjBMZEY1dXB3c3BpWUZuT25MU283SjEwNF9TeF9va0wyR0hIMTdjenFab3pnVFI5UERjZ1ZjQlZTSkJVMHZ6dWY5cm8tbWhlcnpnNnNOeE82cENCSlRBb2JqTU9QTXRnZkNDczMwV1h3d3B3eE9IYkRFenln?oc=5"
+   "o": "TipRanks",
+   "t": "Broadcom (AVGO) vs. Micron (MU): Which AI Chip Stock Looks Stronger After Broadcom’s Earnings Beat?",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTExvdnRyeHM0MTJxdDhBc0xkYzFDX3hUa3pwRy1PWXdWc1lsNWVjT3I0ZG9xeXQtcEJiOTZzY3FLNkZtdFRfZGVwSzRCZElTYjRrMVN6TFFYOFdlbkNQQzBtQko5VEJNT0lLOEZ2TFo1ajd3R2pDM0NVSGp1RmNaVlhFcDczeVZpWDZMM1ZVbVpRMU1IUHNLYURwMVJnTnNTcEFpMGxEMnVwdC1ONGxYci0xQzdUdzdiUmtQUmt3?oc=5"
   },
   {
-   "o": "Cryptonews.net",
-   "t": "La británica Nscale suspende las obras del centro de datos de 45.000 millones de dólares para Anthropic y provoca caídas en los mercados de riesgo",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54alJla0Rla256UUZGc0w4S0s3bnVfTUtXSnFpbWtxSlN2OHMtbDR4OEdIeU8tTnVnX1ByN0x1Vjk0NUU0YXZrTHhYUWFxaHZsd0RJOTVoMUljMWJi?oc=5"
+   "o": "tmgm.com",
+   "t": "Asian stock markets capitalize on Broadcom’s upgraded guidance, ignore hawkish Fed policy",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbEJydkZlT0dLNDRpUWFtUmtTblQtMm1RU19VNHZOdUw4Y1ZLTlM2Ym5qd3lsd0ZxSUIwNFRIeHo2MHJkLWRubXdFZHZJaUxLR21zUHF2QkdYRE4xZ2xXaEk4RDdrZE85T1R2UVFhVlpZZlYxNndJMUZPcWNkdjBlTGc2U0hNSldKSE15SUlCaU13Rm9HWXYtZGVHSC1mOUdxSHRuaXpxT2FoN3Nhb2l3cVdCdW5lTXRZTWdDcXc0ODhZVlJqUVNSOF9IV1pCNEs4RHpnMmU1MGFiM0l4c01OUkhqV2JjRFV4?oc=5"
   },
   {
-   "o": "Cryptonews.net",
-   "t": "UK's Nscale pauses construction on $45 billion Anthropic data center, sending risk markets lower",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vUDA5ejI4TUo5RDUzQk1GUzl4WmRaYlZKRzBuWFdtdVU4aGM2NW96a2JYMktWY0dHV3Q4azlzVkVjV1djS1RxbU5MLWZVQ0tVVExQb0l4R1k?oc=5"
+   "o": "www.tmgm.com",
+   "t": "Broadcom’s upgraded guidance lifts Asian stock markets despite hawkish Fed policy",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnVyY0dDSVNEYkF2LVR3c2VYNngweWZIaGREbVN0QTJZdFBWQTFJY3lYY1RnUkJFUXZ5aWtpakhkSkxUX0M4ZF9hM2k5UkRaLThYNm9ua09XbFNDd29LX0Vlc2RFRlA1eHZlU1U2YlVTdDFyeTBxeWdFSU9MTkc0cHAwb3o3ZE5waVU2dlpkM2d0anRBMWo0czhxa082MGl0bDQyV1QzY0ljX2tXZ3A3NmpTY3pBWERaRXE2N1U0ek0zdFMxWVZVanZGMXBMTzAyWjh4aUI4MHRRZ00yUVBHa1pHY1ZxaTU0U1E?oc=5"
   },
   {
-   "o": "The Edge Malaysia",
-   "t": "Nscale pauses work on Anthropic data centre after cash crunch",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14UTRNQ1hiaERtZ3ZfZV9aRFg2cklaOG9sZTVSSXhCV1pTa3hFYzJzRlpjeDU4Sy1acF9ndmlZZzY4alN3Q0R2RW9aZXFHaUhx?oc=5"
+   "o": "www.tmgm.com",
+   "t": "Asian stock markets capitalize on Broadcom’s upgraded guidance, ignore hawkish Fed policy",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeFJWUGlkMzRicENKcnI4cURHa2k1cl9JRTZlbWllbER3X3BsZ3pHMHlTOHo2Q3JsN2xmUS1PVkZ3bmVBbnRwY0FHc0VpOUNYam9HZVhkNk5Vc1lfc2d1WUNwLTRUUHg4ZWI0R2NncHZaNkZabkpOTW9tWFBqbXZKRE55dFlRVmIyVnhoaVRNV2ctUlNzN0I0Wk8yeXRLc2VVUnlvd0NYQVZTUGNKMWJjWU44aGVKZWhUaVRKRHZpdmx6bzNtMmVBaW1kYS1kM2RteDhGRWdpR0x5VGlNcUc0UncyRl81dUNqNzdBRA?oc=5"
   },
   {
-   "o": "investingLive",
-   "t": "Nscale suspende la construcción de Monarch y abandona el acuerdo de $1.650 millones con Anyscale ante la crisis de liquidez en IA",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNT1lIM1gwM20zR2hQcFo2Z1VnSWRrV0RrTnFrNXMxQXJ0TEQ2UldlclZRanJrN2lpVFVIY2tDM1cxLXh5aVh5dGJKUjNrTWlQdlRNbm0tX3FxSG9tQlhGa1lJQjMxU19aRmU4NU5JMVJFVENLc19wUF8tUjY1Nk1fMjMzaUpKYTRYRTJjU201UERuaDJoZU1DNEdrY1haS2loQ0lhbG8wRW1xY1ZaczZsaUpRUnlDbDE2eDIwY2VSRDF0WnRaci1zSFFaUzNoNFBmNTdWZ0pvOUpWM0c5bHpza2RHWDJNMThMLWxOV2ZvQ0RlNy1JYWlGUHJ2X3R6OF9PVDZEQ2ZSSFBXdlAwREV6OU9fWDhMdUR0R0x1VA?oc=5"
+   "o": "TradingKey",
+   "t": "Los resultados de Broadcom muestran que los ingresos por chips de IA se disparan un 245%, ¿desafían los ASIC personalizados a las GPU de Nvidia?",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXFHaTlCbkV0UVlnVkJlXzRpNE1TNFNQLThhOTZORU10N2ctd2dnT1ZTX3ZXSWg4ZXZJZW95RVpsMHdKQnZSUTN1U0c0dmQwUUJCcG52TVZWaTJTMk9BWS1lbFhOMVpQbExMT3d6d3dWbW9Ic3o3TTlaX3dPOGJienpNZzdUZ3F5M1RMdmtNcVdNSkxGckIwWmp5NkZsaTN0NFZBb1lCM3VVbS1NeWV3bzVVdi1MSzhOQTZHbTFySTVzN0duZHlkWTl1YTlicU9QUU5B?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Nscale Halts Work at $45 Billion Anthropic Site as Financing Stalls",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80eE8wWTIzU0F0VWg3dDVWRzhSNVNmRlM4R2NKS2pIdzM2VHNpNEo4dUsyRHlJSVk5VkZNYkVIVnVhS19PM2w2dkVmcF9UcUZxaXQ2RHpxN2tTaVNBU29RWFRLTHRBdjIyTnNkQWZhT19EaEVzN2c?oc=5"
+   "o": "FXStreet",
+   "t": "Los mercados bursátiles asiáticos aprovechan la mejora de las previsiones de Broadcom e ignoran la política de línea dura de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOU0R5YTFSN2t4UHpYM3h3UnNwaklGTTdpdUlid09qcnR2Q2Q1d0VMRzBJT0hsZ0dtNmZwQl9WRkZxSDJHNDEwNzlyYy1iWVlqd28wbG1jYXlRMGVvUWZKSWloWldOZWoxRG9pSl80c1Qxb01KbnZTRXpSTjQwUUZ1d1lhZjlNd25PTUMzUzJwYkFfa2RBYWdWVU5UT2hiWjk4NENaaGZMeFRvOGtyTXh0ZlJuMXpua0NCYnUyVlZOYjBLWE1PY21aRUE5cFhSVUZnUFNkMVAwN0dZeVRQc2FNalVsVnQ0Y3RKTmVwMUIxb2Rwd3RHM3BVZkpYLTFIU3ExaXBiTG9NUzlremM?oc=5"
+  },
+  {
+   "o": "FXStreet",
+   "t": "Asian stock markets capitalize on Broadcom’s upgraded guidance, ignore hawkish Fed policy",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOenJ6c01uaHVjODlkV1NoMDhJTGtfYjAzc2JVLUkzU2ZSMVU4RlA1bDR0czF6OEZ1a3FmZXZDQW1xNFZYa0hvSUk0bkRFNm4wYjJBcFhUdlNOR1lPM3o2cVUzdHV5Ni1nOHI4NThRRngxN25yY2NxQVZjMFJLMGlaUmxfZlNobXIzaDhxNi11WXdqb0pyaXJMWllvRGE1TWdweW5aeDRoRmoxM0RacjBqS3VvM3F1aHRzWDlxc3pTYXJJUmRaT2ZfY2h3?oc=5"
+  },
+  {
+   "o": "Business Standard",
+   "t": "Asian stocks rise as Fed hikes rates, Nvidia and Broadcom lift sentiment",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYTdDZm12S0owenRyNTFfbE1aWlU5RFVyTnhpaFJQUk9WVHQ0RUxEQXF6VWRlODBsZklCQnBFXzVidkNjOFhiUHhXaU40V0VfNUVNd1h4cHplRmdFdXozNldVOUpNQ2JMS0NMYW92cDhuQnlzSGIxWnhGY0FJdFFyVkFBS1o4LWk1SVItczBkMmdiN1NDa1V6WDJhZy1VbXRobjNONTRZbng3RUgyUjZVUmVRTXlJenROR1hRZzdHazNTbkRRS0lvdnhQWmhxb055b0ozWdIB2gFBVV95cUxQaDJIRHJNSEVLT0ExSkRVU1lnVmRhZnN0TXFyWFJuamltUGVEMUtsQ2VsUzRURGp3QU1uaFM4S1AzdGJEM3JWT2dHM3NWRGN5dWFQQnFMYzRyNkJvREw1Z3ZRVjRNVXk5NUtiV2lqLXl6TFZpSHphYXJkRG1STHhfb1RERjlLdXlkeUlyNGJVclRVd0d2dlRuOWNVdVhOdzVST1JQd1RWbXNOcXRtTmlDT1RITlprNTV5OHh4TEdzaUtJVkxwQjQ3WjFpbUV0QW4wVlNaUzNzSkpTZw?oc=5"
+  },
+  {
+   "o": "Superpower Daily",
+   "t": "Broadcom beats earnings forecasts as AI chip revenue jumps 245% to $22.3 billion",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXpTYzJjRjFxYXJmWmlXUEllR0lLR2JqOXdRTi1ialVLa2dmT2R2dWZBM1p3U2FnWjdlNnBRY0E4VDFhdDJIRzhlY0JUR3cwcWxFaUVDVFpERW1pMlR0NDAya1A0Zk1PQ3pYRno0cEo4UEtYSjNHelgxYlFLMW5jQ3VFV1RaOXBVQUFTaUxPdW95NWRfYmU5NF9iaDAwY3F2SWgwTlBGbEtsOUtmSkVtYmtB?oc=5"
   }
  ],
  "en_espanol": [
-  "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
-  "Nscale pausa construcción de centro de datos de Anthropic - Investing.com México",
-  "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
-  "La británica Nscale suspende las obras del centro de datos de 45.000 millones de dólares para Anthropic y provoca caídas en los mercados de riesgo",
-  "Nscale suspende la construcción de Monarch y abandona el acuerdo de $1.650 millones con Anyscale ante la crisis de liquidez en IA"
+  "Las acciones de SK Hynix y Samsung suben al calor del rally de Micron y Broadcom",
+  "Acciones de SK Hynix y Samsung suben por rally de Micron y Broadcom - Investing.com México",
+  "Los resultados de Broadcom muestran que los ingresos por chips de IA se disparan un 245%, ¿desafían los ASIC personalizados a las GPU de Nvidia?",
+  "Los mercados bursátiles asiáticos aprovechan la mejora de las previsiones de Broadcom e ignoran la política de línea dura de la Fed"
  ],
  "investing": [
   {
-   "t": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNb2lDbWthb3BlWWlnVFpyQWduVHQyU2JxVE9qMHlIbzk5X2dESVZRM3g0Mk0zSjRqZk9udUxVdGYzc3Utazg3MVBZS3FLWGVjM290ckotNi12STdqeTJlSkZIRTVEbWVPNktpbDZzWVNBaHZ4QzRxXzJHX3lFRkpWR3RObGUycHh1dXBnSmZSRGtZWVRaMm9nc0JueFBkd2MxLUpIaHN1SkdMYU56OExFeDBtZVk1dERCamtYRFp0OWZjcjdWRlFaUHFpYVlOX3Ry?oc=5"
-  },
-  {
-   "t": "Nscale pausa temporalmente la construcción de su centro de datos para Anthropic",
-   "link": "https://es.investing.com/news/stock-market-news/nscale-pausa-temporalmente-la-construccion-de-su-centro-de-datos-para-anthropic-3960052"
+   "t": "Las acciones de SK Hynix y Samsung suben al calor del rally de Micron y Broadcom",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMnhOVzUweDVJbVp2VHlfdEhiSThGUmNQMlY3TlotR0EzRXlRbnh4TVRDSWZjUHhzbURYeG5fRVU2YXNoTDhQQ0Rwd1dQbklFSUthdVVNS3VEaDd4aG56SWlmN1VHOGRuLXVFc24zMC1pc1ZubFFsMFNCQy1nVmtINmc0T3o0MnR6RDBIM21uR080ZWZEYW1qV2JldHhPaGQ0QTliRzJLNi1DSUVUR05tRkxseGk2Q29KUTMxd0VmWGNKM0ZhVU00Ukx2bW5QWHZHOVE?oc=5"
   }
  ]
 }
