@@ -1,78 +1,81 @@
 {
- "ts": "2026-12-11T10:16:08+01:00",
+ "ts": "2026-12-11T10:37:05+01:00",
  "fichas": [
-  "management",
-  "fed",
-  "wealth",
-  "global"
+  "spacex",
+  "musk",
+  "tesla"
  ],
- "medios": 12,
- "normal": 0.5,
- "titular": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 By Reuters",
- "medio": "Investing.com",
- "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFRuQzFKRXNBNWNhcnlOakJVWHU2QXIzNVp0RGdqcDRkRDN0c0l6Y0tqdnVZRnBhVGhGSkhQVVZTdUlleDA0Vm5pY1l3SDFtdFNFVG1uMVJwd2x5ckJIMXB0aURZRlZvNGJ6RHJLc2FnNEE1NW9LMnJ0aG9ZdDZWLWUwUEdVYTE2VHFDUG9UQU5GOW8wX2FUQVRUTmRMazNDTGpoUEctckFFQnk3V0FIYUpGVU82dm03?oc=5",
+ "medios": 18,
+ "normal": 1.0,
+ "titular": "Why Elon Musk's SpaceX and Tesla merger made no sense",
+ "medio": "MoneyWeek",
+ "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1Z2dS13YnVTdmpZZG54d09sRFdRbWhsSkJyU0pzV3FlRjVYUlh6TEtLbl9LMjRQZnJBRm5uVEQwaTNJUlNzYzBJeTB3a1Q1TzJKRUJwTV9CYlQtTm5keV9MdV95bjlHTHhuTUVYbGNLYmwtNDd1Q0VsV0hIR1l0bmg1RjZDSVMyd1NEZ3U1NkFlNHI5Qm93VEJHT3dsQkE?oc=5",
  "titulares": [
   {
-   "o": "Yahoo! Finance Canada",
-   "t": "Element Fleet Management Corp. (EFN.TO) Stock Price, News, Quote & History",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YQjdBMmphazZ0MWhyaXBxNDd5S3A3eURjNkxLNGlRS1hjOGZ0LTFwTktzVDNpQ3d5QlpIdXF5VlFPU0pydG9PN3BNX0I4aERRVUYycg?oc=5"
-  },
-  {
-   "o": "Yahoo! Finance Canada",
-   "t": "Waste Management, Inc. (WM) Latest Stock News & Headlines - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LdllSWEV0dkI4LXd3WVdQWTg2RjEtdG1PS1JRLTFhUXZnY0VSUDd3Z2Y3bmFXZmdSSnRvTEZVYWZVNW85bjZNOHd6LUlNZVJBdnE4Rmp3?oc=5"
-  },
-  {
-   "o": "TradingView",
-   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcU1ZWDgyTUlQSmtMSW1fQl93SWMwMWZDaDEwaEIzR1lMSnB3bldmTEtLYUJnSU5vYWpJRXZnTk9UOGFCaEZrNTdIcDdPbWFGMXFBblQtVWx0U1V4dnNqSmZ3V1p2YzVZVjh6RDhxbmxaeEZsQWlybW91SVloSmhqdGxfSGZia21CODh2cG55cHFqcVFwRld0WjVTOGlwejRoZWtBRVR5THFnVDVSNzJocjYtbmU3SlIxWmNoUGFoZk5YOUU1U2FSYzc1UHFSdm94?oc=5"
-  },
-  {
-   "o": "www.marketscreener.com",
-   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYjdCRnhVcDJaTHNQQzdxdGpoeHBSTmtrQ0ljSXJZeWRUaDNwZlNwNWZBazM4QWxnRUo0RWJnelhhUnZWUTl1UkJVTy1QSi1pT0prNEI3Z0JkYVkzb2h0UTU4WnVTSzM3NDBxRVhnUDhRcmR0eFVLVkJiQXJZSEZNRV9TT3RYcEpSSE9sZHpVdTRKRW9GY2ZaMkVjRWxPWGZoOWh1SDdFVFh1Y2FYel9pWTFwYW5nclBDcWZzbnBXYU5PNDVyRDh3dEU2VEVDNzlSRUZMTnVpbnEzcjhnS1E?oc=5"
+   "o": "FourWeekMBA",
+   "t": "Saudi PIF Ranks SpaceX 1st of 4 Stocks; EA Drops Off Its 13F",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbll2S0VTUEhGektJQUJBY2RQSmdnZHhZMG5QdWsxVGRmRGJadXFZVEVvbUt4YUcxZjRoTlhoYXNkbkJQSV90d2g3MWttVkhldy1XdmdnaUd4TzdIczhRUTRzcjVoVTlDYnh3SFFra0VWSHhmQTdmenhtQVNhbEpnSm02T2U0SU8zSE5paGxwS2c?oc=5"
   },
   {
    "o": "marketscreener.com",
-   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlp5NXhOdFlGR2VYTUFtT0c2b2VFd21pUEN1Z05lMVlGM1FReWFWcWFDb1VQQk51RlFLMVliUG84SUl6a0VlVWhwaXhxWkJ2b2lsdS04SlNOV3RvQUxZWFhqcG42TllGYUh1NE1nTVVhYzJSTEpFOUVGbDhqaXRvb1pxZnZaNl9vUlFMRzJ1Q1dKNjVmT05CODNnRlBYdmFCZ00tbUxrczhEMzNKZnp4U01EMW1yUkQ5anc?oc=5"
+   "t": "Iceye and Nokia to test European alternative to SpaceX next year - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMDVSbDM2MDVxam44SWo4d0JiczQyVmZ0bzdwc2tud0xQdmJQcGt6S3l2Tk91OEhKMC1qZU5XQWxPOUV2NkNKdk1iQlRIdmxEZEE3eFhyc0JxM29QUElqSlZpYkJDcmFEZjVTQ0FiU055dTI1bjQ4WXhvdnQ2enVJZlA5OExTZ1JnLVJBVl84NkNic1A5TGRONHJZcVc5Z1k5eThUcW5ZZm9CQnpBa01KZk5uZW9sMThXVDJTWElwcFhiME0?oc=5"
   },
   {
-   "o": "US News Money",
-   "t": "UBS Global Wealth Management Sees Two More Fed Rate Hikes in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcGk0a1ZEend5UTRPQjZoWk1ndWdqcElSZUt0WW15SVJkSTJYbnRlMFkwM3p2NF96X0xIQ1FXZXFnZU9zTTdYMlVLMG94Mml3dFJtZFl0cmFiR1V5bWE5OWdOelV5YnZHWm9MWjFNS2VsMnB0dEV4YXZBRWNQTHJSQnk2Mm9xbGQ1WlpTVnVwWWxqN3lCR1IyMnNDSi1paGR6VTRkR0liN2NSQkJBMUx6enVLaG9mUzk4LWY2YVhMMlhwSVE?oc=5"
+   "o": "MarketScreener España",
+   "t": "Iceye y Nokia probarán el próximo año una alternativa europea a SpaceX - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdkVsd3lsZThnZUhIT3Qza2FJVUdwbTNpZWFzaUhxRkdiNHdyUFNOYmlEQ0I3bTVOOFdBaExIRTV4bWczMkRUeEZGeTNoV05RZlV3Ym51aloyVF9IdlJzb3FUc3pXTWFLUDZhOXlESmN2dklRSkl4bi1qd1ZjOTcwMXpNQmQ1ZmVqYVZpaWM2czNBamlMQ2N4bXpUVGtBVFl6MHZQRE5IcElmNTJRYnI3TExyamxfOXJ1WW8wSHRYbE4tc3NWcV96SjNCbzZRNmc?oc=5"
   },
   {
-   "o": "The Lufkin Daily News",
-   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQWVOcTdVUnNzMnl5OTlGYlJqU2V3bVBPak5UT2l0OXFWMDVFSW9udm9KcEJMeThHaF9aSUdBLWkzUlNjbUtHUHQxLVNOUVBDcEJSVUQzNzVxN1ZfRmJ0XzQ0aGpWS0o4RDdvcl9ORFd1QXBnMjQtNS1jSU1vVHF5dnlMOEtoUGZ5YTNyV21DU21aVWN0X2hudXdrNXViVXJZTEw2dWhmek1iLW9GcHBSM2EzNHMyWW9Sd1dMb0tFdWFPN2VrZTAyRzMtN0QwRHpRbm5QS0hMSUV4ZEJ6T2I3UTA0ZFdyOHBoWTVHRWZSRWZKMTZqUmlfaw?oc=5"
+   "o": "NAI500",
+   "t": "Musk’s Two Major Companies Terminate Merger, SpaceX Emerges as the Better Buy",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXJiUGFrZHZhRU80VTROYjV6TWx2TkNmRVlXTmNOUWZFeHJ3YmlQVkxqTnVROE5oTFhGZXBqMEtGUC1xWjNUY0xaanZ2eGtwRHF5Vi1Kd2l0WU1UWEJDZlFobldJbG5IeUlKVXRUelRoNkFfUFFKZWhRaVBwZzJXZkJza3BjdEZodkpzWHctX3dUcC1iTnN1d2xzNW9zUjFvTkRsaHdWMUhCeTNE?oc=5"
+  },
+  {
+   "o": "Benzinga",
+   "t": "AT&T CEO Signals Openness to Elon Musk’s Starlink as SpaceX Takes Aim at Wireless Giants — Says He Wants",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObDVKOExMUnNrUGxXdEJBeTk1emwxTk4zWVNGUlZaMnpPbGpLVjQ3RjhIRGtjMXdKSC04U1hBaE1IeHFpZVNZSmIxVXVaUVVpcDUyRGluRFRWVThzdXE0V0NLMGZvQkxmSURQUTJzZkUySXFUb05HVHQ2Mm1iVG9LWWZnbkxQQjVHSGxCY0IzMmh2cm5Hc3VzUlBYYkhhVDc1ZUxiWkptNVFrdDVGUVphc05PY0t1V2NDQkk3d1l2MWlrZS1sSFFfcVZ2Mnl6NkNOcGJNWmdIUG9wcm5vRnc1Z1A0TzUtUWhOUUdFeG8zOWJId1dpWUtMTEE4bEx4VE9VMkcyZFJab0N5LXRQSXhGcXZrZnJVWVBSN1RUaGhwZ2pwS1poMTIwLXJ3?oc=5"
+  },
+  {
+   "o": "WDEZ",
+   "t": "Finland’s ICEYE accelerates push for European alternative to Musk’s SpaceX",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzZZSVBDdF9ZTXdTbEs5LXFRUFdFUGVKZWVGWklNa19aSExEN09WUzA5SFhQNWVoMGJRYUhyT3RKSXlUdHNXblUxa3ltWVlLc08zYXlCbGxDSWhNQVJna1dIdGhlRUVFS3lzWjl3bENwdk1uZHg1VlpmQUJ3akN5djhUM3NKTGxUZ0QzaTJsSy1yWjdzMEpZcm9pY3BMWHQ4dEVJ?oc=5"
   },
   {
    "o": "Reuters",
-   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTNacGtJanVVSGJaR2l1bE16bEJEMFZsVFRERGpGbk9oeXFXb2FlYlBoM1Vmd2pNdW1XcjduVVRGQ1h6MENKY2lnUDhhSGdfQU9FUFVtY2RXMVpQak82OHgyRTNsQVh0bU1KUnNfd0VtRk8tbnFCSFQzcV93MzRFWkVQZlVIOXRkeWtWNmctV1RxTm5HNzl1ZENCOUpRcHJIa2JPTTlUTG5ZVkE?oc=5"
+   "t": "Finland's ICEYE accelerates push for European alternative to Musk's SpaceX",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUY1R0h6THpOMnNoTEtfVnlCdWhGX2o2eFVpdjRkUFozZ1ZKZEFRWElKTF9kVTNVbEFVMGMwRDZyWklsSWdZdzFucjRYanZFOG1INmZKX3JfUGlPQ1RPY1l4d3NucWk4Mzk2SzFlMG54QjREQzZqMWtfTGF2bXJqdjBIUmVMeGw1ZTRGdERvY2p3c3lVNkJjU2UzemkxNFNhdjRlVVozaC0tRnJGZ3c?oc=5"
   },
   {
-   "o": "StreetInsider",
-   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX0gtQkV1Mnh4VEVKSWh0eUFKVlI0LVBiY3JuSTRPTkxMNFVnTFVxN2lDZGNZYmM4XzFxUVdYWUV4WWJNZDdEOHJHU1NjUVFUWVgwMGRnOFl1Zk1oNno5cFJSd0hVak9nZzEwS052NUdXM0ExMEFQMTZuUFBwU2lfTnkxSWJnU0xpWTlaZXlYSmRzT3dLX3RPQmkzVzNDamdOWE8zdDZGLWFuS3Qwc255aDRtci1GblZD?oc=5"
+   "o": "BigGo Finance",
+   "t": "Tesla Shares Slip Below $350 Pivot, Sit Inches Above $337 Bollinger Floor as SpaceX Deal Hopes Fade",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmNE1kWUtfNmg3WlZoSEdESmhyU25FTFlEX291QzJGM3Y4TGNBQlp2cGVrUy1PTXA0YUpOTHI3WG1PakJFMXNnYU5DelFYT0FMalRfUy1TeEg4TnIyNDYxR0JzUC05UmdjRTltNUJ0eDNvZlRfb0E?oc=5"
   },
   {
-   "o": "The Standard (HK)",
-   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXpRZF9KWVlTNkpncTVKMl90aTRfTDQtbUU1ZzFPSVprdmlCZ3RsMlJ3TzI1Q1FwekhuMUd6VDlxanVWbkptblVTQThGRU8wYlpnYUVjQ3QxeHFZcXNVN2RGWGpuNHRfdlozMEdlLXNfS2I5MjZWX1hKWUdnbWhVS0x3X2xwSGVMOHRuendHVmtCZUlpSEJZUXZYZXNQQ0tobGpTRElJOHhhZ3JtU2RIZ1lhSHI5NGI3djd3?oc=5"
+   "o": "شبكة تواصل الإخبارية",
+   "t": "Finland’s ICEYE accelerates push for European alternative to Musk’s SpaceX",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xa3pCZUI2dUJ1WkZZbXd3ZzNWZEh1amFSYmpxa3RWYjBldVh2dDIwUUFNdnJCRnVwMDcza1BoX05OakdGVHA0MlEtV0c1NWRidG5V?oc=5"
   },
   {
-   "o": "The Mighty 790 KFGO",
-   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZi1rMTR0OGpzcTlwWVBxMC11RXdEOFJTUGpnTEx2aXExTXhlTnVxdTk2YnZWUk5YNDVwYW1UZ2loMEVqY1pIWmh3Ri1LVlBZT1RGZ19Kb1VLMmtqWGlicV8tZVFWSExKNkJndWstakIzUHhtRmd5VDAtNkxJREppenBmN3hiSGloaGVnVWZPYVYtMGJZSUNQamFR?oc=5"
+   "o": "Diario Constitucional",
+   "t": "The New York Times demanda a filial de SpaceX por uso no autorizado de artículos para entrenar inteligencia artificial",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYmoxWXpZc1VXUEFXd0FaWkVpR2IwSEF2ajZWTUVsTkJKbG5Sa3BfeXM0cGdnYXNOVkhhdjVtd1E1NzVtRkZXZHdtSF9ISlFYV0p0RnhJZFJqN1UwNEgyeEhFYzVOSEtGSXdtczVUVGhwZmF4eGdHal8wd2RTMF9nSF8yanZYS3BKQ1k4djROSUZIZ01ZajhpUWxWbmlPZjF0WC01NTRmQm5VNGJ0SGVkTU1hUXFRVUUxa1VuTldtQWFzNkVpZjFPOGdSb3J1a1ZYSldWLUFlcFYxZ0RUTkZFRVB1UHd6OGg2Nm8w?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 By Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFRuQzFKRXNBNWNhcnlOakJVWHU2QXIzNVp0RGdqcDRkRDN0c0l6Y0tqdnVZRnBhVGhGSkhQVVZTdUlleDA0Vm5pY1l3SDFtdFNFVG1uMVJwd2x5ckJIMXB0aURZRlZvNGJ6RHJLc2FnNEE1NW9LMnJ0aG9ZdDZWLWUwUEdVYTE2VHFDUG9UQU5GOW8wX2FUQVRUTmRMazNDTGpoUEctckFFQnk3V0FIYUpGVU82dm03?oc=5"
+   "o": "Green Street News",
+   "t": "Asset-backed bond buyers pass on massive SpaceX GPU-lease debt deal",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXFpSkY4QnI1X2c4UWxZUDdMQS1YVHlBdkhxUTlYM09YSjZaQl95eGtQYmY4WGIzUloxOVNYZ3gtNWN6WXdiZ3NZdzN5SE1PanF5VmVFX2dOMGZtajZicFlNN01hajBTY1NFUXl2dm4tdkpvbWZJdVlMTG1OX3gxU0VfZmNPWU8yV3ZCUHZ1Q3E0a0xzTktjbUlqaHpZN256RTV5bDllRQ?oc=5"
+  },
+  {
+   "o": "XTB.com",
+   "t": "Las acciones de SpaceX cierran la semana en postivo a pesar de las caídas en las tecnológicas",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRTRITlVxZlNOemhjdFE2QnBWcjdJRzRtWU5EWm1ybjlnY0pEZGlOcjMzdTVzQmpXeUJrOGdVNlIxTFdhYTg1MlpDb2NycERkSDNXc2xjMktnVU82TV9QbXNMdXlEelhXcUFIWFV2cEVPOVV4ZjgyOFNpRDlmY2FEc2gxZU9DN0F0MkpBem4wVkJIUnpzeXZSX1lrWElMWS1HbW1ITmw1Z0J2My1EM1FObXBiTWJxUFRINjNkdjduMW55bExaWXItTGgxb0ZJcHpoNXc?oc=5"
   }
  ],
- "en_espanol": [],
+ "en_espanol": [
+  "Iceye y Nokia probarán el próximo año una alternativa europea a SpaceX - Reuters",
+  "The New York Times demanda a filial de SpaceX por uso no autorizado de artículos para entrenar inteligencia artificial",
+  "Las acciones de SpaceX cierran la semana en postivo a pesar de las caídas en las tecnológicas"
+ ],
  "investing": []
 }
