@@ -1,86 +1,85 @@
 {
- "ts": "2026-12-11T03:26:17+01:00",
+ "ts": "2026-12-11T05:53:30+01:00",
  "fichas": [
-  "fed",
-  "peso"
+  "inflacion",
+  "ia"
  ],
- "medios": 55,
+ "medios": 19,
  "normal": 0,
  "red": "investing",
- "titular": "Peso mexicano borra ganancias: el dólar hoy toca 19.88 tras alza de la Fed a 4.25%",
+ "titular": "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/forex-news/peso-mexicano-borra-ganancias-el-dolar-hoy-toca-1988-tras-alza-de-la-fed-a-425-3959677",
+ "link": "https://es.investing.com/news/stock-market-news/50-48-46-las-selecciones-sanitarias-de-la-ia-aguantan-mientras-las-acciones-caen-tras-el-ipc-3961945",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Peso mexicano borra ganancias: el dólar hoy toca 19.88 tras alza de la Fed a 4.25%",
-   "link": "https://es.investing.com/news/forex-news/peso-mexicano-borra-ganancias-el-dolar-hoy-toca-1988-tras-alza-de-la-fed-a-425-3959677"
+   "t": "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
+   "link": "https://es.investing.com/news/stock-market-news/50-48-46-las-selecciones-sanitarias-de-la-ia-aguantan-mientras-las-acciones-caen-tras-el-ipc-3961945"
   },
   {
-   "o": "深潮TechFlow",
-   "t": "Retail Investors vs. Wall Street: Who Can Better Predict the Fed's Next Move?",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ic05Gb1A4YW83SkQxYm5La2YxNVlOM1kwcnpPWXhxMmpHUHNMU2RQVDVkMjFhWGQxa2ZPbzM2MXJNMXg3bk5nRjQ1UW9iWXVIQkVteWJfUlU1Yjc3VDlMdXlORm5GZGd6bWhmbm9pWWZRcGdqM2xR?oc=5"
+   "o": "New Haven Register",
+   "t": "Asian shares sink after inflation report sends US stocks tumbling",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0xONVdKQTBXckRiYjdFYWRkaFBqdEo2aUZ0OTRzYlVTeTZkdFdlcFhCek1MRmFRcXEwUDh5TVQyd3hpSFRVQ1hBZm02bTZYUC1DeU9iSEE3VE42YldzZlJ2MTdVQjgzd1laci1qbGhPWE9NMVhMaGMtZm5TUlVnbFJTUFh0SVVnNVpwdlFMMDUtRHdXZ1FlV01XMVVUOWlMb0E0SWU3WnBENjBq?oc=5"
   },
   {
-   "o": "www.tokenpost.com",
-   "t": "Gold Futures End Six-Session Rally on Fed Rate-Hike Concerns",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kb0dIVmptUEFTVndEQ3JSNmRINEtYd283US0wMTlPMV9IWXg3el9XWDl1V1ZqejBiaEdHWnNuZ3NoNG1hZzh3ZHJUdUg5aV90VklpUGFoV2RfQQ?oc=5"
+   "o": "Seattle Post-Intelligencer",
+   "t": "Asian shares sink after inflation report sends US stocks tumbling - Seattle Post-Intelligencer",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUwxZ0hwcERjTWFLUDZ4aVFVY3FaeTg1WEprOE0xTFdpOEFGTlprRkVyNDFfNG9DSVZiZDBNNm9oZnZKaEJ0WWJRY0xkbGNyM1ZYMTljQzJCd2VxUkZwa001MTFzS0Y0TU1xelIyOElhbnVxY3lTLVl1SnR6WGlPQWhnNHdob2dXWTZtbzJ2MDVyU01iMUU1V2wxb0g?oc=5"
   },
   {
-   "o": "Wisevoter",
-   "t": "Dow Falls Almost 3% as Strategist Cites Political, Fed and Nvidia Pressures",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVhvRG1wUWpXTUhnVG96WHNMYzgxWGpNMmlCam54UGtfdklmd0xCZHhTZnJzdnRSbi14b1V2TER6LXlrb2w2VjBnanhVaENiTEJWMnpvX0NQeWlJZHdXUWt6MXhUU2UxOWxBekNINVZuTlhaWm92Tk1KdDduWXVTUVM1RFFwaTdaYk82ME94TExlU0tRWGMyakpFS1g?oc=5"
+   "o": "seMissourian",
+   "t": "Asian shares sink after inflation report sends US stocks tum...",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTl1Z1dSQjljS0s1UWtrY3FWRnBNYmc1dHR0MXVYNVVrRDdBNDV5NUpqZVQweDllWDNoUnFDTk5NQzEzZFdJUzN2UDIxT25GNXpGc3VYc3czZVJldG9oWVZZdmFKdkE2amZuM2NKc3F0MEJ3YkppLTFhTGhpZnFWVFZhczAzSlFWSVk4NUljOXNNWnFsQjVPZHcyWDBDRk14SThlOWJIbVpHS3h1S3JTbTJB?oc=5"
   },
   {
-   "o": "thechronicle.com.ph",
-   "t": "PSEi slips on profit-taking, US Fed rate hike; peso gains",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUVWaUJEWUpJNzVMUlNnSXU0UTVNWUdwQmVIc2dRRzB3dFM0M29VTFp6MzlPZ1FReEVSRHJvSUxnci1ZSVhOVVNOcE5hN3pNX3JVNURBZnZncmxwendhOG9LazNWc25TdHhObzJQdktvU2FaaWtMb1hNSnZzbXFPOGJ5NGlpZ3pJX3ZVMg?oc=5"
+   "o": "WSLS",
+   "t": "Asian shares sink after inflation report sends US stocks tumbling",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFhjb0t5NFowcmRVUXdsRmhIQ1loMUttZGx4WTd0NkNEbGRWaUdleTBKLU9GemhPcUpBa2lKUk9lMkRXeTh4Snp1NEROMlNXbDZ1Z1hOd0RtZFhyZURpRnRhQTZsVmRYYXZqY1VfVGtRYmZRa09WTkRiQmZla3dTT3ZRNllfdkhWWHhqTmJaY2pyZ2R3XzVqVVVBdV9pQi1QNExRcG9mMExZcWc?oc=5"
   },
   {
-   "o": "The Economic Times",
-   "t": "Fed’s hawkish tune sends D-Street into red zone",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcTBTallCb21ITGZEMUtKc214cUZXWXJsM1pJSkNxa1VrV0E5OVljYUcyckJfYUNoZHA0SGhRXzBxUVRzaG5ZaUFjS0lpVllqZ1dpZHVGVDMxN2pOY3pqRkVfeWlqVHZ3QWdRdnpQWVYtQS1EVnFUb0VnZUpaY3VaY3RtSWlxRUU5Y014VDNiM1c3bFB3RjhvcmFMaEp3dHB0VkhsTzBfVzdPMWdsU0ZHTWtWS2dYclBMcHpDWdIBwgFBVV95cUxOaVcwNDA4MlBFeXZkWmhiWFZMRk9veC1vNUh2eDBrb05VSUxyU014Q3NTRko5Q2FqUFJ3aXFnbTVnSXZSaC1LNHB5NUd2LXhvcVFwSnRlVUtidU83MF9jMnV4eGRFVHhYNzhkc0phbld2bzByc3JDX1cwTktCSlRWT3h4a3B5c2tiUlFBTF8yaFJEenZYZnhRdjNlVWFYbTBvSkh6cHpwQVZCdkFsN2VQQU56OUFZbEI2bF8tTDhHeTRWdw?oc=5"
+   "o": "The Seattle Times",
+   "t": "Asian shares sink after inflation report sends US stocks tumbling",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXpRX0dmQlRfdU1zTzhnTEFYbGR1Q2NfQXc4dzlRWlhrZkdGa2dBZmszTm0xbUJqVjZSTGwtb3RjdThjakt4RjRocjVlZ2JCLVc1VlZGUzllM1RULXRGOEFwVVlMQ2NIMUdNSC1haXFuX0VqLXowUFd6dTZpVGdYQU5VR0czTzhjNnl4bDBxM0lVLUVpX0xjUDM5VzkyQ3o3WFFGMXZaQQ?oc=5"
   },
   {
-   "o": "Diario de Sevilla",
-   "t": "Europa retrocede tras la Fed",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEtOMm1TQ2xEZTVGNk9TM3YtYkJMVXZmLUxMQmRMTlU2NGJKQjhOLVNOVWx3ckNjSExXWDN1dUhXYXVJM1VNYXIxbWZ4bDhvaGVhSVFlNWNucEtCMk9ac2tMeFVEUUVYME1WWjdNalAyYmhPTjlaaDJFUkZ1dGFpWldDY1RPWURNajhzUnRySQ?oc=5"
+   "o": "San Mateo Daily Journal",
+   "t": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZHkwZFZNUVZsVVJoUHFvWWt0LXNfMlJOWFJZRHpwT2lZVGVfcEZnRjl0R29oaGlQMUVMd1hWeVhKZFNxT0ZOVGl5akcxUlNNajJlUmdmU0kxb1paUWhIWlRWTVM3SW5zRXAyb1hnOTZCQkt0YUhwMXBacWpNazRFS2hpRU5FNF9FU240M0ZTTGo4TjBONGFYUTZOekFlV2pOTkw4X0M2LWJrRW5DOUQ3ZUMyVnk2N0VxejF2VTVSYlJiTXBYdXFrTlRfVEdLTlhlR1FkZnpzV203TWt4bDRIR2JvRjZCUEo5OEtFWHIzMmdxRno3MTFzS3hac1laTlk?oc=5"
   },
   {
-   "o": "NDTV Profit",
-   "t": "'Fed Is Killing The Market': Trump Slams Interest Rate Hike, Says Cuts Could Save $660 Billion Per Point",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTHlwZlhyakRubTJZZzVubko3T2xtRnBHQWFPZmFfZktGeTZHdEJ0U1ptZU5PMllTamViNnJOcjdQenFVOU45NHdFNFFIdmNRd01hRkdVUnJGVVRyM0FpVHVWNk5HemFySWdreE1abkxQczFhYTFpcG10eGlpbzFnWlA5bl9ZTEczLWFMODJ1Mi1SR0ZuZ2NHMFJQenRkNVR5VjA5d0NGX0RKUHAzVUZpQVoxbWhqUWEtOHFpYlZQSEh3YTZiQkxkM1ZNalpMd096QkZCenNRVDVNMEXSAeMBQVVfeXFMUC05ODNiOE9KR25vXzNXYTFqZUpvaXYxS05iQkNMVExidVlTdmFCdzhSZnRTYlBXekhaaEFhMTNZSy1xSU5EaGRjVVZRQ19oaHNvODI5Q0RjZnZOZk0tNm1VSlBKY0Q2Ym1jd2pnNzAzMS1vM2xPNzFIYnNJckxnNURVTUFENkwyQkUxTXdGU0xIaXdoSWd6c3VLdklQSmkwa2x1WVVlaHhKVmlEU0pCcHRDX3BnbFZfdlNOY2o0X0hOc3E0azZsZXc4N2N2Zjh5bHpuUGNBQ3BPa0p0SU5KeXQ5dTQ?oc=5"
+   "o": "재경일보",
+   "t": "El IPC de noviembre cumplió con las expectativas pero... se refuerzan las previsiones de subida de tipos en EE. UU.; las bolsas de Nueva York abren con resultados mixtos y el Dow cae más de un 1% por el IPC",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoS2hiQl9CVXRDY0ZBMVVJV2Zrd1o4LUV0Zkk5RlVYeWZWajQ4bFl2ZmU4V1NSaG9CVjdYb2YtTkNxYlRBT1lOcTI3VHZtUHVpMEJxeklwaEt1eGNNSjVIZUxB?oc=5"
   },
   {
-   "o": "The Economic Times",
-   "t": "Fed rate hike exposes Trump's dimming influence over US central bank",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMGZJaWRWV2s2TzlkLXpBd0pGUS1jQVZEOTVhajAteXNmbGJCb3B0RkZoYV9BLWMwa1VzNEp0dGgzSDAtazhRYVJYMkZUUHd6dGVlYzFENF9uUjlOYzJDZktJUlVJWkVmVWNZMUpuNWx6dXhVOWRKZlBGUGlWUTVESHJ3T1NPUXFwV01TYWxvQ0FzQ0R3ME1ibWdWNDRNVm9jUjFTY1gzQ3drMW9QcEZGZEU3QmhYWUpGRnVzaEhlNXRkOUp1SjZyUklpU2tpN1planBoZS1FV2tiN3kwRW5oY1VCV0ZHZ1hHdkJ6ejJ4SFlNUdIB6wFBVV95cUxNWEVNTjVkQXdyeGgyYm5wVFJZYWtBc1ZJTUptalN0aGxTYzNiTjR0OGtET2kxdk5KX2ZoQXBncXlteUIzdndkOHh2OVVPbnRMNTJoNmNyVUN5SzMwSEFtTmhNb1E0RnZiNmNOdGJyMWdmYUtheDAxdFZHUzMzMnVjWUF1emJWYVhnci1lSjVZLU1HRVI1UWVGMy0ydmdTVFF3N1doTkY0MXJnaWlZQ2F1Y2ozUVBmUXhJZ0h5VzlOOHA0clVpM241QTg3cy1yc3FObmtQMWtvSFVUY1Y2Rl8tVmtmdS1DZ1pWdFN3?oc=5"
+   "o": "ANI News",
+   "t": "US inflation concerns rattle Indian markets; Sensex falls 292 points, Nifty slips 129 points at open",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb2F2Ti0xYTdRNXg4Z3VQMXJJTjJBR08tbWtwQmRYQUxXdDJKX2ZwWTN3UHJOemRsN0hiczN3YlJIaDc4U0tDMVZFcVdLV2RKclZmbEVNTmkzRWdxaUlaTHFIRXB1TGNnQlJaUWh3QXNlQVRXYjRzRHFDRmpzVkRZQUVIaHM3clJ1Y1dfMDBvQ29WS2NTMzV0bVhMVWp4Y2hHczJRbDhJQ2x4dXB1OV9VR1hYUlJ2aGRGX0pPVDhwVExOVHZ5QzVhVmRtRFRaYkNjcV8tYnEwaHF3Q3RadVQ0dG9EdW8?oc=5"
   },
   {
-   "o": "The Economic Times",
-   "t": "Fed rate hike exposes Trump's dimming influence over US central bank",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQWdGcnRfaGgzeDJyQjloLTNLUXBxaUZsRXNMXzVzOE1WRGF0NUJZNG1EYTd2eU1xMUdBQWlTZU5fZExjWnd1RHlKNDUwbXJualhyY3lNdGFHcm5UNDZHNC1kX0NVSG1QNHBZVE93TVNDdDBzRndKSG5yUW1YdHRpSk5JX1IzNGlpMS04Rzdzb01Ham9xTXlBN1pKOXN4V3l0TnFiWmFuUWMyS0pEQzV2d2VoSDBTMEplMkZMRjMzaS13V0VtOUk2Wk5yZHJkVzBJTWQtVlg1VWtGWnVrckJBY0pGNU9JQdIB6wFBVV95cUxNWEVNTjVkQXdyeGgyYm5wVFJZYWtBc1ZJTUptalN0aGxTYzNiTjR0OGtET2kxdk5KX2ZoQXBncXlteUIzdndkOHh2OVVPbnRMNTJoNmNyVUN5SzMwSEFtTmhNb1E0RnZiNmNOdGJyMWdmYUtheDAxdFZHUzMzMnVjWUF1emJWYVhnci1lSjVZLU1HRVI1UWVGMy0ydmdTVFF3N1doTkY0MXJnaWlZQ2F1Y2ozUVBmUXhJZ0h5VzlOOHA0clVpM241QTg3cy1yc3FObmtQMWtvSFVUY1Y2Rl8tVmtmdS1DZ1pWdFN3?oc=5"
+   "o": "Nacionale",
+   "t": "What did Jim Cramer say about the market sell-off? He blamed inflation and AI fears, and sees an opening",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMXVNeDNQUVBDOTdGWXNPZm5obGdGQWxSelFEOFFFbkVhVDVkS1Z2MkpmZkZYUXRnVzNTWU5FSDlHTkloSnlKdGJhOTNlY2ZJU1hzVTBoaEJISWJYS3BhalpkbE9sYjlHbll5OXRrV3U1M3BPcldfclQyMi1qbmgxb294aWJKdkcxOVpUMTlhME00V1hXeUo3OUFHLTJ3R0Nfb0Zyenl3elNqb2ZuSDloRFdHTlIwNW5LMFJMakFCVDg?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "La Bolsa de Singapur abre a la baja lastrada por las perspectivas restrictivas de la Reserva Federal",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbGVoYUkwSHNSMDl6cmJzNUtlMmtkMEU1YzN5Wm9BWHVQdlhMYWdsOGI0VUxibEZ0MGFnUHJBLW5IVlV3YkloZnRYeFQ4NXJoMlZrQWF2UWRtcnZtZTZWNmhsVEMwc2I1SnhVZVNPRVgwcFlodnNvREVYcUhuT0E5SmpMSXRTQjJIVDNGNW1SR3FoejdJY1lVRllCY2E1LVBhUTZMenJkZTV4XzBHb2xmV1o0T0NYNl9yaC0wQWRaQkdLd29jdlNZQlZPbkxaaVI5em45SjVjZEROSDFpcGxXQUpPTFVRNG5kYS10Mg?oc=5"
+   "o": "Briefs Finance",
+   "t": "Why Inflation Is Above 2% and Fed May Hike",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWk91VWQ2a2xPc0tHSFE1eVpLN0tBX1BDOEhDOHp6RE1Ua3RqelBpWV9BVXpxSUw4WFVCemlodUxzRTZzTGRpMUpyNm16N2FEVjBHWnR5cjhnS0tMTm11T1RmZDFtQ09vTGtYWVllT0NpUjBJalJ5U1FnV084SXZQU0FXakdyd0dMSkxqbmhtVHZyQQ?oc=5"
   },
   {
-   "o": "Traders Union",
-   "t": "XT.com announces AI, Fed and Crypto market online event with $200 giveaway",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkdhVWZWQ3UxaGJFTTdaaHdwWnd1eEtSYXA4SDJrZGJRQ3FoNUswUFNLXy1yN0t3eDVvQjhOOENTVks3djJEaGxwNFVaQUlNMTU5dVhOdkVpYXZLYUVGbHVPMW9wd292NlJ3ZDdXS28tdUo5NE40MlAzRldEc0xRc1FhRWdXcE9IMEdITGVGU1g?oc=5"
+   "o": "Livemint",
+   "t": "Gold, silver rates today India, 11 December: Test for MCX prices as soft inflation fails to ease US Fed rate hike buzz",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUkxnbkhuRWQ3WmRTMzd5ajVIM2tqZldsaWctRndOMlRsZ2k3TlR6NHVTVlNLZGZZaDhBV20tT2N0OXN2dFpuS3I2UUpJSERJNUZCOWt4SmRvekR0RlB5dlZKOWxFdGVuaXlLUDZiTGJHYlZmMlJKaFFyLUIwdGZ6ZzlrNG41NHhNcDZGVEhSRk11eWE3Rk1aaXlLbXVRcC0yMF96MUJ2eU10eGhoNGNpVThIQVBGZDg5ekZOVy1za29TNGk1dG53eXZHZG51LWRWbVRIU3B6R3V0bDY3OTB0eVE1VDFMdlVtMmFZMWNpVlVNajRDVE5WTFU0ZjhMSXl6amhOOW1UYWVhM3BfVnJBSFIzONIBmAJBVV95cUxNYmw1OGJEMWpwQVhWOVMzaXVhcnZVS2FsT2lOYy1BZTM3ZEIxMW5hUHdNbFJQUWJ6RmY3WXVLYy1WTy02Y1lPbXFtVUF4bV9MRHAxN3gzWWREMzNsM01qcWhMeU9WdnJJa0xOMlN3ZFd6ZlV1SFk0LWlRNkxydnJLT3lzRmpDNEhLRVktcjFvdnJhVW9saTMxeS1KTy1EQm9tNUFoemwxSU5qNjh4NDY4NnllZTNIWXotUlhEQUVwUFU0U2gzZWhobjM4UENsRVlIOW1BMzZ1QVg4bTNlQk53V2VGdEdqdTg3b1pkazltMmZiZ0FMSkNzWGRjOWJFdl93TjFhUDJEYS05UnlQQkU5SkczcF90eUs0?oc=5"
   }
  ],
  "en_espanol": [
-  "Peso mexicano borra ganancias: el dólar hoy toca 19.88 tras alza de la Fed a 4.25%",
-  "Europa retrocede tras la Fed",
-  "La Bolsa de Singapur abre a la baja lastrada por las perspectivas restrictivas de la Reserva Federal"
+  "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
+  "El IPC de noviembre cumplió con las expectativas pero... se refuerzan las previsiones de subida de tipos en EE. UU.; las bolsas de Nueva York abren con resultados mixtos y el Dow cae más de un 1% por el IPC"
  ],
  "investing": [
   {
-   "t": "Peso mexicano borra ganancias: el dólar hoy toca 19.88 tras alza de la Fed a 4.25%",
-   "link": "https://es.investing.com/news/forex-news/peso-mexicano-borra-ganancias-el-dolar-hoy-toca-1988-tras-alza-de-la-fed-a-425-3959677"
+   "t": "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
+   "link": "https://es.investing.com/news/stock-market-news/50-48-46-las-selecciones-sanitarias-de-la-ia-aguantan-mientras-las-acciones-caen-tras-el-ipc-3961945"
   }
  ]
 }
