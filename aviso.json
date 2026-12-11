@@ -1,73 +1,82 @@
 {
- "ts": "2026-12-11T09:14:16+01:00",
+ "ts": "2026-12-11T09:35:30+01:00",
  "fichas": [
-  "inflacion",
-  "francia"
+  "ibex",
+  "wallstreet"
  ],
- "medios": 7,
- "normal": 0,
- "red": "investing",
- "titular": "La inflación de Francia en noviembre cae un 0,7% mensual y sube un 2,8% anual",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-francia-en-noviembre-cae-un-07-mensual-y-sube-un-28-anual-93CH-3962077",
+ "medios": 14,
+ "normal": 3.7,
+ "titular": "El Ibex y Europa anticipan más caídas tras el batacazo de Wall Street y Asia",
+ "medio": "MarketScreener España",
+ "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSFY2TjZqXzdjTDFDZ0tleFVoUVZfR0RyU2FjTmR1d1V3VGYtQTU2azVlb2VOZFY3RDFmbGV5dExsak9GazVPdjI5MFJIcjRHN0RmRzJILUN5c0VVN1RxbjJQR19IX3hiY3hQWmk0dDFPb2R4clh5U05XbWVzaE1YZVFUTXBLQUxfWlF0bzZQYS1jVVI0VzVJYkxfSHJxbzhqX1NsYWZQcDZ0NTdlelk1RDZPMXpIR1B2TnNMcjlUY0xxSWdMWnpPbVY4TUI?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "La inflación de Francia en noviembre cae un 0,7% mensual y sube un 2,8% anual",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-francia-en-noviembre-cae-un-07-mensual-y-sube-un-28-anual-93CH-3962077"
+   "o": "MarketScreener España",
+   "t": "El Ibex y Europa anticipan más caídas tras el batacazo de Wall Street y Asia",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSFY2TjZqXzdjTDFDZ0tleFVoUVZfR0RyU2FjTmR1d1V3VGYtQTU2azVlb2VOZFY3RDFmbGV5dExsak9GazVPdjI5MFJIcjRHN0RmRzJILUN5c0VVN1RxbjJQR19IX3hiY3hQWmk0dDFPb2R4clh5U05XbWVzaE1YZVFUTXBLQUxfWlF0bzZQYS1jVVI0VzVJYkxfSHJxbzhqX1NsYWZQcDZ0NTdlelk1RDZPMXpIR1B2TnNMcjlUY0xxSWdMWnpPbVY4TUI?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "Why Jim Cramer thinks the Fed’s inflation fight could backfire spectacularly",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFNxY3QxUG1PQ1EzaWdzdlpTRmNqZ0JNclRHSGU3ZE1ITUJIVHBpdHdIRUkxLUtibzZlVE9XaUkzNEFNc3RFRk9vMk9IV3I0TkZ3bDhsb25XY21QUUhXNzRtUHBET1d6QkoxZERldVRKYUVJS2RjdFBDWk5nbXF2dWdNNHV6U1dGWTVhZkF3c25TVzJrWFVYbjFNUWtTbDI0QkhpaDFFZ19yQzNzMXVKTUh2c2w?oc=5"
+   "o": "Expansión",
+   "t": "El Ibex pone en riesgo los 19.000 puntos",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmJJTWhTWHlEMzFjdG5fYVNEaEdWUS1xa3ZWeG9sbFlJZFd0MG8yVnFySTVCdGRtWUVqU09FY0ZBRFNOY0tYWTB0emxJUzdvRUV6Wnk2MHlKMDFQdWhweTg5WlVsaE90ekk1S0RGVWFPVE4xNWtDM0JOWU5GSFotVVoxUzNFalo1U3FIWjF5RjJrYUk2cE5MME5vb9IBmwFBVV95cUxPWXNBU2d6Z0ozR0F6S21La1ViOG1nX3ZZOEhFcm8xZGNvelM2a1BmdlJUcVA2eDg5XzZURUc5bWlDZEVROE1DdlRCQ0hJUDdzd2hwNG5TYmU4MmtEUmVMWU1CRk10dWRFMjVsVldKWUMxRTk1RE0tUkxhM25RZmtCQXowTTdRSnNsTEtqRzZPbUhGUFdGcEljSG1FZw?oc=5"
   },
   {
-   "o": "Bolsamania",
-   "t": "El IPC cumple las previsiones y Wall Street reacciona a la baja",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcHhkZU1zQjlSdUd0MjJuRFJOR1V4MVhsRGozMTVUMUNRNENfQ04tV2UyeGU3VVRZTzhaUldQSGFSYkZHMG03ajR1RmJ4em9ZTlc5X3VfU2cwZzF1UlpmLWRqVVRwSFowZ1BxbTdQbFo2d2tsaWtOM2lZME1nVzFyaDNEWEYwZlNfaVdBQktfazlBc09ZcGVEcHJSUFRSbXFOdk1BU3ZHTGIyeVZLbTVKOU1hNk45ZlRvTVd2VGMwWTNPTzA4cGRBUVVkRHlhUlZIS0HSAdcBQVVfeXFMT3pxMjZFTmdoZFJILUhEY0ZZYURQbjRQd3ktN211QlB6S0U2SUN0TVF0RDI5bWhkSlZGc1BPeXRxT2RtbEFfRmVHeWs3cWJWSUdPWWFUMmFhX2huOUhIZ2ptRUJKbHJidmhjNWNNdDFzVWVQenQyWGc5Ti1FbHgzSkxuanFiR3NEVjVWMl9TUUNNeXktczFJM011a0xzY3RaOURVY0RNTjNqa1VWZ1hNczVlSU5BeVZnQnhSNHgtMUtFdWZubHMzUGc5aTNSOU0wWVVWdk80S1E?oc=5"
+   "o": "La Razón",
+   "t": "Bolsa e Ibex 35 hoy, en directo: El mercado cierra una semana marcada por las dudas con las tecnológicas y la inflación en EE UU",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPcHdhM0hONHFZV0xqMVh0LUZRR2lVWE1fRDljOXFydWp2VGtBZlZUZ2V1WnQwdXlTTUFFRGEzWGhmZy02N0VJVG1fZEtCX212YU82LU9zSVdSZWVMT1NINC1DYlhUaVl5ek9JbDF3emlvSUUtelNCLVpZMDdSVlRDbHNGWUtjUVYtUTllZlJXMmV2Y2k1eDI5TmRDdlZnMFdIVEpGOFRyRmNZcVdEdlFqUDRrcmJnS0hmMk40TjBqZTU4YUViQVlBQjRFZG9UTjVDeEN2UC1IU21GdjgzR0pYTGphQUJHMW1YSzVkMl9Bc0ZMQUt2Y3lDQ05BcmR4S3ZsY2ZUTXYxcE5PajNlTGxvVEtPeERfQTFaQmNOV2VXZnFQQml6YmF1Q3dR?oc=5"
   },
   {
-   "o": "KSAT",
-   "t": "Asian shares sink after inflation report sends US stocks tumbling",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaldpQjB0NGwtRjhPdkQwcUtnaHZBRGdUXzJqXzVLeUp4Nzc5Q3JwODE4cEJMd0hCWTZyN2tIUHl4dUZBVXJWRHJrb0lRR1hFZTl6U2FYMU9QbUdmTkdCakFqTVN5RVE1YnpkN2QxZ0hmaEpxSUt1ZjBVOWlNdEpHSkdzekpNb19RRE5wUGNUbXk5c0Q1M2ozUmN6SGYtUVAtbG1iZjV6Ni1NXzQ?oc=5"
+   "o": "Expansión",
+   "t": "Los bajistas elevan la presión sobre los valores del Ibex",
+   "link": "https://www.expansion.com/mercados/2026/12/10/bajistas-elevan-presion-sobre-valores-ibex.html"
   },
   {
-   "o": "Northwest Arkansas Democrat-Gazette",
-   "t": "Inflation still at challenging levels - Northwest Arkansas Democrat-Gazette",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcWZmaE5LMU9STHZEX3ZHMk96eHA1anNXV25BNEJuNzRmMi1teThhYk9uVkNrMlIxaF9GU2M4OUN3SWlLRXJxWnIxRFJ2RmNvb0dBTERTOUxPYUE3QW1fNU1jUnZUUEFJUVVFanZkTDI5NDJMY1dOdDlPc0dNWFBmOFA0WXR3MV96?oc=5"
+   "o": "Estrategias de Inversión",
+   "t": "El Ibex 35 viene a la baja con mínimos en diciembre por las curvas que llegan de la IA y la Fed de Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVVVxazJwcFM3WEgwUnBzSnVNNHdsdTVLdURfV21wZlBFQlJ5MXI1QmRUNDFPWWlWMWVvY1VxSE5BRXVrTVBDSXJWcjlzT2dOaTgydEwxX3hVR0xmZlIxSlhySDBrQ0cwd0JYaGQyOVNwb0Vub2VrdHhSamhNLTBNVDRFeG1TeTBRWmxHcFVfWkJ2QnpZMGozMTQtT0pIc05udkR0S1p4MExFY00xZm5Pa0l6THl2X0M2YWhXNmR3eEhLVnBQ0gGeAUFVX3lxTFBXTWItemtDSHcteXpZal9ZaXdudXlWZHRscmc5QU9McWNSVk1TYlgyamxqQS12UXFvVnBZa2RKNGZBeTc5VUhqX25Gei13eGVNb1VaaERmOE5CWWFwWGdGcG1uWC1JdEJfOE9LTFl0YktVM0JOak1yVEk3bnEydVFyZ2tMeVc2Zy1mOVVXM2RCWGhObC03V1g1X21tOWp3?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Inflation unlikely to return to 2% in 2027, says former Fed governor",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUl0U2N0R3p3VEo3ZVJDOTRPTnJoQXZTaE9HVjYyTHFrcTlfSVYxclhYSmpobU1neDZvUFptdG5fWkZKdlFiNGxFMFVmcmpKMDA1ZVJWRkptQWIwWDN1VVNad0VxSGNzeGo3UXB0Q0ItelpkN1oyb1c3ck95WmpJOUlfSHMwWUdTdGUxdWtYWWxFWkJmZXZMcC1abjN2S0dVQy1sLU1KbkpVSmVsUURjVDF4X0hsSktL?oc=5"
+   "o": "El Confidencial",
+   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex caerá tras el desplome de Wall Street (-3%) y el petróleo cae a 87$ al vislumbrarse paz en Irán",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZnVDN3RROGt0NzZrY190SnNaYVFBR1A5VzA4azFOdXNEQ1RlS3lNODI5SmpJdmdMNkc5VmpSYThSMVFoOEpsZW12OXZYZmJHenN3OUh6V3c0WjZxSzNabDUycE5zVEVaZmFXU2NsM2tjRWdVVlZpTzJrZ1MwUHBwQm1HRlo3clRETG55ZVA1U1ZrLW00?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "La inflación en Suecia alcanza el 1,9% en noviembre, cerca del objetivo del banco central",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-suecia-alcanza-el-19-en-noviembre-cerca-del-objetivo-del-banco-central-93CH-3962057"
+   "o": "Bloomberg",
+   "t": "Spain’s Ibex 35 Gets First Membership Shake-Up in Two Years",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/spain-s-ibex-35-gets-first-membership-shake-up-in-two-years"
   },
   {
-   "o": "Invezz",
-   "t": "Por qué Jim Cramer cree que la lucha de la Fed contra la inflación podría volverse en su contra",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ2I4RlFScEgzeHBZY3Nlb3BIM29UU2ZZV29FZHM1dzVET2dOLURVVnRtbGxpblJycUZ2MzA4NUQ4NVNaYzg4NjNwanRtU2dhdEctcXpORWZHRl95bVdlWkU1TlgxZVF0aTZobklxOVJSRkNFUk5FLTRabkFrNkMyZmlFTko5S1BvMy02b2trYXU4bXVSWC1FN0pOakgxNUlBMEZsNmZPUzFUNWRYVmVfeC1qcDFIT0FNSVIwdl9TS1I0XzVFckhYMGVqUXpUaXN1YkhuSQ?oc=5"
+   "o": "Finect",
+   "t": "Técnicas Reunidas vuelve al Ibex 35 el 21 de diciembre tras siete años fuera",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSU1MbFUxTEFpUUctS3E0NTE3UmxFOEFVOTZlLXpST3prcGd6S2kxcnlhOTVVRXhnZ2hlTFZ3SU1TSW8yVkY2Y1JYODJZbGZMamc0a1IzdHY5TENiUmRweGVFMFR3elFPeWlfdTkxbnBtWm5QS1JqUjg0c1JJVU8tQU16Sm0wVURKNnR5WURlNUI0a0NBOVFFbXNkeGdZYnd4el9wUUVOZHQ1X2FOeTFwZE82R1YzaXFxdG5yZ2RFdTlpeVFWX0JSbmxUdw?oc=5"
   },
   {
-   "o": "Yahoo Finanzas",
-   "t": "Las bolsas caen por la inflación en EE.UU. y las dudas sobre el coste de la IA",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdllkcDlRN3U2LVdlUUpHajZlb3BZcFdpOHN5WHZnVGFsOU5UbXB6Z2VMSmF5dnZZRC12QVlnSEZPQkJJRldlWE51a3dWcUVRQVg0aDJEUWR3NWpMVDNodjRvYVdaMUJBLUYwbHcyamlkN1kxSkdmc3ZOc0Vja3p6NjB5SUJDSVBTaVMyYkdNbHc3S3M?oc=5"
+   "o": "Estrategias de Inversión",
+   "t": "El Ibex 35 cae por debajo de los 19.000 puntos: ArcelorMittal, Sabadell y Santander, los más penalizados",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdFJPVFhfdTl3Wm53Zm04Rk13WFROcmJndURqX3BSMEZ3a3Q1cUlCcXcwX1QyX2Zia3JldnJqU1dqb2prdE1FR3dGWUZnTXRJQUVZQlF4N3NqYVNRVWt2YWlzN1cwdmhWbWhBZFV3aXRPemtzWXYwblJqbEpURF9aMEJCNUlyQWhEV3dMT01JQ1RWWTRzUDhKYUU4YjRrMUJHTTcwaTlaeHhYN1JBaFI1MUxaSjlLY3J5bHBvWXl1elQ3ZHdj0gGeAUFVX3lxTE5LYmJFVkE5dVpNeFdWYjhwOEhmR2xEa3N1M1hiZUhpX2dtQ21ZdkVVeHBGcm9lZ0l1bmFFeWtWdGVucGMzS0VEZk1SRUx1WXRQZTFjcUNpU0o5YkR1aVdoMDNxZnUzYU9rMkViVWhxM2NBQ3pPWUVHcVBreHhiOUJIUUlaQUxQdGJJMHJrUTFIb2tlRFVJNDRHc3pjNUpn?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "El Ibex y el resto de Europa caen con fuerza tras el batacazo de Wall Street y Asia",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHB4eHNxSFlpRXlpNXF2bGxlN2xXNHd2SGlQbHpDMWM5ak8zWHlGVEw1elpZTFdVQS1sTHdIb2xsQVdUSWxwVHN2TlFnenJjVy1RMlhyQ1U2LXJLNXlKLUYwbXMxZkRKWmp2SzZJdEEtZnZ5Y04xdzdMYVB2cHRLTUI4YUNJYlQ3SmMwT2FXNTBBUnYzdmNFVHd6bVhCTHgwZjRvc0RKamZlT01XUTRNcHZBMkUwWWRSMFdNR1VnY2c1MUtWcHItX3ZQbFRhMy1mTnVCbXdB?oc=5"
+  },
+  {
+   "o": "Business Insider España",
+   "t": "Pintan bastos en el Ibex 35: el golpe tech en el Nasdaq y Dow extiende las caídas a Europa",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ25PTTN0SjhzejdyZnlTenMzd2FhRW44dTRrQ0lxdzhhTnFaUmxqNjU5d1ZPTlBDaklUWFd0dUdjeU9kcXg1LTRGelo3a2thczA0QUZVS3NfM3NncTZSbEFLemItZjdNOFNzWU14bmk1Ukk1U3RPUzFYSmlqdmlJY0FsZXhCQ01aa2pkSmpMX3RvbURvaWVaMGJ6a2lMdGpZby1SR01jSGdzbWVWelZFbThiRjZ6bEloZXp4dHNZT25aY2M?oc=5"
+  },
+  {
+   "o": "TradingView",
+   "t": "El IBEX cede los 19.000 puntos ante el temor por la factura de la IA y el lastre de los tipos",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16Yk15RTRVSG1YNjJpNHpyTVhvekFFSGNyeUZwZ1BkeldLMGkzVEFxdU5sWmotNXEtTFNobjJ4OUpTNmlCU0tacFY3RlNoTS1MUW1NTzVYdGhRRGQtVDExMV9vZDNPSkJ0Q29FcTJySFVKcDJ4N2JR?oc=5"
   }
  ],
  "en_espanol": [
-  "La inflación de Francia en noviembre cae un 0,7% mensual y sube un 2,8% anual",
-  "El IPC cumple las previsiones y Wall Street reacciona a la baja",
-  "La inflación en Suecia alcanza el 1,9% en noviembre, cerca del objetivo del banco central",
-  "Por qué Jim Cramer cree que la lucha de la Fed contra la inflación podría volverse en su contra",
-  "Las bolsas caen por la inflación en EE.UU. y las dudas sobre el coste de la IA"
+  "El Ibex y Europa anticipan más caídas tras el batacazo de Wall Street y Asia",
+  "El Ibex pone en riesgo los 19.000 puntos",
+  "Los bajistas elevan la presión sobre los valores del Ibex",
+  "Bolsa e Ibex 35 hoy, en directo: El mercado cierra una semana marcada por las dudas con las tecnológicas y la inflación en EE UU",
+  "El Ibex 35 viene a la baja con mínimos en diciembre por las curvas que llegan de la IA y la Fed de Wall Street"
  ],
- "investing": [
-  {
-   "t": "La inflación de Francia en noviembre cae un 0,7% mensual y sube un 2,8% anual",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-francia-en-noviembre-cae-un-07-mensual-y-sube-un-28-anual-93CH-3962077"
-  }
- ]
+ "investing": []
 }
