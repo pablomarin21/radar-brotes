@@ -1,85 +1,60 @@
 {
- "ts": "2026-12-11T05:53:30+01:00",
+ "ts": "2026-12-11T07:17:30+01:00",
  "fichas": [
-  "inflacion",
+  "bonos",
   "ia"
  ],
- "medios": 19,
+ "medios": 7,
  "normal": 0,
  "red": "investing",
- "titular": "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
+ "titular": "Los bonos globales se disparan mientras el desplome de la IA ahuyenta a los inversores de la tecnología",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/50-48-46-las-selecciones-sanitarias-de-la-ia-aguantan-mientras-las-acciones-caen-tras-el-ipc-3961945",
+ "link": "https://es.investing.com/news/forex-news/los-bonos-globales-se-disparan-mientras-el-desplome-de-la-ia-ahuyenta-a-los-inversores-de-la-tecnologia-3961975",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
-   "link": "https://es.investing.com/news/stock-market-news/50-48-46-las-selecciones-sanitarias-de-la-ia-aguantan-mientras-las-acciones-caen-tras-el-ipc-3961945"
+   "t": "Los bonos globales se disparan mientras el desplome de la IA ahuyenta a los inversores de la tecnología",
+   "link": "https://es.investing.com/news/forex-news/los-bonos-globales-se-disparan-mientras-el-desplome-de-la-ia-ahuyenta-a-los-inversores-de-la-tecnologia-3961975"
   },
   {
-   "o": "New Haven Register",
-   "t": "Asian shares sink after inflation report sends US stocks tumbling",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0xONVdKQTBXckRiYjdFYWRkaFBqdEo2aUZ0OTRzYlVTeTZkdFdlcFhCek1MRmFRcXEwUDh5TVQyd3hpSFRVQ1hBZm02bTZYUC1DeU9iSEE3VE42YldzZlJ2MTdVQjgzd1laci1qbGhPWE9NMVhMaGMtZm5TUlVnbFJTUFh0SVVnNVpwdlFMMDUtRHdXZ1FlV01XMVVUOWlMb0E0SWU3WnBENjBq?oc=5"
+   "o": "CoinDesk",
+   "t": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2hOQ0dNdFZoV0dEdVdvOWlyYzhBRXpFcEgzUlEzdGx4Y1RvOXUxVEFsZXFxWHZfZHhPVXlWamR6bnFqYjZXZDA1ZkxJT3VsWklzdk5uS0QyenlQN01EN3RMUzV4NzgzS3BKUmFQbXFzRlVRS3hubXg1T0tsbXVkeTZRcklxdENqLWJSVTBTbVB3cDhGdGF5eXJuaW9sVklMTmtXc3JMdUw3Qm84WjdvTkU1TFJIVmNoeFE?oc=5"
   },
   {
-   "o": "Seattle Post-Intelligencer",
-   "t": "Asian shares sink after inflation report sends US stocks tumbling - Seattle Post-Intelligencer",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcUwxZ0hwcERjTWFLUDZ4aVFVY3FaeTg1WEprOE0xTFdpOEFGTlprRkVyNDFfNG9DSVZiZDBNNm9oZnZKaEJ0WWJRY0xkbGNyM1ZYMTljQzJCd2VxUkZwa001MTFzS0Y0TU1xelIyOElhbnVxY3lTLVl1SnR6WGlPQWhnNHdob2dXWTZtbzJ2MDVyU01iMUU1V2wxb0g?oc=5"
+   "o": "Digg",
+   "t": "Pop Base shares Zendaya photos; pattinsonaccess posts Pattinson and Damon’s “Daddy Bond” Q&A joke",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Kbl95NUNiLXlJanNwUWRFLW54MFNwYXZSWjd1TXUwZXFDTFhJdW9vTFo1STRkVGJud1M3N3RqZWc1eF9iZGpEczhOeEtaWVlC?oc=5"
   },
   {
-   "o": "seMissourian",
-   "t": "Asian shares sink after inflation report sends US stocks tum...",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTl1Z1dSQjljS0s1UWtrY3FWRnBNYmc1dHR0MXVYNVVrRDdBNDV5NUpqZVQweDllWDNoUnFDTk5NQzEzZFdJUzN2UDIxT25GNXpGc3VYc3czZVJldG9oWVZZdmFKdkE2amZuM2NKc3F0MEJ3YkppLTFhTGhpZnFWVFZhczAzSlFWSVk4NUljOXNNWnFsQjVPZHcyWDBDRk14SThlOWJIbVpHS3h1S3JTbTJB?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Global Unichip Prices Convertible Bond Offering; Shares Down 10%",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZDVpblpDSWFKeFJYRGJSekJsaF9Ob1ItYktsZWQ5NkoyQ0Y1NHhQNEpKQVJDdjdPZTEteFJZVkdfcWJXRUdpN1VScW5LMHFtRTY2MUdQNGF6QnNUMFU5b1dRVW4zYWNSWF9iN3gwN3FDUlRMY1VvSGh1WFZWcE44Sjc1OXdqRVpJakpqXzdWYU1wSlVKOV9UQjVxR0ZTbFJlYkJYMWFDa29hTVI4Mk9fa05oVDNSUQ?oc=5"
   },
   {
-   "o": "WSLS",
-   "t": "Asian shares sink after inflation report sends US stocks tumbling",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFhjb0t5NFowcmRVUXdsRmhIQ1loMUttZGx4WTd0NkNEbGRWaUdleTBKLU9GemhPcUpBa2lKUk9lMkRXeTh4Snp1NEROMlNXbDZ1Z1hOd0RtZFhyZURpRnRhQTZsVmRYYXZqY1VfVGtRYmZRa09WTkRiQmZla3dTT3ZRNllfdkhWWHhqTmJaY2pyZ2R3XzVqVVVBdV9pQi1QNExRcG9mMExZcWc?oc=5"
+   "o": "The Economic Times",
+   "t": "Japanese government bond yields fall to near six-month low as global yields decline",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlAyTVZ1VDFueldiekVWNDNTV25QRHVtejVHTmZRWHdEVXN5QUptQ29WS1JDMzg4Yk1FTkJqajdkS1BnUzFNSG5lSHpudHMyVllHU2FpUkpZVVhZbUhwX1htSTRQbzROdlNfOTBjOVhRSTJtTWhybThwMXFkaXNiYlNwRTVLVHZTVFl0cGk4YmJpdWNBRVkyNWNibU9OcmN0REZwR0R0LTRGY2twUVdtQmRLRHUycFV3MHdVQTdzaGFDVVVUM2hrREtjbmdSamVaUDF0bVJtdnMwLXNsaThSQjYzSGZuZHBQSmVUa3ZmcFVHZ9IB9wFBVV95cUxQRENac0RwYkpHUTZPVzdSTFFRbERYRFlheGJhUi1IaW1id2k2clRXV1BHTUstbEZUcFptYTFIUUFJNFRJM2tmWVg3SDdOWTB5U2xvekR5aTROSFNUWGRmZzdVSFhrWktPakR0UC1NYTJOWXhxdnFlRld4RXF5MTd3UFZTUDBWYjE1Vmw5VVE4WU5LY05ZSGkxVC15SVg0elZpeHI0a0FqOTltMzJuU2RJZzh5YzFTSDF2VHJkRXM4dl9vTk83dF9LQmFNaGtrOVptQXBLUHR1R2RBSUl6TmllU2xuQXpJUzJnTXJ4dkY5MGM4QndYXzBv?oc=5"
   },
   {
-   "o": "The Seattle Times",
-   "t": "Asian shares sink after inflation report sends US stocks tumbling",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXpRX0dmQlRfdU1zTzhnTEFYbGR1Q2NfQXc4dzlRWlhrZkdGa2dBZmszTm0xbUJqVjZSTGwtb3RjdThjakt4RjRocjVlZ2JCLVc1VlZGUzllM1RULXRGOEFwVVlMQ2NIMUdNSC1haXFuX0VqLXowUFd6dTZpVGdYQU5VR0czTzhjNnl4bDBxM0lVLUVpX0xjUDM5VzkyQ3o3WFFGMXZaQQ?oc=5"
+   "o": "MarketScreener España",
+   "t": "Bolsa india, rupia, bonos, swaps y mercado interbancario a las 10:00 (hora estándar de la India)",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV3ZhaVRlM1lRUlUybHNPTGdKY0xLbW5jdmhjU0J3b3JVUnNDRUEyWUY1RzI0NlNkdTlBRXdvZ3pEX1VzZjZiNU9lWGcyOFJTZ2NBRXZDWnBYSWtkM09Pb3FqZUlyV2l5b1FWekJSSDJtSGhpRnlfY0xrMzV4TWN5MGJLWGN3THYxclFLN1BnLVNtdWw5UUhyVkZjOWx2SFdMekNjZ1dTR0U4bVE1bkZvaWM4bTFianhkQWotbl9yNktFanRJZncyUzUwanNQQ1A5U1BmV01Hd0tXZmI0LUNHZA?oc=5"
   },
   {
-   "o": "San Mateo Daily Journal",
-   "t": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZHkwZFZNUVZsVVJoUHFvWWt0LXNfMlJOWFJZRHpwT2lZVGVfcEZnRjl0R29oaGlQMUVMd1hWeVhKZFNxT0ZOVGl5akcxUlNNajJlUmdmU0kxb1paUWhIWlRWTVM3SW5zRXAyb1hnOTZCQkt0YUhwMXBacWpNazRFS2hpRU5FNF9FU240M0ZTTGo4TjBONGFYUTZOekFlV2pOTkw4X0M2LWJrRW5DOUQ3ZUMyVnk2N0VxejF2VTVSYlJiTXBYdXFrTlRfVEdLTlhlR1FkZnpzV203TWt4bDRIR2JvRjZCUEo5OEtFWHIzMmdxRno3MTFzS3hac1laTlk?oc=5"
-  },
-  {
-   "o": "재경일보",
-   "t": "El IPC de noviembre cumplió con las expectativas pero... se refuerzan las previsiones de subida de tipos en EE. UU.; las bolsas de Nueva York abren con resultados mixtos y el Dow cae más de un 1% por el IPC",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoS2hiQl9CVXRDY0ZBMVVJV2Zrd1o4LUV0Zkk5RlVYeWZWajQ4bFl2ZmU4V1NSaG9CVjdYb2YtTkNxYlRBT1lOcTI3VHZtUHVpMEJxeklwaEt1eGNNSjVIZUxB?oc=5"
-  },
-  {
-   "o": "ANI News",
-   "t": "US inflation concerns rattle Indian markets; Sensex falls 292 points, Nifty slips 129 points at open",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNb2F2Ti0xYTdRNXg4Z3VQMXJJTjJBR08tbWtwQmRYQUxXdDJKX2ZwWTN3UHJOemRsN0hiczN3YlJIaDc4U0tDMVZFcVdLV2RKclZmbEVNTmkzRWdxaUlaTHFIRXB1TGNnQlJaUWh3QXNlQVRXYjRzRHFDRmpzVkRZQUVIaHM3clJ1Y1dfMDBvQ29WS2NTMzV0bVhMVWp4Y2hHczJRbDhJQ2x4dXB1OV9VR1hYUlJ2aGRGX0pPVDhwVExOVHZ5QzVhVmRtRFRaYkNjcV8tYnEwaHF3Q3RadVQ0dG9EdW8?oc=5"
-  },
-  {
-   "o": "Nacionale",
-   "t": "What did Jim Cramer say about the market sell-off? He blamed inflation and AI fears, and sees an opening",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMXVNeDNQUVBDOTdGWXNPZm5obGdGQWxSelFEOFFFbkVhVDVkS1Z2MkpmZkZYUXRnVzNTWU5FSDlHTkloSnlKdGJhOTNlY2ZJU1hzVTBoaEJISWJYS3BhalpkbE9sYjlHbll5OXRrV3U1M3BPcldfclQyMi1qbmgxb294aWJKdkcxOVpUMTlhME00V1hXeUo3OUFHLTJ3R0Nfb0Zyenl3elNqb2ZuSDloRFdHTlIwNW5LMFJMakFCVDg?oc=5"
-  },
-  {
-   "o": "Briefs Finance",
-   "t": "Why Inflation Is Above 2% and Fed May Hike",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWk91VWQ2a2xPc0tHSFE1eVpLN0tBX1BDOEhDOHp6RE1Ua3RqelBpWV9BVXpxSUw4WFVCemlodUxzRTZzTGRpMUpyNm16N2FEVjBHWnR5cjhnS0tMTm11T1RmZDFtQ09vTGtYWVllT0NpUjBJalJ5U1FnV084SXZQU0FXakdyd0dMSkxqbmhtVHZyQQ?oc=5"
-  },
-  {
-   "o": "Livemint",
-   "t": "Gold, silver rates today India, 11 December: Test for MCX prices as soft inflation fails to ease US Fed rate hike buzz",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUkxnbkhuRWQ3WmRTMzd5ajVIM2tqZldsaWctRndOMlRsZ2k3TlR6NHVTVlNLZGZZaDhBV20tT2N0OXN2dFpuS3I2UUpJSERJNUZCOWt4SmRvekR0RlB5dlZKOWxFdGVuaXlLUDZiTGJHYlZmMlJKaFFyLUIwdGZ6ZzlrNG41NHhNcDZGVEhSRk11eWE3Rk1aaXlLbXVRcC0yMF96MUJ2eU10eGhoNGNpVThIQVBGZDg5ekZOVy1za29TNGk1dG53eXZHZG51LWRWbVRIU3B6R3V0bDY3OTB0eVE1VDFMdlVtMmFZMWNpVlVNajRDVE5WTFU0ZjhMSXl6amhOOW1UYWVhM3BfVnJBSFIzONIBmAJBVV95cUxNYmw1OGJEMWpwQVhWOVMzaXVhcnZVS2FsT2lOYy1BZTM3ZEIxMW5hUHdNbFJQUWJ6RmY3WXVLYy1WTy02Y1lPbXFtVUF4bV9MRHAxN3gzWWREMzNsM01qcWhMeU9WdnJJa0xOMlN3ZFd6ZlV1SFk0LWlRNkxydnJLT3lzRmpDNEhLRVktcjFvdnJhVW9saTMxeS1KTy1EQm9tNUFoemwxSU5qNjh4NDY4NnllZTNIWXotUlhEQUVwUFU0U2gzZWhobjM4UENsRVlIOW1BMzZ1QVg4bTNlQk53V2VGdEdqdTg3b1pkazltMmZiZ0FMSkNzWGRjOWJFdl93TjFhUDJEYS05UnlQQkU5SkczcF90eUs0?oc=5"
+   "o": "FXLeaders",
+   "t": "MSFT Stock Breaks $450 as Microsoft Dividend Yield Trails Treasury Bonds and AI Costs Rise",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMEVFYThOcF8wcERiaTZYV2dqRFQtNzkzcWwyWl82X3pYN1QxcmMwaW1OV0lnOHRFV2NLVng3ZUlBclVKUlFsU2U0ZTFEVC1WbndIS3A0RFJxYi1HTVRLZHQwOVMyRmxDS2FyVjI3REVJZFpySFdFcjlaLUJCZDNXczVSNHVYQ2ptQ2NzOEpGVW5SNnhiaGJkQ1pMWTRnUWdsbkZ2U1A5R2Yzck1KSUotbHZCUDFYbVF6X0pDcXRTamF1aDlfczhKYnRobjQ?oc=5"
   }
  ],
  "en_espanol": [
-  "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
-  "El IPC de noviembre cumplió con las expectativas pero... se refuerzan las previsiones de subida de tipos en EE. UU.; las bolsas de Nueva York abren con resultados mixtos y el Dow cae más de un 1% por el IPC"
+  "Los bonos globales se disparan mientras el desplome de la IA ahuyenta a los inversores de la tecnología",
+  "Bolsa india, rupia, bonos, swaps y mercado interbancario a las 10:00 (hora estándar de la India)"
  ],
  "investing": [
   {
-   "t": "+50%, +48%, +46%: Las selecciones sanitarias de la IA aguantan mientras las acciones caen tras el IPC",
-   "link": "https://es.investing.com/news/stock-market-news/50-48-46-las-selecciones-sanitarias-de-la-ia-aguantan-mientras-las-acciones-caen-tras-el-ipc-3961945"
+   "t": "Los bonos globales se disparan mientras el desplome de la IA ahuyenta a los inversores de la tecnología",
+   "link": "https://es.investing.com/news/forex-news/los-bonos-globales-se-disparan-mientras-el-desplome-de-la-ia-ahuyenta-a-los-inversores-de-la-tecnologia-3961975"
   }
  ]
 }
