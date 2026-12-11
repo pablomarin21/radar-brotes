@@ -1,46 +1,26 @@
 {
- "ts": "2026-12-11T09:55:31+01:00",
+ "ts": "2026-12-11T10:16:08+01:00",
  "fichas": [
-  "ubs",
-  "global",
+  "management",
+  "fed",
   "wealth",
-  "fed"
+  "global"
  ],
- "medios": 13,
+ "medios": 12,
  "normal": 0.5,
  "titular": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 By Reuters",
  "medio": "Investing.com",
  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFRuQzFKRXNBNWNhcnlOakJVWHU2QXIzNVp0RGdqcDRkRDN0c0l6Y0tqdnVZRnBhVGhGSkhQVVZTdUlleDA0Vm5pY1l3SDFtdFNFVG1uMVJwd2x5ckJIMXB0aURZRlZvNGJ6RHJLc2FnNEE1NW9LMnJ0aG9ZdDZWLWUwUEdVYTE2VHFDUG9UQU5GOW8wX2FUQVRUTmRMazNDTGpoUEctckFFQnk3V0FIYUpGVU82dm03?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "UBS mejora su valoración de Baker Hughes tras caída y por demanda de GNL",
-   "link": "https://es.investing.com/news/analyst-ratings/ubs-mejora-su-valoracion-de-baker-hughes-tras-caida-y-por-demanda-de-gnl-93CH-3962054"
+   "o": "Yahoo! Finance Canada",
+   "t": "Element Fleet Management Corp. (EFN.TO) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YQjdBMmphazZ0MWhyaXBxNDd5S3A3eURjNkxLNGlRS1hjOGZ0LTFwTktzVDNpQ3d5QlpIdXF5VlFPU0pydG9PN3BNX0I4aERRVUYycg?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "Baker Hughes stock rating upgraded by UBS on pullback, LNG demand",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFVyYWlvVnNaLVI4Vk00dTRxcDMtN08zel9lN0Y2bnA4T0s2UnlGQ3R3QlZlTFJ2NWtxXzFnQlY5NEFSWS16dW1GVEV3TXkwWEFvZE12eG1hRzQxZVBtQzdNVWJnOG95TDlWLXR3aGF3WHoyM3BLQjVaNjgtR1NuMFBmaGllNHJGb0YxTTdqLTRpODBfSHIwMXhnTXo2OEVrcEZ6YjFjendQTjJjYlh6Rzdzek5UZzF1ZTZqM3BfdElKWDg?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Baker Hughes stock rating upgraded by UBS on pullback, LNG demand",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWl1ZVlRTHBER0lPRnhoTHdTQThqTkM2QnB4cjFyU1dWcGlMVFJGUXBzaFdsd3p2SkZDUjRXa2l2SW5PV0VhRWRPWFZuMnF3QmJWY2tlQzVZU3BZTDhlQ292N3kyTWJWb0JIelg2TEV4MHZ4WlJxTjhBa3pGWnkyV055QnBneUVHQjNuNUE2SGRQQzgxNkNqaEhaZktmcU5SbXZyN0xLRThqR3o3UVpvbERIOE9Ia1VkM3I0ME9oamNkdw?oc=5"
-  },
-  {
-   "o": "Investing.com Canada",
-   "t": "Baker Hughes stock rating upgraded by UBS on pullback, LNG demand",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS05tQW0zLVJFVVZ1MHhod3JCdTloZUJpMlBWWXZnUDZxS1RvZlhvMjZiaUp1TVlUUHBiU3RrVzBhSmVhcHphTXlKc3ZjbEs5QkpKWm1iQWFzcHNDZE10eWs4N1hkaTBObWVyaGVkNW12Q0J1Mm93alZEZm4tRGk4OFFzNFY2SzhHb0JncHVMeUVLSFpheU1nazVmeVlGMFdONnZhc3BkREpPRnN1ZXA5OC1RYnFqSU84eklraG5HbWNlY0U?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "UBS rebaja Birkenstock a Neutral y recorta el precio objetivo a 27 dólares",
-   "link": "https://es.investing.com/news/analyst-ratings/ubs-rebaja-birkenstock-a-neutral-y-recorta-el-precio-objetivo-a-27-dolares-93CH-3962083"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Birkenstock stock rating cut by UBS on weak FY27 outlook, price target slashed",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV2syVFV1Y2txOG1GRkpqeHBXNXlVRVVYX2ZDTWxhRG5VR2wzTHd0NkJaQWtoa3Nqck9hTmU3TkZ6ck9XdEs0TU0wNnVRMmJSejQ0dmlfUE82VXkyQ0pFZzVEcGxhTTFFMjZMMC1KaVFUU2doNm1CMFNfS3kxOTNBV09jMWZKMGkzQkpJamZFMlMyZXZOZnpMWjlFQ3pYVXg4ZXFKYzV5VFJmZXN3bGNodHBIeUNQbmdfcEJ1ZFFlQkZvWHlYaHdSb29DOUFFZGNBRS1N?oc=5"
+   "o": "Yahoo! Finance Canada",
+   "t": "Waste Management, Inc. (WM) Latest Stock News & Headlines - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LdllSWEV0dkI4LXd3WVdQWTg2RjEtdG1PS1JRLTFhUXZnY0VSUDd3Z2Y3bmFXZmdSSnRvTEZVYWZVNW85bjZNOHd6LUlNZVJBdnE4Rmp3?oc=5"
   },
   {
    "o": "TradingView",
@@ -71,20 +51,28 @@
    "o": "Reuters",
    "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTNacGtJanVVSGJaR2l1bE16bEJEMFZsVFRERGpGbk9oeXFXb2FlYlBoM1Vmd2pNdW1XcjduVVRGQ1h6MENKY2lnUDhhSGdfQU9FUFVtY2RXMVpQak82OHgyRTNsQVh0bU1KUnNfd0VtRk8tbnFCSFQzcV93MzRFWkVQZlVIOXRkeWtWNmctV1RxTm5HNzl1ZENCOUpRcHJIa2JPTTlUTG5ZVkE?oc=5"
-  }
- ],
- "en_espanol": [
-  "UBS mejora su valoración de Baker Hughes tras caída y por demanda de GNL",
-  "UBS rebaja Birkenstock a Neutral y recorta el precio objetivo a 27 dólares"
- ],
- "investing": [
-  {
-   "t": "UBS mejora su valoración de Baker Hughes tras caída y por demanda de GNL",
-   "link": "https://es.investing.com/news/analyst-ratings/ubs-mejora-su-valoracion-de-baker-hughes-tras-caida-y-por-demanda-de-gnl-93CH-3962054"
   },
   {
-   "t": "UBS rebaja Birkenstock a Neutral y recorta el precio objetivo a 27 dólares",
-   "link": "https://es.investing.com/news/analyst-ratings/ubs-rebaja-birkenstock-a-neutral-y-recorta-el-precio-objetivo-a-27-dolares-93CH-3962083"
+   "o": "StreetInsider",
+   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX0gtQkV1Mnh4VEVKSWh0eUFKVlI0LVBiY3JuSTRPTkxMNFVnTFVxN2lDZGNZYmM4XzFxUVdYWUV4WWJNZDdEOHJHU1NjUVFUWVgwMGRnOFl1Zk1oNno5cFJSd0hVak9nZzEwS052NUdXM0ExMEFQMTZuUFBwU2lfTnkxSWJnU0xpWTlaZXlYSmRzT3dLX3RPQmkzVzNDamdOWE8zdDZGLWFuS3Qwc255aDRtci1GblZD?oc=5"
+  },
+  {
+   "o": "The Standard (HK)",
+   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMXpRZF9KWVlTNkpncTVKMl90aTRfTDQtbUU1ZzFPSVprdmlCZ3RsMlJ3TzI1Q1FwekhuMUd6VDlxanVWbkptblVTQThGRU8wYlpnYUVjQ3QxeHFZcXNVN2RGWGpuNHRfdlozMEdlLXNfS2I5MjZWX1hKWUdnbWhVS0x3X2xwSGVMOHRuendHVmtCZUlpSEJZUXZYZXNQQ0tobGpTRElJOHhhZ3JtU2RIZ1lhSHI5NGI3djd3?oc=5"
+  },
+  {
+   "o": "The Mighty 790 KFGO",
+   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZi1rMTR0OGpzcTlwWVBxMC11RXdEOFJTUGpnTEx2aXExTXhlTnVxdTk2YnZWUk5YNDVwYW1UZ2loMEVqY1pIWmh3Ri1LVlBZT1RGZ19Kb1VLMmtqWGlicV8tZVFWSExKNkJndWstakIzUHhtRmd5VDAtNkxJREppenBmN3hiSGloaGVnVWZPYVYtMGJZSUNQamFR?oc=5"
+  },
+  {
+   "o": "Investing.com",
+   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFRuQzFKRXNBNWNhcnlOakJVWHU2QXIzNVp0RGdqcDRkRDN0c0l6Y0tqdnVZRnBhVGhGSkhQVVZTdUlleDA0Vm5pY1l3SDFtdFNFVG1uMVJwd2x5ckJIMXB0aURZRlZvNGJ6RHJLc2FnNEE1NW9LMnJ0aG9ZdDZWLWUwUEdVYTE2VHFDUG9UQU5GOW8wX2FUQVRUTmRMazNDTGpoUEctckFFQnk3V0FIYUpGVU82dm03?oc=5"
   }
- ]
+ ],
+ "en_espanol": [],
+ "investing": []
 }
