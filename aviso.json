@@ -1,86 +1,86 @@
 {
- "ts": "2026-12-10T08:37:34+01:00",
+ "ts": "2026-12-11T03:26:17+01:00",
  "fichas": [
-  "inflacion",
-  "alemania"
+  "fed",
+  "peso"
  ],
- "medios": 28,
+ "medios": 55,
  "normal": 0,
  "red": "investing",
- "titular": "La inflación en Alemania se confirma en el 2,7% en noviembre, bajando desde octubre",
+ "titular": "Peso mexicano borra ganancias: el dólar hoy toca 19.88 tras alza de la Fed a 4.25%",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-alemania-se-confirma-en-el-27-en-noviembre-bajando-desde-octubre-93CH-3960172",
+ "link": "https://es.investing.com/news/forex-news/peso-mexicano-borra-ganancias-el-dolar-hoy-toca-1988-tras-alza-de-la-fed-a-425-3959677",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "La inflación en Alemania se confirma en el 2,7% en noviembre, bajando desde octubre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-alemania-se-confirma-en-el-27-en-noviembre-bajando-desde-octubre-93CH-3960172"
+   "t": "Peso mexicano borra ganancias: el dólar hoy toca 19.88 tras alza de la Fed a 4.25%",
+   "link": "https://es.investing.com/news/forex-news/peso-mexicano-borra-ganancias-el-dolar-hoy-toca-1988-tras-alza-de-la-fed-a-425-3959677"
   },
   {
-   "o": "ABC News - Breaking News, Latest News and Videos",
-   "t": "Inflation likely stayed high last month even as gas prices fell - ABC News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORGM1YzBxVEJkLTMxYXZEbU93ODliNW9HOTh1elMwdm1iWWphWmFKaW9rZVM3djZlckJIb1BGOU9BSVVET0lHTllkUWRESHp4R1lfS2JweWdReGh4Y3RPTGFnR3pRa3dxYkh5RHlaQW5kaHYwbmpDQWtBRXh2eS1vc2E4blhNRVpxN09FRjlZQ0lkXzRlVGhn0gGcAUFVX3lxTFA4Q0xYYXI0STdVNDJLb01aOUhYNlZKRDZYX2dSR05PUkIzRHNnMDdKTHhvYUx4VW9uRTg4bDlfbEM0NENuXy1kYjViSkFfOEZnVDRucFJ2UXlsczRmYV84eHJORGR6UnZjZlhJbGNDLTlDM2UtVkowMFg1TFVEN0h6Zy1nZzdLT3dMOER4UTRyTWM2aXdNY1RyZXIxdg?oc=5"
+   "o": "深潮TechFlow",
+   "t": "Retail Investors vs. Wall Street: Who Can Better Predict the Fed's Next Move?",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ic05Gb1A4YW83SkQxYm5La2YxNVlOM1kwcnpPWXhxMmpHUHNMU2RQVDVkMjFhWGQxa2ZPbzM2MXJNMXg3bk5nRjQ1UW9iWXVIQkVteWJfUlU1Yjc3VDlMdXlORm5GZGd6bWhmbm9pWWZRcGdqM2xR?oc=5"
   },
   {
-   "o": "www.equiti.com",
-   "t": "Fed hikes rates; US home sales fall; China inflation softens",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkJWZDdrdGp0ZVpaanVkWWJpM21EalNKZEFKT3ZHRTJoWnpzZUx0STdxOVFQQzNqQmNyejZYaGFFMVB0dEFVM0hlY01ZUEVZUzFaUHlfVExJRHRJY3UzUU1XWlBYQjBxZ3FwYWVyQUZDY3MyaVZnNHJJandMSlFlOXFmWnNsMFRZakk1ZzkyUkphWmg2X2VOYnFXMEdvQ2h6OXhXRVY3Z0dzUQ?oc=5"
+   "o": "www.tokenpost.com",
+   "t": "Gold Futures End Six-Session Rally on Fed Rate-Hike Concerns",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kb0dIVmptUEFTVndEQ3JSNmRINEtYd283US0wMTlPMV9IWXg3el9XWDl1V1ZqejBiaEdHWnNuZ3NoNG1hZzh3ZHJUdUg5aV90VklpUGFoV2RfQQ?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Euro edges lower as German data confirms that inflation moderated in November",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOc3k2dnVwMk5icVBQckFSOWMxdHkwLUNYbnhPTHBwcW4tSFFiekVpeU90VFhXV1RjcWZNMnNUdVRBUmh1ekRtekpmck93bG5nTEN2aEUzQ01FM0FSQ0dpcENEeEZobWJfQ19OZU9TRFFibC1xcnZLNWNldHIxYy1MUUhmeFBUOG9xOEU2TGViOHJBbGNPVlpibDQ5aUhpS0FfazJwYThNZnZHOXRKS2liMWI1WGFJNFV6Y0lYc0RaWWJCRmFCS2dBQnFtQUtWVG9jbko0MlpyRDUwamE4?oc=5"
+   "o": "Wisevoter",
+   "t": "Dow Falls Almost 3% as Strategist Cites Political, Fed and Nvidia Pressures",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVhvRG1wUWpXTUhnVG96WHNMYzgxWGpNMmlCam54UGtfdklmd0xCZHhTZnJzdnRSbi14b1V2TER6LXlrb2w2VjBnanhVaENiTEJWMnpvX0NQeWlJZHdXUWt6MXhUU2UxOWxBekNINVZuTlhaWm92Tk1KdDduWXVTUVM1RFFwaTdaYk82ME94TExlU0tRWGMyakpFS1g?oc=5"
   },
   {
-   "o": "XTB.com",
-   "t": "Economic Calendar: After FED's decision it is time for CPI",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWlg3M0dYWXdPNXh3LW85QkV2cWVzLWJuWVR2ZWlDMXc1OHZwckx6bFdyamlDbW5zcV9fQnA3S3hNcjRVZlRYQXNLMV9SeTREbUwzTzlyWnpPVERuLUV6Q05uMm5uOVdfUmU4X1Bkb2hSbmI4QkhsYTFzU3lha08tV0tuTjk4akdpbG1kaWpqQzBzWUVUbGVkelRmS1hQNVlBb0EyeVV3NnVIbnR2T19UdnhuS0c?oc=5"
+   "o": "thechronicle.com.ph",
+   "t": "PSEi slips on profit-taking, US Fed rate hike; peso gains",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOUVWaUJEWUpJNzVMUlNnSXU0UTVNWUdwQmVIc2dRRzB3dFM0M29VTFp6MzlPZ1FReEVSRHJvSUxnci1ZSVhOVVNOcE5hN3pNX3JVNURBZnZncmxwendhOG9LazNWc25TdHhObzJQdktvU2FaaWtMb1hNSnZzbXFPOGJ5NGlpZ3pJX3ZVMg?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "La inflación subyacente de Noruega sube al 3,0% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-subyacente-de-noruega-sube-al-30-en-noviembre-93CH-3960174"
+   "o": "The Economic Times",
+   "t": "Fed’s hawkish tune sends D-Street into red zone",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcTBTallCb21ITGZEMUtKc214cUZXWXJsM1pJSkNxa1VrV0E5OVljYUcyckJfYUNoZHA0SGhRXzBxUVRzaG5ZaUFjS0lpVllqZ1dpZHVGVDMxN2pOY3pqRkVfeWlqVHZ3QWdRdnpQWVYtQS1EVnFUb0VnZUpaY3VaY3RtSWlxRUU5Y014VDNiM1c3bFB3RjhvcmFMaEp3dHB0VkhsTzBfVzdPMWdsU0ZHTWtWS2dYclBMcHpDWdIBwgFBVV95cUxOaVcwNDA4MlBFeXZkWmhiWFZMRk9veC1vNUh2eDBrb05VSUxyU014Q3NTRko5Q2FqUFJ3aXFnbTVnSXZSaC1LNHB5NUd2LXhvcVFwSnRlVUtidU83MF9jMnV4eGRFVHhYNzhkc0phbld2bzByc3JDX1cwTktCSlRWT3h4a3B5c2tiUlFBTF8yaFJEenZYZnhRdjNlVWFYbTBvSkh6cHpwQVZCdkFsN2VQQU56OUFZbEI2bF8tTDhHeTRWdw?oc=5"
   },
   {
-   "o": "El Confidencial",
-   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex apunta a caídas tras subir tipos la Fed y a la espera del IPC de EEUU",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYnoxbUZDQ2U0VzdpT0NrcHl5Ny12UWJpSXl5YjVuZkdLeXpzRmdyYzA2blFCNjFGMUtxamdPMVRhT2NnUW5odWlQbTRNd0lMNUVhOFg5cU8tcl9JdklJc05nX1h0ZUxmcW0tSFFkYlV1MmI3Z1V1em5VbF9MYW55c2R5TzN2cU9ZZEwxYUJzQkwxTVBP?oc=5"
+   "o": "Diario de Sevilla",
+   "t": "Europa retrocede tras la Fed",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEtOMm1TQ2xEZTVGNk9TM3YtYkJMVXZmLUxMQmRMTlU2NGJKQjhOLVNOVWx3ckNjSExXWDN1dUhXYXVJM1VNYXIxbWZ4bDhvaGVhSVFlNWNucEtCMk9ac2tMeFVEUUVYME1WWjdNalAyYmhPTjlaaDJFUkZ1dGFpWldDY1RPWURNajhzUnRySQ?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "Gold price forecast ahead of the US consumer inflation report: can it hit $4,000?",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZC1tbnplR0lfS3VWTFdLLWViRmVVNVcwM3M3Z0pwZUMyd0oyNndYWGhrQk5aWE54RUNzQ1FKLUQxMTRNcmY0WTBld0VhWmxUb0h2Z0NNUTZRdExUTk42eHhfbUNRQ3VvcG9fX1ZIa3VWTjFiaVdTeXotYkRZUEh2Zmo0WmViRHZwbTVaQWJ0bVk4ZDI2T1I1djhNTzZFYjlXd2VPdmFjeEFtc0s2RWkwc0JUOWo5ZmVfTThnaEhldw?oc=5"
+   "o": "NDTV Profit",
+   "t": "'Fed Is Killing The Market': Trump Slams Interest Rate Hike, Says Cuts Could Save $660 Billion Per Point",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTHlwZlhyakRubTJZZzVubko3T2xtRnBHQWFPZmFfZktGeTZHdEJ0U1ptZU5PMllTamViNnJOcjdQenFVOU45NHdFNFFIdmNRd01hRkdVUnJGVVRyM0FpVHVWNk5HemFySWdreE1abkxQczFhYTFpcG10eGlpbzFnWlA5bl9ZTEczLWFMODJ1Mi1SR0ZuZ2NHMFJQenRkNVR5VjA5d0NGX0RKUHAzVUZpQVoxbWhqUWEtOHFpYlZQSEh3YTZiQkxkM1ZNalpMd096QkZCenNRVDVNMEXSAeMBQVVfeXFMUC05ODNiOE9KR25vXzNXYTFqZUpvaXYxS05iQkNMVExidVlTdmFCdzhSZnRTYlBXekhaaEFhMTNZSy1xSU5EaGRjVVZRQ19oaHNvODI5Q0RjZnZOZk0tNm1VSlBKY0Q2Ym1jd2pnNzAzMS1vM2xPNzFIYnNJckxnNURVTUFENkwyQkUxTXdGU0xIaXdoSWd6c3VLdklQSmkwa2x1WVVlaHhKVmlEU0pCcHRDX3BnbFZfdlNOY2o0X0hOc3E0azZsZXc4N2N2Zjh5bHpuUGNBQ3BPa0p0SU5KeXQ5dTQ?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN1RWSFlnOTZ3ckJWTkdsNjcyZHliVzhkbklPZ3VYYU5vbDZGRTFtU1RpZHZyLXA2WHA0Rno4WU5lQTRxanlFZmNWeW1EY2dUVDNGSEk2SUNaOHZDV1lTaUU4QjV1X1BhaVBEQmtVTFc5YktTNWM4ODhYQV9jeWJnbEZZODJRY1dRNU1CRjc5b201djFLVDlPVllEajBDUFlST0N5NktsV0lpT0RwWVhIbldrTkZndk4zVnNCaXpqbnBvaGMyT1ZzVGlEN3k?oc=5"
+   "o": "The Economic Times",
+   "t": "Fed rate hike exposes Trump's dimming influence over US central bank",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMGZJaWRWV2s2TzlkLXpBd0pGUS1jQVZEOTVhajAteXNmbGJCb3B0RkZoYV9BLWMwa1VzNEp0dGgzSDAtazhRYVJYMkZUUHd6dGVlYzFENF9uUjlOYzJDZktJUlVJWkVmVWNZMUpuNWx6dXhVOWRKZlBGUGlWUTVESHJ3T1NPUXFwV01TYWxvQ0FzQ0R3ME1ibWdWNDRNVm9jUjFTY1gzQ3drMW9QcEZGZEU3QmhYWUpGRnVzaEhlNXRkOUp1SjZyUklpU2tpN1planBoZS1FV2tiN3kwRW5oY1VCV0ZHZ1hHdkJ6ejJ4SFlNUdIB6wFBVV95cUxNWEVNTjVkQXdyeGgyYm5wVFJZYWtBc1ZJTUptalN0aGxTYzNiTjR0OGtET2kxdk5KX2ZoQXBncXlteUIzdndkOHh2OVVPbnRMNTJoNmNyVUN5SzMwSEFtTmhNb1E0RnZiNmNOdGJyMWdmYUtheDAxdFZHUzMzMnVjWUF1emJWYVhnci1lSjVZLU1HRVI1UWVGMy0ydmdTVFF3N1doTkY0MXJnaWlZQ2F1Y2ozUVBmUXhJZ0h5VzlOOHA0clVpM241QTg3cy1yc3FObmtQMWtvSFVUY1Y2Rl8tVmtmdS1DZ1pWdFN3?oc=5"
   },
   {
-   "o": "AktienCheck.de",
-   "t": "German inflation: Destatis confirms 2.6 percent for November – Heating oil up 68.8 percent, core edges higher: what it means for the ECB",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNXzlBQVowMmliSXIxSjRucWtPSUkxMElKb1N5dnNNUXJRZEV3eGYzTjdRLUtaazM2b0lhbEdEQlQ5SjBwMDZYUmRrcUdFeG90VzZ1N05QVWEwU0lBd0hoYVdCVi1Cdnd1NDFVTVF2MFRMZllfLVJnNEVaUk9nTXUyUWN1ZG5saHdidnIwQUJKcEhxdzRMeHE2RFJR?oc=5"
+   "o": "The Economic Times",
+   "t": "Fed rate hike exposes Trump's dimming influence over US central bank",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQWdGcnRfaGgzeDJyQjloLTNLUXBxaUZsRXNMXzVzOE1WRGF0NUJZNG1EYTd2eU1xMUdBQWlTZU5fZExjWnd1RHlKNDUwbXJualhyY3lNdGFHcm5UNDZHNC1kX0NVSG1QNHBZVE93TVNDdDBzRndKSG5yUW1YdHRpSk5JX1IzNGlpMS04Rzdzb01Ham9xTXlBN1pKOXN4V3l0TnFiWmFuUWMyS0pEQzV2d2VoSDBTMEplMkZMRjMzaS13V0VtOUk2Wk5yZHJkVzBJTWQtVlg1VWtGWnVrckJBY0pGNU9JQdIB6wFBVV95cUxNWEVNTjVkQXdyeGgyYm5wVFJZYWtBc1ZJTUptalN0aGxTYzNiTjR0OGtET2kxdk5KX2ZoQXBncXlteUIzdndkOHh2OVVPbnRMNTJoNmNyVUN5SzMwSEFtTmhNb1E0RnZiNmNOdGJyMWdmYUtheDAxdFZHUzMzMnVjWUF1emJWYVhnci1lSjVZLU1HRVI1UWVGMy0ydmdTVFF3N1doTkY0MXJnaWlZQ2F1Y2ozUVBmUXhJZ0h5VzlOOHA0clVpM241QTg3cy1yc3FObmtQMWtvSFVUY1Y2Rl8tVmtmdS1DZ1pWdFN3?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Egypt Inflation Quickens for First Time Since July on War Impact",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/egypt-inflation-quickens-for-first-time-since-july-on-war-impact"
+   "o": "MarketScreener España",
+   "t": "La Bolsa de Singapur abre a la baja lastrada por las perspectivas restrictivas de la Reserva Federal",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbGVoYUkwSHNSMDl6cmJzNUtlMmtkMEU1YzN5Wm9BWHVQdlhMYWdsOGI0VUxibEZ0MGFnUHJBLW5IVlV3YkloZnRYeFQ4NXJoMlZrQWF2UWRtcnZtZTZWNmhsVEMwc2I1SnhVZVNPRVgwcFlodnNvREVYcUhuT0E5SmpMSXRTQjJIVDNGNW1SR3FoejdJY1lVRllCY2E1LVBhUTZMenJkZTV4XzBHb2xmV1o0T0NYNl9yaC0wQWRaQkdLd29jdlNZQlZPbkxaaVI5em45SjVjZEROSDFpcGxXQUpPTFVRNG5kYS10Mg?oc=5"
   },
   {
-   "o": "Coinpedia",
-   "t": "Bitcoin Price Outlook: Fed Rate Hike Puts CPI In Focus & Cowen Starts Buying?",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzdOdXYwdE1maEo4Y2RkVFNIVlgzMDJIUWQ3dmNVajZwSHVaZGR6Qy1LUE13RjlreHVWaHUtTW8wcV9mbEJtOVE5TDlkWEZDV0owSnY2aHNJNzVyRG9CclZ2TGhlVzFOREdnU204ZGFGMHBoOUhqa0JOU1QyVDc2Nmp5OFhNOWxVajVtbTg2MHppS2dCNGhWeXdvZjlmR0w3OGFDSjd2b0vSAagBQVVfeXFMUFM3TnV2MHRNZmhKOGNkZFRTSFZYMzAySFFkN3ZjVWo2cEh1WmRkekMtS1BNd0Y5a3h1Vmh1LU1vMHFfZmxCbTlROUw5ZFhGQ1dKMEp2NmhzSTc1ckRvQnJWdkxoZVcxTkRHZ1NtOGRhRjBwaDlIamtCTlNUMlQ3NjZqeThYTTlsVWo1bW04NjB6aUtnQjRoVnl3b2Y5ZkdMNzhhQ0o3dm9L?oc=5"
+   "o": "Traders Union",
+   "t": "XT.com announces AI, Fed and Crypto market online event with $200 giveaway",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkdhVWZWQ3UxaGJFTTdaaHdwWnd1eEtSYXA4SDJrZGJRQ3FoNUswUFNLXy1yN0t3eDVvQjhOOENTVks3djJEaGxwNFVaQUlNMTU5dVhOdkVpYXZLYUVGbHVPMW9wd292NlJ3ZDdXS28tdUo5NE40MlAzRldEc0xRc1FhRWdXcE9IMEdITGVGU1g?oc=5"
   }
  ],
  "en_espanol": [
-  "La inflación en Alemania se confirma en el 2,7% en noviembre, bajando desde octubre",
-  "La inflación subyacente de Noruega sube al 3,0% en noviembre",
-  "Bolsa e Ibex 35 hoy, en directo | El Ibex apunta a caídas tras subir tipos la Fed y a la espera del IPC de EEUU"
+  "Peso mexicano borra ganancias: el dólar hoy toca 19.88 tras alza de la Fed a 4.25%",
+  "Europa retrocede tras la Fed",
+  "La Bolsa de Singapur abre a la baja lastrada por las perspectivas restrictivas de la Reserva Federal"
  ],
  "investing": [
   {
-   "t": "La inflación en Alemania se confirma en el 2,7% en noviembre, bajando desde octubre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-alemania-se-confirma-en-el-27-en-noviembre-bajando-desde-octubre-93CH-3960172"
+   "t": "Peso mexicano borra ganancias: el dólar hoy toca 19.88 tras alza de la Fed a 4.25%",
+   "link": "https://es.investing.com/news/forex-news/peso-mexicano-borra-ganancias-el-dolar-hoy-toca-1988-tras-alza-de-la-fed-a-425-3959677"
   }
  ]
 }
