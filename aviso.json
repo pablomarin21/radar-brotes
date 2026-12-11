@@ -1,82 +1,90 @@
 {
- "ts": "2026-12-11T09:35:30+01:00",
+ "ts": "2026-12-11T09:55:31+01:00",
  "fichas": [
-  "ibex",
-  "wallstreet"
+  "ubs",
+  "global",
+  "wealth",
+  "fed"
  ],
- "medios": 14,
- "normal": 3.7,
- "titular": "El Ibex y Europa anticipan más caídas tras el batacazo de Wall Street y Asia",
- "medio": "MarketScreener España",
- "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSFY2TjZqXzdjTDFDZ0tleFVoUVZfR0RyU2FjTmR1d1V3VGYtQTU2azVlb2VOZFY3RDFmbGV5dExsak9GazVPdjI5MFJIcjRHN0RmRzJILUN5c0VVN1RxbjJQR19IX3hiY3hQWmk0dDFPb2R4clh5U05XbWVzaE1YZVFUTXBLQUxfWlF0bzZQYS1jVVI0VzVJYkxfSHJxbzhqX1NsYWZQcDZ0NTdlelk1RDZPMXpIR1B2TnNMcjlUY0xxSWdMWnpPbVY4TUI?oc=5",
+ "medios": 13,
+ "normal": 0.5,
+ "titular": "UBS Global Wealth Management sees two more Fed rate hikes in 2027 By Reuters",
+ "medio": "Investing.com",
+ "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTFRuQzFKRXNBNWNhcnlOakJVWHU2QXIzNVp0RGdqcDRkRDN0c0l6Y0tqdnVZRnBhVGhGSkhQVVZTdUlleDA0Vm5pY1l3SDFtdFNFVG1uMVJwd2x5ckJIMXB0aURZRlZvNGJ6RHJLc2FnNEE1NW9LMnJ0aG9ZdDZWLWUwUEdVYTE2VHFDUG9UQU5GOW8wX2FUQVRUTmRMazNDTGpoUEctckFFQnk3V0FIYUpGVU82dm03?oc=5",
  "titulares": [
   {
-   "o": "MarketScreener España",
-   "t": "El Ibex y Europa anticipan más caídas tras el batacazo de Wall Street y Asia",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSFY2TjZqXzdjTDFDZ0tleFVoUVZfR0RyU2FjTmR1d1V3VGYtQTU2azVlb2VOZFY3RDFmbGV5dExsak9GazVPdjI5MFJIcjRHN0RmRzJILUN5c0VVN1RxbjJQR19IX3hiY3hQWmk0dDFPb2R4clh5U05XbWVzaE1YZVFUTXBLQUxfWlF0bzZQYS1jVVI0VzVJYkxfSHJxbzhqX1NsYWZQcDZ0NTdlelk1RDZPMXpIR1B2TnNMcjlUY0xxSWdMWnpPbVY4TUI?oc=5"
+   "o": "Investing.com España",
+   "t": "UBS mejora su valoración de Baker Hughes tras caída y por demanda de GNL",
+   "link": "https://es.investing.com/news/analyst-ratings/ubs-mejora-su-valoracion-de-baker-hughes-tras-caida-y-por-demanda-de-gnl-93CH-3962054"
   },
   {
-   "o": "Expansión",
-   "t": "El Ibex pone en riesgo los 19.000 puntos",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmJJTWhTWHlEMzFjdG5fYVNEaEdWUS1xa3ZWeG9sbFlJZFd0MG8yVnFySTVCdGRtWUVqU09FY0ZBRFNOY0tYWTB0emxJUzdvRUV6Wnk2MHlKMDFQdWhweTg5WlVsaE90ekk1S0RGVWFPVE4xNWtDM0JOWU5GSFotVVoxUzNFalo1U3FIWjF5RjJrYUk2cE5MME5vb9IBmwFBVV95cUxPWXNBU2d6Z0ozR0F6S21La1ViOG1nX3ZZOEhFcm8xZGNvelM2a1BmdlJUcVA2eDg5XzZURUc5bWlDZEVROE1DdlRCQ0hJUDdzd2hwNG5TYmU4MmtEUmVMWU1CRk10dWRFMjVsVldKWUMxRTk1RE0tUkxhM25RZmtCQXowTTdRSnNsTEtqRzZPbUhGUFdGcEljSG1FZw?oc=5"
+   "o": "Investing.com India",
+   "t": "Baker Hughes stock rating upgraded by UBS on pullback, LNG demand",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZFVyYWlvVnNaLVI4Vk00dTRxcDMtN08zel9lN0Y2bnA4T0s2UnlGQ3R3QlZlTFJ2NWtxXzFnQlY5NEFSWS16dW1GVEV3TXkwWEFvZE12eG1hRzQxZVBtQzdNVWJnOG95TDlWLXR3aGF3WHoyM3BLQjVaNjgtR1NuMFBmaGllNHJGb0YxTTdqLTRpODBfSHIwMXhnTXo2OEVrcEZ6YjFjendQTjJjYlh6Rzdzek5UZzF1ZTZqM3BfdElKWDg?oc=5"
   },
   {
-   "o": "La Razón",
-   "t": "Bolsa e Ibex 35 hoy, en directo: El mercado cierra una semana marcada por las dudas con las tecnológicas y la inflación en EE UU",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPcHdhM0hONHFZV0xqMVh0LUZRR2lVWE1fRDljOXFydWp2VGtBZlZUZ2V1WnQwdXlTTUFFRGEzWGhmZy02N0VJVG1fZEtCX212YU82LU9zSVdSZWVMT1NINC1DYlhUaVl5ek9JbDF3emlvSUUtelNCLVpZMDdSVlRDbHNGWUtjUVYtUTllZlJXMmV2Y2k1eDI5TmRDdlZnMFdIVEpGOFRyRmNZcVdEdlFqUDRrcmJnS0hmMk40TjBqZTU4YUViQVlBQjRFZG9UTjVDeEN2UC1IU21GdjgzR0pYTGphQUJHMW1YSzVkMl9Bc0ZMQUt2Y3lDQ05BcmR4S3ZsY2ZUTXYxcE5PajNlTGxvVEtPeERfQTFaQmNOV2VXZnFQQml6YmF1Q3dR?oc=5"
+   "o": "Investing.com",
+   "t": "Baker Hughes stock rating upgraded by UBS on pullback, LNG demand",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWl1ZVlRTHBER0lPRnhoTHdTQThqTkM2QnB4cjFyU1dWcGlMVFJGUXBzaFdsd3p2SkZDUjRXa2l2SW5PV0VhRWRPWFZuMnF3QmJWY2tlQzVZU3BZTDhlQ292N3kyTWJWb0JIelg2TEV4MHZ4WlJxTjhBa3pGWnkyV055QnBneUVHQjNuNUE2SGRQQzgxNkNqaEhaZktmcU5SbXZyN0xLRThqR3o3UVpvbERIOE9Ia1VkM3I0ME9oamNkdw?oc=5"
   },
   {
-   "o": "Expansión",
-   "t": "Los bajistas elevan la presión sobre los valores del Ibex",
-   "link": "https://www.expansion.com/mercados/2026/12/10/bajistas-elevan-presion-sobre-valores-ibex.html"
+   "o": "Investing.com Canada",
+   "t": "Baker Hughes stock rating upgraded by UBS on pullback, LNG demand",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS05tQW0zLVJFVVZ1MHhod3JCdTloZUJpMlBWWXZnUDZxS1RvZlhvMjZiaUp1TVlUUHBiU3RrVzBhSmVhcHphTXlKc3ZjbEs5QkpKWm1iQWFzcHNDZE10eWs4N1hkaTBObWVyaGVkNW12Q0J1Mm93alZEZm4tRGk4OFFzNFY2SzhHb0JncHVMeUVLSFpheU1nazVmeVlGMFdONnZhc3BkREpPRnN1ZXA5OC1RYnFqSU84eklraG5HbWNlY0U?oc=5"
   },
   {
-   "o": "Estrategias de Inversión",
-   "t": "El Ibex 35 viene a la baja con mínimos en diciembre por las curvas que llegan de la IA y la Fed de Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVVVxazJwcFM3WEgwUnBzSnVNNHdsdTVLdURfV21wZlBFQlJ5MXI1QmRUNDFPWWlWMWVvY1VxSE5BRXVrTVBDSXJWcjlzT2dOaTgydEwxX3hVR0xmZlIxSlhySDBrQ0cwd0JYaGQyOVNwb0Vub2VrdHhSamhNLTBNVDRFeG1TeTBRWmxHcFVfWkJ2QnpZMGozMTQtT0pIc05udkR0S1p4MExFY00xZm5Pa0l6THl2X0M2YWhXNmR3eEhLVnBQ0gGeAUFVX3lxTFBXTWItemtDSHcteXpZal9ZaXdudXlWZHRscmc5QU9McWNSVk1TYlgyamxqQS12UXFvVnBZa2RKNGZBeTc5VUhqX25Gei13eGVNb1VaaERmOE5CWWFwWGdGcG1uWC1JdEJfOE9LTFl0YktVM0JOak1yVEk3bnEydVFyZ2tMeVc2Zy1mOVVXM2RCWGhObC03V1g1X21tOWp3?oc=5"
+   "o": "Investing.com España",
+   "t": "UBS rebaja Birkenstock a Neutral y recorta el precio objetivo a 27 dólares",
+   "link": "https://es.investing.com/news/analyst-ratings/ubs-rebaja-birkenstock-a-neutral-y-recorta-el-precio-objetivo-a-27-dolares-93CH-3962083"
   },
   {
-   "o": "El Confidencial",
-   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex caerá tras el desplome de Wall Street (-3%) y el petróleo cae a 87$ al vislumbrarse paz en Irán",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZnVDN3RROGt0NzZrY190SnNaYVFBR1A5VzA4azFOdXNEQ1RlS3lNODI5SmpJdmdMNkc5VmpSYThSMVFoOEpsZW12OXZYZmJHenN3OUh6V3c0WjZxSzNabDUycE5zVEVaZmFXU2NsM2tjRWdVVlZpTzJrZ1MwUHBwQm1HRlo3clRETG55ZVA1U1ZrLW00?oc=5"
-  },
-  {
-   "o": "Bloomberg",
-   "t": "Spain’s Ibex 35 Gets First Membership Shake-Up in Two Years",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-11/spain-s-ibex-35-gets-first-membership-shake-up-in-two-years"
-  },
-  {
-   "o": "Finect",
-   "t": "Técnicas Reunidas vuelve al Ibex 35 el 21 de diciembre tras siete años fuera",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSU1MbFUxTEFpUUctS3E0NTE3UmxFOEFVOTZlLXpST3prcGd6S2kxcnlhOTVVRXhnZ2hlTFZ3SU1TSW8yVkY2Y1JYODJZbGZMamc0a1IzdHY5TENiUmRweGVFMFR3elFPeWlfdTkxbnBtWm5QS1JqUjg0c1JJVU8tQU16Sm0wVURKNnR5WURlNUI0a0NBOVFFbXNkeGdZYnd4el9wUUVOZHQ1X2FOeTFwZE82R1YzaXFxdG5yZ2RFdTlpeVFWX0JSbmxUdw?oc=5"
-  },
-  {
-   "o": "Estrategias de Inversión",
-   "t": "El Ibex 35 cae por debajo de los 19.000 puntos: ArcelorMittal, Sabadell y Santander, los más penalizados",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdFJPVFhfdTl3Wm53Zm04Rk13WFROcmJndURqX3BSMEZ3a3Q1cUlCcXcwX1QyX2Zia3JldnJqU1dqb2prdE1FR3dGWUZnTXRJQUVZQlF4N3NqYVNRVWt2YWlzN1cwdmhWbWhBZFV3aXRPemtzWXYwblJqbEpURF9aMEJCNUlyQWhEV3dMT01JQ1RWWTRzUDhKYUU4YjRrMUJHTTcwaTlaeHhYN1JBaFI1MUxaSjlLY3J5bHBvWXl1elQ3ZHdj0gGeAUFVX3lxTE5LYmJFVkE5dVpNeFdWYjhwOEhmR2xEa3N1M1hiZUhpX2dtQ21ZdkVVeHBGcm9lZ0l1bmFFeWtWdGVucGMzS0VEZk1SRUx1WXRQZTFjcUNpU0o5YkR1aVdoMDNxZnUzYU9rMkViVWhxM2NBQ3pPWUVHcVBreHhiOUJIUUlaQUxQdGJJMHJrUTFIb2tlRFVJNDRHc3pjNUpn?oc=5"
-  },
-  {
-   "o": "MarketScreener España",
-   "t": "El Ibex y el resto de Europa caen con fuerza tras el batacazo de Wall Street y Asia",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHB4eHNxSFlpRXlpNXF2bGxlN2xXNHd2SGlQbHpDMWM5ak8zWHlGVEw1elpZTFdVQS1sTHdIb2xsQVdUSWxwVHN2TlFnenJjVy1RMlhyQ1U2LXJLNXlKLUYwbXMxZkRKWmp2SzZJdEEtZnZ5Y04xdzdMYVB2cHRLTUI4YUNJYlQ3SmMwT2FXNTBBUnYzdmNFVHd6bVhCTHgwZjRvc0RKamZlT01XUTRNcHZBMkUwWWRSMFdNR1VnY2c1MUtWcHItX3ZQbFRhMy1mTnVCbXdB?oc=5"
-  },
-  {
-   "o": "Business Insider España",
-   "t": "Pintan bastos en el Ibex 35: el golpe tech en el Nasdaq y Dow extiende las caídas a Europa",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ25PTTN0SjhzejdyZnlTenMzd2FhRW44dTRrQ0lxdzhhTnFaUmxqNjU5d1ZPTlBDaklUWFd0dUdjeU9kcXg1LTRGelo3a2thczA0QUZVS3NfM3NncTZSbEFLemItZjdNOFNzWU14bmk1Ukk1U3RPUzFYSmlqdmlJY0FsZXhCQ01aa2pkSmpMX3RvbURvaWVaMGJ6a2lMdGpZby1SR01jSGdzbWVWelZFbThiRjZ6bEloZXp4dHNZT25aY2M?oc=5"
+   "o": "Investing.com",
+   "t": "Birkenstock stock rating cut by UBS on weak FY27 outlook, price target slashed",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPV2syVFV1Y2txOG1GRkpqeHBXNXlVRVVYX2ZDTWxhRG5VR2wzTHd0NkJaQWtoa3Nqck9hTmU3TkZ6ck9XdEs0TU0wNnVRMmJSejQ0dmlfUE82VXkyQ0pFZzVEcGxhTTFFMjZMMC1KaVFUU2doNm1CMFNfS3kxOTNBV09jMWZKMGkzQkpJamZFMlMyZXZOZnpMWjlFQ3pYVXg4ZXFKYzV5VFJmZXN3bGNodHBIeUNQbmdfcEJ1ZFFlQkZvWHlYaHdSb29DOUFFZGNBRS1N?oc=5"
   },
   {
    "o": "TradingView",
-   "t": "El IBEX cede los 19.000 puntos ante el temor por la factura de la IA y el lastre de los tipos",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16Yk15RTRVSG1YNjJpNHpyTVhvekFFSGNyeUZwZ1BkeldLMGkzVEFxdU5sWmotNXEtTFNobjJ4OUpTNmlCU0tacFY3RlNoTS1MUW1NTzVYdGhRRGQtVDExMV9vZDNPSkJ0Q29FcTJySFVKcDJ4N2JR?oc=5"
+   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcU1ZWDgyTUlQSmtMSW1fQl93SWMwMWZDaDEwaEIzR1lMSnB3bldmTEtLYUJnSU5vYWpJRXZnTk9UOGFCaEZrNTdIcDdPbWFGMXFBblQtVWx0U1V4dnNqSmZ3V1p2YzVZVjh6RDhxbmxaeEZsQWlybW91SVloSmhqdGxfSGZia21CODh2cG55cHFqcVFwRld0WjVTOGlwejRoZWtBRVR5THFnVDVSNzJocjYtbmU3SlIxWmNoUGFoZk5YOUU1U2FSYzc1UHFSdm94?oc=5"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPYjdCRnhVcDJaTHNQQzdxdGpoeHBSTmtrQ0ljSXJZeWRUaDNwZlNwNWZBazM4QWxnRUo0RWJnelhhUnZWUTl1UkJVTy1QSi1pT0prNEI3Z0JkYVkzb2h0UTU4WnVTSzM3NDBxRVhnUDhRcmR0eFVLVkJiQXJZSEZNRV9TT3RYcEpSSE9sZHpVdTRKRW9GY2ZaMkVjRWxPWGZoOWh1SDdFVFh1Y2FYel9pWTFwYW5nclBDcWZzbnBXYU5PNDVyRDh3dEU2VEVDNzlSRUZMTnVpbnEzcjhnS1E?oc=5"
+  },
+  {
+   "o": "marketscreener.com",
+   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZlp5NXhOdFlGR2VYTUFtT0c2b2VFd21pUEN1Z05lMVlGM1FReWFWcWFDb1VQQk51RlFLMVliUG84SUl6a0VlVWhwaXhxWkJ2b2lsdS04SlNOV3RvQUxZWFhqcG42TllGYUh1NE1nTVVhYzJSTEpFOUVGbDhqaXRvb1pxZnZaNl9vUlFMRzJ1Q1dKNjVmT05CODNnRlBYdmFCZ00tbUxrczhEMzNKZnp4U01EMW1yUkQ5anc?oc=5"
+  },
+  {
+   "o": "US News Money",
+   "t": "UBS Global Wealth Management Sees Two More Fed Rate Hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcGk0a1ZEend5UTRPQjZoWk1ndWdqcElSZUt0WW15SVJkSTJYbnRlMFkwM3p2NF96X0xIQ1FXZXFnZU9zTTdYMlVLMG94Mml3dFJtZFl0cmFiR1V5bWE5OWdOelV5YnZHWm9MWjFNS2VsMnB0dEV4YXZBRWNQTHJSQnk2Mm9xbGQ1WlpTVnVwWWxqN3lCR1IyMnNDSi1paGR6VTRkR0liN2NSQkJBMUx6enVLaG9mUzk4LWY2YVhMMlhwSVE?oc=5"
+  },
+  {
+   "o": "The Lufkin Daily News",
+   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQWVOcTdVUnNzMnl5OTlGYlJqU2V3bVBPak5UT2l0OXFWMDVFSW9udm9KcEJMeThHaF9aSUdBLWkzUlNjbUtHUHQxLVNOUVBDcEJSVUQzNzVxN1ZfRmJ0XzQ0aGpWS0o4RDdvcl9ORFd1QXBnMjQtNS1jSU1vVHF5dnlMOEtoUGZ5YTNyV21DU21aVWN0X2hudXdrNXViVXJZTEw2dWhmek1iLW9GcHBSM2EzNHMyWW9Sd1dMb0tFdWFPN2VrZTAyRzMtN0QwRHpRbm5QS0hMSUV4ZEJ6T2I3UTA0ZFdyOHBoWTVHRWZSRWZKMTZqUmlfaw?oc=5"
+  },
+  {
+   "o": "Reuters",
+   "t": "UBS Global Wealth Management sees two more Fed rate hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOTNacGtJanVVSGJaR2l1bE16bEJEMFZsVFRERGpGbk9oeXFXb2FlYlBoM1Vmd2pNdW1XcjduVVRGQ1h6MENKY2lnUDhhSGdfQU9FUFVtY2RXMVpQak82OHgyRTNsQVh0bU1KUnNfd0VtRk8tbnFCSFQzcV93MzRFWkVQZlVIOXRkeWtWNmctV1RxTm5HNzl1ZENCOUpRcHJIa2JPTTlUTG5ZVkE?oc=5"
   }
  ],
  "en_espanol": [
-  "El Ibex y Europa anticipan más caídas tras el batacazo de Wall Street y Asia",
-  "El Ibex pone en riesgo los 19.000 puntos",
-  "Los bajistas elevan la presión sobre los valores del Ibex",
-  "Bolsa e Ibex 35 hoy, en directo: El mercado cierra una semana marcada por las dudas con las tecnológicas y la inflación en EE UU",
-  "El Ibex 35 viene a la baja con mínimos en diciembre por las curvas que llegan de la IA y la Fed de Wall Street"
+  "UBS mejora su valoración de Baker Hughes tras caída y por demanda de GNL",
+  "UBS rebaja Birkenstock a Neutral y recorta el precio objetivo a 27 dólares"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "UBS mejora su valoración de Baker Hughes tras caída y por demanda de GNL",
+   "link": "https://es.investing.com/news/analyst-ratings/ubs-mejora-su-valoracion-de-baker-hughes-tras-caida-y-por-demanda-de-gnl-93CH-3962054"
+  },
+  {
+   "t": "UBS rebaja Birkenstock a Neutral y recorta el precio objetivo a 27 dólares",
+   "link": "https://es.investing.com/news/analyst-ratings/ubs-rebaja-birkenstock-a-neutral-y-recorta-el-precio-objetivo-a-27-dolares-93CH-3962083"
+  }
+ ]
 }
