@@ -1,60 +1,73 @@
 {
- "ts": "2026-12-11T07:17:30+01:00",
+ "ts": "2026-12-11T09:14:16+01:00",
  "fichas": [
-  "bonos",
-  "ia"
+  "inflacion",
+  "francia"
  ],
  "medios": 7,
  "normal": 0,
  "red": "investing",
- "titular": "Los bonos globales se disparan mientras el desplome de la IA ahuyenta a los inversores de la tecnología",
+ "titular": "La inflación de Francia en noviembre cae un 0,7% mensual y sube un 2,8% anual",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/forex-news/los-bonos-globales-se-disparan-mientras-el-desplome-de-la-ia-ahuyenta-a-los-inversores-de-la-tecnologia-3961975",
+ "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-francia-en-noviembre-cae-un-07-mensual-y-sube-un-28-anual-93CH-3962077",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Los bonos globales se disparan mientras el desplome de la IA ahuyenta a los inversores de la tecnología",
-   "link": "https://es.investing.com/news/forex-news/los-bonos-globales-se-disparan-mientras-el-desplome-de-la-ia-ahuyenta-a-los-inversores-de-la-tecnologia-3961975"
+   "t": "La inflación de Francia en noviembre cae un 0,7% mensual y sube un 2,8% anual",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-francia-en-noviembre-cae-un-07-mensual-y-sube-un-28-anual-93CH-3962077"
   },
   {
-   "o": "CoinDesk",
-   "t": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2hOQ0dNdFZoV0dEdVdvOWlyYzhBRXpFcEgzUlEzdGx4Y1RvOXUxVEFsZXFxWHZfZHhPVXlWamR6bnFqYjZXZDA1ZkxJT3VsWklzdk5uS0QyenlQN01EN3RMUzV4NzgzS3BKUmFQbXFzRlVRS3hubXg1T0tsbXVkeTZRcklxdENqLWJSVTBTbVB3cDhGdGF5eXJuaW9sVklMTmtXc3JMdUw3Qm84WjdvTkU1TFJIVmNoeFE?oc=5"
+   "o": "Invezz",
+   "t": "Why Jim Cramer thinks the Fed’s inflation fight could backfire spectacularly",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFNxY3QxUG1PQ1EzaWdzdlpTRmNqZ0JNclRHSGU3ZE1ITUJIVHBpdHdIRUkxLUtibzZlVE9XaUkzNEFNc3RFRk9vMk9IV3I0TkZ3bDhsb25XY21QUUhXNzRtUHBET1d6QkoxZERldVRKYUVJS2RjdFBDWk5nbXF2dWdNNHV6U1dGWTVhZkF3c25TVzJrWFVYbjFNUWtTbDI0QkhpaDFFZ19yQzNzMXVKTUh2c2w?oc=5"
   },
   {
-   "o": "Digg",
-   "t": "Pop Base shares Zendaya photos; pattinsonaccess posts Pattinson and Damon’s “Daddy Bond” Q&A joke",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Kbl95NUNiLXlJanNwUWRFLW54MFNwYXZSWjd1TXUwZXFDTFhJdW9vTFo1STRkVGJud1M3N3RqZWc1eF9iZGpEczhOeEtaWVlC?oc=5"
+   "o": "Bolsamania",
+   "t": "El IPC cumple las previsiones y Wall Street reacciona a la baja",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcHhkZU1zQjlSdUd0MjJuRFJOR1V4MVhsRGozMTVUMUNRNENfQ04tV2UyeGU3VVRZTzhaUldQSGFSYkZHMG03ajR1RmJ4em9ZTlc5X3VfU2cwZzF1UlpmLWRqVVRwSFowZ1BxbTdQbFo2d2tsaWtOM2lZME1nVzFyaDNEWEYwZlNfaVdBQktfazlBc09ZcGVEcHJSUFRSbXFOdk1BU3ZHTGIyeVZLbTVKOU1hNk45ZlRvTVd2VGMwWTNPTzA4cGRBUVVkRHlhUlZIS0HSAdcBQVVfeXFMT3pxMjZFTmdoZFJILUhEY0ZZYURQbjRQd3ktN211QlB6S0U2SUN0TVF0RDI5bWhkSlZGc1BPeXRxT2RtbEFfRmVHeWs3cWJWSUdPWWFUMmFhX2huOUhIZ2ptRUJKbHJidmhjNWNNdDFzVWVQenQyWGc5Ti1FbHgzSkxuanFiR3NEVjVWMl9TUUNNeXktczFJM011a0xzY3RaOURVY0RNTjNqa1VWZ1hNczVlSU5BeVZnQnhSNHgtMUtFdWZubHMzUGc5aTNSOU0wWVVWdk80S1E?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Global Unichip Prices Convertible Bond Offering; Shares Down 10%",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZDVpblpDSWFKeFJYRGJSekJsaF9Ob1ItYktsZWQ5NkoyQ0Y1NHhQNEpKQVJDdjdPZTEteFJZVkdfcWJXRUdpN1VScW5LMHFtRTY2MUdQNGF6QnNUMFU5b1dRVW4zYWNSWF9iN3gwN3FDUlRMY1VvSGh1WFZWcE44Sjc1OXdqRVpJakpqXzdWYU1wSlVKOV9UQjVxR0ZTbFJlYkJYMWFDa29hTVI4Mk9fa05oVDNSUQ?oc=5"
+   "o": "KSAT",
+   "t": "Asian shares sink after inflation report sends US stocks tumbling",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaldpQjB0NGwtRjhPdkQwcUtnaHZBRGdUXzJqXzVLeUp4Nzc5Q3JwODE4cEJMd0hCWTZyN2tIUHl4dUZBVXJWRHJrb0lRR1hFZTl6U2FYMU9QbUdmTkdCakFqTVN5RVE1YnpkN2QxZ0hmaEpxSUt1ZjBVOWlNdEpHSkdzekpNb19RRE5wUGNUbXk5c0Q1M2ozUmN6SGYtUVAtbG1iZjV6Ni1NXzQ?oc=5"
   },
   {
-   "o": "The Economic Times",
-   "t": "Japanese government bond yields fall to near six-month low as global yields decline",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlAyTVZ1VDFueldiekVWNDNTV25QRHVtejVHTmZRWHdEVXN5QUptQ29WS1JDMzg4Yk1FTkJqajdkS1BnUzFNSG5lSHpudHMyVllHU2FpUkpZVVhZbUhwX1htSTRQbzROdlNfOTBjOVhRSTJtTWhybThwMXFkaXNiYlNwRTVLVHZTVFl0cGk4YmJpdWNBRVkyNWNibU9OcmN0REZwR0R0LTRGY2twUVdtQmRLRHUycFV3MHdVQTdzaGFDVVVUM2hrREtjbmdSamVaUDF0bVJtdnMwLXNsaThSQjYzSGZuZHBQSmVUa3ZmcFVHZ9IB9wFBVV95cUxQRENac0RwYkpHUTZPVzdSTFFRbERYRFlheGJhUi1IaW1id2k2clRXV1BHTUstbEZUcFptYTFIUUFJNFRJM2tmWVg3SDdOWTB5U2xvekR5aTROSFNUWGRmZzdVSFhrWktPakR0UC1NYTJOWXhxdnFlRld4RXF5MTd3UFZTUDBWYjE1Vmw5VVE4WU5LY05ZSGkxVC15SVg0elZpeHI0a0FqOTltMzJuU2RJZzh5YzFTSDF2VHJkRXM4dl9vTk83dF9LQmFNaGtrOVptQXBLUHR1R2RBSUl6TmllU2xuQXpJUzJnTXJ4dkY5MGM4QndYXzBv?oc=5"
+   "o": "Northwest Arkansas Democrat-Gazette",
+   "t": "Inflation still at challenging levels - Northwest Arkansas Democrat-Gazette",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcWZmaE5LMU9STHZEX3ZHMk96eHA1anNXV25BNEJuNzRmMi1teThhYk9uVkNrMlIxaF9GU2M4OUN3SWlLRXJxWnIxRFJ2RmNvb0dBTERTOUxPYUE3QW1fNU1jUnZUUEFJUVVFanZkTDI5NDJMY1dOdDlPc0dNWFBmOFA0WXR3MV96?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Bolsa india, rupia, bonos, swaps y mercado interbancario a las 10:00 (hora estándar de la India)",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV3ZhaVRlM1lRUlUybHNPTGdKY0xLbW5jdmhjU0J3b3JVUnNDRUEyWUY1RzI0NlNkdTlBRXdvZ3pEX1VzZjZiNU9lWGcyOFJTZ2NBRXZDWnBYSWtkM09Pb3FqZUlyV2l5b1FWekJSSDJtSGhpRnlfY0xrMzV4TWN5MGJLWGN3THYxclFLN1BnLVNtdWw5UUhyVkZjOWx2SFdMekNjZ1dTR0U4bVE1bkZvaWM4bTFianhkQWotbl9yNktFanRJZncyUzUwanNQQ1A5U1BmV01Hd0tXZmI0LUNHZA?oc=5"
+   "o": "CNBC",
+   "t": "Inflation unlikely to return to 2% in 2027, says former Fed governor",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUl0U2N0R3p3VEo3ZVJDOTRPTnJoQXZTaE9HVjYyTHFrcTlfSVYxclhYSmpobU1neDZvUFptdG5fWkZKdlFiNGxFMFVmcmpKMDA1ZVJWRkptQWIwWDN1VVNad0VxSGNzeGo3UXB0Q0ItelpkN1oyb1c3ck95WmpJOUlfSHMwWUdTdGUxdWtYWWxFWkJmZXZMcC1abjN2S0dVQy1sLU1KbkpVSmVsUURjVDF4X0hsSktL?oc=5"
   },
   {
-   "o": "FXLeaders",
-   "t": "MSFT Stock Breaks $450 as Microsoft Dividend Yield Trails Treasury Bonds and AI Costs Rise",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMEVFYThOcF8wcERiaTZYV2dqRFQtNzkzcWwyWl82X3pYN1QxcmMwaW1OV0lnOHRFV2NLVng3ZUlBclVKUlFsU2U0ZTFEVC1WbndIS3A0RFJxYi1HTVRLZHQwOVMyRmxDS2FyVjI3REVJZFpySFdFcjlaLUJCZDNXczVSNHVYQ2ptQ2NzOEpGVW5SNnhiaGJkQ1pMWTRnUWdsbkZ2U1A5R2Yzck1KSUotbHZCUDFYbVF6X0pDcXRTamF1aDlfczhKYnRobjQ?oc=5"
+   "o": "Investing.com España",
+   "t": "La inflación en Suecia alcanza el 1,9% en noviembre, cerca del objetivo del banco central",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-suecia-alcanza-el-19-en-noviembre-cerca-del-objetivo-del-banco-central-93CH-3962057"
+  },
+  {
+   "o": "Invezz",
+   "t": "Por qué Jim Cramer cree que la lucha de la Fed contra la inflación podría volverse en su contra",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ2I4RlFScEgzeHBZY3Nlb3BIM29UU2ZZV29FZHM1dzVET2dOLURVVnRtbGxpblJycUZ2MzA4NUQ4NVNaYzg4NjNwanRtU2dhdEctcXpORWZHRl95bVdlWkU1TlgxZVF0aTZobklxOVJSRkNFUk5FLTRabkFrNkMyZmlFTko5S1BvMy02b2trYXU4bXVSWC1FN0pOakgxNUlBMEZsNmZPUzFUNWRYVmVfeC1qcDFIT0FNSVIwdl9TS1I0XzVFckhYMGVqUXpUaXN1YkhuSQ?oc=5"
+  },
+  {
+   "o": "Yahoo Finanzas",
+   "t": "Las bolsas caen por la inflación en EE.UU. y las dudas sobre el coste de la IA",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdllkcDlRN3U2LVdlUUpHajZlb3BZcFdpOHN5WHZnVGFsOU5UbXB6Z2VMSmF5dnZZRC12QVlnSEZPQkJJRldlWE51a3dWcUVRQVg0aDJEUWR3NWpMVDNodjRvYVdaMUJBLUYwbHcyamlkN1kxSkdmc3ZOc0Vja3p6NjB5SUJDSVBTaVMyYkdNbHc3S3M?oc=5"
   }
  ],
  "en_espanol": [
-  "Los bonos globales se disparan mientras el desplome de la IA ahuyenta a los inversores de la tecnología",
-  "Bolsa india, rupia, bonos, swaps y mercado interbancario a las 10:00 (hora estándar de la India)"
+  "La inflación de Francia en noviembre cae un 0,7% mensual y sube un 2,8% anual",
+  "El IPC cumple las previsiones y Wall Street reacciona a la baja",
+  "La inflación en Suecia alcanza el 1,9% en noviembre, cerca del objetivo del banco central",
+  "Por qué Jim Cramer cree que la lucha de la Fed contra la inflación podría volverse en su contra",
+  "Las bolsas caen por la inflación en EE.UU. y las dudas sobre el coste de la IA"
  ],
  "investing": [
   {
-   "t": "Los bonos globales se disparan mientras el desplome de la IA ahuyenta a los inversores de la tecnología",
-   "link": "https://es.investing.com/news/forex-news/los-bonos-globales-se-disparan-mientras-el-desplome-de-la-ia-ahuyenta-a-los-inversores-de-la-tecnologia-3961975"
+   "t": "La inflación de Francia en noviembre cae un 0,7% mensual y sube un 2,8% anual",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-de-francia-en-noviembre-cae-un-07-mensual-y-sube-un-28-anual-93CH-3962077"
   }
  ]
 }
