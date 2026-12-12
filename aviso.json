@@ -1,86 +1,64 @@
 {
- "ts": "2026-12-12T03:29:49+01:00",
+ "ts": "2026-12-12T08:39:39+01:00",
  "fichas": [
-  "fed",
-  "trump"
+  "petroleo",
+  "iran"
  ],
- "medios": 26,
+ "medios": 7,
  "normal": 0,
  "red": "investing",
- "titular": "Trump dice que respondería \"con disgusto\" si la Fed sube los tipos de interés",
+ "titular": "El petróleo cae un 6% a mínimos desde agosto al reducirse la prima de riesgo con Irán",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/world-news/trump-dice-que-responderia-con-disgusto-si-la-fed-sube-los-tipos-de-interes-3956488",
+ "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-encamina-a-perdidas-semanales-pese-a-riesgos-en-oriente-proximo-3961884",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Trump dice que respondería \"con disgusto\" si la Fed sube los tipos de interés",
-   "link": "https://es.investing.com/news/world-news/trump-dice-que-responderia-con-disgusto-si-la-fed-sube-los-tipos-de-interes-3956488"
+   "t": "El petróleo cae un 6% a mínimos desde agosto al reducirse la prima de riesgo con Irán",
+   "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-encamina-a-perdidas-semanales-pese-a-riesgos-en-oriente-proximo-3961884"
   },
   {
-   "o": "Investing.com España",
-   "t": "Bitcoin se mantiene estable en torno a los 46.000 dólares ante mejoras de cifrado y la Fed",
-   "link": "https://es.investing.com/news/cryptocurrency-news/el-rebote-del-bitcoin-se-frena-en-47000-dolares-con-mejoras-de-cifrado-y-la-fed-en-la-atencion-3956485"
+   "o": "Seeking Alpha",
+   "t": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNazVsYTFlWXM2OXM4LXEtSkVDZkJnZWpCZWR0Y2dBRGhHeXhxUjRCcHBJZWtJLUdMVGFBeHJxY3JQV3N0bVEteWdIa1lzV19ZNWdhTHhmZ3J1bm1iNVZvd3RSd3JfNHJyeGNrcFowSldlWGw1QkdCNDQzalAzWldrdHRBcUk3ZlAtSkg1TFdObTBIeExFT1JvbWNoYW9QcWNsX01vaWIyOHFubEJNMzFBcDlmd3hKRzRMMzA3T3pFMEFKbGxSSV94SzM3RGQ?oc=5"
   },
   {
-   "o": "Bioengineer.org",
-   "t": "Real-food training improved short-term swallowing scores in enterally fed dysphagic stroke inpatients",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2FzN242Wk1CZkNOeHlxSURTbTdBeUJabWk0MUF6NDFweXRkSWdRRjJvZmYxN0JUWXZzOW90dmhjbDZWOVFYd3MxN1JhSG9YajUwRjBISDN3a2RKejZiOG9xT0pPNFVhRFBkSEJrWm1FWXpvV3otM0NTd1J6aUZxRzhub18xWGI4RjNQUG5kRzhBbkpjUTRhZ2lqNmc3RVlJX1FkcV9NNlZEOXJoVlAzRzlUYkV4LVdGSC1XazhzaW5WZnV1?oc=5"
+   "o": "Jackson Hole News&Guide",
+   "t": "Wall Street halts global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcWVOcDRxUV8zdTV2VUdNeEl6ejdtbXJHQ3hBbGxtemF0N1hySmk5cVdRLWVoMWtuekF4TTdaVnV2WUdCNVJzMUZJelRnU3U2dHJEcWRLSldQb0p1ZWNWdE5jNE1kUEZpNGM2NkpPLU1nRHlNZ3phYUxvZEtCazlBdUtSdUdJYkhTTnNjcDZFaGg5ZGJQVlN0RC1QSHlxVDNuNXZGWEpDZ1JZYUNfSWFRZUNVTEJSbnZPalF4S0Y3WlppanlVQUlZeHJRb213ODkyRGxGb0tYS2R1emt2OWpLYzBURHZpWFBUMllOekN1VHNiSnpCZXgzUUFJcXNnUWdTblpobm5vMGp6UEZmc1J5alZBc0hpamQzY1NN?oc=5"
   },
   {
-   "o": "Crypto Briefing",
-   "t": "NY Fed to restart reserve management purchases",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MMHF4Q0hDTkFGTmJhdVVnZmlTLUxBUnNtRkQ4YUtUOG1HUW4yaWwzZFREZmMyLXoxX2FpY3VodXAyX2ZCT3FkcGVYZFk4amJ3VDhZU3RjUFYxaDBSeEFpVGR0cnpTOG01N1JoeXBaVlRCVERMUlJHRlRIZWRIOEk?oc=5"
+   "o": "Seeking Alpha",
+   "t": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaks1UnA4QS12SUh1SDhUdDBpV1YyWGZhOTNnNWFFcmk3MVRwdTBKM1VGdXlCaFVYMVh1dTg2VFk0SFJkZmhfUGpWcE1YM3ZySXl0Zmxma0hOeENrWXdDcVdVR25SY0hHNV9TS2RXNlAxM0ZfaDQyMkpvT1NKT05DWmpURGVwcTRFM0JfbHQtTkllbmRoOEMxLUZBRnBERlFsVEVv?oc=5"
   },
   {
-   "o": "WHTC",
-   "t": "Fed’s Waller says he read email on rate demands from Trump, and “deleted it”",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEV3VTlFemFMUlFrM0w2b3lOb1VOa0JHN1ZoRUdpbmwzdEZJUkNnYXBONVA2QnNRbzFBdk1ySHZkV0N6OFV3YjQzaldVeU1fUW9HNm12WUVBS3BhUzVSRjZkNjVhNFAzc1dwRVhJLUhaOUM5WW5LSzE1djR0Y0hWeUNVQXBzWHJuOVZNWlp3TEJFa3hMSUg2S3FyeWVlX2dhd0pJ?oc=5"
+   "o": "TelegraphHerald.com",
+   "t": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTlE4SkhxTHpYUG5EU0xQcEpQd2RFS05PQkFSclhnb0s1Rk0wTXpaeGlRY2d1QnlWZ2R0MUwxSVlVQmt2YWlHM2ZMYjlqa3FQNnJRUk1oMUhTcGdIa2FmS3dQUkZSTnhCelFQM29ucGE5TUg5RDExbGJlV0hfRGktRGpIcTBoQnk3VE1sOGR3dWxBT1Y2YXFWZjVUTQ?oc=5"
   },
   {
-   "o": "Breitbart",
-   "t": "Breitbart Business Digest: Stocks Fall Down Warsh’s Jackson Hole",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFlMc0Ywcmh2SnFZN2RnQmhnTEJ3cWZReWF5WnlCa1pYaGdXWFQzNi00a2tNSVZpUFJvejJ2bmFHWkJvMkVxTzU0Q3I0QXdYVWpYck5qSGN2SGRSdlBocE5aTDNiN05jOTVmS0RDNElBN25fLXd3QnVkY3hQS21mbk9mdGs2YVBZUEZBNDdNVWp3QWl2TGZKUEZQT1NNQWR5bGZUSkZOa1lqejk0?oc=5"
+   "o": "MarketBeat",
+   "t": "Northern Oil and Gas (NYSE:NOG) Stock Bumped Down to Buy by Wall Street Zen",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWnRCT1hRX05TNmVwQjIwdnhobmtDX0VqV1JialpnaV9oMmZWOVA1ckNhRWNPMDVLbGxmRHl1QzliVmtlMDloTUk5ckoySEJNbUJveHVmRlZVcXBtZm1jMEV4Q3YycTBhWGVZTTQ2dDVRZDNkTFNrQ2tTVGswalZiZmk1YzhFWXZzaGpsYy1ZR2k4bng1UERfQlhTQ09aRGZXclNFSXdZNVFJdXE3ZnlNSS1zWUhOYkFnWE1KTHZPNnZyUFhUYlFUT3Z4eGZ2R083?oc=5"
   },
   {
-   "o": "Observer Voice",
-   "t": "Gold Prices Decline Following US Fed Rate Hike, Sparking Investor Interest and Jeweller Restocking Amid World Gold Council Caution",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYUJyV1o3eXB3cXRsLWRCZ05TZnJKODlncjEza29Ub2s1czM4c2dRX3NuUXdSRGI0cGNNUzFYSnQ4eDYxOGpEYWJ6aENwVGNmY2JlaXU1TzF3UmRWdW1zSXhsQWE0RWlZWDJfVzlnc1h5ei0wSTFRbEtUMzVqREh3RVJ0M1ktd0daMDg2V3RvaXR0RWliNTN6T2FQdUlKcFZySE1NcWpVUUpVUkEtSGhuRGR1ZXp5RTlORy0tQ0pyV2h0Y01SM09yMkdNbHFuVkxvTWNzNWRjNC1tTlExNUNBcTFwQzFhRHBoUVg1YjJWdWdhQjJSSWc?oc=5"
+   "o": "Dailyhunt",
+   "t": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZzJTNmZ5bGZnakd2MXVabUxLSVVuTUVXanYtVVFRc1VrdWswLVI2b2t2Q0VnWTl6N3V6UXFTUUg4bF95c2pUeWdpX2JjNW44NWJxODhxcnhjdEVZbTFGZW15eU9uMkdLSTNsOTlTY2lNSHhBaUktcDhoT1lzd2phLUtJQ3VGU05iM19WM0dsbGdmbmxDTXZ5VmRqazFMSmlXXzNXcFNTR016QjhIa1l2UGZhRTdOanV2M0g3NUJmSVNWcktsZUtMM1ZoRUhtcm56SjBkRjRZUGJYYW9pdU1fRnNwa3VGdENJLTZHRFh3?oc=5"
   },
   {
-   "o": "Cadena Politica",
-   "t": "FED eleva tasas de interés a 4.25% y mantiene presión contra la inflación",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc2l4T3lINC1CZ0lvV3czeTFyS0ZQSXpSbzV1b1B6dTNROWdXTEw5WkJpS1p6OWZKT0VaZnVRNDVNa3hVV0lmS3BDVDZKSG93VXUwQ2RySVZGMFI3NWd1ZlZoTWFRN09TQ0RxWkRvLW14aDdOVDdsbWFMMzBvdVZSR3pUYlotcXZZaVpYZDRQU3NvaXdHOUFZYTIyQUkzVmRCMUhIS0NyS2lLUWc4SDBueA?oc=5"
-  },
-  {
-   "o": "The Business Times",
-   "t": "Fed restarts reserve management buying with eye on year-end",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1B4Q1ZMXzNJT1VIRlduMVVIampmWU5LNmJVckgyWklaczNIcFQ5dDl6Nk93VGRqM3NRbnBfcFdXZ1JMYkVDakwtTE1IUUJQMGdEUzBIOXRHWEFNT1l3bG1kSzhheWNTVzBHcXg3WWRuMXNOWWpsY0VGcDVkZ3ZoSWNOWEQwZGtUM0RWUE43ZlBWMlF6SWZxRGRRM0dCVGdodWFJSw?oc=5"
-  },
-  {
-   "o": "Investing.com Nigeria",
-   "t": "Fed’s Cook says financial system remains resilient amid volatility By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSk9UUjhFUG96Zi1MV0luMEIxMXR0R0Fkb3dvWjg4RjBSc2Zhd1RvQ09BNkQ3WW5PZGNiZm94eEdqOFFaY052NndqZkNOSmtLOEtrQkU3VTA3dE5qRmZkR0x1NE1Cb28tR0diOFJULWRCOVFSYU1jem9ZSlRMOHdWZFRkVnZZY3M2a2JINDZVTE9NcWc0T0dHcFdrbDNfVnRwM2VuNGx6dy1ta0QzX0FvbjYzZlh4M0k?oc=5"
-  },
-  {
-   "o": "BigGo Finance",
-   "t": "Fed's Quarter-Point Rate Hike Set as Waller Says Dot Plot Already Delivers Ample Hawkish Signal",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wZFdCSnpDOGFHTGN0U1pVRFhqTWpSMkdJRUdkYmd2TktpSThCRzh2Zm45RFg1WWFuS0tENm5TS25FbERGUkFXekFLdjVac2h3dkhtSklfbFB4N05vRmxxdEZacnpkZXYtVVQ1UXFhZ2U0NEF0WVE?oc=5"
-  },
-  {
-   "o": "WSTM",
-   "t": "Fed's future unclear as Cook fight rages on",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORDJ2NW83Um4zdkNDVEw5alQxaHZBSUZjNDF1bS1FSDQ3cHcwMm10MEF5Q0xnM0dKcnhSdlpfTEVGU3A0TWN1dVU1WFhaUjJzWEM0eEFCbnFHTENqYU5lSjYxVER0cUZLWjhzSTVoM0Q3SjRlX285bi1yR290bEpYdVdaRWVzdHBRZXNVaVpubF9ZNEpsTUVIblpjcW5WTVRkNHZMTmhZVVdwQ0JISU9RRXZzQTBLXzR2U05oa0RiWExILTBKRzNCNVZyN0tWdjJpWDhEZjdtWmtsVUpGR3BWX3JDWFBtSk85WEduSmRpT2ZQMGt3WW9BWmNuTUE?oc=5"
+   "o": "Decatur Daily",
+   "t": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORWhVZ1MzWDVuVG1fUXJSS2ZIeE52NUJhcGxkQm80cmlVd2lickxMZEl6Mmw3NHRpYjY0d3BKaUVacXBnRTVrYkZSUTBQNjFoc2Y1VlQ3bXBZWXliRTczdU1OQVJNTm84eFZTbFZzelhIbWJ3WlhJQjhnZWY2OVo4aVdaekJaWUNmXzVwblUxTmNIRkNvc0VLMXRYbVVaS2RnRWoyYl9nakN2Sk1LNGpZU0pEbUlwSE9KM3BsV1dSdTlqcTM0WGowLXBLMmN3TDNJUEQ2R1VkWlNtNzR2SV9OUkUwaUFtLUM3T1Z5eEZob3pSaWdIS2E3bFZZcWpVQQ?oc=5"
   }
  ],
  "en_espanol": [
-  "Trump dice que respondería \"con disgusto\" si la Fed sube los tipos de interés",
-  "Bitcoin se mantiene estable en torno a los 46.000 dólares ante mejoras de cifrado y la Fed",
-  "FED eleva tasas de interés a 4.25% y mantiene presión contra la inflación"
+  "El petróleo cae un 6% a mínimos desde agosto al reducirse la prima de riesgo con Irán"
  ],
  "investing": [
   {
-   "t": "Trump dice que respondería \"con disgusto\" si la Fed sube los tipos de interés",
-   "link": "https://es.investing.com/news/world-news/trump-dice-que-responderia-con-disgusto-si-la-fed-sube-los-tipos-de-interes-3956488"
+   "t": "El petróleo cae un 6% a mínimos desde agosto al reducirse la prima de riesgo con Irán",
+   "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-encamina-a-perdidas-semanales-pese-a-riesgos-en-oriente-proximo-3961884"
   }
  ]
 }
