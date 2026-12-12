@@ -1,81 +1,86 @@
 {
- "ts": "2026-12-11T10:37:05+01:00",
+ "ts": "2026-12-12T03:29:49+01:00",
  "fichas": [
-  "spacex",
-  "musk",
-  "tesla"
+  "fed",
+  "trump"
  ],
- "medios": 18,
- "normal": 1.0,
- "titular": "Why Elon Musk's SpaceX and Tesla merger made no sense",
- "medio": "MoneyWeek",
- "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1Z2dS13YnVTdmpZZG54d09sRFdRbWhsSkJyU0pzV3FlRjVYUlh6TEtLbl9LMjRQZnJBRm5uVEQwaTNJUlNzYzBJeTB3a1Q1TzJKRUJwTV9CYlQtTm5keV9MdV95bjlHTHhuTUVYbGNLYmwtNDd1Q0VsV0hIR1l0bmg1RjZDSVMyd1NEZ3U1NkFlNHI5Qm93VEJHT3dsQkE?oc=5",
+ "medios": 26,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Trump dice que respondería \"con disgusto\" si la Fed sube los tipos de interés",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/world-news/trump-dice-que-responderia-con-disgusto-si-la-fed-sube-los-tipos-de-interes-3956488",
  "titulares": [
   {
-   "o": "FourWeekMBA",
-   "t": "Saudi PIF Ranks SpaceX 1st of 4 Stocks; EA Drops Off Its 13F",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbll2S0VTUEhGektJQUJBY2RQSmdnZHhZMG5QdWsxVGRmRGJadXFZVEVvbUt4YUcxZjRoTlhoYXNkbkJQSV90d2g3MWttVkhldy1XdmdnaUd4TzdIczhRUTRzcjVoVTlDYnh3SFFra0VWSHhmQTdmenhtQVNhbEpnSm02T2U0SU8zSE5paGxwS2c?oc=5"
+   "o": "Investing.com España",
+   "t": "Trump dice que respondería \"con disgusto\" si la Fed sube los tipos de interés",
+   "link": "https://es.investing.com/news/world-news/trump-dice-que-responderia-con-disgusto-si-la-fed-sube-los-tipos-de-interes-3956488"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Iceye and Nokia to test European alternative to SpaceX next year - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMDVSbDM2MDVxam44SWo4d0JiczQyVmZ0bzdwc2tud0xQdmJQcGt6S3l2Tk91OEhKMC1qZU5XQWxPOUV2NkNKdk1iQlRIdmxEZEE3eFhyc0JxM29QUElqSlZpYkJDcmFEZjVTQ0FiU055dTI1bjQ4WXhvdnQ2enVJZlA5OExTZ1JnLVJBVl84NkNic1A5TGRONHJZcVc5Z1k5eThUcW5ZZm9CQnpBa01KZk5uZW9sMThXVDJTWElwcFhiME0?oc=5"
+   "o": "Investing.com España",
+   "t": "Bitcoin se mantiene estable en torno a los 46.000 dólares ante mejoras de cifrado y la Fed",
+   "link": "https://es.investing.com/news/cryptocurrency-news/el-rebote-del-bitcoin-se-frena-en-47000-dolares-con-mejoras-de-cifrado-y-la-fed-en-la-atencion-3956485"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Iceye y Nokia probarán el próximo año una alternativa europea a SpaceX - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdkVsd3lsZThnZUhIT3Qza2FJVUdwbTNpZWFzaUhxRkdiNHdyUFNOYmlEQ0I3bTVOOFdBaExIRTV4bWczMkRUeEZGeTNoV05RZlV3Ym51aloyVF9IdlJzb3FUc3pXTWFLUDZhOXlESmN2dklRSkl4bi1qd1ZjOTcwMXpNQmQ1ZmVqYVZpaWM2czNBamlMQ2N4bXpUVGtBVFl6MHZQRE5IcElmNTJRYnI3TExyamxfOXJ1WW8wSHRYbE4tc3NWcV96SjNCbzZRNmc?oc=5"
+   "o": "Bioengineer.org",
+   "t": "Real-food training improved short-term swallowing scores in enterally fed dysphagic stroke inpatients",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2FzN242Wk1CZkNOeHlxSURTbTdBeUJabWk0MUF6NDFweXRkSWdRRjJvZmYxN0JUWXZzOW90dmhjbDZWOVFYd3MxN1JhSG9YajUwRjBISDN3a2RKejZiOG9xT0pPNFVhRFBkSEJrWm1FWXpvV3otM0NTd1J6aUZxRzhub18xWGI4RjNQUG5kRzhBbkpjUTRhZ2lqNmc3RVlJX1FkcV9NNlZEOXJoVlAzRzlUYkV4LVdGSC1XazhzaW5WZnV1?oc=5"
   },
   {
-   "o": "NAI500",
-   "t": "Musk’s Two Major Companies Terminate Merger, SpaceX Emerges as the Better Buy",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSXJiUGFrZHZhRU80VTROYjV6TWx2TkNmRVlXTmNOUWZFeHJ3YmlQVkxqTnVROE5oTFhGZXBqMEtGUC1xWjNUY0xaanZ2eGtwRHF5Vi1Kd2l0WU1UWEJDZlFobldJbG5IeUlKVXRUelRoNkFfUFFKZWhRaVBwZzJXZkJza3BjdEZodkpzWHctX3dUcC1iTnN1d2xzNW9zUjFvTkRsaHdWMUhCeTNE?oc=5"
+   "o": "Crypto Briefing",
+   "t": "NY Fed to restart reserve management purchases",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MMHF4Q0hDTkFGTmJhdVVnZmlTLUxBUnNtRkQ4YUtUOG1HUW4yaWwzZFREZmMyLXoxX2FpY3VodXAyX2ZCT3FkcGVYZFk4amJ3VDhZU3RjUFYxaDBSeEFpVGR0cnpTOG01N1JoeXBaVlRCVERMUlJHRlRIZWRIOEk?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "AT&T CEO Signals Openness to Elon Musk’s Starlink as SpaceX Takes Aim at Wireless Giants — Says He Wants",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObDVKOExMUnNrUGxXdEJBeTk1emwxTk4zWVNGUlZaMnpPbGpLVjQ3RjhIRGtjMXdKSC04U1hBaE1IeHFpZVNZSmIxVXVaUVVpcDUyRGluRFRWVThzdXE0V0NLMGZvQkxmSURQUTJzZkUySXFUb05HVHQ2Mm1iVG9LWWZnbkxQQjVHSGxCY0IzMmh2cm5Hc3VzUlBYYkhhVDc1ZUxiWkptNVFrdDVGUVphc05PY0t1V2NDQkk3d1l2MWlrZS1sSFFfcVZ2Mnl6NkNOcGJNWmdIUG9wcm5vRnc1Z1A0TzUtUWhOUUdFeG8zOWJId1dpWUtMTEE4bEx4VE9VMkcyZFJab0N5LXRQSXhGcXZrZnJVWVBSN1RUaGhwZ2pwS1poMTIwLXJ3?oc=5"
+   "o": "WHTC",
+   "t": "Fed’s Waller says he read email on rate demands from Trump, and “deleted it”",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEV3VTlFemFMUlFrM0w2b3lOb1VOa0JHN1ZoRUdpbmwzdEZJUkNnYXBONVA2QnNRbzFBdk1ySHZkV0N6OFV3YjQzaldVeU1fUW9HNm12WUVBS3BhUzVSRjZkNjVhNFAzc1dwRVhJLUhaOUM5WW5LSzE1djR0Y0hWeUNVQXBzWHJuOVZNWlp3TEJFa3hMSUg2S3FyeWVlX2dhd0pJ?oc=5"
   },
   {
-   "o": "WDEZ",
-   "t": "Finland’s ICEYE accelerates push for European alternative to Musk’s SpaceX",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdzZZSVBDdF9ZTXdTbEs5LXFRUFdFUGVKZWVGWklNa19aSExEN09WUzA5SFhQNWVoMGJRYUhyT3RKSXlUdHNXblUxa3ltWVlLc08zYXlCbGxDSWhNQVJna1dIdGhlRUVFS3lzWjl3bENwdk1uZHg1VlpmQUJ3akN5djhUM3NKTGxUZ0QzaTJsSy1yWjdzMEpZcm9pY3BMWHQ4dEVJ?oc=5"
+   "o": "Breitbart",
+   "t": "Breitbart Business Digest: Stocks Fall Down Warsh’s Jackson Hole",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFlMc0Ywcmh2SnFZN2RnQmhnTEJ3cWZReWF5WnlCa1pYaGdXWFQzNi00a2tNSVZpUFJvejJ2bmFHWkJvMkVxTzU0Q3I0QXdYVWpYck5qSGN2SGRSdlBocE5aTDNiN05jOTVmS0RDNElBN25fLXd3QnVkY3hQS21mbk9mdGs2YVBZUEZBNDdNVWp3QWl2TGZKUEZQT1NNQWR5bGZUSkZOa1lqejk0?oc=5"
   },
   {
-   "o": "Reuters",
-   "t": "Finland's ICEYE accelerates push for European alternative to Musk's SpaceX",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUY1R0h6THpOMnNoTEtfVnlCdWhGX2o2eFVpdjRkUFozZ1ZKZEFRWElKTF9kVTNVbEFVMGMwRDZyWklsSWdZdzFucjRYanZFOG1INmZKX3JfUGlPQ1RPY1l4d3NucWk4Mzk2SzFlMG54QjREQzZqMWtfTGF2bXJqdjBIUmVMeGw1ZTRGdERvY2p3c3lVNkJjU2UzemkxNFNhdjRlVVozaC0tRnJGZ3c?oc=5"
+   "o": "Observer Voice",
+   "t": "Gold Prices Decline Following US Fed Rate Hike, Sparking Investor Interest and Jeweller Restocking Amid World Gold Council Caution",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYUJyV1o3eXB3cXRsLWRCZ05TZnJKODlncjEza29Ub2s1czM4c2dRX3NuUXdSRGI0cGNNUzFYSnQ4eDYxOGpEYWJ6aENwVGNmY2JlaXU1TzF3UmRWdW1zSXhsQWE0RWlZWDJfVzlnc1h5ei0wSTFRbEtUMzVqREh3RVJ0M1ktd0daMDg2V3RvaXR0RWliNTN6T2FQdUlKcFZySE1NcWpVUUpVUkEtSGhuRGR1ZXp5RTlORy0tQ0pyV2h0Y01SM09yMkdNbHFuVkxvTWNzNWRjNC1tTlExNUNBcTFwQzFhRHBoUVg1YjJWdWdhQjJSSWc?oc=5"
+  },
+  {
+   "o": "Cadena Politica",
+   "t": "FED eleva tasas de interés a 4.25% y mantiene presión contra la inflación",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc2l4T3lINC1CZ0lvV3czeTFyS0ZQSXpSbzV1b1B6dTNROWdXTEw5WkJpS1p6OWZKT0VaZnVRNDVNa3hVV0lmS3BDVDZKSG93VXUwQ2RySVZGMFI3NWd1ZlZoTWFRN09TQ0RxWkRvLW14aDdOVDdsbWFMMzBvdVZSR3pUYlotcXZZaVpYZDRQU3NvaXdHOUFZYTIyQUkzVmRCMUhIS0NyS2lLUWc4SDBueA?oc=5"
+  },
+  {
+   "o": "The Business Times",
+   "t": "Fed restarts reserve management buying with eye on year-end",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV1B4Q1ZMXzNJT1VIRlduMVVIampmWU5LNmJVckgyWklaczNIcFQ5dDl6Nk93VGRqM3NRbnBfcFdXZ1JMYkVDakwtTE1IUUJQMGdEUzBIOXRHWEFNT1l3bG1kSzhheWNTVzBHcXg3WWRuMXNOWWpsY0VGcDVkZ3ZoSWNOWEQwZGtUM0RWUE43ZlBWMlF6SWZxRGRRM0dCVGdodWFJSw?oc=5"
+  },
+  {
+   "o": "Investing.com Nigeria",
+   "t": "Fed’s Cook says financial system remains resilient amid volatility By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSk9UUjhFUG96Zi1MV0luMEIxMXR0R0Fkb3dvWjg4RjBSc2Zhd1RvQ09BNkQ3WW5PZGNiZm94eEdqOFFaY052NndqZkNOSmtLOEtrQkU3VTA3dE5qRmZkR0x1NE1Cb28tR0diOFJULWRCOVFSYU1jem9ZSlRMOHdWZFRkVnZZY3M2a2JINDZVTE9NcWc0T0dHcFdrbDNfVnRwM2VuNGx6dy1ta0QzX0FvbjYzZlh4M0k?oc=5"
   },
   {
    "o": "BigGo Finance",
-   "t": "Tesla Shares Slip Below $350 Pivot, Sit Inches Above $337 Bollinger Floor as SpaceX Deal Hopes Fade",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmNE1kWUtfNmg3WlZoSEdESmhyU25FTFlEX291QzJGM3Y4TGNBQlp2cGVrUy1PTXA0YUpOTHI3WG1PakJFMXNnYU5DelFYT0FMalRfUy1TeEg4TnIyNDYxR0JzUC05UmdjRTltNUJ0eDNvZlRfb0E?oc=5"
+   "t": "Fed's Quarter-Point Rate Hike Set as Waller Says Dot Plot Already Delivers Ample Hawkish Signal",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wZFdCSnpDOGFHTGN0U1pVRFhqTWpSMkdJRUdkYmd2TktpSThCRzh2Zm45RFg1WWFuS0tENm5TS25FbERGUkFXekFLdjVac2h3dkhtSklfbFB4N05vRmxxdEZacnpkZXYtVVQ1UXFhZ2U0NEF0WVE?oc=5"
   },
   {
-   "o": "شبكة تواصل الإخبارية",
-   "t": "Finland’s ICEYE accelerates push for European alternative to Musk’s SpaceX",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xa3pCZUI2dUJ1WkZZbXd3ZzNWZEh1amFSYmpxa3RWYjBldVh2dDIwUUFNdnJCRnVwMDcza1BoX05OakdGVHA0MlEtV0c1NWRidG5V?oc=5"
-  },
-  {
-   "o": "Diario Constitucional",
-   "t": "The New York Times demanda a filial de SpaceX por uso no autorizado de artículos para entrenar inteligencia artificial",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYmoxWXpZc1VXUEFXd0FaWkVpR2IwSEF2ajZWTUVsTkJKbG5Sa3BfeXM0cGdnYXNOVkhhdjVtd1E1NzVtRkZXZHdtSF9ISlFYV0p0RnhJZFJqN1UwNEgyeEhFYzVOSEtGSXdtczVUVGhwZmF4eGdHal8wd2RTMF9nSF8yanZYS3BKQ1k4djROSUZIZ01ZajhpUWxWbmlPZjF0WC01NTRmQm5VNGJ0SGVkTU1hUXFRVUUxa1VuTldtQWFzNkVpZjFPOGdSb3J1a1ZYSldWLUFlcFYxZ0RUTkZFRVB1UHd6OGg2Nm8w?oc=5"
-  },
-  {
-   "o": "Green Street News",
-   "t": "Asset-backed bond buyers pass on massive SpaceX GPU-lease debt deal",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXFpSkY4QnI1X2c4UWxZUDdMQS1YVHlBdkhxUTlYM09YSjZaQl95eGtQYmY4WGIzUloxOVNYZ3gtNWN6WXdiZ3NZdzN5SE1PanF5VmVFX2dOMGZtajZicFlNN01hajBTY1NFUXl2dm4tdkpvbWZJdVlMTG1OX3gxU0VfZmNPWU8yV3ZCUHZ1Q3E0a0xzTktjbUlqaHpZN256RTV5bDllRQ?oc=5"
-  },
-  {
-   "o": "XTB.com",
-   "t": "Las acciones de SpaceX cierran la semana en postivo a pesar de las caídas en las tecnológicas",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRTRITlVxZlNOemhjdFE2QnBWcjdJRzRtWU5EWm1ybjlnY0pEZGlOcjMzdTVzQmpXeUJrOGdVNlIxTFdhYTg1MlpDb2NycERkSDNXc2xjMktnVU82TV9QbXNMdXlEelhXcUFIWFV2cEVPOVV4ZjgyOFNpRDlmY2FEc2gxZU9DN0F0MkpBem4wVkJIUnpzeXZSX1lrWElMWS1HbW1ITmw1Z0J2My1EM1FObXBiTWJxUFRINjNkdjduMW55bExaWXItTGgxb0ZJcHpoNXc?oc=5"
+   "o": "WSTM",
+   "t": "Fed's future unclear as Cook fight rages on",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORDJ2NW83Um4zdkNDVEw5alQxaHZBSUZjNDF1bS1FSDQ3cHcwMm10MEF5Q0xnM0dKcnhSdlpfTEVGU3A0TWN1dVU1WFhaUjJzWEM0eEFCbnFHTENqYU5lSjYxVER0cUZLWjhzSTVoM0Q3SjRlX285bi1yR290bEpYdVdaRWVzdHBRZXNVaVpubF9ZNEpsTUVIblpjcW5WTVRkNHZMTmhZVVdwQ0JISU9RRXZzQTBLXzR2U05oa0RiWExILTBKRzNCNVZyN0tWdjJpWDhEZjdtWmtsVUpGR3BWX3JDWFBtSk85WEduSmRpT2ZQMGt3WW9BWmNuTUE?oc=5"
   }
  ],
  "en_espanol": [
-  "Iceye y Nokia probarán el próximo año una alternativa europea a SpaceX - Reuters",
-  "The New York Times demanda a filial de SpaceX por uso no autorizado de artículos para entrenar inteligencia artificial",
-  "Las acciones de SpaceX cierran la semana en postivo a pesar de las caídas en las tecnológicas"
+  "Trump dice que respondería \"con disgusto\" si la Fed sube los tipos de interés",
+  "Bitcoin se mantiene estable en torno a los 46.000 dólares ante mejoras de cifrado y la Fed",
+  "FED eleva tasas de interés a 4.25% y mantiene presión contra la inflación"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Trump dice que respondería \"con disgusto\" si la Fed sube los tipos de interés",
+   "link": "https://es.investing.com/news/world-news/trump-dice-que-responderia-con-disgusto-si-la-fed-sube-los-tipos-de-interes-3956488"
+  }
+ ]
 }
