@@ -1,81 +1,76 @@
 {
- "ts": "2026-12-13T11:52:38+01:00",
+ "ts": "2026-12-13T18:58:11+01:00",
  "fichas": [
-  "bce"
+  "fed",
+  "persists",
+  "hikes",
+  "more"
  ],
- "medios": 12,
- "normal": 0.5,
- "titular": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
- "medio": "Europa Press",
- "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1dnSmRCM3p5Y3U2a1poUXhsZ3BkN2diakVpN3NUQ2ExbWNkWV9KeUNxVHdWRU1CUDZnNWtoenNuRDdUYzM2cndnQllpdTJVS3NsVTc1aFlUd1VSdUhRcjJfdWI1cnl3NDVObDdEZTNRZG1mdGhVNlJCaE1vLTkyNG1qd0tRb1ExNXlXSkZuT25UbExmbEhGeF80MGNKWEtaajE5V2ctOVhNRHBwYVROMW9pYjdzeEYwVC15R0NJbHNzLWNTYlptaE9Fd1VEdkZUa3pj?oc=5",
+ "medios": 11,
+ "normal": 2.7,
+ "titular": "Fed Officials Signal More Rate Hikes as Inflation Persists",
+ "medio": "Limapagi",
+ "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZnZkN3pUS3BudEFZT3BEaGpBOHdLSDU3T2JoRHd1M3pQcTltQ3RWT3FVcGg4SktyYk5jeVNUU0NlanRPXzQxWEs2R3N1a0hVZjVzZ0xXLUgyU2NxNVRscVBjVzZVX05EOVJ6MWN3?oc=5",
  "titulares": [
   {
-   "o": "EU Today",
-   "t": "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DNVNHeVY0dGduTG1uUmFVY1UxcEtyZ21wR2JuUk0zSlFhRFpYbHQwc1ZwZXV0M19BMzNPeXE1N18tUHhSRzJSUmU2OFBBbVZMeFdGVndXM0VwamVGY3pWdVJITmJDaWNZNkRHeG1lTGdmUGZt?oc=5"
+   "o": "www.tokenpost.com",
+   "t": "Cramer Says Warsh’s Fed Stance Changes How Investors Position Stocks",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rQjJzTEVFRFpQYVVzb184amJ1ZHpLcVFZbUVJN2Foc0ltTWF0dU1JX2M0Qm9XZnNJb09veEdVMGsxalJ0MEtvZThMUjg3bmdRQm9tMnNQVDQ?oc=5"
   },
   {
-   "o": "FinanceFeeds",
-   "t": "Silver Price Week Ahead: 5.5% Lower After Fed Hike, With the ECB on Thursday",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkpmeXhlOThyNUl2TTg2TWpTSngzTE9fN19tOXZMOEtsVU4yUGh6OW80Z3hScGlGYkhNR09HSWZsczdiOWgzUDc4TEkzUDBSNk9McmdzaWo0QWQ1SU81SHgyMUpPSjNFZW5aUHVDZmROUE02ei1Bbzh2VGRBRUNqZmMxenFFRzFTbjEwcjlhWVBXZnN5djRGLTk5a2t0dnJK?oc=5"
+   "o": "The Cryptonomist",
+   "t": "Federal Reserve Bull Market Risk Rises With Earnings Slowdown",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlbDVRNTRrRUplbGw5SVFPTWNXY3VEUnNKcjdiSlM3LVZoRDZkakZ6aXJseHZjVEVTZVVacGlHbEhVTmswN1piOGNmbmRMVXo5NGpaYnhxM3RZbngzcmhCMWQxV2Y4d0ZvRUNnTWwwVDJpa055Y0d3TzlKSQ?oc=5"
   },
   {
-   "o": "Daily Sabah",
-   "t": "ECB set to close year with another rate hike amid higher inflation",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHd0VkRUbWluVFJBbVEwcE10aGZyNWRseU9rdzdzZUdUVDZ0c1owR0RVUVhUWF83VnpqRWxfQkNKNHV6MXkteTgwN3d3Vjc5Y2dRVmZmQ29INmk0VHVCdHFZRjJFUXhaWjR4WlVzOWhRcm5ZOTB6OTFRNEF2Q25ua05NYy1Sbm10UFpXMWV5OUF6VkxNUmpIMHZxLXpyeUtDclZ3UkNoMHB6V3Mtc2dv?oc=5"
+   "o": "We Got This Covered",
+   "t": "What happened to Natalie Harp's email to Federal Reserve to stop interest rate hike?",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVlZUS0k1TjgxYk9NVUgzSnZQZXRsWnRaNUF6WndFSjhsbE9QUmZ0WHJyS1BoSTU1TExvamY2TGdFOU5MSDhQTkdUXzlRRW9MNXI4c24teW9icGxmUjVyOUZKS1dyR3paQWVjUU5OV3JjUWVWUDNGOGJ6Qk9pd0lmUGhZVl9kLUoxSXdZQi1lcWJqaHdHbWJMbWZVZzB4UEFFSk9pUEE1aVg4S3pPU0l1NU0yZFNYSGNZVU10c3VxV0tEdzJ4N3RDdGxZVDd3c2JLeVdUeVlsa0EtVThRVlJ6NHk3QmFfRm14LWdDVV9ZeVJqMTFxVE00OWhzWU8?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1dnSmRCM3p5Y3U2a1poUXhsZ3BkN2diakVpN3NUQ2ExbWNkWV9KeUNxVHdWRU1CUDZnNWtoenNuRDdUYzM2cndnQllpdTJVS3NsVTc1aFlUd1VSdUhRcjJfdWI1cnl3NDVObDdEZTNRZG1mdGhVNlJCaE1vLTkyNG1qd0tRb1ExNXlXSkZuT25UbExmbEhGeF80MGNKWEtaajE5V2ctOVhNRHBwYVROMW9pYjdzeEYwVC15R0NJbHNzLWNTYlptaE9Fd1VEdkZUa3pj?oc=5"
+   "o": "Limapagi",
+   "t": "Fed Officials Signal More Rate Hikes as Inflation Persists",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZnZkN3pUS3BudEFZT3BEaGpBOHdLSDU3T2JoRHd1M3pQcTltQ3RWT3FVcGg4SktyYk5jeVNUU0NlanRPXzQxWEs2R3N1a0hVZjVzZ0xXLUgyU2NxNVRscVBjVzZVX05EOVJ6MWN3?oc=5"
   },
   {
-   "o": "Demócrata",
-   "t": "El BCE elevará el tipo de depósito al 2,75% este jueves, según el consenso de analistas",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS19ocXJlYXJibnpvY1JrcTJ2UmI4U1VTNjRValdVTVc1SmhDS1NPTUJKTVF3WjBSZmxqVjlpV3NDcUxJcmEzbUI3TVEyazV3UWZNb1lHQmNHZ2pkRWd0SHAzclRYdzI3ak82N1JtQzFKVE1xOVJXcFZOazRFMDBxTWd1dDVnV3NZeW1YSzFrWnd1Z1oxcEo2M3dqTEpFWGppdWQxS09OajVNczRSLTRlbTExUWtqcmpZMDJlMtIBwgFBVV95cUxOaWNuSXlmbmxUZ0RsUFhhREM3UkV5Qk51QUhFWmtMdE51Y2ptM1FxUk9ZRGVlbWNYUW9STHljendrSDlaTHFOTUVaaW5FSXpINXRLbWlrT2N4MktQUUdUUGFQQ3I0LTVRbFVsdU5RUFBCT1Q3RTRDZ0t3RTA0RU1URVZGS1hta2dXNU1tXzZTcGxFbGpLcjVfQ2VGN2tSZHFWU01sZ09lQXFnX1UyM21nOUR2STl3bzRaa1EzWTlTMm1LUQ?oc=5"
+   "o": "cwibc.co.id",
+   "t": "Fed Officials Signal More Rate Hikes as Inflation Persists",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rT011OFdPcndHaHI4MUdXZ0NfUHhkMXBXTkJNY2c0RWJFWkN3YXNSRUttMHM1cEVrNW5VWURUVHFsdmhsYnNsZzg1S1NoTGRURnVrS2tGVEtQVGZTQmJLajF1UlRsT24z?oc=5"
   },
   {
-   "o": "Demócrata",
-   "t": "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFZXdENMNkhnbWpKZDE4aV9FY19WUXdoOTMtR3dEQm5pZ0k0cFVCNThTd0Y3RXVPdVpUcUtWVmdsOXdVN0pyYlYxQXNxYWJCYzMtMFZiR01IUXpQdnkzVTYydWhKeTFoRnFTNXg2TzNzNFVHSkZXZm1QOXJDTGlqOFVaT29hSm1iaXo3WTIxMUtISjVlekJjSk5jTHg4UFhBUlFYOExyODZCc0pYMG92YTJCTURlYU9zZ2E2TDJFZ3NaaTRf0gHKAUFVX3lxTFB3dmE0WEZKTV9nMDBlaTlrbEVCTDRPZWgxV2F0NGx3X25kci01UmFqOXJtYWwweDB4LTFZSEpxV3p1Q1RNNkgzU3NzLVpLR3RQM2lsc3VsUXdGZHJEMm1rU2NQZGZKeFVJX2RnUklkVDhoZy0zNVJfelZ1d0YyU0tySF9BVHlKVmEwSlMyWkZ6eHNxeVEzTlpmZmVGTGtCNjBkdjNSRFVjLXJqMEpZbjJTWlRkQ0kzZVJ2QWUxSmlPM2s4UnNZRVRkU2c?oc=5"
+   "o": "Peradaban.id",
+   "t": "Fed Officials Signal More Rate Hikes as Inflation Persists",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxN3FjOHpPTEpkUUVTV2RteE5fdkpSdllHZWVwRWNiMzQtNGcxT0g5VU5xZDItRTlQa1VYMTdnOHlNaGprN1RkOTFoYlY4N2Z6bGotTnQ5bWNrVGNZZE5XZFR4TDNDX0Z0d0E?oc=5"
   },
   {
-   "o": "Mundo Petróleo",
-   "t": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNmZwYVZUYWRzeDVDNHBlb2EydTd0YllsLTRYRHdyNXVseGNRaGFxeVo1ZkdUdWhRMFI1TG5UbFlTVmNOaDRLZl9XaHJrRUJMOHl3TldxMm9IcUdhTEtwS1pRYXpyWHVlVi0ySzNKQkJvMXlGaGpRQzZJaWFFWURhVTdaWmxWTjZhV3JiRUxOUF9RZ1R0d3dMZzVzdUh5SnhhZGY5YmRrOEdmWC1rc290bm1GZl9USjFsTzdYWEZPNnNpZWhjX0otRkt6aU1KOU0?oc=5"
+   "o": "bsinews.id",
+   "t": "Fed Officials Signal More Rate Hikes as Inflation Persists",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MMU1Ua1c3aU55OEV2Mm5HVGMxUHBhWER0T3plN1Rra1N1T1p2bTFfUmpMNURUV3Q1RjJ0dXJQcTZFTXlGYWV6SURnVVJtZ05tMFl5YVF4OXRYTERQUUtSc3FFdw?oc=5"
   },
   {
-   "o": "Valencia Plaza",
-   "t": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORXBJZWpFaVlVTkFWekIwZWRvWFhsQUo4NEgzR3N0U3Z2Y1Z2QWVzSllrY0Y1VnlnelpLUGIxRFM5TFBpMTRLX1NwLWxHcC1Qam1ZRFJHbW4wQjhxeWc1cHIteEdURjdVaHNZOFhucVMyNm13cWZHWmIxbGxQQ3BtSEdIdWhMaU9JV1ZqYjhITm95d0g0YkFhcFU5ZnZqVGREX19HVjNqVi1zYy1iNDMtQ0ZELW1mZEotemxUcnY4M2laRndYUXhqTUFZSDdpUkZrUmVuTmdXTktkS1U?oc=5"
+   "o": "5 Towns Central",
+   "t": "New York Fed Resumes Short-Term Treasury Purchases to Bolster Banking Reserves Ahead of Year-End",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM3ZEWElveHpQdDFILUNCZUpDM1NROS1TbC1rLXd5MnVJYW1QRTlWdFRSMkI1cTdIX2IwRVFQVVNKeWJ1ZTlDSzg0U0pKcEZQUklyUkVjMjdRQ1hLeVUzMVk5bzIwTE1uSUh4YmhIektSSXFHSFdyYkdFNnhZcjYzRkx1X2FENnJ0V2NuX2FsRURha3dSYnNPTmg1azNMT2diRVVWdWtjSXRJdWdYWFlaU1hWdFNpTi1iVE9XekRJeTFiemNZVUpuLVZVcEpiam8?oc=5"
   },
   {
-   "o": "La Razón",
-   "t": "Los analistas coinciden: el BCE subirá los tipos de interés hasta el 2,75% este jueves",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeXVLY1dGWG9HU1RheU1BbEFUZGhVRlRPNmVHR2NYSWxSa3lYdjVTWUFqY29ncVpNQl9LU3AtTDVjTkxCaERkdXM1OGVvOFdQd2RqUVg1b2NUcGNsb2ozNVVTZnZpbU1LZFloWG5FRTh0R0FtRXQtLU9XbEVvajc0QkEyNlFIR2ZELUpsdmRBSjdZakJXdnZVcWtSMU5yWTBvRlh4VEZsY2F2R0lrMm1UZ0Mxb3pMVWtjM3V4WGNETmlsbEZHZ3FzdnY5RjlpSXE5UGFPVFY5QjU3RzdOQkRVQmFFRTNXWHFzMkHSAf4BQVVfeXFMTWF4Mm5sZnJlMWFsdkpzdFFrbzkzNGZsUXl2cnMtY2gyOGNsblZxTktudF9VdTQ0SWU2ZXNuNnlmODR3QVFxWEhVajJENUFSYWx1NE1GTFR4dE9WOERzZ25CemR1SW9DMXpyaXljallNR19aMkpJZFFjZW9IakxMY1d3UVQyTTdVTVRyd055NW1TamdsOVF5V3F1NVZuYWx4UnNXbGhXUFlQQUItU0hIS3Ntb1IwUWYyYzhlYUtyWVlfYjdZckxoV3ZrcnBxb2hmSFpTbTRRX0pHenhtMHo3UGZFNktjNDVpX202aFFYLVUtUkIyajFaRndOWG85elE?oc=5"
+   "o": "Sada Elbalad English",
+   "t": "Silver Slides 5.5% Globally This Week as Fed Hike Weighs",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03bnE2ckp4Nzk0NkZ1NGptQnpwSDVCSkx1d0ZSMjkzYlBvM3VxZjBnZUZJajA3MlhDLXkyS2llVXh1Z2VnXzVsLTZRbDlJVk5nLWZFOEU4eE44cEg4cC1jdVg2SjdTUFp0TE5yQkp0RFpyZExKb05vOEREdw?oc=5"
   },
   {
-   "o": "The Objective",
-   "t": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmEtVkppZnpEUU0xZEpCOXdKQXRraUVsN2g0RXFOalNNandhTFhDY1U2dHdHWml2WXpBdEN3QUlYX0xTdDVkZGxZWllvN1dFeHB4WHVfcG1RS2hrNFh3UXJfLTVkNzRBcG1SWVF3S1o4UHJ4SGNNbDhHNVVvWnNKckt1b9IBiAFBVV95cUxOWWRLZ1NYX1JadWJ0RFNGRUhrR1k4UTFGWGw5Uk95ZEd0U2VvLXlFUkRNUktWQmtEb09VVTctc2kwcFRaTElUenhMaUNreXVTQ1dqX1pVaXV3ZHFGLXRVWW16Vkhid0RrZzVVTk9wRXBHMXo0Z2E1NUE3ejNuZFVRLUFkOWd4SUFn?oc=5"
+   "o": "Expansión",
+   "t": "La Fed planta cara a las presiones de Trump y vuelve a elevar los tipos hasta el 4,25%",
+   "link": "https://www.expansion.com/mercados/2026/12/09/fed-planta-cara-presiones-trump-vuelve-elevar-tipos-4-25.html"
   },
   {
-   "o": "Diario en Positivo",
-   "t": "El BCE apunta a subir los tipos al 2,75% en su encuentro de este jueves",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOTU2T3hVTDluWENuZk53YTZETVN1NldTRWNid1l5WXN3LW5CLXNnRlN0eHR2NFpyMXVJZkFBNlRibllpT252RWVnVThxQ05tZ3h6cVl6a1B3VzJOZlNkSTdPa2VrQXhJN3BwR1lqQklCMUZETUlpcXdPV3RoN0t3WnR2UHRPMUhxcjA1UDZHOGVEWms4NTBDOGZxOTZrUnNVVjJDQVFVTUxGMzFIS3M3U3diNF9xTzVhcnkzMEY1UjAzdmt4UmNudl9B0gHPAUFVX3lxTFBjLU5ZRDhoaWdsRzl3VU9mX2FDQVNLNUtMcFdlUE1MY2luTEh2Qk82M193NDB5bnY1Vl9vWkJTa3htSHVDLVNxNl9MRVNhNy02SlNSMFozWTZrSGxYZGFOUTJTMGdacG9STHJidi1XMlg1OGRINTQwSklObm5XMXVGQzlFSGhFaFY5enlfT1ZWSzNwWjZSR3ZCV1Y5emhCb0RDTkh6TUJobGE1MkhfRzIxMVc0S2k2T1l2LUc3cGh0UVBlcDNfaDB3SERDWGFDZw?oc=5"
-  },
-  {
-   "o": "FOREX.com",
-   "t": "USD Drives for 7th Week of Gains as ECB, BoJ Loom for the Week Ahead",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmU0WmZMdjJZUDRFZ1dtYjVMSFhJcEU4cHBMMVpmV1l0NFE3SHg4TFRsUUR5UEtuZWV3RGVRN2M4c3NXVHczYkkwNEUyZ3M5T2tGa2Z3Y2J6alBmZTljRXdPQ1c0VkIwekQ2SGd6MFk2dzNFaGh1UHJWYVhodmdoejdvaFJldERLTXMzdE5WTTNZNm1CQi0tNzJ4VUhHdl94V01WQS10TmNaazF3RENfdkU0Wjg?oc=5"
+   "o": "Cinco Días",
+   "t": "Warsh apuesta por más ruido y menos señales",
+   "link": "https://cincodias.elpais.com/opinion/2026-12-11/warsh-apuesta-por-mas-ruido-y-menos-senales.html"
   }
  ],
  "en_espanol": [
-  "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-  "El BCE elevará el tipo de depósito al 2,75% este jueves, según el consenso de analistas",
-  "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-  "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
-  "Los analistas coinciden: el BCE subirá los tipos de interés hasta el 2,75% este jueves"
+  "La Fed planta cara a las presiones de Trump y vuelve a elevar los tipos hasta el 4,25%",
+  "Warsh apuesta por más ruido y menos señales"
  ],
  "investing": []
 }
