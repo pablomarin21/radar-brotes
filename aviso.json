@@ -1,86 +1,71 @@
 {
- "ts": "2026-12-12T16:22:21+01:00",
+ "ts": "2026-12-13T01:43:19+01:00",
  "fichas": [
-  "fed",
-  "bitcoin"
+  "petroleo",
+  "europa"
  ],
- "medios": 24,
+ "medios": 7,
  "normal": 0,
  "red": "investing",
- "titular": "Bitcoin cae a 47.000 dólares mientras el rebote post-Fed se detiene",
+ "titular": "Los márgenes de gasolina en el noroeste de Europa suben mientras el petróleo cae un 5%",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-por-debajo-de-los-50000-dolares-mientras-el-rebote-postfed-se-frena-3960075",
+ "link": "https://es.investing.com/news/commodities-news/los-margenes-de-gasolina-en-el-noroeste-de-europa-suben-mientras-el-petroleo-cae-un-5-93CH-3963049",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Bitcoin cae a 47.000 dólares mientras el rebote post-Fed se detiene",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-por-debajo-de-los-50000-dolares-mientras-el-rebote-postfed-se-frena-3960075"
+   "t": "Los márgenes de gasolina en el noroeste de Europa suben mientras el petróleo cae un 5%",
+   "link": "https://es.investing.com/news/commodities-news/los-margenes-de-gasolina-en-el-noroeste-de-europa-suben-mientras-el-petroleo-cae-un-5-93CH-3963049"
   },
   {
-   "o": "The Edge Malaysia",
-   "t": "Copper rises as market eyes demand signals from US Fed meeting",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16X1h4UHVLeXhCaGU3UkUyRUxONU1zUzRDZGRMdHZyT1hud2o5U0l6RkhuSFVHR1BzYzBDZnFPV2hQRUlvNzM5akxpbS1LX1ND?oc=5"
+   "o": "Business Today",
+   "t": "Markets Next Week: Crude oil, Budget hopes and IPO rush to steer sentiment; what experts say",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbFhVMmg0MGVzSkJrQTUtVUV5bFpoRnhxS2dtdWROY2tPZEVxM2VGcEh1SzJCbUhBcml1eTZvTzdJUVBNVW9kOEpVMXd5Y1kzalJuOUtraXpkZGlSYUhjb2FhdkhCN1RGYWsyX3NiLUpJYlhUY3FPMmhPbTNSSzFBQjR2ek5KZEdKaU50cDZzbjFJakRoc0Y1ZHBqczdlYjVtVnF2MEdDVVBkNVhaSXJ4bXE3Z2pEbnM2MWJTSWhrZG9PLWt2bDc4Y2lHMHdsa081a20xeFhYVExmRkVGSlA5S08tTllfWE9taUk3RkJB0gHzAUFVX3lxTE1TYmtjLTJPMENWM09KTzNFOEY3djd5TjZMaVpXd2dzakhydWRBLTcwVWxqRjJmTk0xU0ZQenB4bFlTbFhIUXcwQzZnR0M2Z05WS3hpYXA2VWpnUnJvRlVCV2p0SVJUZG8tdm55cldxM1U0UjZ6WC1Ya3dLZlQ2TmxRdUxkTkpPT3F4S2xCSUJnOGZwRFVDTmlBeUo1WEZpSUJGUno1WnF2OVdQaDhKc0VWdEFXS2t1dEp3NjdpcFgzcUx1UlNYdDJqaUJvZ2RzTG5tZXBSNVM1ZmRtalhCX1U2WXFPZjdBMWZSUDAtWXdBSVhqSQ?oc=5"
   },
   {
-   "o": "Norada Real Estate Investments",
-   "t": "Zillow Warns Mortgage Rates Will Stay Above 7% Until Fall 2027 After Fed Hike",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQm9wS3ZmX3FSV3N3RkZWRDdzRHFrZWQzWUotTC04c0hRbnJyUURHVjVoQm9nazFfQ2FJT2cyUTVySGZXUlRyeEZXNmtxaW1iVkFZbmZxRXNCZ1BVcG5XcjhTUFJOdXpNVm1FUDRVZ0RLUC00YU1vUEZBVUZZMkQ0RGRTY3NlVHplZnFSNnlGY0tseEFJYnNrM3lzSQ?oc=5"
+   "o": "Investing.com Australia",
+   "t": "Oil States International director sells $125,136 in stock By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVhpVnd1MkVZNkY0aTNlQnJscTBkN2VMZm40eWFVYVo5d3VCYW1YQTNPZS1hSFBoRXkyRnFfYXM4OUhIaHE1djFoTGx5R2RwdU9hUWRLbFlJYmdjOWx1UldqSnhZQVp2MVNFcEJrQmltU3Y2ZE5XUTdld3RNZlZCQmpsdU14YkZRSWluWTJPc3hkMXdaaXAyVEU5YzRpUFZSaTQzOGF3TDNtOVhUYUEtbHE1eHBsNHc?oc=5"
   },
   {
-   "o": "Demokratis.co.id",
-   "t": "Federal Reserve Finds More US Retirement Millionaires in 2025",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sUXVyMmd6cmZMNHNKc2MyRmhveXRBRFpsMW5ZVi1pVHU0MHFDQ1AtckxoN0stNzlBWERhbk5fUHVWQlhveU9tTkIxZEx2WGs5Nll4OVVLbC1JU2xqQUVHUXpRQmdTeWNJOGR3?oc=5"
+   "o": "Investing.com",
+   "t": "Oil States International director sells $125,136 in stock",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTENtZG1JYkZkanN1SDVYT0lraXhFdVJoVldNLTdIeFpoQzZvS092a0NvMmRLaHc2Z3J4NzNIMXhMUEM0R1l6YURqd2MzS0pLTVdUQk8tdnJIekFZMnJaclZZMXNqY3BsUUwxUGJHbmNPZG1kdlhDQmwzTllUcWZqOTVBUkNCUndCWmpVZFJZWWd0TVY3cGhSTk5xTEdLQTFmeW8zcWhHYy1mRlNuSXQ4LVRuOGxtSU9IQ1IzWA?oc=5"
   },
   {
-   "o": "NDTV Profit",
-   "t": "Bought Gold After Fed Dump, Sold Minutes Before Inflation Data: Trader Says He Made Rs 88,000",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ04wQzZiX1F4U21uLVFBc25SSTBEQVNZV1ZmNkVLVWJvM25TN0pxN2VkRXFhZk5fZUV3MlZkS1k1djNfU2NwV18tSUNtN2tFOEROSGxfN2IyTG8zZVBfdHprNUd5VHNpRHZiUVd5R1UyT0dmSGU5Z2ZvaEVudW5sZEVOZ2ptR0R3QzNyM2haSno5Ym10T0NIWTB5eTJaWl9pM0dzU3UtMlVzRThRdW5DNVZPWFBPTFBCSVcyU1NZS0NFVjlRak52U0JpcXdncXlM0gHYAUFVX3lxTE5TaDVxSWpNX281VVpTMktwY29seVZiVnNPY3g2THFGVEI1cHJpTjNoZmZMamVvWEVBbWg0aFEzdTJCN1ZUNW1kLWZWWXVVdUxQS1FpZzM3U2dkNnFnZ0Y4dVgtRUkxV1YwWnM3cXN0Vi1KM01VNG1Gem9IaVlsZkltb0twN1lPWWtJRVRDM3J0NmpIc3VRTVlsRVk1aTdfbmo2cGJTVy11bTdoNXo5TENHaXBFbUZhanFhcEhTSWh6d0o0LXNTamNOTXNlZXZBUWM3TVdaX0pOdg?oc=5"
+   "o": "Investing.com Nigeria",
+   "t": "Oil States International director sells $125,136 in stock By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNnVvMnJHUmlaeXY1SjhZREFwOWZjSVFPV0p4aTJhbU41NUNWbzBaZ3ZrNWV1b0dlT1VXTTY3eTlic1J5NVV1X25lT2ltYWRvT1ZfTm0xRm5KV2lnQXpZSWt1M1hYYXd1ekVIbDRzUDhCbE4tR1JxSGZNdnppVG1ab0V3d2pUUGFnSDZBdUhkdUp1eFphSzItOXRvOFc0WFltRDgxZGhqb2ZmaDdNWEt2anA2NWFkNEk?oc=5"
   },
   {
-   "o": "FXLeaders",
-   "t": "Bitcoin Price Holds $46,510 Support as Fed Hike Caps BTC Below $50,000",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdC1BYzBLX1YtN0hWQkFWaHdvQklUNTZGQWFfSlpmOXZlay1udXdQQVVEbnZRc0hzNTJYaVEyVlZYdFRNdzJLaV8zMVM0YW5QeUd5Mk1iOGNzSXhFOEpNZUk5VmNtM0Y0alRpMk1hUHJnTkJhemw3eVFlVVNPMlp0WUdWRTY1UXhCUFRMMkRHWHI0enRzeVp0MS1FRUZHNmZqRVVsTlRzbGo3RkplWHc?oc=5"
+   "o": "Investing.com India",
+   "t": "Oil States International director sells $125,136 in stock By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXRSVWVaenM3aXJNVmhDN3ZsUkRMUG91TF9yWFE5U3JEdjZDWUdDQ0g3TVRlTW9FaldvSGxWOFNHM3BaSDNGTE9jTDBXbTVsb0hnQk9mS2FzczdaTVUzUmVLZjVkZEJJOEZjeE1EcVU4Q1VLS3UxUUJTbkg2WEZ4Skl4aTJmU2tPWVhySW96SGIwWFh3LW56cGZnZDF0YW5GSzBGc0xHd0NsamY5TTg4dEVvb0pOV0U?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEtQR3U5X2NDMnA2b0g2YlBkVnFxc214M3l0YzlKbndBWDNQOUozQWpmbmpnQ1ZnZDA2dVhrei0zZ0pSYVdMb2M4RDAza1Bia0lDd3czeXNJZm85UzRGUjNuaE9FU0dnQWNfb1BZY0V1LXhmSnVySzJDS1AyMmZmWVJHTXRsbEJBaEp3aFp3QkE3NW1GYTZ5SA?oc=5"
+   "o": "Investing.com España",
+   "t": "Director de Oil States International vende acciones por 125.136 dólares",
+   "link": "https://es.investing.com/news/insider-trading-news/director-de-oil-states-international-vende-acciones-por-125136-dolares-93CH-3963429"
   },
   {
-   "o": "CoinDesk",
-   "t": "A 'Darwinian market' is coming, and Fed is the reason",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUZESTJ0UnVXOVN3YkdZdWp4R2EyY05vUGlRRUNydl91VGE3bWhZM3lqRi14clpqSjhNMFdFRTNrYkU5bWoyd1dwVEphUE9VM2FKZC1nSDNCSnRVUmVCZmdLaFdtQWlfdl92Z0NSQ3RwODd0anhwTGk5dUR6aGM4ck5PWkF2aG96WnRNbzVRdjQyWkgwZm80aVlR?oc=5"
+   "o": "Investing.com España",
+   "t": "Director de Oil States International vende acciones por 125.136 dólares",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOXo4ZHVQU0NjSExhNGdsRUJCTXVkbEhuYzJGOUx0b0VEakVqUVNBc05NbGNFUTJkVTUwdnNiSDg1TTJUR2RIQ1B0NHhLejBESmZNUXJzb05aTW16R1RvQWRqM1hNQjNnTmp5OUFlOVplZTFMSFNEWi1xUDM3TGNSUHQ3X0hHc0V1ZkVXcnA2bHdLUFZJaXJib3Vrejltd2xLN1M2RlpCTjc2aXVRZXFfUVNsVTB6cUtLYXU4VHprMEQ4OGhhWkJlXzF6NEl5WTQ?oc=5"
   },
   {
-   "o": "El-Balad.com",
-   "t": "Federal Reserve Retirement Savings Data: $200,000 is 35% of target - El-Balad.com",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE02MG9SS25hbEdzYVVQN0M2eC1YdTBHMUhRZzFKNXRtNElJcW5EZy1OUjE4aUphS2x4c1d5cVZNQnR6SVBuUW11cw?oc=5"
-  },
-  {
-   "o": "Expansión",
-   "t": "Las acciones caen y el dólar se dispara después de la subida de tipos de la Reserva Federal",
-   "link": "https://www.expansion.com/economia/financial-times/2026/12/11/acciones-caen-dolar-dispara-despues-subida-tipos-reserva-federal.html"
-  },
-  {
-   "o": "Financial-News.co.uk",
-   "t": "Fed lifts rates a quarter point after BoE’s November hike, which Taylor calls insurance - Financial-News.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeU1sY0J6NktQSGxiLUdfMDBEVDJUZW14aXpzTHM4a3BSTXJHVUFSU003UXNZWmhDbFhOeU5TcU02UTBCSzVWVHF0Y2xrQWIwTEZtRGxMLTJUMGZpMHpQeUhnTTFzQ0JNd2lacUdfbEJZekpKaVkyV2FkdW9xX3ZIRG5XUG1tWUZkMnVKTnV3MjVlSktJ?oc=5"
-  },
-  {
-   "o": "Expansión",
-   "t": "Warsh supera la prueba de independencia, ahora afronta la de la pericia",
-   "link": "https://www.expansion.com/mercados/2026/12/10/warsh-supera-prueba-independencia-afronta-pericia.html"
+   "o": "Philippine News Agency",
+   "t": "Mixed movement for oil prices next week",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iNkhHNndlc29zQW5Ic1ZXcFkwX0duZFFsSThSb3lJWkN5bmNiTzJDbzRQV0wwWWRoVmxBeDV3SVpFd0RrM3U5RVhkbi1aWlBRRl8zTXI2VXliejdMWnpxQTdDQU5aVE5kMl9jbjBpNExKSGJ1MDY0RE9B?oc=5"
   }
  ],
  "en_espanol": [
-  "Bitcoin cae a 47.000 dólares mientras el rebote post-Fed se detiene",
-  "Las acciones caen y el dólar se dispara después de la subida de tipos de la Reserva Federal",
-  "Warsh supera la prueba de independencia, ahora afronta la de la pericia"
+  "Los márgenes de gasolina en el noroeste de Europa suben mientras el petróleo cae un 5%",
+  "Director de Oil States International vende acciones por 125.136 dólares",
+  "Director de Oil States International vende acciones por 125.136 dólares"
  ],
  "investing": [
   {
-   "t": "Bitcoin cae a 47.000 dólares mientras el rebote post-Fed se detiene",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-por-debajo-de-los-50000-dolares-mientras-el-rebote-postfed-se-frena-3960075"
+   "t": "Los márgenes de gasolina en el noroeste de Europa suben mientras el petróleo cae un 5%",
+   "link": "https://es.investing.com/news/commodities-news/los-margenes-de-gasolina-en-el-noroeste-de-europa-suben-mientras-el-petroleo-cae-un-5-93CH-3963049"
   }
  ]
 }
