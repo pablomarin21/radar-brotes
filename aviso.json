@@ -1,71 +1,81 @@
 {
- "ts": "2026-12-13T01:43:19+01:00",
+ "ts": "2026-12-13T11:52:38+01:00",
  "fichas": [
-  "petroleo",
-  "europa"
+  "bce"
  ],
- "medios": 7,
- "normal": 0,
- "red": "investing",
- "titular": "Los márgenes de gasolina en el noroeste de Europa suben mientras el petróleo cae un 5%",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/commodities-news/los-margenes-de-gasolina-en-el-noroeste-de-europa-suben-mientras-el-petroleo-cae-un-5-93CH-3963049",
+ "medios": 12,
+ "normal": 0.5,
+ "titular": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+ "medio": "Europa Press",
+ "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1dnSmRCM3p5Y3U2a1poUXhsZ3BkN2diakVpN3NUQ2ExbWNkWV9KeUNxVHdWRU1CUDZnNWtoenNuRDdUYzM2cndnQllpdTJVS3NsVTc1aFlUd1VSdUhRcjJfdWI1cnl3NDVObDdEZTNRZG1mdGhVNlJCaE1vLTkyNG1qd0tRb1ExNXlXSkZuT25UbExmbEhGeF80MGNKWEtaajE5V2ctOVhNRHBwYVROMW9pYjdzeEYwVC15R0NJbHNzLWNTYlptaE9Fd1VEdkZUa3pj?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Los márgenes de gasolina en el noroeste de Europa suben mientras el petróleo cae un 5%",
-   "link": "https://es.investing.com/news/commodities-news/los-margenes-de-gasolina-en-el-noroeste-de-europa-suben-mientras-el-petroleo-cae-un-5-93CH-3963049"
+   "o": "EU Today",
+   "t": "ECB Succession Puts Spotlight on Energy Prices as Eurozone Inflation Eases to 3.7 Per Cent",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DNVNHeVY0dGduTG1uUmFVY1UxcEtyZ21wR2JuUk0zSlFhRFpYbHQwc1ZwZXV0M19BMzNPeXE1N18tUHhSRzJSUmU2OFBBbVZMeFdGVndXM0VwamVGY3pWdVJITmJDaWNZNkRHeG1lTGdmUGZt?oc=5"
   },
   {
-   "o": "Business Today",
-   "t": "Markets Next Week: Crude oil, Budget hopes and IPO rush to steer sentiment; what experts say",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbFhVMmg0MGVzSkJrQTUtVUV5bFpoRnhxS2dtdWROY2tPZEVxM2VGcEh1SzJCbUhBcml1eTZvTzdJUVBNVW9kOEpVMXd5Y1kzalJuOUtraXpkZGlSYUhjb2FhdkhCN1RGYWsyX3NiLUpJYlhUY3FPMmhPbTNSSzFBQjR2ek5KZEdKaU50cDZzbjFJakRoc0Y1ZHBqczdlYjVtVnF2MEdDVVBkNVhaSXJ4bXE3Z2pEbnM2MWJTSWhrZG9PLWt2bDc4Y2lHMHdsa081a20xeFhYVExmRkVGSlA5S08tTllfWE9taUk3RkJB0gHzAUFVX3lxTE1TYmtjLTJPMENWM09KTzNFOEY3djd5TjZMaVpXd2dzakhydWRBLTcwVWxqRjJmTk0xU0ZQenB4bFlTbFhIUXcwQzZnR0M2Z05WS3hpYXA2VWpnUnJvRlVCV2p0SVJUZG8tdm55cldxM1U0UjZ6WC1Ya3dLZlQ2TmxRdUxkTkpPT3F4S2xCSUJnOGZwRFVDTmlBeUo1WEZpSUJGUno1WnF2OVdQaDhKc0VWdEFXS2t1dEp3NjdpcFgzcUx1UlNYdDJqaUJvZ2RzTG5tZXBSNVM1ZmRtalhCX1U2WXFPZjdBMWZSUDAtWXdBSVhqSQ?oc=5"
+   "o": "FinanceFeeds",
+   "t": "Silver Price Week Ahead: 5.5% Lower After Fed Hike, With the ECB on Thursday",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZkpmeXhlOThyNUl2TTg2TWpTSngzTE9fN19tOXZMOEtsVU4yUGh6OW80Z3hScGlGYkhNR09HSWZsczdiOWgzUDc4TEkzUDBSNk9McmdzaWo0QWQ1SU81SHgyMUpPSjNFZW5aUHVDZmROUE02ei1Bbzh2VGRBRUNqZmMxenFFRzFTbjEwcjlhWVBXZnN5djRGLTk5a2t0dnJK?oc=5"
   },
   {
-   "o": "Investing.com Australia",
-   "t": "Oil States International director sells $125,136 in stock By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZVhpVnd1MkVZNkY0aTNlQnJscTBkN2VMZm40eWFVYVo5d3VCYW1YQTNPZS1hSFBoRXkyRnFfYXM4OUhIaHE1djFoTGx5R2RwdU9hUWRLbFlJYmdjOWx1UldqSnhZQVp2MVNFcEJrQmltU3Y2ZE5XUTdld3RNZlZCQmpsdU14YkZRSWluWTJPc3hkMXdaaXAyVEU5YzRpUFZSaTQzOGF3TDNtOVhUYUEtbHE1eHBsNHc?oc=5"
+   "o": "Daily Sabah",
+   "t": "ECB set to close year with another rate hike amid higher inflation",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHd0VkRUbWluVFJBbVEwcE10aGZyNWRseU9rdzdzZUdUVDZ0c1owR0RVUVhUWF83VnpqRWxfQkNKNHV6MXkteTgwN3d3Vjc5Y2dRVmZmQ29INmk0VHVCdHFZRjJFUXhaWjR4WlVzOWhRcm5ZOTB6OTFRNEF2Q25ua05NYy1Sbm10UFpXMWV5OUF6VkxNUmpIMHZxLXpyeUtDclZ3UkNoMHB6V3Mtc2dv?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Oil States International director sells $125,136 in stock",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTENtZG1JYkZkanN1SDVYT0lraXhFdVJoVldNLTdIeFpoQzZvS092a0NvMmRLaHc2Z3J4NzNIMXhMUEM0R1l6YURqd2MzS0pLTVdUQk8tdnJIekFZMnJaclZZMXNqY3BsUUwxUGJHbmNPZG1kdlhDQmwzTllUcWZqOTVBUkNCUndCWmpVZFJZWWd0TVY3cGhSTk5xTEdLQTFmeW8zcWhHYy1mRlNuSXQ4LVRuOGxtSU9IQ1IzWA?oc=5"
+   "o": "Europa Press",
+   "t": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1dnSmRCM3p5Y3U2a1poUXhsZ3BkN2diakVpN3NUQ2ExbWNkWV9KeUNxVHdWRU1CUDZnNWtoenNuRDdUYzM2cndnQllpdTJVS3NsVTc1aFlUd1VSdUhRcjJfdWI1cnl3NDVObDdEZTNRZG1mdGhVNlJCaE1vLTkyNG1qd0tRb1ExNXlXSkZuT25UbExmbEhGeF80MGNKWEtaajE5V2ctOVhNRHBwYVROMW9pYjdzeEYwVC15R0NJbHNzLWNTYlptaE9Fd1VEdkZUa3pj?oc=5"
   },
   {
-   "o": "Investing.com Nigeria",
-   "t": "Oil States International director sells $125,136 in stock By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNnVvMnJHUmlaeXY1SjhZREFwOWZjSVFPV0p4aTJhbU41NUNWbzBaZ3ZrNWV1b0dlT1VXTTY3eTlic1J5NVV1X25lT2ltYWRvT1ZfTm0xRm5KV2lnQXpZSWt1M1hYYXd1ekVIbDRzUDhCbE4tR1JxSGZNdnppVG1ab0V3d2pUUGFnSDZBdUhkdUp1eFphSzItOXRvOFc0WFltRDgxZGhqb2ZmaDdNWEt2anA2NWFkNEk?oc=5"
+   "o": "Demócrata",
+   "t": "El BCE elevará el tipo de depósito al 2,75% este jueves, según el consenso de analistas",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS19ocXJlYXJibnpvY1JrcTJ2UmI4U1VTNjRValdVTVc1SmhDS1NPTUJKTVF3WjBSZmxqVjlpV3NDcUxJcmEzbUI3TVEyazV3UWZNb1lHQmNHZ2pkRWd0SHAzclRYdzI3ak82N1JtQzFKVE1xOVJXcFZOazRFMDBxTWd1dDVnV3NZeW1YSzFrWnd1Z1oxcEo2M3dqTEpFWGppdWQxS09OajVNczRSLTRlbTExUWtqcmpZMDJlMtIBwgFBVV95cUxOaWNuSXlmbmxUZ0RsUFhhREM3UkV5Qk51QUhFWmtMdE51Y2ptM1FxUk9ZRGVlbWNYUW9STHljendrSDlaTHFOTUVaaW5FSXpINXRLbWlrT2N4MktQUUdUUGFQQ3I0LTVRbFVsdU5RUFBCT1Q3RTRDZ0t3RTA0RU1URVZGS1hta2dXNU1tXzZTcGxFbGpLcjVfQ2VGN2tSZHFWU01sZ09lQXFnX1UyM21nOUR2STl3bzRaa1EzWTlTMm1LUQ?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "Oil States International director sells $125,136 in stock By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUXRSVWVaenM3aXJNVmhDN3ZsUkRMUG91TF9yWFE5U3JEdjZDWUdDQ0g3TVRlTW9FaldvSGxWOFNHM3BaSDNGTE9jTDBXbTVsb0hnQk9mS2FzczdaTVUzUmVLZjVkZEJJOEZjeE1EcVU4Q1VLS3UxUUJTbkg2WEZ4Skl4aTJmU2tPWVhySW96SGIwWFh3LW56cGZnZDF0YW5GSzBGc0xHd0NsamY5TTg4dEVvb0pOV0U?oc=5"
+   "o": "Demócrata",
+   "t": "The ECB will raise the deposit rate to 2.75% this Thursday, according to analysts' consensus",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFZXdENMNkhnbWpKZDE4aV9FY19WUXdoOTMtR3dEQm5pZ0k0cFVCNThTd0Y3RXVPdVpUcUtWVmdsOXdVN0pyYlYxQXNxYWJCYzMtMFZiR01IUXpQdnkzVTYydWhKeTFoRnFTNXg2TzNzNFVHSkZXZm1QOXJDTGlqOFVaT29hSm1iaXo3WTIxMUtISjVlekJjSk5jTHg4UFhBUlFYOExyODZCc0pYMG92YTJCTURlYU9zZ2E2TDJFZ3NaaTRf0gHKAUFVX3lxTFB3dmE0WEZKTV9nMDBlaTlrbEVCTDRPZWgxV2F0NGx3X25kci01UmFqOXJtYWwweDB4LTFZSEpxV3p1Q1RNNkgzU3NzLVpLR3RQM2lsc3VsUXdGZHJEMm1rU2NQZGZKeFVJX2RnUklkVDhoZy0zNVJfelZ1d0YyU0tySF9BVHlKVmEwSlMyWkZ6eHNxeVEzTlpmZmVGTGtCNjBkdjNSRFVjLXJqMEpZbjJTWlRkQ0kzZVJ2QWUxSmlPM2s4UnNZRVRkU2c?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Director de Oil States International vende acciones por 125.136 dólares",
-   "link": "https://es.investing.com/news/insider-trading-news/director-de-oil-states-international-vende-acciones-por-125136-dolares-93CH-3963429"
+   "o": "Mundo Petróleo",
+   "t": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNmZwYVZUYWRzeDVDNHBlb2EydTd0YllsLTRYRHdyNXVseGNRaGFxeVo1ZkdUdWhRMFI1TG5UbFlTVmNOaDRLZl9XaHJrRUJMOHl3TldxMm9IcUdhTEtwS1pRYXpyWHVlVi0ySzNKQkJvMXlGaGpRQzZJaWFFWURhVTdaWmxWTjZhV3JiRUxOUF9RZ1R0d3dMZzVzdUh5SnhhZGY5YmRrOEdmWC1rc290bm1GZl9USjFsTzdYWEZPNnNpZWhjX0otRkt6aU1KOU0?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Director de Oil States International vende acciones por 125.136 dólares",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOXo4ZHVQU0NjSExhNGdsRUJCTXVkbEhuYzJGOUx0b0VEakVqUVNBc05NbGNFUTJkVTUwdnNiSDg1TTJUR2RIQ1B0NHhLejBESmZNUXJzb05aTW16R1RvQWRqM1hNQjNnTmp5OUFlOVplZTFMSFNEWi1xUDM3TGNSUHQ3X0hHc0V1ZkVXcnA2bHdLUFZJaXJib3Vrejltd2xLN1M2RlpCTjc2aXVRZXFfUVNsVTB6cUtLYXU4VHprMEQ4OGhhWkJlXzF6NEl5WTQ?oc=5"
+   "o": "Valencia Plaza",
+   "t": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORXBJZWpFaVlVTkFWekIwZWRvWFhsQUo4NEgzR3N0U3Z2Y1Z2QWVzSllrY0Y1VnlnelpLUGIxRFM5TFBpMTRLX1NwLWxHcC1Qam1ZRFJHbW4wQjhxeWc1cHIteEdURjdVaHNZOFhucVMyNm13cWZHWmIxbGxQQ3BtSEdIdWhMaU9JV1ZqYjhITm95d0g0YkFhcFU5ZnZqVGREX19HVjNqVi1zYy1iNDMtQ0ZELW1mZEotemxUcnY4M2laRndYUXhqTUFZSDdpUkZrUmVuTmdXTktkS1U?oc=5"
   },
   {
-   "o": "Philippine News Agency",
-   "t": "Mixed movement for oil prices next week",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iNkhHNndlc29zQW5Ic1ZXcFkwX0duZFFsSThSb3lJWkN5bmNiTzJDbzRQV0wwWWRoVmxBeDV3SVpFd0RrM3U5RVhkbi1aWlBRRl8zTXI2VXliejdMWnpxQTdDQU5aVE5kMl9jbjBpNExKSGJ1MDY0RE9B?oc=5"
+   "o": "La Razón",
+   "t": "Los analistas coinciden: el BCE subirá los tipos de interés hasta el 2,75% este jueves",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPeXVLY1dGWG9HU1RheU1BbEFUZGhVRlRPNmVHR2NYSWxSa3lYdjVTWUFqY29ncVpNQl9LU3AtTDVjTkxCaERkdXM1OGVvOFdQd2RqUVg1b2NUcGNsb2ozNVVTZnZpbU1LZFloWG5FRTh0R0FtRXQtLU9XbEVvajc0QkEyNlFIR2ZELUpsdmRBSjdZakJXdnZVcWtSMU5yWTBvRlh4VEZsY2F2R0lrMm1UZ0Mxb3pMVWtjM3V4WGNETmlsbEZHZ3FzdnY5RjlpSXE5UGFPVFY5QjU3RzdOQkRVQmFFRTNXWHFzMkHSAf4BQVVfeXFMTWF4Mm5sZnJlMWFsdkpzdFFrbzkzNGZsUXl2cnMtY2gyOGNsblZxTktudF9VdTQ0SWU2ZXNuNnlmODR3QVFxWEhVajJENUFSYWx1NE1GTFR4dE9WOERzZ25CemR1SW9DMXpyaXljallNR19aMkpJZFFjZW9IakxMY1d3UVQyTTdVTVRyd055NW1TamdsOVF5V3F1NVZuYWx4UnNXbGhXUFlQQUItU0hIS3Ntb1IwUWYyYzhlYUtyWVlfYjdZckxoV3ZrcnBxb2hmSFpTbTRRX0pHenhtMHo3UGZFNktjNDVpX202aFFYLVUtUkIyajFaRndOWG85elE?oc=5"
+  },
+  {
+   "o": "The Objective",
+   "t": "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWmEtVkppZnpEUU0xZEpCOXdKQXRraUVsN2g0RXFOalNNandhTFhDY1U2dHdHWml2WXpBdEN3QUlYX0xTdDVkZGxZWllvN1dFeHB4WHVfcG1RS2hrNFh3UXJfLTVkNzRBcG1SWVF3S1o4UHJ4SGNNbDhHNVVvWnNKckt1b9IBiAFBVV95cUxOWWRLZ1NYX1JadWJ0RFNGRUhrR1k4UTFGWGw5Uk95ZEd0U2VvLXlFUkRNUktWQmtEb09VVTctc2kwcFRaTElUenhMaUNreXVTQ1dqX1pVaXV3ZHFGLXRVWW16Vkhid0RrZzVVTk9wRXBHMXo0Z2E1NUE3ejNuZFVRLUFkOWd4SUFn?oc=5"
+  },
+  {
+   "o": "Diario en Positivo",
+   "t": "El BCE apunta a subir los tipos al 2,75% en su encuentro de este jueves",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOTU2T3hVTDluWENuZk53YTZETVN1NldTRWNid1l5WXN3LW5CLXNnRlN0eHR2NFpyMXVJZkFBNlRibllpT252RWVnVThxQ05tZ3h6cVl6a1B3VzJOZlNkSTdPa2VrQXhJN3BwR1lqQklCMUZETUlpcXdPV3RoN0t3WnR2UHRPMUhxcjA1UDZHOGVEWms4NTBDOGZxOTZrUnNVVjJDQVFVTUxGMzFIS3M3U3diNF9xTzVhcnkzMEY1UjAzdmt4UmNudl9B0gHPAUFVX3lxTFBjLU5ZRDhoaWdsRzl3VU9mX2FDQVNLNUtMcFdlUE1MY2luTEh2Qk82M193NDB5bnY1Vl9vWkJTa3htSHVDLVNxNl9MRVNhNy02SlNSMFozWTZrSGxYZGFOUTJTMGdacG9STHJidi1XMlg1OGRINTQwSklObm5XMXVGQzlFSGhFaFY5enlfT1ZWSzNwWjZSR3ZCV1Y5emhCb0RDTkh6TUJobGE1MkhfRzIxMVc0S2k2T1l2LUc3cGh0UVBlcDNfaDB3SERDWGFDZw?oc=5"
+  },
+  {
+   "o": "FOREX.com",
+   "t": "USD Drives for 7th Week of Gains as ECB, BoJ Loom for the Week Ahead",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmU0WmZMdjJZUDRFZ1dtYjVMSFhJcEU4cHBMMVpmV1l0NFE3SHg4TFRsUUR5UEtuZWV3RGVRN2M4c3NXVHczYkkwNEUyZ3M5T2tGa2Z3Y2J6alBmZTljRXdPQ1c0VkIwekQ2SGd6MFk2dzNFaGh1UHJWYVhodmdoejdvaFJldERLTXMzdE5WTTNZNm1CQi0tNzJ4VUhHdl94V01WQS10TmNaazF3RENfdkU0Wjg?oc=5"
   }
  ],
  "en_espanol": [
-  "Los márgenes de gasolina en el noroeste de Europa suben mientras el petróleo cae un 5%",
-  "Director de Oil States International vende acciones por 125.136 dólares",
-  "Director de Oil States International vende acciones por 125.136 dólares"
+  "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+  "El BCE elevará el tipo de depósito al 2,75% este jueves, según el consenso de analistas",
+  "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+  "El BCE subirá los tipos de interés hasta el 2,75% en su reunión de este jueves, según los analistas",
+  "Los analistas coinciden: el BCE subirá los tipos de interés hasta el 2,75% este jueves"
  ],
- "investing": [
-  {
-   "t": "Los márgenes de gasolina en el noroeste de Europa suben mientras el petróleo cae un 5%",
-   "link": "https://es.investing.com/news/commodities-news/los-margenes-de-gasolina-en-el-noroeste-de-europa-suben-mientras-el-petroleo-cae-un-5-93CH-3963049"
-  }
- ]
+ "investing": []
 }
