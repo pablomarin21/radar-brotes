@@ -1,62 +1,85 @@
 {
- "ts": "2026-12-14T03:11:06+01:00",
+ "ts": "2026-12-14T04:53:19+01:00",
  "fichas": [
-  "boj",
-  "bank",
-  "japan"
+  "anthropic"
  ],
- "medios": 9,
- "normal": 0.5,
- "titular": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
- "medio": "News4JAX",
- "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWpacHkyNFMwSVNKa0hDakN2Y014bnhrNUdXWUFrQUE2UXJKN3pOY2ZWczJWNVJhT3YwUEtJQk9ncnd2OFAwWks3dkgtUV8taUVnR2ZLSEVkWVY1bmFLQ3U2eUo4ZlRHQmc5WDdNRFdLREVXakwtcExaSnNUV2VBM0E2cVVNdU91MVpZUGJjTlZkN0ZMcngtZmFxNzVwVTlEY0pENllqYWFvQnlybG9vWDhhQVF6QlQxdHkzX2tYRkh6cENZSGRzdzBUQQ?oc=5",
+ "medios": 42,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-ante-el-vencimiento-de-un-gran-periodo-de-bloqueo-3963575",
  "titulares": [
   {
-   "o": "The Joplin Globe",
-   "t": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOX3BJQWlVaUhjOUgwV0N6amRVdjBwVi0yRXl4M0ZxN2hraXE1YWN5QTE4dHpUYkVva0lLSWN5alJ0WGNlaWpmaE9McTZEVGtvcVJFZ1ZGaHVKZmdFZUdtZzR0TXJQVGJPYzl1ZWVVTlhyMmtZZVhIVFpKYk5Galh4ek9rQUpnUEo0NG16b1l3ZDNwMlJ1c0NHZEtNeHRicXBtVmljZVFKM1l3dDR1SGEwTGotdWlFNVpOc1hQcjlydEpQQlpzdkM4UHl2cUJtMDR1NHVwbmVMeXpTdHgwaC1QVHZId0ZJaE5aN1dtYjNfOS1ZaXR4UUdLRThTVjJnczQ?oc=5"
+   "o": "Investing.com España",
+   "t": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-ante-el-vencimiento-de-un-gran-periodo-de-bloqueo-3963575"
   },
   {
-   "o": "Corsicana Daily Sun",
-   "t": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcHZ3SzRvUTRVeVlaSVJjUkdQeGJoeUxRTVFxdnVDSGlKbDV2OUxBZE1EbDhTMklFTXUyWWZZNUFKTTRLb2RlMnFuWnhMQVcxN0gwUVI1dXNRM2g4WHQ5ZXFHbFFTTWFNaGZOMzNneVpzRlZiT29iWm8xeFhNOUFHMV9ZQXlVNUVTak5MVXV6TFlDMEU0cE1HQjlkVEx5aUY4bGlqdS1Nal9NTFlDeEN4c1lOTDlIX0lhb0ZrR0NJZmctdGlDWHpXTzhIcEt1SUVqY0R5SXpwWWd5S0RqVmNkSzh1cUhnNXR1RktxdzBONnlDNGthektuX1dfTTFERWhUY0JGUjJ2S01OZw?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Acciones de Anthropic caen en preventa ante vencimiento de bloqueo - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmVNQlVVMlNuZ3pGVDVKSl96c2J1dk5FcXlyYUV2M09MNWdVSFVRY3BaN28zOVlXT1RPM2lLek9HcFdEcmVZdzhBVk1XX3pheTNxc1IwNnc0Qk9SZ3RPX3VxclFhRFdJaTRJNHdGSDNUNE9hV0pBYjFMRGlVYmhZNGdYWlNKSnVqUW8wNmlwWXQ2VmNtRzU5eWRvemhhaGplXy1uQTRVZDZDRU92OXFOckVGWUlHTlhURnRqM3FRRQ?oc=5"
   },
   {
-   "o": "Temple Daily Telegram",
-   "t": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaG1uQ0lOMEZCNWl3Z19kNFRLX2kyTEQ0cTZSbXU1bGZ0MG9BSVJWNHQybUpWUlhvMWU5TDNFQThOT2paRXdnck5mTEtuVmlzUHlidmk1OVNoUTFFVEhmdzhaT21mZ05zblY4TFh6NXYtY1laMGRhazRkQ2JIMjI3dHF1WTVfVjAwY0c2eDZHQXZVSk1IdXc?oc=5"
+   "o": "Investing.com",
+   "t": "Anthropic shares fall in extended trade as big lockup expiry looms",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDh3Vks2Z2tGOXlWUG00VFNIMV82UHc0QXpaQWFpQ3BxZVQyeXJBYmhpdDRjeXhqUUpzanN3TktpTWpKM1M5dVRiaEhzQXczVG9xY2lQOWRMYmtvSXZnb2pXSlJCZENwbmNMZmhZcWpNNGVSYi1JQkN6c2hsNU0wdlo1LWl2YXVtbDVDQnd5bzJjYUdzTTlhX29rWlcxcEh0cG81MC1FTkU4M3dsbEhlZmhqRm44TlFyeEp6YVhCRjE?oc=5"
   },
   {
-   "o": "The Seattle Times",
-   "t": "Bank of Japan finds in ‘tankan’ report that businesses are optimistic about the economy",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYzltV2ozbm1VOTdMUWh3U1U3UFhoMGpPeWJhbXh0Uk1uUDVKZkdBNlVVZkw5NTA5UXd2TlNZdzM2TlVIN3dCV0YzSi1aOU81Wkg0WlN6VzdRUEpDcjlxN2ZSbmN1VHVJaGZLTzhpY2pTQ0FVYy1aNFp6Yk0wNmtfWDBLR3A2bm9EN1VIX1pfYkxBMG9XUzRSV0U1YW1QQk9GXzhBMTNlM2R4bFMwaG1fUF93Mjl2SGxHUG9USGg5ZDk0dw?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Anthropic, PBC(NasdaqGS: ANT) added to Russell Top 200 Growth Benchmark",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMDF4WmtUdmZPTGRJaDh4dFZZVnpuM1BpTHRra0E3eUY5MFJzQjk5M1o0UWpyWGdWNnFvSEYybXhPQnVBX0pjbEdfR1RNSE9UeFZhZlFoV2EtUlZnckZKUFRWRFNDTmJCU1phMS1MaUh1aHBQcmRzMkZwWDJ4R29FS3laby1MbV9vT0xuN3FxdTYxWFgzOVZZRHJUTDRKRE9jZ3ZLcV9aamJLTUhkdVpYOXdyazBfVnBmV3BkaHVB?oc=5"
   },
   {
-   "o": "Toronto Star",
-   "t": "Bank of Japan finds in ‘tankan’ report that businesses are optimistic about the economy",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWHc3UXFiSXRpMUZyV3Nrd090ZGtmUmNUY09iUG1DSkhKUXYyVzFaZ295UF9FY0UzOU9wS0tJX1JaSVBLeUY4bXBMWWNwOWRrUzMtNWRMTmIyRWQtS2pTWnkzSFF2NnBkVXNxUE00bnlzckhoNkNpVUg1Q19ZY0pVNkVFTlJmVFpsQ1k5ZVJTdFBmeG9NM2x1SjZkY2RiZlFRaVZyM0JtRVNTTUxoa2o3UU9RY0xEdElGRDlHMzgxd1BMZWFxVTVFQkE1cXhNZjktYkVBTGV6T1IyTXliMUswb0xDYnlrblVZOG9VSjNxR1pWQkp4YjJKMTJzQ3oxZm1VeUhNMEF3?oc=5"
+   "o": "India Today",
+   "t": "Dario Amodei admits Anthropic doesn't know how its AI models work, human extinction risk is less than 10%",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUDlWbnRLRUdkZkZFamdzODFDVDdOc3hHeUFyYXJ4T2dYZy16QlQtQmREaWFmMmpKU1Q3SExpeUJjbU1VTnVESkRicTQ0bF83Q2FGOG5fQTZVUWpVNk04MXEtOWNUdEhoYktkVVE2S2pZOXN1cG5JVzhHeGJESkFGNkIwYS1OamUtdE8tNzZxSzlabnB3WkxFMGdtbUZsQmZhN21FRE5yVjJXTjBwbTlHNXhsUWZPX29laXNKMFF0cnhnamZ6M0FYOVhoekw5bnZXODE3YXQtQjRrVHRiWFJMZUZhR1QxdVJQNWpDM3BqeEE5eDBfdVFIam01bjVVSUl6V2ww0gGDAkFVX3lxTE5QOVZudEtFR2RmRkVqZ3M4MUNUN05zeEd5QXJhcnhPZ1hnLXpCVC1CZERpYWYyakpTVDdITGl5QmNtTVVOdURKRGJxNDRsXzdDYUY4bl9BNlVRalU2TTgxcS05Y1R0SGhiS2RVUTZLalk5c3VwbklXOEd4YkRKQUY2QjBhLU5qZS10Ty03NnFLOVpucHdaTEUwZ21tRmxCZmE3bUVETnJWMldOMHBtOUc1eGxRZk9fb2Vpc0owUXRyeGdqZnozQVg5WGh6TDludlc4MTdhdC1CNGtUdGJYUkxlRmFHVDF1UlA1akMzcGp4QTl4MF91UUhqbTVuNVVJSXpXbDA?oc=5"
   },
   {
-   "o": "News4JAX",
-   "t": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWpacHkyNFMwSVNKa0hDakN2Y014bnhrNUdXWUFrQUE2UXJKN3pOY2ZWczJWNVJhT3YwUEtJQk9ncnd2OFAwWks3dkgtUV8taUVnR2ZLSEVkWVY1bmFLQ3U2eUo4ZlRHQmc5WDdNRFdLREVXakwtcExaSnNUV2VBM0E2cVVNdU91MVpZUGJjTlZkN0ZMcngtZmFxNzVwVTlEY0pENllqYWFvQnlybG9vWDhhQVF6QlQxdHkzX2tYRkh6cENZSGRzdzBUQQ?oc=5"
+   "o": "India Today",
+   "t": "Dario Amodei admits Anthropic doesn't know how its AI models work, human extinction risk is less than 10%",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYlBSTkVYU0E0UjZxNXNiM0xRU1N3YlNOTnl5Zi1EOEd0c19HS0o0eXNwTWw5MnpKTGVqUHh3V1RDbmZPcTJXQzAwVFZJS0RwR3FVc2lWcURfTzRUYXNkeFZIRWhHdHJ3bVRSZ0o2dzZUcUFKZG85QS1TNUwtXzZQYnpobU1wSnlsd0w5U0VrQ29NajBKeGpiTTZ4azAxUGdqWEQwSEdrd0JtNzRDVUxjZzZXakN2N05LVU9vVk5iS19YSjNIX1ZINV84S0JIWFFwUVdvSVFyVzdtZjBXOGVVMENrQTM0U3ZiTWRzdDdnQzExQmxLa1cyWkI5WncxQdIBgwJBVV95cUxOUDlWbnRLRUdkZkZFamdzODFDVDdOc3hHeUFyYXJ4T2dYZy16QlQtQmREaWFmMmpKU1Q3SExpeUJjbU1VTnVESkRicTQ0bF83Q2FGOG5fQTZVUWpVNk04MXEtOWNUdEhoYktkVVE2S2pZOXN1cG5JVzhHeGJESkFGNkIwYS1OamUtdE8tNzZxSzlabnB3WkxFMGdtbUZsQmZhN21FRE5yVjJXTjBwbTlHNXhsUWZPX29laXNKMFF0cnhnamZ6M0FYOVhoekw5bnZXODE3YXQtQjRrVHRiWFJMZUZhR1QxdVJQNWpDM3BqeEE5eDBfdVFIam01bjVVSUl6V2ww?oc=5"
   },
   {
-   "o": "WTOP News",
-   "t": "Bank of Japan finds in ‘tankan’ report that businesses are optimistic about the economy",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGN5Q19Ibjlpb0w0X2R6ZU44Q3hyR1IwMGEtakdBVVUxd0NRTjlPUGxMSHlqczJobDRVSWkwVGxlUHJpOVc0RjZvdVFMRUIxYnEtT3d6SE1uYTBvX2pBOHFaOEJmNkZnVE1ZSHhLTm91dE1mOTVjQlZhSm01eEVyVXBkMVNLa2h3QTV3eHpYUkhleVZHVW8tcV9HMHRobkE5VnRSQ1lHNGxDNUJQSlN2Tld0M00tYlFO?oc=5"
+   "o": "eu.36kr.com",
+   "t": "ChatGPT Head Departs OpenAI: Reportedly Set to Join Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qcm55M2t2NmhLSVE1VEhGVXQzWHNRc1l1XzJVanViaUVzQnJjWFgwS2VFVXRoNFJFLVdxdFN1YnVyS0s2bmlwTlZPSmlxNHNHRmtJ?oc=5"
   },
   {
-   "o": "Wisevoter",
-   "t": "Dollar Near 21-Month High Ahead of ECB, BOJ and BoE Rate Decisions This Week",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc25nYldlWGxxVjZZdGtRbXBkR2Z5MzEtX2poSjNtTkszMGVIM19UYXhmY1NJX0NTWlp0LW9zTVN0TXRpU1NZcks1NmJjNi1jbXpkVDN5ZEtXOFQxSC00OFl0M2hUWG1oV29TU2N6UkFUWkRPTGVGOHhVTWF1TzF2R3I5MjdVSmhIYzh1YWVKdVIwdkpLdEFidw?oc=5"
+   "o": "BusinessLine",
+   "t": "Anthropic CEO says no AI models too dangerous to release",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQanhhamE5UHhKRW1MdDFramo4SzBvME1RdGVhVl9QNlFhNDR3RTBNQzdOVkx2WVJpM0gzdVFPXzI0d19TUDlub29WTHplYmxEU2hzaVc1a2FSSVk3MTJraDBLS2pNZTY4WHktdVFxM0hwRlptRWMtYmpNR1NZNXl1VzVpMWxjNjVVSE1pdjJsUTgxSWxuRE5NUXIwalVQYW14VlZSSXZldDV4N2FzeGJlV3A0aHpfb1U2M0VMUVhCLUZQRnI2NGV0V1RRcWVrNG5D0gHXAUFVX3lxTE1JNnZjSUpxTUVzQlN2azdBVDlmclk0LXpTcnc5a2JBMzc1cEVSQ0xPQjJ3NW9nc1pjUENqZ0dzN3BXUmdEVTVCbU41b1lvVlpzWm1KSUhTVFI3YmVKdzBsaE5GcGJGSld3QlFNNk1xMVU1WXN5b2NDM0ZLV1ZGOE93azk1bE1pODctaFVDUXFfcmUzNTRtbDN1MEVsLUdkREdqSDVWZlM3QndiTU1tLXBBeFl5dFdKOHFWN2w3aEhMNGZXYXMtdFpCYm9xZnc0eXpSMVNxMXNN?oc=5"
   },
   {
-   "o": "Seattle Post-Intelligencer",
-   "t": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy - Seattle Post-Intelligencer",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYThjT0wxdFBjalBPNXhPTHhvZ045LXBvWmYtalFjVWZaUGNjSl9ZV2N5dU9mR3F1aWE1UVYtR2gtY2ZJbE9scUtxOXZjekd3UzMxNGNzWUJIbmVna0swX1ZzYnVLM1dWYW9wd3d6WTVWZUpPOEpoVjhhRll2UnJUUW5qa2c0WWJHN1ktRm9RV19hZw?oc=5"
+   "o": "Oncodaily",
+   "t": "Adrian Lee on Anthropic’s Wet Lab: What Does It Mean for Open Science?",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Cb2pmbmp6dXVlS0IwWGlmeWFMQk93X2hfMEtjT3dFZDhzekVzZmZlLXpvZDFFdXczamZyN0l1N3hZOFZLaVhScUtGRk5jVmJSdnRaZ2N0cTBvT0RY?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMnd3dG5kS0lFTzhVQ1l3RVkxYzdYXzNkODV5N1BpWXE0bWdJVnd3NHdZSHJKVVowTWw5bVg5UHY5bHdtMFVFZ2dUV2RPZ2E0SzBqeGdWZXA1am5jZHc0ZTQxNFdqMzBMajY4enNCVVVNd0NzTWZyTXNSb1phU29kM1BYZ1haYng5X3UzQWZkd0ljVmx3QWs1eEtqUVRWMnR0czZqQnBwQVVadFl6MXBOY3RPSTZ1Z0JvanU0bUZldVp0R1R4bFN5Mi1ZNmNfZTdubmc?oc=5"
+  },
+  {
+   "o": "MEAWW News",
+   "t": "Fact Check: Did Anthropic staff donate $87,800 to Abdul El-Sayed amid his AI criticism?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWHBzYzFod2NJVFR3Mk5TcThHZTB0M0p6aGtwYkZnOEhjanpXZ3gxZURTdngzVmNDdHp2ZHI5RlRGajN4bU44SkNqc09nU19sYTN3Sng2d0lSVmxIeTRNM0prTFluODZ0RGNaNnY4eGwyTlZPaWRPUzFjazREVVRQTEp2dE5jYUJWTTdPa0V2SHdFTk92cWQ3TkxFZE5abmZWcEt2MU5QcHNkTkk?oc=5"
+  },
+  {
+   "o": "RealClearPolitics",
+   "t": "Anthropic's Dario Amodei on Building AI: “More Like Growing a Plant Than Designing a Bridge”",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZWxzZEdGSHI1Y0dyQXhKR2V0MmZUbVE2cVdIUlpKZUlmVFh4Tm5wX1FrVlZBbHcxSndWWGk5d3JUZEVBZjFPb0tRemR1VVEzUlBhN09acTdIdUItSHJKcFFSS2E3TDJvLVoxRnY5TjFVM2UyWHF1RnJtcEl0TTEyOEdtVXhmNjdFaDFiM0ZLRV83N29CS01LVlB1b2tPQ0RiZkEwVV9wZGdVTm9XYy1kTmF5d1pfVWZZclNSTFRQdUk5TW1wcnRRVDhteHZKeTBmMFk2endKSXhtNDR0NVRwdw?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
+  "Acciones de Anthropic caen en preventa ante vencimiento de bloqueo - Investing.com México",
+  "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo"
+ ],
+ "investing": [
+  {
+   "t": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-ante-el-vencimiento-de-un-gran-periodo-de-bloqueo-3963575"
+  }
+ ]
 }
