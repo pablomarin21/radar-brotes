@@ -1,73 +1,93 @@
 {
- "ts": "2026-12-14T09:17:03+01:00",
+ "ts": "2026-12-14T09:38:06+01:00",
  "fichas": [
-  "fed",
-  "oro"
+  "netomnia",
+  "telefonica",
+  "cma",
+  "reino"
  ],
- "medios": 10,
- "normal": 1.5,
- "titular": "Gold Futures Fall on Stronger Dollar, Fed Rate Hike Concerns",
- "medio": "Rediff MoneyWiz",
- "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3QwNExQX1YwVElFYUlxUFhuSVN5QmFFNkotRkduN3hqazdCZC1vTXE5MFFYY3JjZ0ViRFhmYjFjOVFrRTF6UkxnUUo1bGUzSHF6cVVsM2tzczV4aFhaMnNUZEt4ejRrY3ZCQVpBV19hU2ljWUo0WDh4OFpYRFJfR0VGcUw4Z0dqZTFfbnVwMXllbkM4MVBoU1IwWnplZ2VrbVJNVWxhMWRuSFFuMURfWtIBtgFBVV95cUxQWmFDUGZaVGxmVnJHaHl2bnNEZGhCdERFZTRMVEVBQWc3LS1hRnYyUWd1YjJaRzNkTk5DdnZOa2NvV2w5QUhGR1Zydkl1R0I2eExpUEljd1FESjA5LTROeFB0VmFKbkJqWno3MVlKbGV2UXlpSFNYa3ViQk9KTXFJVkhGbnZncjBFaWh0emN4N3FyUXNhRnFoWjQzZ1dXaXhGdmtvTDJIcms2eTdsWmtCalczbHlEUQ?oc=5",
+ "medios": 12,
+ "normal": 0.5,
+ "titular": "La CMA bloquea la adquisición de Netomnia por nexfibre, JV de Telefónica",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFVnMXNBajlIZnJiMzhZUnFBcE5tbVVRMDZ2S1dsWXNfeDZsejNwUzJpejZDd1J0RHRhekFXa3NhaG9qOGhycWQ0VFk3d01LWG53R1NtLWhvVlptVEpVVUpoY3hTQ3p4T1VXbnpqemVFUXFpQW9IaURaRldmTzFhdm1DSXVlS2hwMWJqNE5nWVpkQTBYR3F3NGlHcno4RFNaaUthaHM1ZldJRDI2S2o5SW1UbWlGa1AybEVGTjJNemV0Wm1qSldaYw?oc=5",
  "titulares": [
   {
-   "o": "Laodong.vn",
-   "t": "Gold prices fell at the beginning of the week amid concerns that the Fed will continue to raise interest rates",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHE3V2pVeThzTENyaDBwajVnYTBTSkxQMGRscDlabnVrQ3YyX0h0MzJmWmZJLTZ1WnQxZDdLNzVheUdYTW1ieVNqWDB2UlBOd1VfQkt1VGgzLXpMRmFjcFlDVzltZnlPLU1DNkdHV0VjV3A4UGNSR1NTTkk0SzlrTVEwamdMYjJBXzIwZTczVm04SnlZcWtyYlJDMmZSRFNkWHJacnVkb3RfSmhZeTQzQmVIa29MVlJNRHc?oc=5"
+   "o": "Investing.com España",
+   "t": "La CMA bloquea la adquisición de Netomnia por parte de Nexfibre",
+   "link": "https://es.investing.com/news/stock-market-news/la-cma-bloquea-la-adquisicion-de-netomnia-por-parte-de-nexfibre-93CH-3963708"
   },
   {
-   "o": "Value Research",
-   "t": "Should SIP Investors Track the Fed? A 3-Question Test",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWJzckhwSmg1TVd1em5BUHFEWXBYNXhFZWx0VUlXUlY3cS16T2VfVlplRWZCYjJSejBCeV9faWVyeUZGRUlkZlZZMEFlRnp6bU9vU0hhVmk3M0o2VXllaXNiaXc4bFB3YWYxWE40T1dJWXJZT0Y1TXRDU3haZ0ozT2x4dkVhYVJESGhCVVpoclphRS1fMnIwc2U1bTM5RXVxOV9oZ0dLNkFnd0JsVl9WRVNn?oc=5"
+   "o": "TradingView",
+   "t": "Telefonica Informs About CMA Decision Regarding Acquisition Of Netomnia",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZTBKWGlEWmM5ZDQ3ZTFCS01WaldwTjJheVBZcm1FcWd4enM2N0V1c3AybnNXN2puZlVJTkhoRHkwNlZHZzloaXphOU93NzNOazY5cWNFaE5ZbXZDQllOZG1DSlNrckN2dktmVlM4dUFrT1p1Z1k2RXhmZ2pyUE1CUnhGMnlKUW5FMWRhcnRJZ1hhMUN3RVNjdDBsNUMyWWhfY0J0OFF4cGp3ZXdUS3Q2YzVibzFfdjNkb0ZZMGczRWVTZVhIWjdlRDlvSzVkb0NiTXVwUEVyTzM?oc=5"
   },
   {
-   "o": "Mena FN",
-   "t": "Higher Rates, Lower Spirits: Hawkish Fed Meeting Causes Some Concern, More Central Bank Meetings Due Lunaro Weekly Report",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQemZVUFk5aHhVV3lLdkExNHV3NUlTLS00aUdCT2RYeEd3QTBpVGFMNHJaZmhYRmdxUGJ4QVlGTjRfM01MNmt4bEplWXBiaTB1VjBFTGx4YjZJWTV5YUY0R2RhMFl0WlNvNThjbG1SWDhLQ18tcHVHWmJDX2tZT2tkWC1BMGNiTlpaYTZpeDNWcUJEbUVnMlpPTFVsenRHYlRGS3lWVjhMdS10NlFCS3E4YXRYN3JJYzdMSUNKamRSOTYzbDVlZGI3elJlNWp4cVFDb09MTktjNGMxRWltaGNuOF9B?oc=5"
+   "o": "El Economista",
+   "t": "Telefónica estudia recurrir la prohibición de la compra de Netomnia en el Reino Unido",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNV21oWjVicTNrZWxvYW1GNV9tSk5yTFNmcklwYlQ4eE1HQjhqTGNRbmEwNDNSQ0dpMjRqbFRGRGxrNDVWZXdXOEU0MWxUdTJBR21YQklQTGxsRnJvTWVjVFcyUTNCSWlZRFhBMGU4QkNrQTBJZXM5SGRlQUFLcjdYYjk3ZC1NcVNWUW43TnUySWtxN2s2eVVydEV2Sm5LRF83ZEwyUFF1bHU0X1FTQlFyRF8xY0Frek5sOTRDR2ZUeWoxZTkzTFVFM245Y1RlU3J0VXY3bFdQS3NCVHhPa2Jydlc4ek9UVmVyQ3V6OFJIYk1oa1HSAd4BQVVfeXFMT05yTlVobEt2Uk55T05nMkU0X0FrYUx5NnZyMG5qeE9QaG03cnpDSUEtSjdoV0hnZG45RS1ONERsTTFIY2M1bnVnaXk4dDQxTU1RMkNtRWs0ZGxzQ0xxbnIzYUtUUURkY3ZlVmtDRUdEMFJHWHVTRmEtTVFhVVp6OHlYQ2xSVE1CWDFTZnpJQTZIM1BXMnlPUUlxWExVVG9rUEdfQUc4TmlxelVlYy02MHIybjZwbXlpaHY1Znd2R0wwbGdoeEk1bHpSVm1samRNQ3ZQUldtTXJKdlZDVHp3?oc=5"
   },
   {
-   "o": "PR Newswire",
-   "t": "Cathay United Bank's Post-FOMC Market Outlook: Fed Signals Further Rate Hikes in 2027 and Potential Easing in 2028",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRENvY0NrRFJBZmM5X0dzdnpnMVNXVktMM3pNY1NPb0hjVXMxNlYtZ0FUcHVTNVVUMWN3clc0bmpsMGN3UHNmYmxyQ3JsTERuM09UWnB1Z3N2cUhMclBfX0pTMzhRQ3JmNHVUWXJzdVhobEk5Ty1RQnQzZ2tOWkI0eWxrbWduektXWnJOOF9WMnZCM3dpMGQ3WXlqclZ3ekJ2dlc4M1BLOHVZX3FWeHJsWWJGNkN5MTJZMlktdGZoT1JCa2lXZGZuOXVWMXFEeFVIZF9mbHR0Z0s5a0NkaGozNEJtQUZUNDdXckYta3NfNHQxOUJGVUllZ0FTTUdWMkdWWG5v?oc=5"
+   "o": "Columna Digital",
+   "t": "Telefónica: la autoridad británica bloquea la compra de Netomnia por afectar la competencia",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMkJpbkpsLVl2anRlRTRJWjg4Vlh6UGJDaHhJYWw3dzRpdng3WHJBS3hObmlaVmFDYy1HalZSUWxyZWVpTWhsRWZkVS13U0NBQVpXdllfQUs0S3V5R3NEZG92dWtuR2MyRU1vNHFnM3kyTGVhcmFVZ1dxZUNTQmgtNmx3aUxNc25PWlBjVTJTYWxzSFZv?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "Fed Backs Stronger US Dollar, but Bond Market Warns of Policy Mistake",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNHVTajdXV0pZTFBxVl96YlhPSEZCUTU4QU5VdHJvUTNySDZyeXJyQWpRWDh2N0UxT0E1NUFTRlc3Q2Z1Z19nS3M3ZWk5Vm83MGdyS0praG9JeDRKUHpOS2FGZmdNUDZqS1J6QXpSNzF0Zkp3aFRBcXF1MEVJWHVOWUtoNGVrVTFrRk9qQTAxMHFhV0pHWC1uS1hvRHpsYk53YmplUFZpN0xwMU01Rkw4OWtn?oc=5"
+   "o": "TradingView",
+   "t": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnam5JWTlCbGNkS01qdlZycTBVcllxX2s5Zi16ZmpvLUp0NHJOYzBiNndZcGRTbl9MRzZHNkZ2T0prb2dLanRNS2sxNEE0VElaQkY3WUtJaU0tY3BjT3dVb3Z2NFlqdmZIOWVmRA?oc=5"
   },
   {
-   "o": "Rediff MoneyWiz",
-   "t": "Gold Futures Fall on Stronger Dollar, Fed Rate Hike Concerns",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3QwNExQX1YwVElFYUlxUFhuSVN5QmFFNkotRkduN3hqazdCZC1vTXE5MFFYY3JjZ0ViRFhmYjFjOVFrRTF6UkxnUUo1bGUzSHF6cVVsM2tzczV4aFhaMnNUZEt4ejRrY3ZCQVpBV19hU2ljWUo0WDh4OFpYRFJfR0VGcUw4Z0dqZTFfbnVwMXllbkM4MVBoU1IwWnplZ2VrbVJNVWxhMWRuSFFuMURfWtIBtgFBVV95cUxQWmFDUGZaVGxmVnJHaHl2bnNEZGhCdERFZTRMVEVBQWc3LS1hRnYyUWd1YjJaRzNkTk5DdnZOa2NvV2w5QUhGR1Zydkl1R0I2eExpUEljd1FESjA5LTROeFB0VmFKbkJqWno3MVlKbGV2UXlpSFNYa3ViQk9KTXFJVkhGbnZncjBFaWh0emN4N3FyUXNhRnFoWjQzZ1dXaXhGdmtvTDJIcms2eTdsWmtCalczbHlEUQ?oc=5"
+   "o": "Europa Press",
+   "t": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmJhTzNtSHRBWWpMQkdfZlpTQUJmUEd3dkxIT0s3cmdkRDZXclNKWkNFemVhcjJlX01LS0R2djZMSWEtMFY0NThLSmlyWUhjeVZxQ2ZfN2tDQTdZRE13Q2RXRWZkaU1UY212SS1KVlo4TmtNVEwxOXRCd24teFlIaGZIMld0QjdhdVVKaVcyTm95TkhoMEtLaWR6ZWRURDlNSkNsY0J4NzNNMkJkcDRnMDF6SU05dVBaYzN6Tndpc21FamdlZlFEQnBwaERSQWN6UDc5NTJNVVlJaUE?oc=5"
   },
   {
-   "o": "FXStreet",
-   "t": "Asia FX: Cheaper oil offers limited relief as Fed stays hawkish - MUFG",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0FZcEZTdE1qcFFuNUpNNmpiYUdBYnVnRU5uVjNocVJVYkptZlEyQ0RZR2hmLTBHMF9SVENHWEpPNU5VWWhoOVgwd1lzM0VPSHMtVlBONUFiYXc0Qy1IWTUzeTJlRVBrYlVCVW5YSTlxUUpKTm95Z080d3lrdm9vdXZhVG9aeFg4RDF5N25qZ2FNVUZ3NzNnRFlCZUg2SlQ3WEx5QV9iYXhaZ3ZDdVVv?oc=5"
-  },
-  {
-   "o": "KLSE Screener",
-   "t": "Gold slips on Fed rate-hike fears; inflation data in focus",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmpnaTRKQzdxUWdraGkxRVd0UWF5NTZPY2cxZEk3cUdybGF1a1RnOTc0MmxGTGlZSzdBU1ZMSW1uZlQyN080VDFtZDZXXzBzQlBRLVUxdmlxNXVKeHdpa0liUmpWeU9KX0hVV3dpeTJmRUhRTmZNVHNCaVdOVnh2cFJCanhCT1JjVVRYYzJ6ZHJDOFBDQTY5ZnJEOG4tM29YcFlFbnJqSUR2RUU?oc=5"
-  },
-  {
-   "o": "Atlanta Black Star",
-   "t": "Trump Dragged God Into His Fight Over Public Land, Now a Fed-Up Judge Is Putting Her Foot Down with a 68-Page Order",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVWprLU9rMi1QanlqRnBsQmg2WDkwOFg3R1dqVzZpbnN3ZVZHNDZiZldZUG1UWTJhOFdyWFNiZG1EQzdvdW1FVW16ZUNiTExxR0FZYnFfZkNBZU1TdkVGOFh1VW1zRV8xWU0weHY3NjNWdHVVMWpjd3BFSXpYdGd3WnFLUkJVZTdmVktSUG5vOEFFNFBQUGVnSktKZWxMZlNjcnE2cUxvMXpvMnlrVi1IdERUeElfX0hGY2w0RVo4V011MFF3SklwWUREZERQWDBNTjhaVmlLaU1WYjdwNU1nSXdEVVZOTlZyemQzdw?oc=5"
+   "o": "Demócrata",
+   "t": "Telefónica y sus socios estudian recurrir el veto británico a la compra de Netomnia",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEhObk5KenFqYzFMSy1pRUZVQlc0Sm1maUFLdjdUSFhEWC03Wm1qeHZwS09OdFpxczFsWVZpNW92Qnp0MFBNVEdNa3ZpTmZyYkdRWlpTX0dLay02eE83Z1F0dHZWbWNhMDB2UTVNTWptWHJDdkpiNDBJYnhXWkpXT2lyWl9mTWNzNkFmODZmX2tPRG5pS0pwbjZLbm5jeTJYNVhORDZxYW8zTlhEZkpZQzhVWmJLUzd1WUHSAb8BQVVfeXFMUGdId0hEcUFsUVdmYTVjMk1xa0hiV083YWxrQ3g4T2xsMEhTMWh2TTVqUVJ4amlSWkllWUthZEZQNlR3ZFEzaG0zdGFack5MN0l3M0Z1WnRvV0ZlN0FMR1FGWmFNa0l5d3BFWC1oTzBvVFJKV3lrYWYxam1YZGx4andvb3B5RDJqQzdlbk5obXFoNC0zMEY1MXNBWDZ5QV9TQkk0U3FUaE5kb2FNOXBRNU1nSmRmbm5FRmtHS2pIY1U?oc=5"
   },
   {
    "o": "Investing.com España",
-   "t": "Bitcoin recorta ganancias tras proyectar la Fed dos subidas de tipos en 2027",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-estabiliza-en-47000-dolares-con-la-atencion-puesta-en-la-fed-gamestop-vende-todas-sus-monedas-3958334"
+   "t": "La CMA bloquea la adquisición de Netomnia por nexfibre, JV de Telefónica",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFVnMXNBajlIZnJiMzhZUnFBcE5tbVVRMDZ2S1dsWXNfeDZsejNwUzJpejZDd1J0RHRhekFXa3NhaG9qOGhycWQ0VFk3d01LWG53R1NtLWhvVlptVEpVVUpoY3hTQ3p4T1VXbnpqemVFUXFpQW9IaURaRldmTzFhdm1DSXVlS2hwMWJqNE5nWVpkQTBYR3F3NGlHcno4RFNaaUthaHM1ZldJRDI2S2o5SW1UbWlGa1AybEVGTjJNemV0Wm1qSldaYw?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "Telefónica afirma que Nexfibre y sus socios evaluarán sus opciones tras el bloqueo en Reino Unido a la fusión con Substantial, propietaria de Netomnia",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb010UHlJTHhJdnZ3VTZKSWY5MWoyQWM4SHVnLUFGQlNKRXd1bDZHdUlSWENuQ01nc29BMXd6Y0tiUWU1UWRYTjZUeVkxdUFxRzBCM3R4VDdENjAtaUVTS1hZMXd6SjVianBCZk9Vc3JkWm05Wmg5N0w0YnZSRHVwWEJzcUYyZm9hMDZhWWFCY05wZTB5S3NlSFlKbUZmSmstVnRPcFYxT3pSYXRjd3BhTEpDRXNueVMzMkFSR0FyaVd2OVplVXdKYjB4aFBrbVZjSFhsS2RpZC1sVExXeXhRdy1zemd2VFhyUlh3?oc=5"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "Telefónica Says Nexfibre, Partners to Review Options After UK Blocked Merger with Netomnia Owner Substantial",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXFsa0haUjRvTnozOFJEZDhDMkpRNklJRlI3TUgwZlhBWnhQS09FRFR3OFdLb1RZN185YWRTYlA4M0ZwU2JHR1BtMW5YNXpRZlZQSS01MnVRX3UzempoVVBuRGgtb3FhVWNrbThSOV9qSVhaVkxTem8wZndOOEtuNW5PVzJGWm1xT2p6VzF6bHNUX2kwQi1kWVNUcmtBbjJPckJBSEowVlB3MDhUQXFsSXYxZGZoaU1hSkRaeFpEYzVLWUpaYkdpU0E5bWhVZXctOXQtOFg0eXpMU2w1d0VBb09McmZVZWs?oc=5"
+  },
+  {
+   "o": "Cinco Días",
+   "t": "La autoridad de competencia británica prohíbe la compra de Netomnia por Telefónica",
+   "link": "https://cincodias.elpais.com/companias/2026-12-14/la-autoridad-de-competencia-britanica-prohibe-la-compra-de-netomnia-por-telefonica.html"
+  },
+  {
+   "o": "Cinco Días",
+   "t": "La autoridad de competencia británica prohíbe la compra de Netomnia por Telefónica",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT0FXUHJ2T3J1aFpZaHJTdm9VMVRFZ2xzODZ5alFCTFo5MC13c253a0g0NVlBR1o4UnotTlJ2QmNLNlFVZnVnN3pjekNWN0phYW5GXzQ1RDBwSkVqTWVqYUxEcUxNUG5pWHludTA0TUdZT0hRenF1NVRhVEtJTUxSdFFmR1Q5VXlTMlZvLUR0RlVpOUZUcFFsak9xNExUNnpXZnN4emwtaGd3UXlDeGhrVV9paXR5enFuOTNXem1MbnVzWjFBZ2U2UFpYYTVNWFBpeGxF0gHnAUFVX3lxTE1ibmNocmdBZFoxejJRUElFYlRXRVZFdUxCTzlOVHVTZTk4ejNWNVZTME9PcGNjSzQ3THlsVktwWHVWaEh1N00yeEZvR2xoZDl0eTFxeGNwNE1GSnhSZjQtR0xUbjhKdm43R25JbjUwNFA3QXVXRDVHSjZxMENPbml4M2t0QlpCd2oyenE0UklaT0gxQjZNcE5CMm9Dc0xnZFpqa1V2cFphSzRmZGtJOW4wN2tmOWJob0NTLWdzUmJKV0VTSEk3aXl0VFVWVHBfeXFFbkh2TWJyVHpvUWZ6ZlhJTU42eFJVZw?oc=5"
   }
  ],
  "en_espanol": [
-  "Bitcoin recorta ganancias tras proyectar la Fed dos subidas de tipos en 2027"
+  "La CMA bloquea la adquisición de Netomnia por nexfibre, JV de Telefónica",
+  "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
+  "Telefónica estudia recurrir la prohibición de la compra de Netomnia en el Reino Unido",
+  "Telefónica y sus socios estudian recurrir el veto británico a la compra de Netomnia",
+  "Telefónica: la autoridad británica bloquea la compra de Netomnia por afectar la competencia"
  ],
  "investing": [
   {
-   "t": "Bitcoin recorta ganancias tras proyectar la Fed dos subidas de tipos en 2027",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-estabiliza-en-47000-dolares-con-la-atencion-puesta-en-la-fed-gamestop-vende-todas-sus-monedas-3958334"
+   "t": "La CMA bloquea la adquisición de Netomnia por nexfibre, JV de Telefónica",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFVnMXNBajlIZnJiMzhZUnFBcE5tbVVRMDZ2S1dsWXNfeDZsejNwUzJpejZDd1J0RHRhekFXa3NhaG9qOGhycWQ0VFk3d01LWG53R1NtLWhvVlptVEpVVUpoY3hTQ3p4T1VXbnpqemVFUXFpQW9IaURaRldmTzFhdm1DSXVlS2hwMWJqNE5nWVpkQTBYR3F3NGlHcno4RFNaaUthaHM1ZldJRDI2S2o5SW1UbWlGa1AybEVGTjJNemV0Wm1qSldaYw?oc=5"
+  },
+  {
+   "t": "La CMA bloquea la adquisición de Netomnia por parte de Nexfibre",
+   "link": "https://es.investing.com/news/stock-market-news/la-cma-bloquea-la-adquisicion-de-netomnia-por-parte-de-nexfibre-93CH-3963708"
   }
  ]
 }
