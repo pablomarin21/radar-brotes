@@ -1,86 +1,60 @@
 {
- "ts": "2026-12-14T05:47:19+01:00",
+ "ts": "2026-12-14T08:35:19+01:00",
  "fichas": [
-  "fed",
-  "ayudante",
-  "trump"
+  "inflacion",
+  "rumania"
  ],
- "medios": 30,
+ "medios": 7,
  "normal": 0,
  "red": "investing",
- "titular": "Ayudante de Trump presionó a la Fed por recortes de tipos antes de su decisión",
+ "titular": "La inflación anual de Rumanía cae al 6,74% en noviembre",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/world-news/ayudante-de-trump-presiono-a-la-fed-por-recortes-de-tipos-antes-de-su-decision-3958349",
+ "link": "https://es.investing.com/news/economic-indicators/la-inflacion-anual-de-rumania-cae-al-674-en-noviembre-93CH-3963707",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Ayudante de Trump presionó a la Fed por recortes de tipos antes de su decisión",
-   "link": "https://es.investing.com/news/world-news/ayudante-de-trump-presiono-a-la-fed-por-recortes-de-tipos-antes-de-su-decision-3958349"
+   "t": "La inflación anual de Rumanía cae al 6,74% en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-anual-de-rumania-cae-al-674-en-noviembre-93CH-3963707"
   },
   {
-   "o": "The Economic Times",
-   "t": "Wall Street Outlook: AI concerns, Fed rate fears put investors on edge",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSF9vczR0LUg2eVVlU0dMdGlkUWstOXJGYjR4NHRuSDVpRUQ0cUtSTTBNalVCckktT2pyX09DUDM0QXI0MnRaSFAwaWdDS1dhcnRNYmkwdk8tcGxOTlJlakxrbnB0eG1oUllLTDF4eVpOaE5OaTdKazVfblphaTNadGZob245a2MycUZEcnplM3F0c0syUjcwWDI3emNLM2lQOFFEcDFSVGFnS0hUU3dKTDVPTTBOMGRHd0tZZFlKcnEtM2w3b0hMbTltY2hnQm5NcWJZVi1xSFh3MXRMTDhQR1pBUmlFaE1USjlUYnAwNNIB9AFBVV95cUxObUF0QTBROVdRWVN0d2t4MnptZWtkVFE1cDlGcFdMZ3cxR2FZUTA3Z21pS1dIZHhYenY1Slo1VTdjTkowcl90UGpCWXVfX3p3QjBTMWo3Skh6bVdPUFJpQXktXzdkWGpHSW0tbHlJeEw3M1NIWGJvVER4WkZDRXRqV1pTQ3UzcWsta1ZkZXBlMnhNRFNQalFVclJqNTBBSWJNTktMbWpGM2VaNVNwdG1fVnNhdi1OX0h4bkZ1R3N3Qk9kR04yVnQyeWU4c1NieC1qQ0J0VGtmbllyRWpGOUVEQ3lHZUNQLWJoX3V4eFM4bjY4cEVm?oc=5"
+   "o": "KELO-AM",
+   "t": "Bank of England set to raise rates again to tackle Iran war inflation risks - KELO-AM",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGNEazZsRkthQTRSemYwcldGUmVOeWRnRXd6bHpleWN5eE1heUdaa3FJSTZvVnl4M01Jc0s0X0RFd28tNkdpMkgyX2xMTFhwY2EwUTE4N3kxYk1FVVBDZl8wenpaTXNHbmVKN2ZkMVgxcGVBcWU3bGY1ekN3TnJxckZvM0x6QUdDamN4ZVBidUJXZ2k4VlV0WmRnUURNNGpFdjZ5MkZoaw?oc=5"
   },
   {
-   "o": "FXEmpire",
-   "t": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbk8wcXB3Rk4zczJWbVlFVno3WlRfR2EtSW10VDVSclZRR094U0tvV25NbHlES3NSZkZFYndzdnl3TU5WZTV1VGZEWG1wTFppcUZRQmVPLTM4LXp6Z0NFTkRmWmxPWk13aXJyUkk1dm5EcF9UeHRoNFYyVmtoVzBuS3ZmdG55WnJJeHBHenBIYU1IX0lEcnlmM1JOZUlSRi1USG5YcWJUNFRHTGZuM21haElxYnNRTTRI?oc=5"
-  },
-  {
-   "o": "Cinco Días",
-   "t": "La Fed vuelve a subir tipos: un objetivo claro, un camino incierto",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaVdSRVdTS2ZmUk45c2hlSHgySUtFRGFMclcwZHAxa0I0QjNjX0FqR1g0eURpUlV2ZmNfaHd2NHV6SHRPeGk0QkJLdmFlcmp4SUo4RXJycmVKejAtTzBKM1VGUEd4UUhKckQteWROQy1sQXhpSVdwWXcxVlQ3R0FraDhsTDF4VnVoZDVXUDZDNUQ1VHMyNnM5c0tRbnpWRFhYakJjLThTVnRkN2ZJakNjLTVybjE1YzFHYV80MUdNeV9xbXk3LUstb2xB0gHeAUFVX3lxTE1fY3VBbV9iTWoxUjZXWU9vUFEycFVGMHZPYXJTbERJcWxyaUlGYk9GQkJya21kLUtFNFhCMnhnWDNFcnl2U2JEdGxKNmYtVmdUdmRxd1AzYVRJS3QyeU9wRXhmbDZRZHdaVVlwcXAycnJTeVlfUlA1clpoMF9aazVoMXR5R2tGMmJCT09CMjZyQmlsTlN0cFRfTmRmaVVGSTFIS2ZlY2NzWlozQ1Z0SzgxMzdmR3NaTVFoRmttUHM4WmpYNXZIYzhDbGtRS1hZdWVNRmREdW9kak5QVHBzUQ?oc=5"
-  },
-  {
-   "o": "Yahoo",
-   "t": "El Ibex 35 viene a la baja con mínimos en diciembre por las curvas que llegan de la IA y la Fed de Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNek5mdlhKMFpiZkx6Rkt5TnVWRF8xQzNzcUJnNWNTZzIxNEhLUEc0RjJIN0pOR1FzTFdZWkplNjFCQThKS29yZy0tdmVxWER5T1Jod2w1a2FENzZzbzNsNmxIWFFWZnFLV2JuZ1NpTUFpeC1rRS1YUnJtVmR6S2VacEtlODU5a3JOVVRCVQ?oc=5"
-  },
-  {
-   "o": "JournalArta",
-   "t": "Fed’s Neel Kashkari Does Not View AI Boom as a Full Bubble",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUh6S0lyb0Z4amVObDVTX2tyQjdFYmhmZTQzRVctcDc4Q08yUFQtVWh0WVFicHVPTVNmWHd0aGRteHljSnc5enJtM2lfVWVhVEIydzRLUy1Ed2Rqb25MTUo3ZTBDbTFCZnoyQ1dGNVA1aGZ1NXNrM0hVYlVBUHNWUElRY3M?oc=5"
-  },
-  {
-   "o": "Fortune",
-   "t": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5"
-  },
-  {
-   "o": "Livemint",
-   "t": "Gold prices: Impact of past Fed interest rate decisions indicate how yellow metal could fare in future — Check outlook",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3kxQ2dBeTlwUzVqR1hkSU43OVJOMFFaY0FUUm1lc3RxclRYOGszNWd3cTFpc2RIWllsU2Z0cU8ycjJ1emlQdl9COV95VVJPZEFQVnRtcnJ0Q29qVEtMdWNoYlVFbFF0NE9ONEZBc2Z6THFMQjJRd2FtQ3k0Nmxrc0ktbzlyT21LRGNON0tfcUNRdHJhTlV3R2tyQVNuWTBCM3ZqQUd2Y1I5bTdFRU5vaE9Nc3JQb2xzWGJCNkJPWUNTbUZjdWNWenF4R0FTTTNWSFVLd2E5d1k3eE1mdUQ3eXJHR0tZXzFlZ1h6aUhsTEdaT2IyN3U3eERB0gH_AUFVX3lxTE5IaEpCZ3JCcElNNTRSODVRT1BzOVdtakZhck0zT0R2Zi15bXRJSnRvU0dtOU1OWlcxd2tWZ1hNNzAtNkh5VDBybmlEN2dwUUtJdS1TaFZIMExpVnVmRUxFTlpXSGVMVXlTTU9NZUdldkprczc1ck1mWWQ1VVdDSTFCd3dIZjZXT09zLVk1Qkhad3dHTFdjU21meFM0SldCSVZQVVdtOXlVZ1NQTVc0QlNNN2wzVi1QM0szOXVMZlNKWGRMb0JDNDloeHdoMERwZmswaWt1VU55endQOFVBeXlUQ2JJQ1RtaVNrVGxFOEtVX2FrUXAxek9OX25HRUZKcw?oc=5"
+   "o": "WKZO",
+   "t": "Bank of England set to raise rates again to tackle Iran war inflation risks",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3lQUU5mbmNNSUlrNGNZdWZGMk5jb0diOW1FaG81d2FzSzBPUFVWQThtUTNFOVA2dlZ4Y1RBcEhlRUItR0tIS1VIQmR2eHpDUk8yT3R4S1dRR0lIdzhFdXJrc1cyOFd4emhoTWtMSUY5Z3Vya0pBSV9ZQS1WNDd1TENGdWtZT2xFRGFXbXhzUkM0VFVnVXZVOF9rbDdmN1FfOUNjQmQzWQ?oc=5"
   },
   {
    "o": "FXEmpire",
-   "t": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTzFlTlhqejFNdldNejhKSjdMWnIwZnY5TUpqZUV6NWs5M2xENXZxNTQ5bjR5SWljRkk2VWlxd3c2U0F6NWwycE5RWUtZdlQ5Wi03WFNISlhJX3RheHFwOTNtUkpPQkNWbXJpal9UVzUtRGN0cWx1ZjJfYXJqVnZGcHlSZl9Da3VmVHVKdm52SFh3VXJzMUdfYmNqVUxOWmNTNnpqdW5vTFVvYjFyOGZFdzUtWGtiU0VlRVE?oc=5"
+   "t": "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737?",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT3RBT3lBbW84c2ZvUTRLSkF5OE9JbGk3dVVpZmtpQTFwc25UZExIajZfbUd1Wi1zVjNZMXFCS01LVVZVZWFnOXljQjdBeW8xSXNVT1d1TTFORHhVRmxKZUNtR095SjNQMU1kLVNxbUhxa1FIREFpWktqUmFpTDNjQThRZjJEX29qOHVoUjRWMmxTRXJhQ0lqeUNxNkMtUm1aY25kbFU1cl9mNjRvUGlDSzhlaXhibWQxMW5BcHRPWEhjV2h0RVpXWnZR?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Below $43.50: Silver price forecast as hawkish Fed outlook weighs on XAG/USD",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU2lRZFVIbC1jM1F3b2sxX0xQb3JTUUQtMkRiZnVwTTYyWF92czVLVE1xUHZOUFZnZHVhQlNCWnNUM2x6WHNOdW4xUHlaaGdNREVkcXNQYTVmWkpfQ2FUa1NXSlFibE9VcGQwZnJVVlFaUm5ndFZtVFVRM2Q2XzFDY2RaNVVZcXdQVC1pWlAwVjR5aktVQ1JpRkE1SFBTeDg3TWU5QTMwMVNnLTF0RGZsWk1Qalh3TTluQU8wcEVsUHRCVS1kRVBIZHFod25BUUhBaE16cA?oc=5"
+   "o": "TradingView",
+   "t": "Gold slips on Fed rate-hike fears; inflation data in focus",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUjM1Z2F4di1SQnhpUl9zUWoyMkFVb0pzUU93cTlBQmRKdXItaUlRalktSTJnSkV6RlhGVHRLb3drN1lNeHdPTUh1TU9FUFZ1cWp6R2NEb3JKQzR2Z3lfLXVkSEpsZ3pYT1VLNThYWGN6QTVyUlRZb0lYMEdLR3c2cVFDMmRFa05QSTRjT3dPN0d5eGp4eks3THZ1LVJfQ3ZncXZ4Z2JodVNaaXBHM1BEUGlUT2RYemVyMzVKT3lkdTRNNmIxYlE?oc=5"
   },
   {
-   "o": "tmgm.com",
-   "t": "Silver Price Forecast: XAG/USD slips below $43.50 amid hawkish Fed outlook",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLWpLRk4wMXZqX1h4QjBfc2poVHBBOE5YS3hWMjNCelZDclN3Ti1fM01PZVUzMTdJT2tNSDF0SS1VZzBqcU9DR2g0Z0NtLXNlTkJVZTFsQzhxckozM3VVaFZILXM0d1E3QU1FMzJTQXFQYnU3QmZiWkY1cVRLXy14SHo2NU1ROVlGTzkxNHFfd2lwUmFrYjROcllybG14LVROajRTSU5ydjBSNTdCWGNhY2I3NDlwa3lsMkQzbS1xd3hBb0JaeVFRRVpJM2dZN0plRGMw?oc=5"
+   "o": "NOLA.com",
+   "t": "Letters: Trump’s tariffs and senseless war are the reasons for inflation",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGZoTVN3OFp1MUMyVFVxcHdvMExxeGI5cWFCc05MTDZ5UWpCWnRSSU5rLVpfekdoUWFjVmgyWUlLaUU3SVNESTB3UmtnREs3OGJ5bjdmQ2l3V0QySmF4U3BDQUM1X1pVR1lfdm90WjR1Q3dYNkFCR25ZWTJYaldXdHd6UWoydGR1QzlZeEVyQXU0YVFrR05IMFFybG5BUHpzMElNczhpbzBFa2NaVlRTWTV2RVRXMVVhQ2kzU0ktMNIBxAFBVV95cUxNWS1FN1pkUE5KYjk3a25JUXRyYXZOYTBtWi1VdWloMzVfRUROYkJ2ZXBpRV9qajM2b3RCU0xiRVVMa3JpQVlvWHhoaHVqbE9UMldrMUZDYW5OQVRaeWh3RnVlak10NHlsdlhJQjM1VzV3c1JqQm5xUVctckx2MVdsUW5CYTZqdGNCOG0tTlFQeDlldG96SUF0UFlfZ1NSUXFSN1lMT05mSkhaRld1SDctamV5ODVlNzJoV1dycDZGdjFKS3U1?oc=5"
   },
   {
-   "o": "Investing.com South Africa",
-   "t": "Gold slips as stronger dollar, hawkish Fed outlook weigh By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ3I1TkVzeV91ZHI4blRXOWgza01oOUw0cGpVREhqMGwtMlpjVmxoa1ptVU4xemtaQnByVjdHd3ZOcFJ2LWEzN2w5MFBfM19xNXJxaTNCN3Rla0w5N2VTOUY2eFNfaVhlVndPazVhekVlQUdhTEtkc0hxVkhyMllSdi1KRlpRbFV0NUE4NVZ2cmROSE91eW9NbWlyMmI3VC1fUktza3lQRlNsQ01oZUYw?oc=5"
+   "o": "El Economista",
+   "t": "Banqueros de la Fed, preocupados por la evolución de la inflación",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeC1FLUZDbm9fSXFGYnQyODlxUnlqSHdYeG9sWG5rakRLV1BDMHJkZmFiVXRNWVlmVXBFWWRuaFd0dy1WTlVJcm1wYzhEeWVsak9Hbmh5M1EwOTFJNGhsUGw0ajJRR0hLNDktQ1REamt6elpZM29PbDkxMUFDWHNGOFdzaWVzRkp4OFJjMUlNQTJCaGhrOHVMVkZJYXRhb0hFanltN0hfdERuVV9wUUNhdG5SYm9KQdIBuwFBVV95cUxOLVZkOGdzVGpiSExzQzJvLVJiWW9Bd3ZoZ25FX09jZGlOTXgwYUZ2aGZTMWV0V2czb2d2YmwzWlZhLWVGTERWU2N1eDFMV042b2hNbl9ta2V3UU5YRHdOQ0VqMEdCcWwwQ1ZyXzZPU09NZGFYam5MUHR1NUF6YjMtbUhXRXJzUmljU0VZaEJhTHZTY3hHNXprMVNLcGpoYU5UTXg3VzdUbDBuRDJRZ0liY2paZXV2T0pyRFRn?oc=5"
   }
  ],
  "en_espanol": [
-  "Ayudante de Trump presionó a la Fed por recortes de tipos antes de su decisión",
-  "El Ibex 35 viene a la baja con mínimos en diciembre por las curvas que llegan de la IA y la Fed de Wall Street"
+  "La inflación anual de Rumanía cae al 6,74% en noviembre",
+  "Banqueros de la Fed, preocupados por la evolución de la inflación"
  ],
  "investing": [
   {
-   "t": "Ayudante de Trump presionó a la Fed por recortes de tipos antes de su decisión",
-   "link": "https://es.investing.com/news/world-news/ayudante-de-trump-presiono-a-la-fed-por-recortes-de-tipos-antes-de-su-decision-3958349"
+   "t": "La inflación anual de Rumanía cae al 6,74% en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-anual-de-rumania-cae-al-674-en-noviembre-93CH-3963707"
   }
  ]
 }
