@@ -1,36 +1,26 @@
 {
- "ts": "2026-12-14T09:38:06+01:00",
+ "ts": "2026-12-14T09:59:01+01:00",
  "fichas": [
-  "netomnia",
+  "unido",
+  "reino",
   "telefonica",
-  "cma",
-  "reino"
+  "netomnia"
  ],
- "medios": 12,
+ "medios": 13,
  "normal": 0.5,
- "titular": "La CMA bloquea la adquisición de Netomnia por nexfibre, JV de Telefónica",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFVnMXNBajlIZnJiMzhZUnFBcE5tbVVRMDZ2S1dsWXNfeDZsejNwUzJpejZDd1J0RHRhekFXa3NhaG9qOGhycWQ0VFk3d01LWG53R1NtLWhvVlptVEpVVUpoY3hTQ3p4T1VXbnpqemVFUXFpQW9IaURaRldmTzFhdm1DSXVlS2hwMWJqNE5nWVpkQTBYR3F3NGlHcno4RFNaaUthaHM1ZldJRDI2S2o5SW1UbWlGa1AybEVGTjJNemV0Wm1qSldaYw?oc=5",
+ "titular": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
+ "medio": "Europa Press",
+ "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmJhTzNtSHRBWWpMQkdfZlpTQUJmUEd3dkxIT0s3cmdkRDZXclNKWkNFemVhcjJlX01LS0R2djZMSWEtMFY0NThLSmlyWUhjeVZxQ2ZfN2tDQTdZRE13Q2RXRWZkaU1UY212SS1KVlo4TmtNVEwxOXRCd24teFlIaGZIMld0QjdhdVVKaVcyTm95TkhoMEtLaWR6ZWRURDlNSkNsY0J4NzNNMkJkcDRnMDF6SU05dVBaYzN6Tndpc21FamdlZlFEQnBwaERSQWN6UDc5NTJNVVlJaUE?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "La CMA bloquea la adquisición de Netomnia por parte de Nexfibre",
-   "link": "https://es.investing.com/news/stock-market-news/la-cma-bloquea-la-adquisicion-de-netomnia-por-parte-de-nexfibre-93CH-3963708"
-  },
-  {
    "o": "TradingView",
-   "t": "Telefonica Informs About CMA Decision Regarding Acquisition Of Netomnia",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZTBKWGlEWmM5ZDQ3ZTFCS01WaldwTjJheVBZcm1FcWd4enM2N0V1c3AybnNXN2puZlVJTkhoRHkwNlZHZzloaXphOU93NzNOazY5cWNFaE5ZbXZDQllOZG1DSlNrckN2dktmVlM4dUFrT1p1Z1k2RXhmZ2pyUE1CUnhGMnlKUW5FMWRhcnRJZ1hhMUN3RVNjdDBsNUMyWWhfY0J0OFF4cGp3ZXdUS3Q2YzVibzFfdjNkb0ZZMGczRWVTZVhIWjdlRDlvSzVkb0NiTXVwUEVyTzM?oc=5"
+   "t": "Bolsa de Reino Unido: factores a tener en cuenta el 14 de diciembre",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yQTBiZHpldzVINC1TMUYxaU9CQXFRTVBISUZ0aE1yZmVIYlN3S3M0T3M4ZWR3TkdTU3JDSkYwYlZ1NmR4Z1pfTERwN1RlZEt1U25BOWVuOWlTZXhVQlh1T2JzUnJhVENPbWk1OUV2ZjQwQ2w0TU9V?oc=5"
   },
   {
    "o": "El Economista",
    "t": "Telefónica estudia recurrir la prohibición de la compra de Netomnia en el Reino Unido",
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNV21oWjVicTNrZWxvYW1GNV9tSk5yTFNmcklwYlQ4eE1HQjhqTGNRbmEwNDNSQ0dpMjRqbFRGRGxrNDVWZXdXOEU0MWxUdTJBR21YQklQTGxsRnJvTWVjVFcyUTNCSWlZRFhBMGU4QkNrQTBJZXM5SGRlQUFLcjdYYjk3ZC1NcVNWUW43TnUySWtxN2s2eVVydEV2Sm5LRF83ZEwyUFF1bHU0X1FTQlFyRF8xY0Frek5sOTRDR2ZUeWoxZTkzTFVFM245Y1RlU3J0VXY3bFdQS3NCVHhPa2Jydlc4ek9UVmVyQ3V6OFJIYk1oa1HSAd4BQVVfeXFMT05yTlVobEt2Uk55T05nMkU0X0FrYUx5NnZyMG5qeE9QaG03cnpDSUEtSjdoV0hnZG45RS1ONERsTTFIY2M1bnVnaXk4dDQxTU1RMkNtRWs0ZGxzQ0xxbnIzYUtUUURkY3ZlVmtDRUdEMFJHWHVTRmEtTVFhVVp6OHlYQ2xSVE1CWDFTZnpJQTZIM1BXMnlPUUlxWExVVG9rUEdfQUc4TmlxelVlYy02MHIybjZwbXlpaHY1Znd2R0wwbGdoeEk1bHpSVm1samRNQ3ZQUldtTXJKdlZDVHp3?oc=5"
-  },
-  {
-   "o": "Columna Digital",
-   "t": "Telefónica: la autoridad británica bloquea la compra de Netomnia por afectar la competencia",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMkJpbkpsLVl2anRlRTRJWjg4Vlh6UGJDaHhJYWw3dzRpdng3WHJBS3hObmlaVmFDYy1HalZSUWxyZWVpTWhsRWZkVS13U0NBQVpXdllfQUs0S3V5R3NEZG92dWtuR2MyRU1vNHFnM3kyTGVhcmFVZ1dxZUNTQmgtNmx3aUxNc25PWlBjVTJTYWxzSFZv?oc=5"
   },
   {
    "o": "TradingView",
@@ -43,14 +33,14 @@
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmJhTzNtSHRBWWpMQkdfZlpTQUJmUEd3dkxIT0s3cmdkRDZXclNKWkNFemVhcjJlX01LS0R2djZMSWEtMFY0NThLSmlyWUhjeVZxQ2ZfN2tDQTdZRE13Q2RXRWZkaU1UY212SS1KVlo4TmtNVEwxOXRCd24teFlIaGZIMld0QjdhdVVKaVcyTm95TkhoMEtLaWR6ZWRURDlNSkNsY0J4NzNNMkJkcDRnMDF6SU05dVBaYzN6Tndpc21FamdlZlFEQnBwaERSQWN6UDc5NTJNVVlJaUE?oc=5"
   },
   {
-   "o": "Demócrata",
-   "t": "Telefónica y sus socios estudian recurrir el veto británico a la compra de Netomnia",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWEhObk5KenFqYzFMSy1pRUZVQlc0Sm1maUFLdjdUSFhEWC03Wm1qeHZwS09OdFpxczFsWVZpNW92Qnp0MFBNVEdNa3ZpTmZyYkdRWlpTX0dLay02eE83Z1F0dHZWbWNhMDB2UTVNTWptWHJDdkpiNDBJYnhXWkpXT2lyWl9mTWNzNkFmODZmX2tPRG5pS0pwbjZLbm5jeTJYNVhORDZxYW8zTlhEZkpZQzhVWmJLUzd1WUHSAb8BQVVfeXFMUGdId0hEcUFsUVdmYTVjMk1xa0hiV083YWxrQ3g4T2xsMEhTMWh2TTVqUVJ4amlSWkllWUthZEZQNlR3ZFEzaG0zdGFack5MN0l3M0Z1WnRvV0ZlN0FMR1FGWmFNa0l5d3BFWC1oTzBvVFJKV3lrYWYxam1YZGx4andvb3B5RDJqQzdlbk5obXFoNC0zMEY1MXNBWDZ5QV9TQkk0U3FUaE5kb2FNOXBRNU1nSmRmbm5FRmtHS2pIY1U?oc=5"
+   "o": "Europa Press",
+   "t": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
+   "link": "https://www.europapress.es/economia/noticia-telefonica-socios-evaluan-apelar-veto-reino-unido-compra-netomnia-2395-millones-20261214085935.html"
   },
   {
-   "o": "Investing.com España",
-   "t": "La CMA bloquea la adquisición de Netomnia por nexfibre, JV de Telefónica",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFVnMXNBajlIZnJiMzhZUnFBcE5tbVVRMDZ2S1dsWXNfeDZsejNwUzJpejZDd1J0RHRhekFXa3NhaG9qOGhycWQ0VFk3d01LWG53R1NtLWhvVlptVEpVVUpoY3hTQ3p4T1VXbnpqemVFUXFpQW9IaURaRldmTzFhdm1DSXVlS2hwMWJqNE5nWVpkQTBYR3F3NGlHcno4RFNaaUthaHM1ZldJRDI2S2o5SW1UbWlGa1AybEVGTjJNemV0Wm1qSldaYw?oc=5"
+   "o": "Forbes España",
+   "t": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDlsbGpPMTA0YWpkU0ctU0tuX01JYVZLNEdzVmJNbDFpRVVrSWQyZ1A5eVZZRzBOeTR2QWFpa2plQ3h5bEdDZXE3dGRoQkJ5SG0zV19TYmtITXdWQ3lLRHR6TWQtMmpvUzFFWTFoVkZ0bWFFQ2JMZGFVUW9IOWdyQm9RVWt0ZC0wR3pYTUVILW9sT1VHcmJwVFBOQVhTV0VKTjVVYUFQWVpEVnZzc2NmZVpxbktzNDFVMTRWX1Q5cVZFWER1QUNZUk5fVmFITktOR1VSSmJnZXBiSzg?oc=5"
   },
   {
    "o": "MarketScreener España",
@@ -58,36 +48,37 @@
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb010UHlJTHhJdnZ3VTZKSWY5MWoyQWM4SHVnLUFGQlNKRXd1bDZHdUlSWENuQ01nc29BMXd6Y0tiUWU1UWRYTjZUeVkxdUFxRzBCM3R4VDdENjAtaUVTS1hZMXd6SjVianBCZk9Vc3JkWm05Wmg5N0w0YnZSRHVwWEJzcUYyZm9hMDZhWWFCY05wZTB5S3NlSFlKbUZmSmstVnRPcFYxT3pSYXRjd3BhTEpDRXNueVMzMkFSR0FyaVd2OVplVXdKYjB4aFBrbVZjSFhsS2RpZC1sVExXeXhRdy1zemd2VFhyUlh3?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Telefónica Says Nexfibre, Partners to Review Options After UK Blocked Merger with Netomnia Owner Substantial",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUXFsa0haUjRvTnozOFJEZDhDMkpRNklJRlI3TUgwZlhBWnhQS09FRFR3OFdLb1RZN185YWRTYlA4M0ZwU2JHR1BtMW5YNXpRZlZQSS01MnVRX3UzempoVVBuRGgtb3FhVWNrbThSOV9qSVhaVkxTem8wZndOOEtuNW5PVzJGWm1xT2p6VzF6bHNUX2kwQi1kWVNUcmtBbjJPckJBSEowVlB3MDhUQXFsSXYxZGZoaU1hSkRaeFpEYzVLWUpaYkdpU0E5bWhVZXctOXQtOFg0eXpMU2w1d0VBb09McmZVZWs?oc=5"
+   "o": "El Confidencial",
+   "t": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 M",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdnJ1R0lpRjJnN3o4YUg3elVKcmR6MV94RjlERHE3MEVQQUJJMVVFU2NOZ0xFTnBZNUo0d2JZU2VERjl6ckRhZnkwWENxNTFXMVlKTVVjOWRJelVfelVXOHctRG9RZ2w1SzBkYk1EOWNPUDROVXhFdkZGME92UGxtTVoxZnEtZEFHRzloMjN1amtMR2wzdFlXazg0cloxenBZNUdLUGdDZVFZeUN0WnRneXp6MA?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "La autoridad de competencia británica prohíbe la compra de Netomnia por Telefónica",
-   "link": "https://cincodias.elpais.com/companias/2026-12-14/la-autoridad-de-competencia-britanica-prohibe-la-compra-de-netomnia-por-telefonica.html"
+   "o": "Estrategias de Inversión",
+   "t": "Reino Unido bloquea la compra de Netomnia por Telefónica y sus socios; la teleco estudia recurrir el veto",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGNUY3lSMFJRczZaNHZpbjNqQXVJRzVhN1dXZTR4Mjdqb2xTQVN1aWs1V3BISXJHN0UyblNabk5hc0xzczhRVzdaOTQxNXRieTRmNDRKWnJNLWg2M1NDYjQ4V3pHM19FZjRfLU1SazVLc1VnOXJ0Yy03OWUzWHh2SHVXRkdDNzA3TEw2OVl4VlFoaXZWUV9YVjhPX0I0aE1PZFBHVFc0VThwQ1hBVWoteGVEVHhsbnJFN2o0SGxRYmx0RllG0gGeAUFVX3lxTE1yeTJXZEFLQm1taUJWNWY2SzhVb0xlNVc2VXg5YTBISWdEbTVjUnMxSEY2Rlo2Z0tZS3dPbGJzaU1YZG1fTEIwdUhfeVA4M3k0dU9YTGZXU0tzZHlvU2doUE9FbDFFckhBZkMzU0R3em44N3QtMFV0enVzRjUwX2ttNXRHUmhWaldab2kzSk12Yk9vYlZHNDA2WkNsWF9B?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "La autoridad de competencia británica prohíbe la compra de Netomnia por Telefónica",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT0FXUHJ2T3J1aFpZaHJTdm9VMVRFZ2xzODZ5alFCTFo5MC13c253a0g0NVlBR1o4UnotTlJ2QmNLNlFVZnVnN3pjekNWN0phYW5GXzQ1RDBwSkVqTWVqYUxEcUxNUG5pWHludTA0TUdZT0hRenF1NVRhVEtJTUxSdFFmR1Q5VXlTMlZvLUR0RlVpOUZUcFFsak9xNExUNnpXZnN4emwtaGd3UXlDeGhrVV9paXR5enFuOTNXem1MbnVzWjFBZ2U2UFpYYTVNWFBpeGxF0gHnAUFVX3lxTE1ibmNocmdBZFoxejJRUElFYlRXRVZFdUxCTzlOVHVTZTk4ejNWNVZTME9PcGNjSzQ3THlsVktwWHVWaEh1N00yeEZvR2xoZDl0eTFxeGNwNE1GSnhSZjQtR0xUbjhKdm43R25JbjUwNFA3QXVXRDVHSjZxMENPbml4M2t0QlpCd2oyenE0UklaT0gxQjZNcE5CMm9Dc0xnZFpqa1V2cFphSzRmZGtJOW4wN2tmOWJob0NTLWdzUmJKV0VTSEk3aXl0VFVWVHBfeXFFbkh2TWJyVHpvUWZ6ZlhJTU42eFJVZw?oc=5"
+   "o": "Yahoo",
+   "t": "Telefónica y sus socios sopesan impugnar la decisión del organismo regulador de la competencia del Reino Unido sobre un acuerdo sustancial.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZXdPNVN4Ujd2eXptV2laVDlaakVJYXBBMUZLYjVmZWpuVWdrR2F6cDc0RDh6VWhqVU0wTHRCamhpbFRHdXZCNFVXQjRZMVZlSzVvajNTVkpGQmU2MWF0cG1YcWtTQzRHbEJVZFVlODZYT1JGc2otbUJhczBQejBkaUhwemtjcVlXVlpMaTFJVUlKbW9UajVVUEptZEFrX0dqNEtLY3p1VU9WQQ?oc=5"
+  },
+  {
+   "o": "Vozpopuli",
+   "t": "Reino Unido da un varapalo a los planes de Murtra y paraliza la compra de Netmonia por parte de Telefónica",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdDFEdjBXOC1jS0dXTHBCSTMyRTlkcmJERUF1djhLMjFuUnVVU21lSHliSkhmRk1ZbHQ1dENxd2xIZFhzNVdaZzFKQnNNUXE5UHd0UlZ6Nm5CeDhYX3gyc1dkbnpTZjJSUHZMdy1aU0c1bVl1UnZnZW5XY2pOczJaYjhWMDdVY3FiSm5BUnQ5WFhfSlkxanhBWkdRWkdHR1dGQ2RQdHhxeTd4c2MzVWE5U1lLUEpabm9VZWRpSHZNNTNzZnVoX1cwU2RHNWFndkpQQ0NONTJScUZBVWdWeXI5VExZV2cyZVV4NVdn0gHwAUFVX3lxTFA1bFZoV1dwNXZGbnpVY3JtbXlqTE5CU3dES2hOZncyV3pJVGRVclMwaWJXTXB6SUU5eHdrei1LcE10NDFOWXh4aW8xRU5vdWw5M1l0MWlFUDY4bXZhQVI0QmFYYUNSTW5pN3RMY2E4SEFsYWpoZ1hkUVFQN1RuVFJEX1ZnMC1WVmpkVXRDNjdxRHBOeF9GU3BVeWtyc0V0dWg0NXFCdkRWWFZVZlozN05MYmdyUTZiaXVRX0dCamhyNVY0WFd4ZjVjeUZUeEdQMnlCdm51SXdRWloxa0pGRmZac3J0Z3BTSklhNk00Q3Z6dQ?oc=5"
+  },
+  {
+   "o": "Elplural.com",
+   "t": "Telefónica y sus socios valoran recurrir el bloqueo impuesto por Reino Unido a la compra de Netomnia",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUHRQckFzVER2SUZVcVZNamxlMUtEVnBKczAwZXFzYWFoNDIwVUtsdFIxa1ctYVluTzZUdlR0d1piVmxxdDg3dUhVbVBEX0Z5ZzZrSFpfem1wdUg4RUt5dEtLM1BvN2ZfM21TazBOQVZmRGluc3kwZkFFOTFTQkJvTHVfMFhzeXRzTUc5ZHNsbkhmcWQ3anIwSnJmVDFNamZvWlU1MGJjbmdTUGtQVktXTVg0dUJjTTduUmxVaTgxSE1uT2NLSkh6VDlIVVDSAdIBQVVfeXFMTmxtaHlEbkdaaWxZX1ZJR1BQb3RmQ0gyY2x1REZ4ZHEwQVhSb1BwLWJsRDRqTEo3c1o5X0xEZmpmdmJkTnl6Ym5iaFFLMGF6NE9adnJiYktDVnBsOXJPRFl6MDA2cDhncGhOcG9GNWM2dnd0OWlRZzg0NW1LQUFxMUt2eE02a0FmNWt2QTBNTUp3X2Z2NmFEVWgwNTRtaHhYZ1JkTTBrWWI3VHV3R2pQT1dRejR0MDZrRENLSVVrR2Z6d3JnMFE4aEdtT29SUjIxUnZ3?oc=5"
   }
  ],
  "en_espanol": [
-  "La CMA bloquea la adquisición de Netomnia por nexfibre, JV de Telefónica",
   "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
   "Telefónica estudia recurrir la prohibición de la compra de Netomnia en el Reino Unido",
-  "Telefónica y sus socios estudian recurrir el veto británico a la compra de Netomnia",
-  "Telefónica: la autoridad británica bloquea la compra de Netomnia por afectar la competencia"
+  "Bolsa de Reino Unido: factores a tener en cuenta el 14 de diciembre",
+  "Telefónica afirma que Nexfibre y sus socios evaluarán sus opciones tras el bloqueo en Reino Unido a la fusión con Substantial, propietaria de Netomnia",
+  "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 M"
  ],
- "investing": [
-  {
-   "t": "La CMA bloquea la adquisición de Netomnia por nexfibre, JV de Telefónica",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZFVnMXNBajlIZnJiMzhZUnFBcE5tbVVRMDZ2S1dsWXNfeDZsejNwUzJpejZDd1J0RHRhekFXa3NhaG9qOGhycWQ0VFk3d01LWG53R1NtLWhvVlptVEpVVUpoY3hTQ3p4T1VXbnpqemVFUXFpQW9IaURaRldmTzFhdm1DSXVlS2hwMWJqNE5nWVpkQTBYR3F3NGlHcno4RFNaaUthaHM1ZldJRDI2S2o5SW1UbWlGa1AybEVGTjJNemV0Wm1qSldaYw?oc=5"
-  },
-  {
-   "t": "La CMA bloquea la adquisición de Netomnia por parte de Nexfibre",
-   "link": "https://es.investing.com/news/stock-market-news/la-cma-bloquea-la-adquisicion-de-netomnia-por-parte-de-nexfibre-93CH-3963708"
-  }
- ]
+ "investing": []
 }
