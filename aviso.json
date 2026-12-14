@@ -1,60 +1,73 @@
 {
- "ts": "2026-12-14T08:35:19+01:00",
+ "ts": "2026-12-14T09:17:03+01:00",
  "fichas": [
-  "inflacion",
-  "rumania"
+  "fed",
+  "oro"
  ],
- "medios": 7,
- "normal": 0,
- "red": "investing",
- "titular": "La inflación anual de Rumanía cae al 6,74% en noviembre",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/la-inflacion-anual-de-rumania-cae-al-674-en-noviembre-93CH-3963707",
+ "medios": 10,
+ "normal": 1.5,
+ "titular": "Gold Futures Fall on Stronger Dollar, Fed Rate Hike Concerns",
+ "medio": "Rediff MoneyWiz",
+ "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3QwNExQX1YwVElFYUlxUFhuSVN5QmFFNkotRkduN3hqazdCZC1vTXE5MFFYY3JjZ0ViRFhmYjFjOVFrRTF6UkxnUUo1bGUzSHF6cVVsM2tzczV4aFhaMnNUZEt4ejRrY3ZCQVpBV19hU2ljWUo0WDh4OFpYRFJfR0VGcUw4Z0dqZTFfbnVwMXllbkM4MVBoU1IwWnplZ2VrbVJNVWxhMWRuSFFuMURfWtIBtgFBVV95cUxQWmFDUGZaVGxmVnJHaHl2bnNEZGhCdERFZTRMVEVBQWc3LS1hRnYyUWd1YjJaRzNkTk5DdnZOa2NvV2w5QUhGR1Zydkl1R0I2eExpUEljd1FESjA5LTROeFB0VmFKbkJqWno3MVlKbGV2UXlpSFNYa3ViQk9KTXFJVkhGbnZncjBFaWh0emN4N3FyUXNhRnFoWjQzZ1dXaXhGdmtvTDJIcms2eTdsWmtCalczbHlEUQ?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "La inflación anual de Rumanía cae al 6,74% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-anual-de-rumania-cae-al-674-en-noviembre-93CH-3963707"
+   "o": "Laodong.vn",
+   "t": "Gold prices fell at the beginning of the week amid concerns that the Fed will continue to raise interest rates",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZHE3V2pVeThzTENyaDBwajVnYTBTSkxQMGRscDlabnVrQ3YyX0h0MzJmWmZJLTZ1WnQxZDdLNzVheUdYTW1ieVNqWDB2UlBOd1VfQkt1VGgzLXpMRmFjcFlDVzltZnlPLU1DNkdHV0VjV3A4UGNSR1NTTkk0SzlrTVEwamdMYjJBXzIwZTczVm04SnlZcWtyYlJDMmZSRFNkWHJacnVkb3RfSmhZeTQzQmVIa29MVlJNRHc?oc=5"
   },
   {
-   "o": "KELO-AM",
-   "t": "Bank of England set to raise rates again to tackle Iran war inflation risks - KELO-AM",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGNEazZsRkthQTRSemYwcldGUmVOeWRnRXd6bHpleWN5eE1heUdaa3FJSTZvVnl4M01Jc0s0X0RFd28tNkdpMkgyX2xMTFhwY2EwUTE4N3kxYk1FVVBDZl8wenpaTXNHbmVKN2ZkMVgxcGVBcWU3bGY1ekN3TnJxckZvM0x6QUdDamN4ZVBidUJXZ2k4VlV0WmRnUURNNGpFdjZ5MkZoaw?oc=5"
+   "o": "Value Research",
+   "t": "Should SIP Investors Track the Fed? A 3-Question Test",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWJzckhwSmg1TVd1em5BUHFEWXBYNXhFZWx0VUlXUlY3cS16T2VfVlplRWZCYjJSejBCeV9faWVyeUZGRUlkZlZZMEFlRnp6bU9vU0hhVmk3M0o2VXllaXNiaXc4bFB3YWYxWE40T1dJWXJZT0Y1TXRDU3haZ0ozT2x4dkVhYVJESGhCVVpoclphRS1fMnIwc2U1bTM5RXVxOV9oZ0dLNkFnd0JsVl9WRVNn?oc=5"
   },
   {
-   "o": "WKZO",
-   "t": "Bank of England set to raise rates again to tackle Iran war inflation risks",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3lQUU5mbmNNSUlrNGNZdWZGMk5jb0diOW1FaG81d2FzSzBPUFVWQThtUTNFOVA2dlZ4Y1RBcEhlRUItR0tIS1VIQmR2eHpDUk8yT3R4S1dRR0lIdzhFdXJrc1cyOFd4emhoTWtMSUY5Z3Vya0pBSV9ZQS1WNDd1TENGdWtZT2xFRGFXbXhzUkM0VFVnVXZVOF9rbDdmN1FfOUNjQmQzWQ?oc=5"
+   "o": "Mena FN",
+   "t": "Higher Rates, Lower Spirits: Hawkish Fed Meeting Causes Some Concern, More Central Bank Meetings Due Lunaro Weekly Report",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQemZVUFk5aHhVV3lLdkExNHV3NUlTLS00aUdCT2RYeEd3QTBpVGFMNHJaZmhYRmdxUGJ4QVlGTjRfM01MNmt4bEplWXBiaTB1VjBFTGx4YjZJWTV5YUY0R2RhMFl0WlNvNThjbG1SWDhLQ18tcHVHWmJDX2tZT2tkWC1BMGNiTlpaYTZpeDNWcUJEbUVnMlpPTFVsenRHYlRGS3lWVjhMdS10NlFCS3E4YXRYN3JJYzdMSUNKamRSOTYzbDVlZGI3elJlNWp4cVFDb09MTktjNGMxRWltaGNuOF9B?oc=5"
   },
   {
-   "o": "FXEmpire",
-   "t": "Gold (XAUUSD) & Silver Price Forecast: Fed Voters Flag Inflation, Can Gold Clear $3,737?",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT3RBT3lBbW84c2ZvUTRLSkF5OE9JbGk3dVVpZmtpQTFwc25UZExIajZfbUd1Wi1zVjNZMXFCS01LVVZVZWFnOXljQjdBeW8xSXNVT1d1TTFORHhVRmxKZUNtR095SjNQMU1kLVNxbUhxa1FIREFpWktqUmFpTDNjQThRZjJEX29qOHVoUjRWMmxTRXJhQ0lqeUNxNkMtUm1aY25kbFU1cl9mNjRvUGlDSzhlaXhibWQxMW5BcHRPWEhjV2h0RVpXWnZR?oc=5"
+   "o": "PR Newswire",
+   "t": "Cathay United Bank's Post-FOMC Market Outlook: Fed Signals Further Rate Hikes in 2027 and Potential Easing in 2028",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPRENvY0NrRFJBZmM5X0dzdnpnMVNXVktMM3pNY1NPb0hjVXMxNlYtZ0FUcHVTNVVUMWN3clc0bmpsMGN3UHNmYmxyQ3JsTERuM09UWnB1Z3N2cUhMclBfX0pTMzhRQ3JmNHVUWXJzdVhobEk5Ty1RQnQzZ2tOWkI0eWxrbWduektXWnJOOF9WMnZCM3dpMGQ3WXlqclZ3ekJ2dlc4M1BLOHVZX3FWeHJsWWJGNkN5MTJZMlktdGZoT1JCa2lXZGZuOXVWMXFEeFVIZF9mbHR0Z0s5a0NkaGozNEJtQUZUNDdXckYta3NfNHQxOUJGVUllZ0FTTUdWMkdWWG5v?oc=5"
   },
   {
-   "o": "TradingView",
+   "o": "Investing.com India",
+   "t": "Fed Backs Stronger US Dollar, but Bond Market Warns of Policy Mistake",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNHVTajdXV0pZTFBxVl96YlhPSEZCUTU4QU5VdHJvUTNySDZyeXJyQWpRWDh2N0UxT0E1NUFTRlc3Q2Z1Z19nS3M3ZWk5Vm83MGdyS0praG9JeDRKUHpOS2FGZmdNUDZqS1J6QXpSNzF0Zkp3aFRBcXF1MEVJWHVOWUtoNGVrVTFrRk9qQTAxMHFhV0pHWC1uS1hvRHpsYk53YmplUFZpN0xwMU01Rkw4OWtn?oc=5"
+  },
+  {
+   "o": "Rediff MoneyWiz",
+   "t": "Gold Futures Fall on Stronger Dollar, Fed Rate Hike Concerns",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN3QwNExQX1YwVElFYUlxUFhuSVN5QmFFNkotRkduN3hqazdCZC1vTXE5MFFYY3JjZ0ViRFhmYjFjOVFrRTF6UkxnUUo1bGUzSHF6cVVsM2tzczV4aFhaMnNUZEt4ejRrY3ZCQVpBV19hU2ljWUo0WDh4OFpYRFJfR0VGcUw4Z0dqZTFfbnVwMXllbkM4MVBoU1IwWnplZ2VrbVJNVWxhMWRuSFFuMURfWtIBtgFBVV95cUxQWmFDUGZaVGxmVnJHaHl2bnNEZGhCdERFZTRMVEVBQWc3LS1hRnYyUWd1YjJaRzNkTk5DdnZOa2NvV2w5QUhGR1Zydkl1R0I2eExpUEljd1FESjA5LTROeFB0VmFKbkJqWno3MVlKbGV2UXlpSFNYa3ViQk9KTXFJVkhGbnZncjBFaWh0emN4N3FyUXNhRnFoWjQzZ1dXaXhGdmtvTDJIcms2eTdsWmtCalczbHlEUQ?oc=5"
+  },
+  {
+   "o": "FXStreet",
+   "t": "Asia FX: Cheaper oil offers limited relief as Fed stays hawkish - MUFG",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0FZcEZTdE1qcFFuNUpNNmpiYUdBYnVnRU5uVjNocVJVYkptZlEyQ0RZR2hmLTBHMF9SVENHWEpPNU5VWWhoOVgwd1lzM0VPSHMtVlBONUFiYXc0Qy1IWTUzeTJlRVBrYlVCVW5YSTlxUUpKTm95Z080d3lrdm9vdXZhVG9aeFg4RDF5N25qZ2FNVUZ3NzNnRFlCZUg2SlQ3WEx5QV9iYXhaZ3ZDdVVv?oc=5"
+  },
+  {
+   "o": "KLSE Screener",
    "t": "Gold slips on Fed rate-hike fears; inflation data in focus",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUjM1Z2F4di1SQnhpUl9zUWoyMkFVb0pzUU93cTlBQmRKdXItaUlRalktSTJnSkV6RlhGVHRLb3drN1lNeHdPTUh1TU9FUFZ1cWp6R2NEb3JKQzR2Z3lfLXVkSEpsZ3pYT1VLNThYWGN6QTVyUlRZb0lYMEdLR3c2cVFDMmRFa05QSTRjT3dPN0d5eGp4eks3THZ1LVJfQ3ZncXZ4Z2JodVNaaXBHM1BEUGlUT2RYemVyMzVKT3lkdTRNNmIxYlE?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmpnaTRKQzdxUWdraGkxRVd0UWF5NTZPY2cxZEk3cUdybGF1a1RnOTc0MmxGTGlZSzdBU1ZMSW1uZlQyN080VDFtZDZXXzBzQlBRLVUxdmlxNXVKeHdpa0liUmpWeU9KX0hVV3dpeTJmRUhRTmZNVHNCaVdOVnh2cFJCanhCT1JjVVRYYzJ6ZHJDOFBDQTY5ZnJEOG4tM29YcFlFbnJqSUR2RUU?oc=5"
   },
   {
-   "o": "NOLA.com",
-   "t": "Letters: Trump’s tariffs and senseless war are the reasons for inflation",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGZoTVN3OFp1MUMyVFVxcHdvMExxeGI5cWFCc05MTDZ5UWpCWnRSSU5rLVpfekdoUWFjVmgyWUlLaUU3SVNESTB3UmtnREs3OGJ5bjdmQ2l3V0QySmF4U3BDQUM1X1pVR1lfdm90WjR1Q3dYNkFCR25ZWTJYaldXdHd6UWoydGR1QzlZeEVyQXU0YVFrR05IMFFybG5BUHpzMElNczhpbzBFa2NaVlRTWTV2RVRXMVVhQ2kzU0ktMNIBxAFBVV95cUxNWS1FN1pkUE5KYjk3a25JUXRyYXZOYTBtWi1VdWloMzVfRUROYkJ2ZXBpRV9qajM2b3RCU0xiRVVMa3JpQVlvWHhoaHVqbE9UMldrMUZDYW5OQVRaeWh3RnVlak10NHlsdlhJQjM1VzV3c1JqQm5xUVctckx2MVdsUW5CYTZqdGNCOG0tTlFQeDlldG96SUF0UFlfZ1NSUXFSN1lMT05mSkhaRld1SDctamV5ODVlNzJoV1dycDZGdjFKS3U1?oc=5"
+   "o": "Atlanta Black Star",
+   "t": "Trump Dragged God Into His Fight Over Public Land, Now a Fed-Up Judge Is Putting Her Foot Down with a 68-Page Order",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPVWprLU9rMi1QanlqRnBsQmg2WDkwOFg3R1dqVzZpbnN3ZVZHNDZiZldZUG1UWTJhOFdyWFNiZG1EQzdvdW1FVW16ZUNiTExxR0FZYnFfZkNBZU1TdkVGOFh1VW1zRV8xWU0weHY3NjNWdHVVMWpjd3BFSXpYdGd3WnFLUkJVZTdmVktSUG5vOEFFNFBQUGVnSktKZWxMZlNjcnE2cUxvMXpvMnlrVi1IdERUeElfX0hGY2w0RVo4V011MFF3SklwWUREZERQWDBNTjhaVmlLaU1WYjdwNU1nSXdEVVZOTlZyemQzdw?oc=5"
   },
   {
-   "o": "El Economista",
-   "t": "Banqueros de la Fed, preocupados por la evolución de la inflación",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeC1FLUZDbm9fSXFGYnQyODlxUnlqSHdYeG9sWG5rakRLV1BDMHJkZmFiVXRNWVlmVXBFWWRuaFd0dy1WTlVJcm1wYzhEeWVsak9Hbmh5M1EwOTFJNGhsUGw0ajJRR0hLNDktQ1REamt6elpZM29PbDkxMUFDWHNGOFdzaWVzRkp4OFJjMUlNQTJCaGhrOHVMVkZJYXRhb0hFanltN0hfdERuVV9wUUNhdG5SYm9KQdIBuwFBVV95cUxOLVZkOGdzVGpiSExzQzJvLVJiWW9Bd3ZoZ25FX09jZGlOTXgwYUZ2aGZTMWV0V2czb2d2YmwzWlZhLWVGTERWU2N1eDFMV042b2hNbl9ta2V3UU5YRHdOQ0VqMEdCcWwwQ1ZyXzZPU09NZGFYam5MUHR1NUF6YjMtbUhXRXJzUmljU0VZaEJhTHZTY3hHNXprMVNLcGpoYU5UTXg3VzdUbDBuRDJRZ0liY2paZXV2T0pyRFRn?oc=5"
+   "o": "Investing.com España",
+   "t": "Bitcoin recorta ganancias tras proyectar la Fed dos subidas de tipos en 2027",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-estabiliza-en-47000-dolares-con-la-atencion-puesta-en-la-fed-gamestop-vende-todas-sus-monedas-3958334"
   }
  ],
  "en_espanol": [
-  "La inflación anual de Rumanía cae al 6,74% en noviembre",
-  "Banqueros de la Fed, preocupados por la evolución de la inflación"
+  "Bitcoin recorta ganancias tras proyectar la Fed dos subidas de tipos en 2027"
  ],
  "investing": [
   {
-   "t": "La inflación anual de Rumanía cae al 6,74% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-anual-de-rumania-cae-al-674-en-noviembre-93CH-3963707"
+   "t": "Bitcoin recorta ganancias tras proyectar la Fed dos subidas de tipos en 2027",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-estabiliza-en-47000-dolares-con-la-atencion-puesta-en-la-fed-gamestop-vende-todas-sus-monedas-3958334"
   }
  ]
 }
