@@ -1,86 +1,62 @@
 {
- "ts": "2026-12-14T01:29:06+01:00",
+ "ts": "2026-12-14T03:11:06+01:00",
  "fichas": [
-  "microsoft",
-  "azure"
+  "boj",
+  "bank",
+  "japan"
  ],
- "medios": 25,
- "normal": 0,
- "red": "investing",
- "titular": "Microsoft alerta de una interrupción en sus servicios de Azure",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUXlvYUFfS21YMUxVdVh3UG56OElDc1RoSDRmYzRKQ0hMRmZOSml0UGc1aG5LWm9COGFnd25NZFBkTXhfeVUxcDNZRmFMLVRUVXhpeU01S3BFOW9oSmJsT1pJSklIakxOUlZiSzZxUnhaeDdFczJBaVlULXNtNjJvRDRLZUtHekoybmJSa0x4eGNudUIySGpVSkpHUEIxRE44aS1VVWEwQ3hUWHE3X0Voc25iNlV6c0hVYmc?oc=5",
+ "medios": 9,
+ "normal": 0.5,
+ "titular": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
+ "medio": "News4JAX",
+ "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWpacHkyNFMwSVNKa0hDakN2Y014bnhrNUdXWUFrQUE2UXJKN3pOY2ZWczJWNVJhT3YwUEtJQk9ncnd2OFAwWks3dkgtUV8taUVnR2ZLSEVkWVY1bmFLQ3U2eUo4ZlRHQmc5WDdNRFdLREVXakwtcExaSnNUV2VBM0E2cVVNdU91MVpZUGJjTlZkN0ZMcngtZmFxNzVwVTlEY0pENllqYWFvQnlybG9vWDhhQVF6QlQxdHkzX2tYRkh6cENZSGRzdzBUQQ?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Microsoft alerta de una interrupción en sus servicios de Azure",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUXlvYUFfS21YMUxVdVh3UG56OElDc1RoSDRmYzRKQ0hMRmZOSml0UGc1aG5LWm9COGFnd25NZFBkTXhfeVUxcDNZRmFMLVRUVXhpeU01S3BFOW9oSmJsT1pJSklIakxOUlZiSzZxUnhaeDdFczJBaVlULXNtNjJvRDRLZUtHekoybmJSa0x4eGNudUIySGpVSkpHUEIxRE44aS1VVWEwQ3hUWHE3X0Voc25iNlV6c0hVYmc?oc=5"
+   "o": "The Joplin Globe",
+   "t": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOX3BJQWlVaUhjOUgwV0N6amRVdjBwVi0yRXl4M0ZxN2hraXE1YWN5QTE4dHpUYkVva0lLSWN5alJ0WGNlaWpmaE9McTZEVGtvcVJFZ1ZGaHVKZmdFZUdtZzR0TXJQVGJPYzl1ZWVVTlhyMmtZZVhIVFpKYk5Galh4ek9rQUpnUEo0NG16b1l3ZDNwMlJ1c0NHZEtNeHRicXBtVmljZVFKM1l3dDR1SGEwTGotdWlFNVpOc1hQcjlydEpQQlpzdkM4UHl2cUJtMDR1NHVwbmVMeXpTdHgwaC1QVHZId0ZJaE5aN1dtYjNfOS1ZaXR4UUdLRThTVjJnczQ?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Microsoft reporta falla en sus servicios de Azure - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd3h3WHA2WUNQR3V4S29Sa202cHNLc203ZVVWM2ZTNkw2Z1duMkQwZHlYRlE1d0YwbXF3LUp1dTl1bi13Sk5KWUxmU1hhSGJwckhRLVVsMGhCbFRucnVFcnl6V1VSOVBMUFhtbnF1SGlDTnJsQnpMY2ktdkgza2laRmR0SDVzRldaMnJLcG5OWlpwLTBWdlNSLWFOQWd4YU5kQnVvdWx3Qjc?oc=5"
+   "o": "Corsicana Daily Sun",
+   "t": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOcHZ3SzRvUTRVeVlaSVJjUkdQeGJoeUxRTVFxdnVDSGlKbDV2OUxBZE1EbDhTMklFTXUyWWZZNUFKTTRLb2RlMnFuWnhMQVcxN0gwUVI1dXNRM2g4WHQ5ZXFHbFFTTWFNaGZOMzNneVpzRlZiT29iWm8xeFhNOUFHMV9ZQXlVNUVTak5MVXV6TFlDMEU0cE1HQjlkVEx5aUY4bGlqdS1Nal9NTFlDeEN4c1lOTDlIX0lhb0ZrR0NJZmctdGlDWHpXTzhIcEt1SUVqY0R5SXpwWWd5S0RqVmNkSzh1cUhnNXR1RktxdzBONnlDNGthektuX1dfTTFERWhUY0JGUjJ2S01OZw?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Microsoft flags outage in Azure services By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdEN0MG0td2s4VFY1Zi1uSDBmNnZKM3dxT0Z4OGxGbWFLWGFnRi1PaTNVbEVsU19tLVdsbTNvQlp4NjE4a25YZmdZeUlfOXdwdFM2ZGJNRDVsMFY5QlNHT1UwREdfYXFQVWE3aThtblk2VV96d0dUTVJ4ekRWcFpvaERqXzBxYWFlQzhtOU5NOXZTRWQ3cGlMYndGLVo?oc=5"
+   "o": "Temple Daily Telegram",
+   "t": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaG1uQ0lOMEZCNWl3Z19kNFRLX2kyTEQ0cTZSbXU1bGZ0MG9BSVJWNHQybUpWUlhvMWU5TDNFQThOT2paRXdnck5mTEtuVmlzUHlidmk1OVNoUTFFVEhmdzhaT21mZ05zblY4TFh6NXYtY1laMGRhazRkQ2JIMjI3dHF1WTVfVjAwY0c2eDZHQXZVSk1IdXc?oc=5"
   },
   {
-   "o": "FBC News",
-   "t": "Critical cybersecurity alert issued over Microsoft, F5 vulnerabilities",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmpJOHlTOHRKNTFWMWJZYlJvQV9mYVMwLWZIOHZlb05KWkZySFVZZ1pNdmR2NGJJUlh6Vmw0NkY4NWRUSXdMSGE0WkVHOUtpZVhGZUVOTWNLbmJvM19ZLUliLWZKMVhIZ3o0aV8tVjV5NDkzWHdYU3VEWENFN2JUbU5fb21keHJFaVl3eE03UFB6SDJxRGpaMTNWSnY2Rm4xNHNRUw?oc=5"
+   "o": "The Seattle Times",
+   "t": "Bank of Japan finds in ‘tankan’ report that businesses are optimistic about the economy",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYzltV2ozbm1VOTdMUWh3U1U3UFhoMGpPeWJhbXh0Uk1uUDVKZkdBNlVVZkw5NTA5UXd2TlNZdzM2TlVIN3dCV0YzSi1aOU81Wkg0WlN6VzdRUEpDcjlxN2ZSbmN1VHVJaGZLTzhpY2pTQ0FVYy1aNFp6Yk0wNmtfWDBLR3A2bm9EN1VIX1pfYkxBMG9XUzRSV0U1YW1QQk9GXzhBMTNlM2R4bFMwaG1fUF93Mjl2SGxHUG9USGg5ZDk0dw?oc=5"
   },
   {
-   "o": "Tenemos Noticias",
-   "t": "\"Avanzando hacia posible catástrofe\": Alarmante advertencia de Microsoft para los próximos 2 meses",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcTFxV3VJZ2tKdG9lenVReDZHeDh1eVNrUWJ3dU1BY3FPbm5yTGxTTDBlMm04MXlrZXhLanY2RldFRXdRMHZSVFlFeUd4UFE5ZVRCTVZkNWR1N0xreG80Ykc5VHo3YmVmS2o1cWFka0lDQVhYTWtsYzRMRk1DZXZrSVo4MHdBOHpBQzZyM2hndERiVXl4dmJONTVaeGZFVVMyUUIzc2RLME1rMHB4bmVPYUxHaGp4VWRTTlpEWFBOdzZNZl9OZ3ZIbWY0MzhBaTFyX3k2aGdMcGxrZ003dDg3UWE4M0dQSjQ4LXFRRDNJdS02ZjdMYzNEYkhiNDhLSnhXWTJz?oc=5"
+   "o": "Toronto Star",
+   "t": "Bank of Japan finds in ‘tankan’ report that businesses are optimistic about the economy",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPWHc3UXFiSXRpMUZyV3Nrd090ZGtmUmNUY09iUG1DSkhKUXYyVzFaZ295UF9FY0UzOU9wS0tJX1JaSVBLeUY4bXBMWWNwOWRrUzMtNWRMTmIyRWQtS2pTWnkzSFF2NnBkVXNxUE00bnlzckhoNkNpVUg1Q19ZY0pVNkVFTlJmVFpsQ1k5ZVJTdFBmeG9NM2x1SjZkY2RiZlFRaVZyM0JtRVNTTUxoa2o3UU9RY0xEdElGRDlHMzgxd1BMZWFxVTVFQkE1cXhNZjktYkVBTGV6T1IyTXliMUswb0xDYnlrblVZOG9VSjNxR1pWQkp4YjJKMTJzQ3oxZm1VeUhNMEF3?oc=5"
   },
   {
-   "o": "DiarioBitcoin",
-   "t": "Una falla en Azure Storage afecta doce servicios de Microsoft en varias regiones",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaENnLXl6RFZ6U1RDQ2NQTkxvblZfRERIWG00dU9ZeU1wZGhTbklsRHdoVUpVOXlsSmhoQmNXYTZsRUFYLXRuMmppbS1NNS1ROWNSTk9fa2Fwc0o1Szh4UVo2ZVZIdDBRNzNja051dkZJRlRpRGp4aWhoTGhhb21xTlViME1KR1NaaUZJRW9BektkelRDeGctT0tPMkhVSWJSQ1pUTWZaS0h1V3dZbDloM09VLUFLWXJRRmlxdlJoRQ?oc=5"
+   "o": "News4JAX",
+   "t": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdWpacHkyNFMwSVNKa0hDakN2Y014bnhrNUdXWUFrQUE2UXJKN3pOY2ZWczJWNVJhT3YwUEtJQk9ncnd2OFAwWks3dkgtUV8taUVnR2ZLSEVkWVY1bmFLQ3U2eUo4ZlRHQmc5WDdNRFdLREVXakwtcExaSnNUV2VBM0E2cVVNdU91MVpZUGJjTlZkN0ZMcngtZmFxNzVwVTlEY0pENllqYWFvQnlybG9vWDhhQVF6QlQxdHkzX2tYRkh6cENZSGRzdzBUQQ?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Microsoft President: AI-Abused Cyberattacks a 'Perfect Storm' — Congress Must Move Quickly on Legal Safeguards",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZaHBxTDJuT0xUdjdpS2FicVB5cmVveDdBdkt3RGNxUnhCSmg1ZDNOeUc4Yjhrcy04RUkzSlNBZUtjOGV4b0p4b01rVDNTcm5WOEJGOE1XVmtlWlRYU195RTNFeTBtN3V0cnZNX2s0NHVyQXBqZHc?oc=5"
+   "o": "WTOP News",
+   "t": "Bank of Japan finds in ‘tankan’ report that businesses are optimistic about the economy",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGN5Q19Ibjlpb0w0X2R6ZU44Q3hyR1IwMGEtakdBVVUxd0NRTjlPUGxMSHlqczJobDRVSWkwVGxlUHJpOVc0RjZvdVFMRUIxYnEtT3d6SE1uYTBvX2pBOHFaOEJmNkZnVE1ZSHhLTm91dE1mOTVjQlZhSm01eEVyVXBkMVNLa2h3QTV3eHpYUkhleVZHVW8tcV9HMHRobkE5VnRSQ1lHNGxDNUJQSlN2Tld0M00tYlFO?oc=5"
   },
   {
    "o": "Wisevoter",
-   "t": "Microsoft Solitaire Moves to Freemium Model With $20 Annual Ad-Free Subscription",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3JkTjJlbzlKYjZ6WDBmbHNGSlRiUE84ZU91Y1FJLVpOUkcxcUJNcmQzRGI4OVJaSmtlZ3ZIVWdKQ1FESDN4MS1jZ1lLUVY5dWhrbnJlMHk3cDh0MDF2dE85NXRWM05fbk05OWdVUWtUQlJpdF82VFhNSGFyMTFsQXVDSWNhT3MyMGIw?oc=5"
+   "t": "Dollar Near 21-Month High Ahead of ECB, BOJ and BoE Rate Decisions This Week",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc25nYldlWGxxVjZZdGtRbXBkR2Z5MzEtX2poSjNtTkszMGVIM19UYXhmY1NJX0NTWlp0LW9zTVN0TXRpU1NZcks1NmJjNi1jbXpkVDN5ZEtXOFQxSC00OFl0M2hUWG1oV29TU2N6UkFUWkRPTGVGOHhVTWF1TzF2R3I5MjdVSmhIYzh1YWVKdVIwdkpLdEFidw?oc=5"
   },
   {
-   "o": "Kriptofoni",
-   "t": "Microsoft Azure Suffers Widespread Outage as Cloud Services Face Global Disruptions",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GcHFSQXFadlJSSTF0dXRfUTVJcUJjWUNSQWRKYzJhbE1WejVYUlRCME1kSUFQdWlDYU9DZVJBempqS3oyeDdpeWgtZlBYQXJxUmY2MVFUY1F1R3BKNGdlajRETnBOTlBsRVhkLTBGWndSeURvMU1N?oc=5"
-  },
-  {
-   "o": "Demokratis.co.id",
-   "t": "Microsoft Urges Congress to Accelerate AI Safety Laws",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UT0J0MjNhX2RuQmZnX1dKdVFPMTNESEgxMlJUT01QLTNXRVlyVUZOSzY0S1E5OTBOX0YtRlptbHljZkg5LWJKRmVpUDd1YTZ4bUxBSjlJNDNyYjZJajVTLWlpT0ZWVzEwR3hvWDFyc1p4aXBndnc?oc=5"
-  },
-  {
-   "o": "BeritaJejaring.co.id",
-   "t": "Microsoft Urges Congress to Accelerate AI Safety Regulations",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aSFRPWjZDOEEycEwxTVJjVDdTbXZ3SjFyaTAyc3V5WEFtUXdJT2QxMmFEV1RaT3d2b1JWQkhHSTVhUmVoTDFUZlNmVlI3OFRrYnJuMXEzZTYxMDU5Vk5kZGprOVJVYXYwOTRiYUxGUEJvMGt6QmlnN1JERFk?oc=5"
-  },
-  {
-   "o": "Engadget",
-   "t": "5 Downsides Of Switching From Google To Microsoft",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPelVkRFlYeVZfQ3VieUZDYVlkQXV6dnNRS29OOU5kcmd1ZXZfNzh6UkRneE1yM0ZINzllaTJFd1BTQ0JXTldNNWFoVWlnTTBodmZKYVpVcGwwMlNQMDVNZl9OZnhUdGNUNlh5N0pRNkhuT3pfUFd5OG4wN2pROTB0aktURGQ?oc=5"
+   "o": "Seattle Post-Intelligencer",
+   "t": "Bank of Japan finds in 'tankan' report that businesses are optimistic about the economy - Seattle Post-Intelligencer",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYThjT0wxdFBjalBPNXhPTHhvZ045LXBvWmYtalFjVWZaUGNjSl9ZV2N5dU9mR3F1aWE1UVYtR2gtY2ZJbE9scUtxOXZjekd3UzMxNGNzWUJIbmVna0swX1ZzYnVLM1dWYW9wd3d6WTVWZUpPOEpoVjhhRll2UnJUUW5qa2c0WWJHN1ktRm9RV19hZw?oc=5"
   }
  ],
- "en_espanol": [
-  "Microsoft alerta de una interrupción en sus servicios de Azure",
-  "Microsoft reporta falla en sus servicios de Azure - Investing.com México",
-  "\"Avanzando hacia posible catástrofe\": Alarmante advertencia de Microsoft para los próximos 2 meses"
- ],
- "investing": [
-  {
-   "t": "Microsoft alerta de una interrupción en sus servicios de Azure",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUXlvYUFfS21YMUxVdVh3UG56OElDc1RoSDRmYzRKQ0hMRmZOSml0UGc1aG5LWm9COGFnd25NZFBkTXhfeVUxcDNZRmFMLVRUVXhpeU01S3BFOW9oSmJsT1pJSklIakxOUlZiSzZxUnhaeDdFczJBaVlULXNtNjJvRDRLZUtHekoybmJSa0x4eGNudUIySGpVSkpHUEIxRE44aS1VVWEwQ3hUWHE3X0Voc25iNlV6c0hVYmc?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
