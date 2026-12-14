@@ -1,85 +1,86 @@
 {
- "ts": "2026-12-14T04:53:19+01:00",
+ "ts": "2026-12-14T05:47:19+01:00",
  "fichas": [
-  "anthropic"
+  "fed",
+  "ayudante",
+  "trump"
  ],
- "medios": 42,
+ "medios": 30,
  "normal": 0,
  "red": "investing",
- "titular": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
+ "titular": "Ayudante de Trump presionó a la Fed por recortes de tipos antes de su decisión",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-ante-el-vencimiento-de-un-gran-periodo-de-bloqueo-3963575",
+ "link": "https://es.investing.com/news/world-news/ayudante-de-trump-presiono-a-la-fed-por-recortes-de-tipos-antes-de-su-decision-3958349",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-ante-el-vencimiento-de-un-gran-periodo-de-bloqueo-3963575"
+   "t": "Ayudante de Trump presionó a la Fed por recortes de tipos antes de su decisión",
+   "link": "https://es.investing.com/news/world-news/ayudante-de-trump-presiono-a-la-fed-por-recortes-de-tipos-antes-de-su-decision-3958349"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones de Anthropic caen en preventa ante vencimiento de bloqueo - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdmVNQlVVMlNuZ3pGVDVKSl96c2J1dk5FcXlyYUV2M09MNWdVSFVRY3BaN28zOVlXT1RPM2lLek9HcFdEcmVZdzhBVk1XX3pheTNxc1IwNnc0Qk9SZ3RPX3VxclFhRFdJaTRJNHdGSDNUNE9hV0pBYjFMRGlVYmhZNGdYWlNKSnVqUW8wNmlwWXQ2VmNtRzU5eWRvemhhaGplXy1uQTRVZDZDRU92OXFOckVGWUlHTlhURnRqM3FRRQ?oc=5"
+   "o": "The Economic Times",
+   "t": "Wall Street Outlook: AI concerns, Fed rate fears put investors on edge",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSF9vczR0LUg2eVVlU0dMdGlkUWstOXJGYjR4NHRuSDVpRUQ0cUtSTTBNalVCckktT2pyX09DUDM0QXI0MnRaSFAwaWdDS1dhcnRNYmkwdk8tcGxOTlJlakxrbnB0eG1oUllLTDF4eVpOaE5OaTdKazVfblphaTNadGZob245a2MycUZEcnplM3F0c0syUjcwWDI3emNLM2lQOFFEcDFSVGFnS0hUU3dKTDVPTTBOMGRHd0tZZFlKcnEtM2w3b0hMbTltY2hnQm5NcWJZVi1xSFh3MXRMTDhQR1pBUmlFaE1USjlUYnAwNNIB9AFBVV95cUxObUF0QTBROVdRWVN0d2t4MnptZWtkVFE1cDlGcFdMZ3cxR2FZUTA3Z21pS1dIZHhYenY1Slo1VTdjTkowcl90UGpCWXVfX3p3QjBTMWo3Skh6bVdPUFJpQXktXzdkWGpHSW0tbHlJeEw3M1NIWGJvVER4WkZDRXRqV1pTQ3UzcWsta1ZkZXBlMnhNRFNQalFVclJqNTBBSWJNTktMbWpGM2VaNVNwdG1fVnNhdi1OX0h4bkZ1R3N3Qk9kR04yVnQyeWU4c1NieC1qQ0J0VGtmbllyRWpGOUVEQ3lHZUNQLWJoX3V4eFM4bjY4cEVm?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Anthropic shares fall in extended trade as big lockup expiry looms",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNDh3Vks2Z2tGOXlWUG00VFNIMV82UHc0QXpaQWFpQ3BxZVQyeXJBYmhpdDRjeXhqUUpzanN3TktpTWpKM1M5dVRiaEhzQXczVG9xY2lQOWRMYmtvSXZnb2pXSlJCZENwbmNMZmhZcWpNNGVSYi1JQkN6c2hsNU0wdlo1LWl2YXVtbDVDQnd5bzJjYUdzTTlhX29rWlcxcEh0cG81MC1FTkU4M3dsbEhlZmhqRm44TlFyeEp6YVhCRjE?oc=5"
+   "o": "FXEmpire",
+   "t": "Gold and Silver Price Forecast: Fed Hike Bets Weigh Ahead of US PPI",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbk8wcXB3Rk4zczJWbVlFVno3WlRfR2EtSW10VDVSclZRR094U0tvV25NbHlES3NSZkZFYndzdnl3TU5WZTV1VGZEWG1wTFppcUZRQmVPLTM4LXp6Z0NFTkRmWmxPWk13aXJyUkk1dm5EcF9UeHRoNFYyVmtoVzBuS3ZmdG55WnJJeHBHenBIYU1IX0lEcnlmM1JOZUlSRi1USG5YcWJUNFRHTGZuM21haElxYnNRTTRI?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Anthropic, PBC(NasdaqGS: ANT) added to Russell Top 200 Growth Benchmark",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMDF4WmtUdmZPTGRJaDh4dFZZVnpuM1BpTHRra0E3eUY5MFJzQjk5M1o0UWpyWGdWNnFvSEYybXhPQnVBX0pjbEdfR1RNSE9UeFZhZlFoV2EtUlZnckZKUFRWRFNDTmJCU1phMS1MaUh1aHBQcmRzMkZwWDJ4R29FS3laby1MbV9vT0xuN3FxdTYxWFgzOVZZRHJUTDRKRE9jZ3ZLcV9aamJLTUhkdVpYOXdyazBfVnBmV3BkaHVB?oc=5"
+   "o": "Cinco Días",
+   "t": "La Fed vuelve a subir tipos: un objetivo claro, un camino incierto",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaVdSRVdTS2ZmUk45c2hlSHgySUtFRGFMclcwZHAxa0I0QjNjX0FqR1g0eURpUlV2ZmNfaHd2NHV6SHRPeGk0QkJLdmFlcmp4SUo4RXJycmVKejAtTzBKM1VGUEd4UUhKckQteWROQy1sQXhpSVdwWXcxVlQ3R0FraDhsTDF4VnVoZDVXUDZDNUQ1VHMyNnM5c0tRbnpWRFhYakJjLThTVnRkN2ZJakNjLTVybjE1YzFHYV80MUdNeV9xbXk3LUstb2xB0gHeAUFVX3lxTE1fY3VBbV9iTWoxUjZXWU9vUFEycFVGMHZPYXJTbERJcWxyaUlGYk9GQkJya21kLUtFNFhCMnhnWDNFcnl2U2JEdGxKNmYtVmdUdmRxd1AzYVRJS3QyeU9wRXhmbDZRZHdaVVlwcXAycnJTeVlfUlA1clpoMF9aazVoMXR5R2tGMmJCT09CMjZyQmlsTlN0cFRfTmRmaVVGSTFIS2ZlY2NzWlozQ1Z0SzgxMzdmR3NaTVFoRmttUHM4WmpYNXZIYzhDbGtRS1hZdWVNRmREdW9kak5QVHBzUQ?oc=5"
   },
   {
-   "o": "India Today",
-   "t": "Dario Amodei admits Anthropic doesn't know how its AI models work, human extinction risk is less than 10%",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUDlWbnRLRUdkZkZFamdzODFDVDdOc3hHeUFyYXJ4T2dYZy16QlQtQmREaWFmMmpKU1Q3SExpeUJjbU1VTnVESkRicTQ0bF83Q2FGOG5fQTZVUWpVNk04MXEtOWNUdEhoYktkVVE2S2pZOXN1cG5JVzhHeGJESkFGNkIwYS1OamUtdE8tNzZxSzlabnB3WkxFMGdtbUZsQmZhN21FRE5yVjJXTjBwbTlHNXhsUWZPX29laXNKMFF0cnhnamZ6M0FYOVhoekw5bnZXODE3YXQtQjRrVHRiWFJMZUZhR1QxdVJQNWpDM3BqeEE5eDBfdVFIam01bjVVSUl6V2ww0gGDAkFVX3lxTE5QOVZudEtFR2RmRkVqZ3M4MUNUN05zeEd5QXJhcnhPZ1hnLXpCVC1CZERpYWYyakpTVDdITGl5QmNtTVVOdURKRGJxNDRsXzdDYUY4bl9BNlVRalU2TTgxcS05Y1R0SGhiS2RVUTZLalk5c3VwbklXOEd4YkRKQUY2QjBhLU5qZS10Ty03NnFLOVpucHdaTEUwZ21tRmxCZmE3bUVETnJWMldOMHBtOUc1eGxRZk9fb2Vpc0owUXRyeGdqZnozQVg5WGh6TDludlc4MTdhdC1CNGtUdGJYUkxlRmFHVDF1UlA1akMzcGp4QTl4MF91UUhqbTVuNVVJSXpXbDA?oc=5"
+   "o": "Yahoo",
+   "t": "El Ibex 35 viene a la baja con mínimos en diciembre por las curvas que llegan de la IA y la Fed de Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNek5mdlhKMFpiZkx6Rkt5TnVWRF8xQzNzcUJnNWNTZzIxNEhLUEc0RjJIN0pOR1FzTFdZWkplNjFCQThKS29yZy0tdmVxWER5T1Jod2w1a2FENzZzbzNsNmxIWFFWZnFLV2JuZ1NpTUFpeC1rRS1YUnJtVmR6S2VacEtlODU5a3JOVVRCVQ?oc=5"
   },
   {
-   "o": "India Today",
-   "t": "Dario Amodei admits Anthropic doesn't know how its AI models work, human extinction risk is less than 10%",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYlBSTkVYU0E0UjZxNXNiM0xRU1N3YlNOTnl5Zi1EOEd0c19HS0o0eXNwTWw5MnpKTGVqUHh3V1RDbmZPcTJXQzAwVFZJS0RwR3FVc2lWcURfTzRUYXNkeFZIRWhHdHJ3bVRSZ0o2dzZUcUFKZG85QS1TNUwtXzZQYnpobU1wSnlsd0w5U0VrQ29NajBKeGpiTTZ4azAxUGdqWEQwSEdrd0JtNzRDVUxjZzZXakN2N05LVU9vVk5iS19YSjNIX1ZINV84S0JIWFFwUVdvSVFyVzdtZjBXOGVVMENrQTM0U3ZiTWRzdDdnQzExQmxLa1cyWkI5WncxQdIBgwJBVV95cUxOUDlWbnRLRUdkZkZFamdzODFDVDdOc3hHeUFyYXJ4T2dYZy16QlQtQmREaWFmMmpKU1Q3SExpeUJjbU1VTnVESkRicTQ0bF83Q2FGOG5fQTZVUWpVNk04MXEtOWNUdEhoYktkVVE2S2pZOXN1cG5JVzhHeGJESkFGNkIwYS1OamUtdE8tNzZxSzlabnB3WkxFMGdtbUZsQmZhN21FRE5yVjJXTjBwbTlHNXhsUWZPX29laXNKMFF0cnhnamZ6M0FYOVhoekw5bnZXODE3YXQtQjRrVHRiWFJMZUZhR1QxdVJQNWpDM3BqeEE5eDBfdVFIam01bjVVSUl6V2ww?oc=5"
+   "o": "JournalArta",
+   "t": "Fed’s Neel Kashkari Does Not View AI Boom as a Full Bubble",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUh6S0lyb0Z4amVObDVTX2tyQjdFYmhmZTQzRVctcDc4Q08yUFQtVWh0WVFicHVPTVNmWHd0aGRteHljSnc5enJtM2lfVWVhVEIydzRLUy1Ed2Rqb25MTUo3ZTBDbTFCZnoyQ1dGNVA1aGZ1NXNrM0hVYlVBUHNWUElRY3M?oc=5"
   },
   {
-   "o": "eu.36kr.com",
-   "t": "ChatGPT Head Departs OpenAI: Reportedly Set to Join Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Qcm55M2t2NmhLSVE1VEhGVXQzWHNRc1l1XzJVanViaUVzQnJjWFgwS2VFVXRoNFJFLVdxdFN1YnVyS0s2bmlwTlZPSmlxNHNHRmtJ?oc=5"
+   "o": "Fortune",
+   "t": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5"
   },
   {
-   "o": "BusinessLine",
-   "t": "Anthropic CEO says no AI models too dangerous to release",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQanhhamE5UHhKRW1MdDFramo4SzBvME1RdGVhVl9QNlFhNDR3RTBNQzdOVkx2WVJpM0gzdVFPXzI0d19TUDlub29WTHplYmxEU2hzaVc1a2FSSVk3MTJraDBLS2pNZTY4WHktdVFxM0hwRlptRWMtYmpNR1NZNXl1VzVpMWxjNjVVSE1pdjJsUTgxSWxuRE5NUXIwalVQYW14VlZSSXZldDV4N2FzeGJlV3A0aHpfb1U2M0VMUVhCLUZQRnI2NGV0V1RRcWVrNG5D0gHXAUFVX3lxTE1JNnZjSUpxTUVzQlN2azdBVDlmclk0LXpTcnc5a2JBMzc1cEVSQ0xPQjJ3NW9nc1pjUENqZ0dzN3BXUmdEVTVCbU41b1lvVlpzWm1KSUhTVFI3YmVKdzBsaE5GcGJGSld3QlFNNk1xMVU1WXN5b2NDM0ZLV1ZGOE93azk1bE1pODctaFVDUXFfcmUzNTRtbDN1MEVsLUdkREdqSDVWZlM3QndiTU1tLXBBeFl5dFdKOHFWN2w3aEhMNGZXYXMtdFpCYm9xZnc0eXpSMVNxMXNN?oc=5"
+   "o": "Livemint",
+   "t": "Gold prices: Impact of past Fed interest rate decisions indicate how yellow metal could fare in future — Check outlook",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX3kxQ2dBeTlwUzVqR1hkSU43OVJOMFFaY0FUUm1lc3RxclRYOGszNWd3cTFpc2RIWllsU2Z0cU8ycjJ1emlQdl9COV95VVJPZEFQVnRtcnJ0Q29qVEtMdWNoYlVFbFF0NE9ONEZBc2Z6THFMQjJRd2FtQ3k0Nmxrc0ktbzlyT21LRGNON0tfcUNRdHJhTlV3R2tyQVNuWTBCM3ZqQUd2Y1I5bTdFRU5vaE9Nc3JQb2xzWGJCNkJPWUNTbUZjdWNWenF4R0FTTTNWSFVLd2E5d1k3eE1mdUQ3eXJHR0tZXzFlZ1h6aUhsTEdaT2IyN3U3eERB0gH_AUFVX3lxTE5IaEpCZ3JCcElNNTRSODVRT1BzOVdtakZhck0zT0R2Zi15bXRJSnRvU0dtOU1OWlcxd2tWZ1hNNzAtNkh5VDBybmlEN2dwUUtJdS1TaFZIMExpVnVmRUxFTlpXSGVMVXlTTU9NZUdldkprczc1ck1mWWQ1VVdDSTFCd3dIZjZXT09zLVk1Qkhad3dHTFdjU21meFM0SldCSVZQVVdtOXlVZ1NQTVc0QlNNN2wzVi1QM0szOXVMZlNKWGRMb0JDNDloeHdoMERwZmswaWt1VU55endQOFVBeXlUQ2JJQ1RtaVNrVGxFOEtVX2FrUXAxek9OX25HRUZKcw?oc=5"
   },
   {
-   "o": "Oncodaily",
-   "t": "Adrian Lee on Anthropic’s Wet Lab: What Does It Mean for Open Science?",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Cb2pmbmp6dXVlS0IwWGlmeWFMQk93X2hfMEtjT3dFZDhzekVzZmZlLXpvZDFFdXczamZyN0l1N3hZOFZLaVhScUtGRk5jVmJSdnRaZ2N0cTBvT0RY?oc=5"
+   "o": "FXEmpire",
+   "t": "Gold News: Traders Weigh Fed Rate Risks Ahead of Tuesday’s PPI Report",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTzFlTlhqejFNdldNejhKSjdMWnIwZnY5TUpqZUV6NWs5M2xENXZxNTQ5bjR5SWljRkk2VWlxd3c2U0F6NWwycE5RWUtZdlQ5Wi03WFNISlhJX3RheHFwOTNtUkpPQkNWbXJpal9UVzUtRGN0cWx1ZjJfYXJqVnZGcHlSZl9Da3VmVHVKdm52SFh3VXJzMUdfYmNqVUxOWmNTNnpqdW5vTFVvYjFyOGZFdzUtWGtiU0VlRVE?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMnd3dG5kS0lFTzhVQ1l3RVkxYzdYXzNkODV5N1BpWXE0bWdJVnd3NHdZSHJKVVowTWw5bVg5UHY5bHdtMFVFZ2dUV2RPZ2E0SzBqeGdWZXA1am5jZHc0ZTQxNFdqMzBMajY4enNCVVVNd0NzTWZyTXNSb1phU29kM1BYZ1haYng5X3UzQWZkd0ljVmx3QWs1eEtqUVRWMnR0czZqQnBwQVVadFl6MXBOY3RPSTZ1Z0JvanU0bUZldVp0R1R4bFN5Mi1ZNmNfZTdubmc?oc=5"
+   "o": "www.tmgm.com",
+   "t": "Below $43.50: Silver price forecast as hawkish Fed outlook weighs on XAG/USD",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU2lRZFVIbC1jM1F3b2sxX0xQb3JTUUQtMkRiZnVwTTYyWF92czVLVE1xUHZOUFZnZHVhQlNCWnNUM2x6WHNOdW4xUHlaaGdNREVkcXNQYTVmWkpfQ2FUa1NXSlFibE9VcGQwZnJVVlFaUm5ndFZtVFVRM2Q2XzFDY2RaNVVZcXdQVC1pWlAwVjR5aktVQ1JpRkE1SFBTeDg3TWU5QTMwMVNnLTF0RGZsWk1Qalh3TTluQU8wcEVsUHRCVS1kRVBIZHFod25BUUhBaE16cA?oc=5"
   },
   {
-   "o": "MEAWW News",
-   "t": "Fact Check: Did Anthropic staff donate $87,800 to Abdul El-Sayed amid his AI criticism?",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWHBzYzFod2NJVFR3Mk5TcThHZTB0M0p6aGtwYkZnOEhjanpXZ3gxZURTdngzVmNDdHp2ZHI5RlRGajN4bU44SkNqc09nU19sYTN3Sng2d0lSVmxIeTRNM0prTFluODZ0RGNaNnY4eGwyTlZPaWRPUzFjazREVVRQTEp2dE5jYUJWTTdPa0V2SHdFTk92cWQ3TkxFZE5abmZWcEt2MU5QcHNkTkk?oc=5"
+   "o": "tmgm.com",
+   "t": "Silver Price Forecast: XAG/USD slips below $43.50 amid hawkish Fed outlook",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLWpLRk4wMXZqX1h4QjBfc2poVHBBOE5YS3hWMjNCelZDclN3Ti1fM01PZVUzMTdJT2tNSDF0SS1VZzBqcU9DR2g0Z0NtLXNlTkJVZTFsQzhxckozM3VVaFZILXM0d1E3QU1FMzJTQXFQYnU3QmZiWkY1cVRLXy14SHo2NU1ROVlGTzkxNHFfd2lwUmFrYjROcllybG14LVROajRTSU5ydjBSNTdCWGNhY2I3NDlwa3lsMkQzbS1xd3hBb0JaeVFRRVpJM2dZN0plRGMw?oc=5"
   },
   {
-   "o": "RealClearPolitics",
-   "t": "Anthropic's Dario Amodei on Building AI: “More Like Growing a Plant Than Designing a Bridge”",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZWxzZEdGSHI1Y0dyQXhKR2V0MmZUbVE2cVdIUlpKZUlmVFh4Tm5wX1FrVlZBbHcxSndWWGk5d3JUZEVBZjFPb0tRemR1VVEzUlBhN09acTdIdUItSHJKcFFSS2E3TDJvLVoxRnY5TjFVM2UyWHF1RnJtcEl0TTEyOEdtVXhmNjdFaDFiM0ZLRV83N29CS01LVlB1b2tPQ0RiZkEwVV9wZGdVTm9XYy1kTmF5d1pfVWZZclNSTFRQdUk5TW1wcnRRVDhteHZKeTBmMFk2endKSXhtNDR0NVRwdw?oc=5"
+   "o": "Investing.com South Africa",
+   "t": "Gold slips as stronger dollar, hawkish Fed outlook weigh By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ3I1TkVzeV91ZHI4blRXOWgza01oOUw0cGpVREhqMGwtMlpjVmxoa1ptVU4xemtaQnByVjdHd3ZOcFJ2LWEzN2w5MFBfM19xNXJxaTNCN3Rla0w5N2VTOUY2eFNfaVhlVndPazVhekVlQUdhTEtkc0hxVkhyMllSdi1KRlpRbFV0NUE4NVZ2cmROSE91eW9NbWlyMmI3VC1fUktza3lQRlNsQ01oZUYw?oc=5"
   }
  ],
  "en_espanol": [
-  "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
-  "Acciones de Anthropic caen en preventa ante vencimiento de bloqueo - Investing.com México",
-  "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo"
+  "Ayudante de Trump presionó a la Fed por recortes de tipos antes de su decisión",
+  "El Ibex 35 viene a la baja con mínimos en diciembre por las curvas que llegan de la IA y la Fed de Wall Street"
  ],
  "investing": [
   {
-   "t": "Las acciones de Anthropic caen ante el vencimiento de un gran periodo de bloqueo",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-ante-el-vencimiento-de-un-gran-periodo-de-bloqueo-3963575"
+   "t": "Ayudante de Trump presionó a la Fed por recortes de tipos antes de su decisión",
+   "link": "https://es.investing.com/news/world-news/ayudante-de-trump-presiono-a-la-fed-por-recortes-de-tipos-antes-de-su-decision-3958349"
   }
  ]
 }
