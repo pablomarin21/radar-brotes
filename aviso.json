@@ -1,84 +1,94 @@
 {
- "ts": "2026-12-14T09:59:01+01:00",
+ "ts": "2026-12-15T00:00:10+01:00",
  "fichas": [
-  "unido",
-  "reino",
-  "telefonica",
-  "netomnia"
+  "oracle"
  ],
- "medios": 13,
- "normal": 0.5,
- "titular": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
- "medio": "Europa Press",
- "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmJhTzNtSHRBWWpMQkdfZlpTQUJmUEd3dkxIT0s3cmdkRDZXclNKWkNFemVhcjJlX01LS0R2djZMSWEtMFY0NThLSmlyWUhjeVZxQ2ZfN2tDQTdZRE13Q2RXRWZkaU1UY212SS1KVlo4TmtNVEwxOXRCd24teFlIaGZIMld0QjdhdVVKaVcyTm95TkhoMEtLaWR6ZWRURDlNSkNsY0J4NzNNMkJkcDRnMDF6SU05dVBaYzN6Tndpc21FamdlZlFEQnBwaERSQWN6UDc5NTJNVVlJaUE?oc=5",
+ "medios": 31,
+ "normal": 10.3,
+ "titular": "Las acciones de Oracle suben tras superar las estimaciones en el segundo trimestre",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTzVmRldxbUZDenNtZlFfNVc3VkpxUmlpV0k1VnRTODBTbFlUSW9BejcycWZOYkEyaHM2N1pqYy1TRmViSjUtWHRPMVRoWk5yVjhLdGUwaWpSNGtnTllNeURIVVN2SVppc3U4VzVyMlFTN2drbTZqQ01GZVhaVENXUl9pSTVKdnVUVTE5R1ZrNGtoTW44OFJLbVRQUVk2NHhrTEJlWUtrdFNZcEM3b2huOE9QRC1oUmhGVFNnbkZ5OFFJZ09hVm5qdDBSdlhNcno2d2xYbg?oc=5",
  "titulares": [
   {
-   "o": "TradingView",
-   "t": "Bolsa de Reino Unido: factores a tener en cuenta el 14 de diciembre",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yQTBiZHpldzVINC1TMUYxaU9CQXFRTVBISUZ0aE1yZmVIYlN3S3M0T3M4ZWR3TkdTU3JDSkYwYlZ1NmR4Z1pfTERwN1RlZEt1U25BOWVuOWlTZXhVQlh1T2JzUnJhVENPbWk1OUV2ZjQwQ2w0TU9V?oc=5"
-  },
-  {
-   "o": "El Economista",
-   "t": "Telefónica estudia recurrir la prohibición de la compra de Netomnia en el Reino Unido",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNV21oWjVicTNrZWxvYW1GNV9tSk5yTFNmcklwYlQ4eE1HQjhqTGNRbmEwNDNSQ0dpMjRqbFRGRGxrNDVWZXdXOEU0MWxUdTJBR21YQklQTGxsRnJvTWVjVFcyUTNCSWlZRFhBMGU4QkNrQTBJZXM5SGRlQUFLcjdYYjk3ZC1NcVNWUW43TnUySWtxN2s2eVVydEV2Sm5LRF83ZEwyUFF1bHU0X1FTQlFyRF8xY0Frek5sOTRDR2ZUeWoxZTkzTFVFM245Y1RlU3J0VXY3bFdQS3NCVHhPa2Jydlc4ek9UVmVyQ3V6OFJIYk1oa1HSAd4BQVVfeXFMT05yTlVobEt2Uk55T05nMkU0X0FrYUx5NnZyMG5qeE9QaG03cnpDSUEtSjdoV0hnZG45RS1ONERsTTFIY2M1bnVnaXk4dDQxTU1RMkNtRWs0ZGxzQ0xxbnIzYUtUUURkY3ZlVmtDRUdEMFJHWHVTRmEtTVFhVVp6OHlYQ2xSVE1CWDFTZnpJQTZIM1BXMnlPUUlxWExVVG9rUEdfQUc4TmlxelVlYy02MHIybjZwbXlpaHY1Znd2R0wwbGdoeEk1bHpSVm1samRNQ3ZQUldtTXJKdlZDVHp3?oc=5"
+   "o": "MarketWatch",
+   "t": "Dow, S&P 500 and Nasdaq close sharply lower as Oracle set to release earnings",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=90211e8a-a064-42d4-946a-bb0f6859e420&mod=mw_rss_bulletins"
   },
   {
    "o": "TradingView",
-   "t": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnam5JWTlCbGNkS01qdlZycTBVcllxX2s5Zi16ZmpvLUp0NHJOYzBiNndZcGRTbl9MRzZHNkZ2T0prb2dLanRNS2sxNEE0VElaQkY3WUtJaU0tY3BjT3dVb3Z2NFlqdmZIOWVmRA?oc=5"
+   "t": "Los ingresos de Oracle Corporation (ORCL) aumentaron un 38% hasta $22.1 mil millones en el segundo trimestre",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56WDZONnpkbk9HYzFpNTR0bXdBMDlXRGp4cVlEYVhnZ1h1eUtDOTAtZ1lrdEdNQjFmR0pwNmtCUUpGYnVaWFFWcUpFeEt0RWYyWm1jTmpCRFJZS3hZNGw2cG9vSlBDcTI5MWRuSA?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZmJhTzNtSHRBWWpMQkdfZlpTQUJmUEd3dkxIT0s3cmdkRDZXclNKWkNFemVhcjJlX01LS0R2djZMSWEtMFY0NThLSmlyWUhjeVZxQ2ZfN2tDQTdZRE13Q2RXRWZkaU1UY212SS1KVlo4TmtNVEwxOXRCd24teFlIaGZIMld0QjdhdVVKaVcyTm95TkhoMEtLaWR6ZWRURDlNSkNsY0J4NzNNMkJkcDRnMDF6SU05dVBaYzN6Tndpc21FamdlZlFEQnBwaERSQWN6UDc5NTJNVVlJaUE?oc=5"
+   "o": "Finimize",
+   "t": "Stocks Slipped As Oracle Earnings And AI Hacks Drew Focus",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVm8yQndWM25ONFI1SGNNeS0xNmR0WEtXTzJlNjVIbEJUbHE3UXMtdlhyaVFVV3lqVElBME9walluRWRCZllsamozOUU1NWgxa1NZa2UyVWlvNENoaEpTZEdiMHhOZlQyeUhTb0J5Z1JqSUZNMDNNV1cycXpaWU55MFlrOFhpLWtQeUUwRlk0aw?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
-   "link": "https://www.europapress.es/economia/noticia-telefonica-socios-evaluan-apelar-veto-reino-unido-compra-netomnia-2395-millones-20261214085935.html"
+   "o": "Oracle - Investor Relations",
+   "t": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjlLY1g3VnBfYkZJUUIzNVNTMnhHamNyeHRWSW9pX3Azd2RkRFBTdXVHd2NJMW5WeGl4a1BRWU1wcVotajk0clk4U2h5S3R4T0hGYks5QU9ibG1BWGhmeEVLOWFLMHRXVEwtR2N5aXdpR3V3MXNVa0pma1NHaldsSXN2aHNFemVCOGh0VWFkTmFxeUdBWE51S0hjNEpvWHpURWRaU3VwZm9WcllEbk9zY2lzeEV3cVhEYjBhd0FIbXpVY3JLS0VBM2tQYmFrZnN5RkIzRW9OdlFWbUdpZkN4X2VmVE4zSHM?oc=5"
   },
   {
-   "o": "Forbes España",
-   "t": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcDlsbGpPMTA0YWpkU0ctU0tuX01JYVZLNEdzVmJNbDFpRVVrSWQyZ1A5eVZZRzBOeTR2QWFpa2plQ3h5bEdDZXE3dGRoQkJ5SG0zV19TYmtITXdWQ3lLRHR6TWQtMmpvUzFFWTFoVkZ0bWFFQ2JMZGFVUW9IOWdyQm9RVWt0ZC0wR3pYTUVILW9sT1VHcmJwVFBOQVhTV0VKTjVVYUFQWVpEVnZzc2NmZVpxbktzNDFVMTRWX1Q5cVZFWER1QUNZUk5fVmFITktOR1VSSmJnZXBiSzg?oc=5"
+   "o": "marketscreener.com",
+   "t": "Earnings Flash (ORCL) Oracle Corporation Posts Q2 Adjusted EPS $2.04 per Share, vs. FactSet Est of $1.89",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZzNPQTlkUzhTaXpoSVVMWFFqYzNQTHVXWHU5aS01cDQ3Y2NMR0tkdGd2ci16TWhRN05uS1B6eVIxMEw3eEhxU1I2eGJpU3ZCbUw4UWNSY2dNUE1HZlBNYnhEaWRScTZocVBUZWNyS1lsa0xtUTkyVkJvZi1VRzFVREczaVhpYmdFbG51WU5VSlBxWjQtTDJPdEJvYV9EOFZiQW9vRFlQUkR3MVdZZHZvLUkzTXhZWUV6S3NGR2xjcFBMWUpjc2Y1ZVk4cHJ5cDR1dkpTVzVuSGhhc0RBZHdLSQ?oc=5"
+  },
+  {
+   "o": "marketscreener.com",
+   "t": "Earnings Flash (ORCL) Oracle Corporation Reports Q2 Revenue $22.09B, vs. FactSet Est of $21.32B",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeEwyaldCVE9UYllaZjFqVUp3MmxOY2E2XzFQWTFwMHFWWUtkS2o1VXBVRHRuNHluMW96VHhJLVVBMThzU0hIenB4c2dBQ2l3Z1p4eWgxRTZFbTVhOEJiR0VQNHhrSm5PWE8xV0NUQkdCenZMbFNCcURUMjVsNkx5TVZoei05c2VWTzJ4ZVA0Uk1tNHdTbnVNZGQxRFNveXFnMU5lOExOOFA4NjdieUdpd2xlM0s1YVVJQWR0ZzFFZWUtZDRnN0RoV1JyS2lIOGZBbHctMTZxRFhTQQ?oc=5"
   },
   {
    "o": "MarketScreener España",
-   "t": "Telefónica afirma que Nexfibre y sus socios evaluarán sus opciones tras el bloqueo en Reino Unido a la fusión con Substantial, propietaria de Netomnia",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb010UHlJTHhJdnZ3VTZKSWY5MWoyQWM4SHVnLUFGQlNKRXd1bDZHdUlSWENuQ01nc29BMXd6Y0tiUWU1UWRYTjZUeVkxdUFxRzBCM3R4VDdENjAtaUVTS1hZMXd6SjVianBCZk9Vc3JkWm05Wmg5N0w0YnZSRHVwWEJzcUYyZm9hMDZhWWFCY05wZTB5S3NlSFlKbUZmSmstVnRPcFYxT3pSYXRjd3BhTEpDRXNueVMzMkFSR0FyaVd2OVplVXdKYjB4aFBrbVZjSFhsS2RpZC1sVExXeXhRdy1zemd2VFhyUlh3?oc=5"
+   "t": "Flash de resultados (ORCL): Oracle Corporation registra unos ingresos de 22.090 millones USD en el segundo trimestre, frente a los 21.320 millones previstos por FactSet",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdTJCbkpVZ210d09DNk1zRDZBSFRYblpNSXJXTDVDYTgyanBWMW5kMEdHY1l3RlJYZHp1Qk50VE1IQnJzVWNxZDI5SVY5Y3M5ZlRTV1BzR2dENlkwMnJmMGxaMWtqMXE2c0k2S0hMRnJRcld3MXVyTU5Pc052dEl4aTZmQzBsU1h0aU1JeWRYWTBTUkFwV2w5OU1yRjJheWY2d3NnRXZPcDdYaVlMTWt4NkdEekg4d3J2X3h0d1ZqUGtlYzZrcmhrS0ZlLVczY3YwMXdvVUtRV3NRd2VwVUN4Rnlkb1lqM1ZM?oc=5"
   },
   {
-   "o": "El Confidencial",
-   "t": "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 M",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdnJ1R0lpRjJnN3o4YUg3elVKcmR6MV94RjlERHE3MEVQQUJJMVVFU2NOZ0xFTnBZNUo0d2JZU2VERjl6ckRhZnkwWENxNTFXMVlKTVVjOWRJelVfelVXOHctRG9RZ2w1SzBkYk1EOWNPUDROVXhFdkZGME92UGxtTVoxZnEtZEFHRzloMjN1amtMR2wzdFlXazg0cloxenBZNUdLUGdDZVFZeUN0WnRneXp6MA?oc=5"
+   "o": "Yahoo Finance",
+   "t": "Oracle beats on earnings and revenue",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1BrMjVUcC05emFReVdpRGh1cUR0RngweVZkTVY0alhxSk1VeFJKNnJQWHpRajh1T2Rlem92SlRabzJzLXJCRWNDLTRCNzVqT2JueHpKb1lzemcxUWhqUUlVVThhRi04ekI5MGxfNlRBd1lOandDVDY2enExSXI1Q3J5UGVQSENHU2hPcmo2cHRud2xIZTlGWkdnbTFqTjZUV2c?oc=5"
   },
   {
-   "o": "Estrategias de Inversión",
-   "t": "Reino Unido bloquea la compra de Netomnia por Telefónica y sus socios; la teleco estudia recurrir el veto",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGNUY3lSMFJRczZaNHZpbjNqQXVJRzVhN1dXZTR4Mjdqb2xTQVN1aWs1V3BISXJHN0UyblNabk5hc0xzczhRVzdaOTQxNXRieTRmNDRKWnJNLWg2M1NDYjQ4V3pHM19FZjRfLU1SazVLc1VnOXJ0Yy03OWUzWHh2SHVXRkdDNzA3TEw2OVl4VlFoaXZWUV9YVjhPX0I0aE1PZFBHVFc0VThwQ1hBVWoteGVEVHhsbnJFN2o0SGxRYmx0RllG0gGeAUFVX3lxTE1yeTJXZEFLQm1taUJWNWY2SzhVb0xlNVc2VXg5YTBISWdEbTVjUnMxSEY2Rlo2Z0tZS3dPbGJzaU1YZG1fTEIwdUhfeVA4M3k0dU9YTGZXU0tzZHlvU2doUE9FbDFFckhBZkMzU0R3em44N3QtMFV0enVzRjUwX2ttNXRHUmhWaldab2kzSk12Yk9vYlZHNDA2WkNsWF9B?oc=5"
+   "o": "Bloomberg",
+   "t": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand"
   },
   {
-   "o": "Yahoo",
-   "t": "Telefónica y sus socios sopesan impugnar la decisión del organismo regulador de la competencia del Reino Unido sobre un acuerdo sustancial.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZXdPNVN4Ujd2eXptV2laVDlaakVJYXBBMUZLYjVmZWpuVWdrR2F6cDc0RDh6VWhqVU0wTHRCamhpbFRHdXZCNFVXQjRZMVZlSzVvajNTVkpGQmU2MWF0cG1YcWtTQzRHbEJVZFVlODZYT1JGc2otbUJhczBQejBkaUhwemtjcVlXVlpMaTFJVUlKbW9UajVVUEptZEFrX0dqNEtLY3p1VU9WQQ?oc=5"
+   "o": "Bloomberg",
+   "t": "Oracle Earnings: (ORCL) Reports Revenue That Tops Estimates on Cloud Demand",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5"
   },
   {
-   "o": "Vozpopuli",
-   "t": "Reino Unido da un varapalo a los planes de Murtra y paraliza la compra de Netmonia por parte de Telefónica",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdDFEdjBXOC1jS0dXTHBCSTMyRTlkcmJERUF1djhLMjFuUnVVU21lSHliSkhmRk1ZbHQ1dENxd2xIZFhzNVdaZzFKQnNNUXE5UHd0UlZ6Nm5CeDhYX3gyc1dkbnpTZjJSUHZMdy1aU0c1bVl1UnZnZW5XY2pOczJaYjhWMDdVY3FiSm5BUnQ5WFhfSlkxanhBWkdRWkdHR1dGQ2RQdHhxeTd4c2MzVWE5U1lLUEpabm9VZWRpSHZNNTNzZnVoX1cwU2RHNWFndkpQQ0NONTJScUZBVWdWeXI5VExZV2cyZVV4NVdn0gHwAUFVX3lxTFA1bFZoV1dwNXZGbnpVY3JtbXlqTE5CU3dES2hOZncyV3pJVGRVclMwaWJXTXB6SUU5eHdrei1LcE10NDFOWXh4aW8xRU5vdWw5M1l0MWlFUDY4bXZhQVI0QmFYYUNSTW5pN3RMY2E4SEFsYWpoZ1hkUVFQN1RuVFJEX1ZnMC1WVmpkVXRDNjdxRHBOeF9GU3BVeWtyc0V0dWg0NXFCdkRWWFZVZlozN05MYmdyUTZiaXVRX0dCamhyNVY0WFd4ZjVjeUZUeEdQMnlCdm51SXdRWloxa0pGRmZac3J0Z3BTSklhNk00Q3Z6dQ?oc=5"
+   "o": "Investing.com España",
+   "t": "Oracle supera por 0,15$ las previsiones de BPA en el segundo trimestre del año",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmc5SWRkVzFKSmlsc01wMWtaVno4eG5zdGtONEI0NTVoU0IzeUMzNlFNUXpHS2dBU0s4d1ppNXowSlEwbW95VW9ROU80TnhabHF2U2JOWGZhbFgyM3NvSFkyU1Y1MmVTUWVkYnQtdXJiUjl4VHptRGRiNlp2aEdPU2VsSWNGMjdTaWhPbDlrS21waGs5ZnloTzRISGZGbndNVjVlZGtKUlNUQ255RGJsdFJXREowckx5TnIzQjZ5Mjg?oc=5"
   },
   {
-   "o": "Elplural.com",
-   "t": "Telefónica y sus socios valoran recurrir el bloqueo impuesto por Reino Unido a la compra de Netomnia",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUHRQckFzVER2SUZVcVZNamxlMUtEVnBKczAwZXFzYWFoNDIwVUtsdFIxa1ctYVluTzZUdlR0d1piVmxxdDg3dUhVbVBEX0Z5ZzZrSFpfem1wdUg4RUt5dEtLM1BvN2ZfM21TazBOQVZmRGluc3kwZkFFOTFTQkJvTHVfMFhzeXRzTUc5ZHNsbkhmcWQ3anIwSnJmVDFNamZvWlU1MGJjbmdTUGtQVktXTVg0dUJjTTduUmxVaTgxSE1uT2NLSkh6VDlIVVDSAdIBQVVfeXFMTmxtaHlEbkdaaWxZX1ZJR1BQb3RmQ0gyY2x1REZ4ZHEwQVhSb1BwLWJsRDRqTEo3c1o5X0xEZmpmdmJkTnl6Ym5iaFFLMGF6NE9adnJiYktDVnBsOXJPRFl6MDA2cDhncGhOcG9GNWM2dnd0OWlRZzg0NW1LQUFxMUt2eE02a0FmNWt2QTBNTUp3X2Z2NmFEVWgwNTRtaHhYZ1JkTTBrWWI3VHV3R2pQT1dRejR0MDZrRENLSVVrR2Z6d3JnMFE4aEdtT29SUjIxUnZ3?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Oracle Fiscal Q2 Adjusted Earnings Fall, Revenue Rises; Q3 Guidance Set",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWHNoaTZxNFBwV3c3aHRhbTVCemwxOF9fQWdHZllKQzBtdlZhY1JqLS11VkZSdFg4T2syZnJNU1JNQjN2TlJGZjlOc09paW5TYUM0eGJKX3lKSklUMVhXcUpfYzczRmlKTFlnWjFFMHVKeklzSTZ5MHFuc0VwTmVtN2hDcXJ3RVh2cVAta2dxQUpKU3NKNWEwNFdBbzBua1pVZENCaFJPcjVSU2RVdENwVVF6bTdER2txaVlTYW9lZw?oc=5"
   }
  ],
  "en_espanol": [
-  "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 millones",
-  "Telefónica estudia recurrir la prohibición de la compra de Netomnia en el Reino Unido",
-  "Bolsa de Reino Unido: factores a tener en cuenta el 14 de diciembre",
-  "Telefónica afirma que Nexfibre y sus socios evaluarán sus opciones tras el bloqueo en Reino Unido a la fusión con Substantial, propietaria de Netomnia",
-  "Telefónica y sus socios evalúan apelar el veto de Reino Unido a la compra de Netomnia por 2.395 M"
+  "Flash de resultados (ORCL): Oracle Corporation registra unos ingresos de 22.090 millones USD en el segundo trimestre, frente a los 21.320 millones previstos por FactSet",
+  "Los ingresos de Oracle Corporation (ORCL) aumentaron un 38% hasta $22.1 mil millones en el segundo trimestre",
+  "Oracle se dispara en bolsa tras sus resultados: el oráculo de la IA ve buenos augurios más allá de OpenAi",
+  "Resultados de Oracle del 2T del año fiscal 2027: la infraestructura en la nube impulsa un crecimiento del 38% en los ingresos",
+  "Las acciones de Oracle suben tras superar las estimaciones en el segundo trimestre"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Las acciones de Oracle suben tras superar las estimaciones en el segundo trimestre",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTzVmRldxbUZDenNtZlFfNVc3VkpxUmlpV0k1VnRTODBTbFlUSW9BejcycWZOYkEyaHM2N1pqYy1TRmViSjUtWHRPMVRoWk5yVjhLdGUwaWpSNGtnTllNeURIVVN2SVppc3U4VzVyMlFTN2drbTZqQ01GZVhaVENXUl9pSTVKdnVUVTE5R1ZrNGtoTW44OFJLbVRQUVk2NHhrTEJlWUtrdFNZcEM3b2huOE9QRC1oUmhGVFNnbkZ5OFFJZ09hVm5qdDBSdlhNcno2d2xYbg?oc=5"
+  },
+  {
+   "t": "Oracle supera por 0,15$ las previsiones de BPA en el segundo trimestre del año",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmc5SWRkVzFKSmlsc01wMWtaVno4eG5zdGtONEI0NTVoU0IzeUMzNlFNUXpHS2dBU0s4d1ppNXowSlEwbW95VW9ROU80TnhabHF2U2JOWGZhbFgyM3NvSFkyU1Y1MmVTUWVkYnQtdXJiUjl4VHptRGRiNlp2aEdPU2VsSWNGMjdTaWhPbDlrS21waGs5ZnloTzRISGZGbndNVjVlZGtKUlNUQ255RGJsdFJXREowckx5TnIzQjZ5Mjg?oc=5"
+  },
+  {
+   "t": "Las acciones de Oracle suben tras superar las estimaciones en el segundo trimestre",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-oracle-suben-tras-superar-las-estimaciones-en-el-segundo-trimestre-3964874"
+  }
+ ]
 }
