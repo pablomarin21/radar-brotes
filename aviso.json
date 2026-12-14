@@ -1,76 +1,86 @@
 {
- "ts": "2026-12-13T18:58:11+01:00",
+ "ts": "2026-12-14T01:29:06+01:00",
  "fichas": [
-  "fed",
-  "persists",
-  "hikes",
-  "more"
+  "microsoft",
+  "azure"
  ],
- "medios": 11,
- "normal": 2.7,
- "titular": "Fed Officials Signal More Rate Hikes as Inflation Persists",
- "medio": "Limapagi",
- "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZnZkN3pUS3BudEFZT3BEaGpBOHdLSDU3T2JoRHd1M3pQcTltQ3RWT3FVcGg4SktyYk5jeVNUU0NlanRPXzQxWEs2R3N1a0hVZjVzZ0xXLUgyU2NxNVRscVBjVzZVX05EOVJ6MWN3?oc=5",
+ "medios": 25,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Microsoft alerta de una interrupción en sus servicios de Azure",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUXlvYUFfS21YMUxVdVh3UG56OElDc1RoSDRmYzRKQ0hMRmZOSml0UGc1aG5LWm9COGFnd25NZFBkTXhfeVUxcDNZRmFMLVRUVXhpeU01S3BFOW9oSmJsT1pJSklIakxOUlZiSzZxUnhaeDdFczJBaVlULXNtNjJvRDRLZUtHekoybmJSa0x4eGNudUIySGpVSkpHUEIxRE44aS1VVWEwQ3hUWHE3X0Voc25iNlV6c0hVYmc?oc=5",
  "titulares": [
   {
-   "o": "www.tokenpost.com",
-   "t": "Cramer Says Warsh’s Fed Stance Changes How Investors Position Stocks",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rQjJzTEVFRFpQYVVzb184amJ1ZHpLcVFZbUVJN2Foc0ltTWF0dU1JX2M0Qm9XZnNJb09veEdVMGsxalJ0MEtvZThMUjg3bmdRQm9tMnNQVDQ?oc=5"
+   "o": "Investing.com España",
+   "t": "Microsoft alerta de una interrupción en sus servicios de Azure",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUXlvYUFfS21YMUxVdVh3UG56OElDc1RoSDRmYzRKQ0hMRmZOSml0UGc1aG5LWm9COGFnd25NZFBkTXhfeVUxcDNZRmFMLVRUVXhpeU01S3BFOW9oSmJsT1pJSklIakxOUlZiSzZxUnhaeDdFczJBaVlULXNtNjJvRDRLZUtHekoybmJSa0x4eGNudUIySGpVSkpHUEIxRE44aS1VVWEwQ3hUWHE3X0Voc25iNlV6c0hVYmc?oc=5"
   },
   {
-   "o": "The Cryptonomist",
-   "t": "Federal Reserve Bull Market Risk Rises With Earnings Slowdown",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlbDVRNTRrRUplbGw5SVFPTWNXY3VEUnNKcjdiSlM3LVZoRDZkakZ6aXJseHZjVEVTZVVacGlHbEhVTmswN1piOGNmbmRMVXo5NGpaYnhxM3RZbngzcmhCMWQxV2Y4d0ZvRUNnTWwwVDJpa055Y0d3TzlKSQ?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Microsoft reporta falla en sus servicios de Azure - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd3h3WHA2WUNQR3V4S29Sa202cHNLc203ZVVWM2ZTNkw2Z1duMkQwZHlYRlE1d0YwbXF3LUp1dTl1bi13Sk5KWUxmU1hhSGJwckhRLVVsMGhCbFRucnVFcnl6V1VSOVBMUFhtbnF1SGlDTnJsQnpMY2ktdkgza2laRmR0SDVzRldaMnJLcG5OWlpwLTBWdlNSLWFOQWd4YU5kQnVvdWx3Qjc?oc=5"
   },
   {
-   "o": "We Got This Covered",
-   "t": "What happened to Natalie Harp's email to Federal Reserve to stop interest rate hike?",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVlZUS0k1TjgxYk9NVUgzSnZQZXRsWnRaNUF6WndFSjhsbE9QUmZ0WHJyS1BoSTU1TExvamY2TGdFOU5MSDhQTkdUXzlRRW9MNXI4c24teW9icGxmUjVyOUZKS1dyR3paQWVjUU5OV3JjUWVWUDNGOGJ6Qk9pd0lmUGhZVl9kLUoxSXdZQi1lcWJqaHdHbWJMbWZVZzB4UEFFSk9pUEE1aVg4S3pPU0l1NU0yZFNYSGNZVU10c3VxV0tEdzJ4N3RDdGxZVDd3c2JLeVdUeVlsa0EtVThRVlJ6NHk3QmFfRm14LWdDVV9ZeVJqMTFxVE00OWhzWU8?oc=5"
+   "o": "Investing.com UK",
+   "t": "Microsoft flags outage in Azure services By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdEN0MG0td2s4VFY1Zi1uSDBmNnZKM3dxT0Z4OGxGbWFLWGFnRi1PaTNVbEVsU19tLVdsbTNvQlp4NjE4a25YZmdZeUlfOXdwdFM2ZGJNRDVsMFY5QlNHT1UwREdfYXFQVWE3aThtblk2VV96d0dUTVJ4ekRWcFpvaERqXzBxYWFlQzhtOU5NOXZTRWQ3cGlMYndGLVo?oc=5"
   },
   {
-   "o": "Limapagi",
-   "t": "Fed Officials Signal More Rate Hikes as Inflation Persists",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZnZkN3pUS3BudEFZT3BEaGpBOHdLSDU3T2JoRHd1M3pQcTltQ3RWT3FVcGg4SktyYk5jeVNUU0NlanRPXzQxWEs2R3N1a0hVZjVzZ0xXLUgyU2NxNVRscVBjVzZVX05EOVJ6MWN3?oc=5"
+   "o": "FBC News",
+   "t": "Critical cybersecurity alert issued over Microsoft, F5 vulnerabilities",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmpJOHlTOHRKNTFWMWJZYlJvQV9mYVMwLWZIOHZlb05KWkZySFVZZ1pNdmR2NGJJUlh6Vmw0NkY4NWRUSXdMSGE0WkVHOUtpZVhGZUVOTWNLbmJvM19ZLUliLWZKMVhIZ3o0aV8tVjV5NDkzWHdYU3VEWENFN2JUbU5fb21keHJFaVl3eE03UFB6SDJxRGpaMTNWSnY2Rm4xNHNRUw?oc=5"
   },
   {
-   "o": "cwibc.co.id",
-   "t": "Fed Officials Signal More Rate Hikes as Inflation Persists",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rT011OFdPcndHaHI4MUdXZ0NfUHhkMXBXTkJNY2c0RWJFWkN3YXNSRUttMHM1cEVrNW5VWURUVHFsdmhsYnNsZzg1S1NoTGRURnVrS2tGVEtQVGZTQmJLajF1UlRsT24z?oc=5"
+   "o": "Tenemos Noticias",
+   "t": "\"Avanzando hacia posible catástrofe\": Alarmante advertencia de Microsoft para los próximos 2 meses",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOcTFxV3VJZ2tKdG9lenVReDZHeDh1eVNrUWJ3dU1BY3FPbm5yTGxTTDBlMm04MXlrZXhLanY2RldFRXdRMHZSVFlFeUd4UFE5ZVRCTVZkNWR1N0xreG80Ykc5VHo3YmVmS2o1cWFka0lDQVhYTWtsYzRMRk1DZXZrSVo4MHdBOHpBQzZyM2hndERiVXl4dmJONTVaeGZFVVMyUUIzc2RLME1rMHB4bmVPYUxHaGp4VWRTTlpEWFBOdzZNZl9OZ3ZIbWY0MzhBaTFyX3k2aGdMcGxrZ003dDg3UWE4M0dQSjQ4LXFRRDNJdS02ZjdMYzNEYkhiNDhLSnhXWTJz?oc=5"
   },
   {
-   "o": "Peradaban.id",
-   "t": "Fed Officials Signal More Rate Hikes as Inflation Persists",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxN3FjOHpPTEpkUUVTV2RteE5fdkpSdllHZWVwRWNiMzQtNGcxT0g5VU5xZDItRTlQa1VYMTdnOHlNaGprN1RkOTFoYlY4N2Z6bGotTnQ5bWNrVGNZZE5XZFR4TDNDX0Z0d0E?oc=5"
+   "o": "DiarioBitcoin",
+   "t": "Una falla en Azure Storage afecta doce servicios de Microsoft en varias regiones",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaENnLXl6RFZ6U1RDQ2NQTkxvblZfRERIWG00dU9ZeU1wZGhTbklsRHdoVUpVOXlsSmhoQmNXYTZsRUFYLXRuMmppbS1NNS1ROWNSTk9fa2Fwc0o1Szh4UVo2ZVZIdDBRNzNja051dkZJRlRpRGp4aWhoTGhhb21xTlViME1KR1NaaUZJRW9BektkelRDeGctT0tPMkhVSWJSQ1pUTWZaS0h1V3dZbDloM09VLUFLWXJRRmlxdlJoRQ?oc=5"
   },
   {
-   "o": "bsinews.id",
-   "t": "Fed Officials Signal More Rate Hikes as Inflation Persists",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5MMU1Ua1c3aU55OEV2Mm5HVGMxUHBhWER0T3plN1Rra1N1T1p2bTFfUmpMNURUV3Q1RjJ0dXJQcTZFTXlGYWV6SURnVVJtZ05tMFl5YVF4OXRYTERQUUtSc3FFdw?oc=5"
+   "o": "BigGo Finance",
+   "t": "Microsoft President: AI-Abused Cyberattacks a 'Perfect Storm' — Congress Must Move Quickly on Legal Safeguards",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZaHBxTDJuT0xUdjdpS2FicVB5cmVveDdBdkt3RGNxUnhCSmg1ZDNOeUc4Yjhrcy04RUkzSlNBZUtjOGV4b0p4b01rVDNTcm5WOEJGOE1XVmtlWlRYU195RTNFeTBtN3V0cnZNX2s0NHVyQXBqZHc?oc=5"
   },
   {
-   "o": "5 Towns Central",
-   "t": "New York Fed Resumes Short-Term Treasury Purchases to Bolster Banking Reserves Ahead of Year-End",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM3ZEWElveHpQdDFILUNCZUpDM1NROS1TbC1rLXd5MnVJYW1QRTlWdFRSMkI1cTdIX2IwRVFQVVNKeWJ1ZTlDSzg0U0pKcEZQUklyUkVjMjdRQ1hLeVUzMVk5bzIwTE1uSUh4YmhIektSSXFHSFdyYkdFNnhZcjYzRkx1X2FENnJ0V2NuX2FsRURha3dSYnNPTmg1azNMT2diRVVWdWtjSXRJdWdYWFlaU1hWdFNpTi1iVE9XekRJeTFiemNZVUpuLVZVcEpiam8?oc=5"
+   "o": "Wisevoter",
+   "t": "Microsoft Solitaire Moves to Freemium Model With $20 Annual Ad-Free Subscription",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3JkTjJlbzlKYjZ6WDBmbHNGSlRiUE84ZU91Y1FJLVpOUkcxcUJNcmQzRGI4OVJaSmtlZ3ZIVWdKQ1FESDN4MS1jZ1lLUVY5dWhrbnJlMHk3cDh0MDF2dE85NXRWM05fbk05OWdVUWtUQlJpdF82VFhNSGFyMTFsQXVDSWNhT3MyMGIw?oc=5"
   },
   {
-   "o": "Sada Elbalad English",
-   "t": "Silver Slides 5.5% Globally This Week as Fed Hike Weighs",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03bnE2ckp4Nzk0NkZ1NGptQnpwSDVCSkx1d0ZSMjkzYlBvM3VxZjBnZUZJajA3MlhDLXkyS2llVXh1Z2VnXzVsLTZRbDlJVk5nLWZFOEU4eE44cEg4cC1jdVg2SjdTUFp0TE5yQkp0RFpyZExKb05vOEREdw?oc=5"
+   "o": "Kriptofoni",
+   "t": "Microsoft Azure Suffers Widespread Outage as Cloud Services Face Global Disruptions",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GcHFSQXFadlJSSTF0dXRfUTVJcUJjWUNSQWRKYzJhbE1WejVYUlRCME1kSUFQdWlDYU9DZVJBempqS3oyeDdpeWgtZlBYQXJxUmY2MVFUY1F1R3BKNGdlajRETnBOTlBsRVhkLTBGWndSeURvMU1N?oc=5"
   },
   {
-   "o": "Expansión",
-   "t": "La Fed planta cara a las presiones de Trump y vuelve a elevar los tipos hasta el 4,25%",
-   "link": "https://www.expansion.com/mercados/2026/12/09/fed-planta-cara-presiones-trump-vuelve-elevar-tipos-4-25.html"
+   "o": "Demokratis.co.id",
+   "t": "Microsoft Urges Congress to Accelerate AI Safety Laws",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UT0J0MjNhX2RuQmZnX1dKdVFPMTNESEgxMlJUT01QLTNXRVlyVUZOSzY0S1E5OTBOX0YtRlptbHljZkg5LWJKRmVpUDd1YTZ4bUxBSjlJNDNyYjZJajVTLWlpT0ZWVzEwR3hvWDFyc1p4aXBndnc?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "Warsh apuesta por más ruido y menos señales",
-   "link": "https://cincodias.elpais.com/opinion/2026-12-11/warsh-apuesta-por-mas-ruido-y-menos-senales.html"
+   "o": "BeritaJejaring.co.id",
+   "t": "Microsoft Urges Congress to Accelerate AI Safety Regulations",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aSFRPWjZDOEEycEwxTVJjVDdTbXZ3SjFyaTAyc3V5WEFtUXdJT2QxMmFEV1RaT3d2b1JWQkhHSTVhUmVoTDFUZlNmVlI3OFRrYnJuMXEzZTYxMDU5Vk5kZGprOVJVYXYwOTRiYUxGUEJvMGt6QmlnN1JERFk?oc=5"
+  },
+  {
+   "o": "Engadget",
+   "t": "5 Downsides Of Switching From Google To Microsoft",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPelVkRFlYeVZfQ3VieUZDYVlkQXV6dnNRS29OOU5kcmd1ZXZfNzh6UkRneE1yM0ZINzllaTJFd1BTQ0JXTldNNWFoVWlnTTBodmZKYVpVcGwwMlNQMDVNZl9OZnhUdGNUNlh5N0pRNkhuT3pfUFd5OG4wN2pROTB0aktURGQ?oc=5"
   }
  ],
  "en_espanol": [
-  "La Fed planta cara a las presiones de Trump y vuelve a elevar los tipos hasta el 4,25%",
-  "Warsh apuesta por más ruido y menos señales"
+  "Microsoft alerta de una interrupción en sus servicios de Azure",
+  "Microsoft reporta falla en sus servicios de Azure - Investing.com México",
+  "\"Avanzando hacia posible catástrofe\": Alarmante advertencia de Microsoft para los próximos 2 meses"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Microsoft alerta de una interrupción en sus servicios de Azure",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUXlvYUFfS21YMUxVdVh3UG56OElDc1RoSDRmYzRKQ0hMRmZOSml0UGc1aG5LWm9COGFnd25NZFBkTXhfeVUxcDNZRmFMLVRUVXhpeU01S3BFOW9oSmJsT1pJSklIakxOUlZiSzZxUnhaeDdFczJBaVlULXNtNjJvRDRLZUtHekoybmJSa0x4eGNudUIySGpVSkpHUEIxRE44aS1VVWEwQ3hUWHE3X0Voc25iNlV6c0hVYmc?oc=5"
+  }
+ ]
 }
