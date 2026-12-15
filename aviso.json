@@ -1,94 +1,86 @@
 {
- "ts": "2026-12-15T00:00:10+01:00",
+ "ts": "2026-12-15T07:45:34+01:00",
  "fichas": [
-  "oracle"
+  "nvidia",
+  "china"
  ],
- "medios": 31,
- "normal": 10.3,
- "titular": "Las acciones de Oracle suben tras superar las estimaciones en el segundo trimestre",
+ "medios": 74,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Nvidia suspende envíos a China: ¿qué esperar de la acción?",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTzVmRldxbUZDenNtZlFfNVc3VkpxUmlpV0k1VnRTODBTbFlUSW9BejcycWZOYkEyaHM2N1pqYy1TRmViSjUtWHRPMVRoWk5yVjhLdGUwaWpSNGtnTllNeURIVVN2SVppc3U4VzVyMlFTN2drbTZqQ01GZVhaVENXUl9pSTVKdnVUVTE5R1ZrNGtoTW44OFJLbVRQUVk2NHhrTEJlWUtrdFNZcEM3b2huOE9QRC1oUmhGVFNnbkZ5OFFJZ09hVm5qdDBSdlhNcno2d2xYbg?oc=5",
+ "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZndsY0JkeXB3ZnRQQWh5NWFSVEV4ZU5qYW04WmFUOVhkb0duZXlvWlo1MlItT19XWGhaRFlDbEhSQkRXcU5kM0RqZ1JzOE5zbGxwdGZhZDFuMy0wVFI1ODEtNDE0QW5nemg2d0FQMDhJTnk4eEpOWUJlY24tY3V2RE1jNkdzcXdkRDhRekQ4anRDd0xjYWd3cDlqYU1RWjZ4eXRFaDBobzdEcVQxNEtWaA?oc=5",
  "titulares": [
   {
-   "o": "MarketWatch",
-   "t": "Dow, S&P 500 and Nasdaq close sharply lower as Oracle set to release earnings",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=90211e8a-a064-42d4-946a-bb0f6859e420&mod=mw_rss_bulletins"
-  },
-  {
-   "o": "TradingView",
-   "t": "Los ingresos de Oracle Corporation (ORCL) aumentaron un 38% hasta $22.1 mil millones en el segundo trimestre",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56WDZONnpkbk9HYzFpNTR0bXdBMDlXRGp4cVlEYVhnZ1h1eUtDOTAtZ1lrdEdNQjFmR0pwNmtCUUpGYnVaWFFWcUpFeEt0RWYyWm1jTmpCRFJZS3hZNGw2cG9vSlBDcTI5MWRuSA?oc=5"
-  },
-  {
-   "o": "Finimize",
-   "t": "Stocks Slipped As Oracle Earnings And AI Hacks Drew Focus",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVm8yQndWM25ONFI1SGNNeS0xNmR0WEtXTzJlNjVIbEJUbHE3UXMtdlhyaVFVV3lqVElBME9walluRWRCZllsamozOUU1NWgxa1NZa2UyVWlvNENoaEpTZEdiMHhOZlQyeUhTb0J5Z1JqSUZNMDNNV1cycXpaWU55MFlrOFhpLWtQeUUwRlk0aw?oc=5"
-  },
-  {
-   "o": "Oracle - Investor Relations",
-   "t": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZjlLY1g3VnBfYkZJUUIzNVNTMnhHamNyeHRWSW9pX3Azd2RkRFBTdXVHd2NJMW5WeGl4a1BRWU1wcVotajk0clk4U2h5S3R4T0hGYks5QU9ibG1BWGhmeEVLOWFLMHRXVEwtR2N5aXdpR3V3MXNVa0pma1NHaldsSXN2aHNFemVCOGh0VWFkTmFxeUdBWE51S0hjNEpvWHpURWRaU3VwZm9WcllEbk9zY2lzeEV3cVhEYjBhd0FIbXpVY3JLS0VBM2tQYmFrZnN5RkIzRW9OdlFWbUdpZkN4X2VmVE4zSHM?oc=5"
-  },
-  {
-   "o": "marketscreener.com",
-   "t": "Earnings Flash (ORCL) Oracle Corporation Posts Q2 Adjusted EPS $2.04 per Share, vs. FactSet Est of $1.89",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZzNPQTlkUzhTaXpoSVVMWFFqYzNQTHVXWHU5aS01cDQ3Y2NMR0tkdGd2ci16TWhRN05uS1B6eVIxMEw3eEhxU1I2eGJpU3ZCbUw4UWNSY2dNUE1HZlBNYnhEaWRScTZocVBUZWNyS1lsa0xtUTkyVkJvZi1VRzFVREczaVhpYmdFbG51WU5VSlBxWjQtTDJPdEJvYV9EOFZiQW9vRFlQUkR3MVdZZHZvLUkzTXhZWUV6S3NGR2xjcFBMWUpjc2Y1ZVk4cHJ5cDR1dkpTVzVuSGhhc0RBZHdLSQ?oc=5"
-  },
-  {
-   "o": "marketscreener.com",
-   "t": "Earnings Flash (ORCL) Oracle Corporation Reports Q2 Revenue $22.09B, vs. FactSet Est of $21.32B",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNeEwyaldCVE9UYllaZjFqVUp3MmxOY2E2XzFQWTFwMHFWWUtkS2o1VXBVRHRuNHluMW96VHhJLVVBMThzU0hIenB4c2dBQ2l3Z1p4eWgxRTZFbTVhOEJiR0VQNHhrSm5PWE8xV0NUQkdCenZMbFNCcURUMjVsNkx5TVZoei05c2VWTzJ4ZVA0Uk1tNHdTbnVNZGQxRFNveXFnMU5lOExOOFA4NjdieUdpd2xlM0s1YVVJQWR0ZzFFZWUtZDRnN0RoV1JyS2lIOGZBbHctMTZxRFhTQQ?oc=5"
+   "o": "Investing.com España",
+   "t": "Nvidia suspende envíos a China: ¿qué esperar de la acción?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZndsY0JkeXB3ZnRQQWh5NWFSVEV4ZU5qYW04WmFUOVhkb0duZXlvWlo1MlItT19XWGhaRFlDbEhSQkRXcU5kM0RqZ1JzOE5zbGxwdGZhZDFuMy0wVFI1ODEtNDE0QW5nemg2d0FQMDhJTnk4eEpOWUJlY24tY3V2RE1jNkdzcXdkRDhRekQ4anRDd0xjYWd3cDlqYU1RWjZ4eXRFaDBobzdEcVQxNEtWaA?oc=5"
   },
   {
    "o": "MarketScreener España",
-   "t": "Flash de resultados (ORCL): Oracle Corporation registra unos ingresos de 22.090 millones USD en el segundo trimestre, frente a los 21.320 millones previstos por FactSet",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNdTJCbkpVZ210d09DNk1zRDZBSFRYblpNSXJXTDVDYTgyanBWMW5kMEdHY1l3RlJYZHp1Qk50VE1IQnJzVWNxZDI5SVY5Y3M5ZlRTV1BzR2dENlkwMnJmMGxaMWtqMXE2c0k2S0hMRnJRcld3MXVyTU5Pc052dEl4aTZmQzBsU1h0aU1JeWRYWTBTUkFwV2w5OU1yRjJheWY2d3NnRXZPcDdYaVlMTWt4NkdEekg4d3J2X3h0d1ZqUGtlYzZrcmhrS0ZlLVczY3YwMXdvVUtRV3NRd2VwVUN4Rnlkb1lqM1ZM?oc=5"
+   "t": "Nvidia suspende envíos a China de chips de IA que cumplen con las normas de EEUU",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbGw3WmJrNWpVeGFtM2JfSmZjZ3dtd0xxVTdqTFN0MEhIT1VVcnJQYVF1MXBTTll3N2hXYjczdHhRSjhiWTAzcm1EYU5fSDcyVzM4QjBsTlc4V0JYcWJMZEl2UXFUUXhzTzRfaGNtSGxPYTNvdzl6cXBiMHhfc2ZNN2s0VkdGSnpQVmwxWFczdHZaRTh6NzZlWHU4VEVaYlUtZ1ZFbGZTaTgyMk16MEN0STZRU0hzcWdDRzdtSkJlMTBSWHJOM21BVk5BQkg0dktyZEE?oc=5"
+  },
+  {
+   "o": "UA.NEWS",
+   "t": "Nvidia suspends AI chip shipments to China, sources say — Jerusalem Post",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGRFVWxraDU3cUhvb0w2WWdGU0RNVVR4cVdfSzBNUl9Mb1N3MWJNWUJwU2gyd1Q5bVRNVk9Lemp1VHE5RWk0VDMzX0t1UEoyNW9ubW8xMWdrSnVIeTdpUFZIbmp6aThrSktESTdmRG9SMUdFSV9Ua24xbTY1Qmg2enBLenJlaXBLOWhWQmJBLWNKNV8xWjFLXzc4SzVDUllQQkhmZ3d3d3RRb3NnQU9QQzA5NURaQktuNlE?oc=5"
+  },
+  {
+   "o": "联合早报",
+   "t": "DeepSeek upgrades its most advanced model using Nvidia and Huawei chips",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnhiWW9USW9uVHFOUWVibnk2d3lIYjhjZkMwY0Y3MFUxMXJ6b3hMV2t3TDQ5dW9VaFJKRk5DVXpIWm95NllRdTduSG5uU3BQdmppS0Z1akRFb1FmN1pObW9sMzlJSkoyZ29DdTc4eF9wVFBhb3FHbHZQM0gwQ2NWRU1ScWFudTYtTHQ3NVFLQS1HWTZHVHNlNm5mdDJDMG5fZk1Scy01OUxPTktaZEZ4dA?oc=5"
+  },
+  {
+   "o": "联合早报",
+   "t": "Nvidia chips reaching China: Five key questions facing Howard Lutnick",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRE91dnV6NUp3dlNJd0lEZktDZ18zNzRzUDdyMm9qTE8yR3RlaFUwaXJmdUJ4dE9ZVi1oVDhMXzVZWTJTVkVWSzhhTmFLZlN1Y19JcHZsRGF2c0tpTExYeHN2d0lhc19kV25xQUZobVRuTUtnZ0JSNzhuYldxODIxZ0p1RU5hM3haT1ZiQjdrTjAwd1hxMUFHYjdrdmdpM0VoZVQtSG9KNkwtV3pLSExHOTRTRGFjZF9LaWZYZ1FKUWNIOUpOM0Zkc3h1YmtGY1YtX1lndmVnSQ?oc=5"
+  },
+  {
+   "o": "Yahoo",
+   "t": "Nvidia suspende envíos a China de chips de IA que cumplen con las normas de EEUU",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHdrRXVveUp0TG5zQlpkSGZSZWl5M1QxQnJmbEtWUThnd0ZSNEllTGptMktSdWJXSUtfdHB4bnd3LUdPa2dFUEE3LWZodkdNUnVmbF9helVreDVGOXlYalJxLVIwUHpsSm9ZdUlWcmlobjlFQnRqN3Q4TjFWWGZtRzQwVzk1bkhLWWtYY0s1RkZvU2o1YmUw?oc=5"
+  },
+  {
+   "o": "富途牛牛",
+   "t": "NVIDIA significantly extends payment terms: Amazon receives a 364-day payment period for AI chips, while Meta gets 90 days.",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZjhiVXROTUh0MkxVOUl4U1BMWUVXVEZQSVM4aVpxOWQ4enJGMjM0dTdXUEEtMkpSSnJwaXFlS0R6VUNRZDJzbWVnOWhZVzhJeGFxRVQtcEZiMjNQbGJaUklheWlhUy05SVNEQTlMUUJkdzVoVjh5TjRuRF94aldiUEluS1lubnVoZGVwaWZNMEJOd3N2S1BIbjUzbDcyX2x2T0tSM1ZmZkdEeFdoVVZYeA?oc=5"
+  },
+  {
+   "o": "Business Insider",
+   "t": "How to Pronounce Nvidia, According to Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXdjRUhTZ0VLSnNoRndCLVRpaGlXMWZwQnN6blRjTldsejV6eEM3Si04THlDTEZ5dFZvN3VGWWpBeGxYUDk4clY1WTh3Rk1vc3dsVFVCX0paVUtUNlQzc1NXLTdzYllTS2ZyYzRXRGdLNGpiMkI5cnlIdnNhRUFYUGtB?oc=5"
+  },
+  {
+   "o": "Latest news from Azerbaijan",
+   "t": "Nvidia suspends shipments of US-compliant AI chips to China",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUdkYTFteENLcHJYdTBGazVQck5BcGFVeTBnaTJTTzVzV2EtdWNWYWRvdllyRElJN1RxVkJXZlVvbThDT25Xak05TW05OXFaOWQxekw5a0Z1blNqeTBBVEVMMVRvY3M3SkFLSXBybFdQcGRrM3BmQlpJWWNPSXJNZ18zaTRpeEk?oc=5"
+  },
+  {
+   "o": "The Standard (HK)",
+   "t": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRmlRZFV1NDNmWkc2WmV5UXNwdG5qQzJnaWNybHJRR0hCMUVhNTlFeVpOMzhqTDF6US0xT1F0U2JhNjNqYlgyemhsZ0VEak5iYkt3SC1xczhFLUhKazF3RzhpQWotSVMya1RxMEZxd1VjQ1cxU3JWcS1ubjB0YzVxRnliUm9NMlVGbkVOQmI2R0VOZnJzQU1yM2FEWFEzdEJEYlJCVDJYQ3paa2JOMVRZcHB6NEVJcjlRWkEyMHhOUFF0OUFacDlXNU5HZ1lCamE3WXpxb2Zjem5IQQ?oc=5"
+  },
+  {
+   "o": "GuruFocus",
+   "t": "Nvidia (NVDA) Offers Amazon Up to One-Year Payment Terms on AI Chips",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3E2eEcyWmVTbEtIYWF5ck1SSENoM0NESnJlS2FtQkVKQTJpdGlBNGhBUmZpRmx6Y0dRN0J4azNXVDR2OF9fXzkxeU1tX1lvZlg3NHdLR2FqLXQwdWg4SGo5dUlPMlA3bThTUTNDSnh5ZEdMUFNsT1ZUeHlROVdvQkJqc1VYamIxbl95bUNYcHRBdnUyUTZQMkJkc2lMV0p3cnRpTnkwZw?oc=5"
   },
   {
    "o": "Yahoo Finance",
-   "t": "Oracle beats on earnings and revenue",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN1BrMjVUcC05emFReVdpRGh1cUR0RngweVZkTVY0alhxSk1VeFJKNnJQWHpRajh1T2Rlem92SlRabzJzLXJCRWNDLTRCNzVqT2JueHpKb1lzemcxUWhqUUlVVThhRi04ekI5MGxfNlRBd1lOandDVDY2enExSXI1Q3J5UGVQSENHU2hPcmo2cHRud2xIZTlGWkdnbTFqTjZUV2c?oc=5"
-  },
-  {
-   "o": "Bloomberg",
-   "t": "Oracle Reports Revenue That Tops Estimates on Cloud Demand",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand"
-  },
-  {
-   "o": "Bloomberg",
-   "t": "Oracle Earnings: (ORCL) Reports Revenue That Tops Estimates on Cloud Demand",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2JZYnNFbWFrQXRaY3R1RUozUjJmVHlER09GOHQxLWdNWmpXbTJVdjJ2S1JXTG5pZnpzWTIwQks3cHg1bDFuTEZlT3Q3c01wLU01UHQySkc3d01MdEZQQmljdWQ5RWNHSUduSUkxMERPS3NsZlhBZXAxNmJyYzFzMzlhdEUxaHhvZlA1bk0xeUNxQWxJMWJZdFoxVjlfekxzb3lWQlE0ekI3MDQtaFE?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "Oracle supera por 0,15$ las previsiones de BPA en el segundo trimestre del año",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmc5SWRkVzFKSmlsc01wMWtaVno4eG5zdGtONEI0NTVoU0IzeUMzNlFNUXpHS2dBU0s4d1ppNXowSlEwbW95VW9ROU80TnhabHF2U2JOWGZhbFgyM3NvSFkyU1Y1MmVTUWVkYnQtdXJiUjl4VHptRGRiNlp2aEdPU2VsSWNGMjdTaWhPbDlrS21waGs5ZnloTzRISGZGbndNVjVlZGtKUlNUQ255RGJsdFJXREowckx5TnIzQjZ5Mjg?oc=5"
-  },
-  {
-   "o": "www.marketscreener.com",
-   "t": "Oracle Fiscal Q2 Adjusted Earnings Fall, Revenue Rises; Q3 Guidance Set",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWHNoaTZxNFBwV3c3aHRhbTVCemwxOF9fQWdHZllKQzBtdlZhY1JqLS11VkZSdFg4T2syZnJNU1JNQjN2TlJGZjlOc09paW5TYUM0eGJKX3lKSklUMVhXcUpfYzczRmlKTFlnWjFFMHVKeklzSTZ5MHFuc0VwTmVtN2hDcXJ3RVh2cVAta2dxQUpKU3NKNWEwNFdBbzBua1pVZENCaFJPcjVSU2RVdENwVVF6bTdER2txaVlTYW9lZw?oc=5"
+   "t": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2FYcDhUU1ZqWTY0T0VZQ2pGWjNVQzh2c0IzM0k0QlZEUE5JbXJLVXZGM09zSHpnX1hlZDRMVzJqd0dzUzFqOGJfR2UxWmlDTmRtM3VDNk5EUFJZRnM5RXFiQXItZmlIZjMxZG85LXZ2WXc2OUVRY0NaN0hkTnRPYXYza1FmT3E1R3d4TmJQSDZKSWpHX3NIbG1FNWI?oc=5"
   }
  ],
  "en_espanol": [
-  "Flash de resultados (ORCL): Oracle Corporation registra unos ingresos de 22.090 millones USD en el segundo trimestre, frente a los 21.320 millones previstos por FactSet",
-  "Los ingresos de Oracle Corporation (ORCL) aumentaron un 38% hasta $22.1 mil millones en el segundo trimestre",
-  "Oracle se dispara en bolsa tras sus resultados: el oráculo de la IA ve buenos augurios más allá de OpenAi",
-  "Resultados de Oracle del 2T del año fiscal 2027: la infraestructura en la nube impulsa un crecimiento del 38% en los ingresos",
-  "Las acciones de Oracle suben tras superar las estimaciones en el segundo trimestre"
+  "Nvidia suspende envíos a China: ¿qué esperar de la acción?",
+  "Nvidia suspende envíos a China de chips de IA que cumplen con las normas de EEUU",
+  "Nvidia suspende envíos a China de chips de IA que cumplen con las normas de EEUU"
  ],
  "investing": [
   {
-   "t": "Las acciones de Oracle suben tras superar las estimaciones en el segundo trimestre",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTzVmRldxbUZDenNtZlFfNVc3VkpxUmlpV0k1VnRTODBTbFlUSW9BejcycWZOYkEyaHM2N1pqYy1TRmViSjUtWHRPMVRoWk5yVjhLdGUwaWpSNGtnTllNeURIVVN2SVppc3U4VzVyMlFTN2drbTZqQ01GZVhaVENXUl9pSTVKdnVUVTE5R1ZrNGtoTW44OFJLbVRQUVk2NHhrTEJlWUtrdFNZcEM3b2huOE9QRC1oUmhGVFNnbkZ5OFFJZ09hVm5qdDBSdlhNcno2d2xYbg?oc=5"
-  },
-  {
-   "t": "Oracle supera por 0,15$ las previsiones de BPA en el segundo trimestre del año",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmc5SWRkVzFKSmlsc01wMWtaVno4eG5zdGtONEI0NTVoU0IzeUMzNlFNUXpHS2dBU0s4d1ppNXowSlEwbW95VW9ROU80TnhabHF2U2JOWGZhbFgyM3NvSFkyU1Y1MmVTUWVkYnQtdXJiUjl4VHptRGRiNlp2aEdPU2VsSWNGMjdTaWhPbDlrS21waGs5ZnloTzRISGZGbndNVjVlZGtKUlNUQ255RGJsdFJXREowckx5TnIzQjZ5Mjg?oc=5"
-  },
-  {
-   "t": "Las acciones de Oracle suben tras superar las estimaciones en el segundo trimestre",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-oracle-suben-tras-superar-las-estimaciones-en-el-segundo-trimestre-3964874"
+   "t": "Nvidia suspende envíos a China: ¿qué esperar de la acción?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZndsY0JkeXB3ZnRQQWh5NWFSVEV4ZU5qYW04WmFUOVhkb0duZXlvWlo1MlItT19XWGhaRFlDbEhSQkRXcU5kM0RqZ1JzOE5zbGxwdGZhZDFuMy0wVFI1ODEtNDE0QW5nemg2d0FQMDhJTnk4eEpOWUJlY24tY3V2RE1jNkdzcXdkRDhRekQ4anRDd0xjYWd3cDlqYU1RWjZ4eXRFaDBobzdEcVQxNEtWaA?oc=5"
   }
  ]
 }
