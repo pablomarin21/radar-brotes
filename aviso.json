@@ -1,86 +1,82 @@
 {
- "ts": "2026-12-15T10:18:34+01:00",
+ "ts": "2026-12-15T13:14:48+01:00",
  "fichas": [
-  "bitcoin"
+  "francia",
+  "meta"
  ],
- "medios": 9,
- "normal": 0,
- "red": "investing",
- "titular": "Bitcoin cae más de un 4% y vuelve a situarse por debajo de los 46.000 dólares",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-frena-en-los-47000-dolares-por-tipos-de-interes-e-incertidumbre-3963564",
+ "medios": 13,
+ "normal": 1.3,
+ "titular": "Francia multa a Meta con 275 millones por abuso de posición en el mercado publicitario en redes sociales",
+ "medio": "Europa Press",
+ "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNjN3V3packZNRjVvc1VJQzVua20xaWRNbDJEYVpkS2Uwel90MDA1N3ZqY3h3Y1UyOFZZb3ltV1E3a1JsVHlxNjdoTUJjcXZ2WXMwbU01b2RQSXdqdmE0UlU1Q1NPY1RpQnVsX3RvLUdocWh2VVhKNWctdTRvWTJCazFFTHJ0dVNBUjBjd05hWHU2YjAzdmhJYXZ2SXRGRko1am13UXFoU3VyT1ZiVXBsd3dOTWZPRGQ4V0hjb19nb0xaV0pRMzhnUVlaVlVlQzRSbGR1dmNjR29kWHJTZlE2Zk5DSmhsUFRQeW93Mk1XZw?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Bitcoin cae más de un 4% y vuelve a situarse por debajo de los 46.000 dólares",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-frena-en-los-47000-dolares-por-tipos-de-interes-e-incertidumbre-3963564"
+   "o": "MarketScreener España",
+   "t": "Meta recibe una multa de 275 millones EUR en Francia por abuso de posición dominante",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbV83RzNxWndHMG01SHJLWWg5TnU4MUpIOWUzV2RPc0E4dlp3bzBhS0kyS0tQX1Z5b2xhc1JjNG9PR3FSN1RNaXVQSzNtT2UxOFZSRWZUUUc0VXp0cXNWSHNzQ1dSVDhIRDE2WVMzQWI0ZGpMenJ1bTJQaXlVdC1mTEVkQjNlWjAzcWtjYnctOWV5eEk2Q1VpYjJ6R2s5d3FuRXVweWxaVm9wYkFoU2llOFlta0FOdWJ1N0ZMaDR4Xy1jN2VkQ2QzZ3loU0huZ2ZxU0l2ZUtJaw?oc=5"
   },
   {
-   "o": "The Motley Fool",
-   "t": "Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You.",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOc1J1ajFFdjRVY0hLcGM5R0tnVUhTUFNRQlowQUhiQlNHaGxQX254RTlLOFJ2bjNXZGJkU0FOTmg1M25oQldJUnVQbWd2cXowc2Z5VW9DXzhVVGRkTFFHQ2VjSlYzcWEzNVh2X2FTdUhvM3N4WU1MNmQtQzBPUTgxNTIxVi1vMTVFSXlGcTJJT0NfTTM0VWh6YXB2MnJ2MU8tZkk3aHl6Y3NtMnltQ1ZoZzNDRVV2bG1XNEM4YlgtZWZNem12S2c2cWxwMzRyX0hWdnhWS1NhNzlWZEdXUDBuLWdmZlFjNUlqc1VJ?oc=5"
+   "o": "MarketScreener España",
+   "t": "Meta Platforms, multada con 295,4 millones USD en Francia por abuso de posición dominante en la publicidad digital",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUUVMTEF3TllGUDQ4NjIyVVdINTRrejdNVFdqXy0yTzZmdjJMLWpSZ0lEOWlxcFZWdUgwbFZmYkFFa0I3UGlTUWxaSl9QQVZEVWpuR242NGFISUJ5VXRSelVibEJaclRRbEY0eHVqRFJZUno1ZGhDdURGTVlic2RIbURDRXlnTi1ZNHp5Sm90aVI0eEdvY1M2TGx3M09QSTZDYXFYSTI3U1dHMDIxYmI1ak9GVHdqYmNZNS1SdDgtX2JEZlYxaWZJdE1WYmpNeGpvMmJ2cmtlbTYtT1NNSXFoeTMtTkt5QTlGN1FR?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Bitcoin: hasta dónde puede caer y cómo invertir ahora",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-hasta-donde-puede-caer-y-como-invertir-ahora-3965361"
+   "o": "MarketScreener España",
+   "t": "Meta, multada en Francia con 275 millones EUR por abuso de posición dominante en la publicidad digital",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUHhxUFB3MFhZNXZ6a01USkkwWlMtVmlOVDFkMFZPX1NQaE5vSmUxSUI1X0xfOWtMV2x1NzFDbWdYbWwwd1VfMHdmWlNaSjNidlhkaktQemdWRzhZeU1JRUs3djlkdGpKOUdWSWI0QTVUZV93Yko3RGZkUlFjN2RNMTZURUtfQUJsRmlSQVV6cDhaOEI0anBGN2hfclBXZkpCN2Q0U083Mk9NUmNITUlBMHg3YjdZYkIwdWdhRW13eGpuTjhEUG5tYTB0dmdBZWw5MEctUk5XdmFxNlpzWndFVWdxWVdBck9EeGRB?oc=5"
   },
   {
-   "o": "DiarioBitcoin",
-   "t": "Apple suspende a desarrolladores que dejaron Rusia por sus aplicaciones cripto",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZWlPRnQ2SEJWTUcyU0VTeWxNV2VYYXRfME1EdFNxQU8xSERNNWVoRTVWM2dqNnhpQVhsa2w4X1pPNzZZaUN3eHdnbFRrTkpISHF4Sk1IYWJFNjZHb3BSbEhGZzlhRk1qLWlLYzlMaS16dzMwTHg3R3VaN2xGc2t5YUlvNWVzUjlOYXlGTDk4aTBuTkFhSGtvUVZ0S1FnS204VC12WVBYTDVZcjZYMUhTNnlaT2xRQ3U0WENBQQ?oc=5"
+   "o": "SWI swissinfo.ch",
+   "t": "Regulador de la competencia en Francia multa a Meta con 275 millones de euros",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUNudm13aG9lUjEtZ1h0ekRpQTQtSTcwUTJ2THBhTV9mSnI3eU1iWjUtcGpoVnV3WVR4SXUxVkN6bXFWaGJSSEswSEdrd21ualV3RTYyOVpsRWNIUHRBcFJlM3JuMWtORzZVVGVfRWxWdTdidjhpdFdpUVY5Mk1wTHoxVU5CRWhEU3dTN21fLUoySjJmTWswLWJQdmRHeHRHa2xtU1doTU9nczdVSi1BcGpRRXg5Zw?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Bitcoin Slips to $45,000 Range as AI Regulation Talk, Anthropic Stock Jitters Weigh on Prices",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TzRRd1J5OGhiSEtNUktTd1I4cnZNRDdUZ0h0TkpyS250Z1NTUDItS3lRdklKQ0VoeUVjUU52SVMwWFhpNldoS3p5OGUtcFRRMHJvNnV6VWRIVkx3elhPV1BFaUlmaUg2N21RRWtaem5zSFVGdEE?oc=5"
+   "o": "Yahoo Finanzas",
+   "t": "Regulador de la competencia en Francia multa a Meta con 275 millones de euros",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1U0VjBxc0w4dXp3eTZrdkJ4M1hnQm5SR3g2OXZOeVEtaDBMWTZ1bFdRN195MjZUcnJFOERnb1ozVWJCelp3aDVuU2w3Z1Z4aHc1NDNaUmVWdFctaFllcTB1c3FndGhIeUN6X0NjcW85V2hPUXNVR2JxRy1jSWM1aTllMFBrQlZyci1RNkJHUjI3bXRPbmxJZU5wd0hldw?oc=5"
   },
   {
-   "o": "FOREX.com",
-   "t": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery?",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObzFwMFBNMWdDbldBS1pZOWh6azMwMC1SdTdGaVgxeWZQOGRGZWNMS0d4cFBicVAza2N5M0hST0NIQ3dpZ1EtcXlXNTZEUFRHTlZVTzZuOXpiMVZyOWRSc3BHcEp5d2EwSDVDVUV0QWJpbTNDRmZta1ZsanJWOGNka3dwRXlxT0RESjFZZzJ4TkZOYS1SU0QwRm9hMEt3TEU1ZFE?oc=5"
+   "o": "France 24",
+   "t": "Regulador de la competencia en Francia multa a Meta con 275 millones de euros",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMXNXYzBMUm1EMkNqOEd0ZDdkMktsMElHSWRSSUlCTnFBWGVPOF9XYUZjZE9vR3h4N0RuNUJlNm52dmwwXzdyLUc5aHVSRUxHSGtUcHFIX2R4ZUNZNEQxcWhXdW5aNDNWTFo5NEFJLTgxN3RNOXR2WllVOEY2aVg4cENfUWxha2wzMGtURFRVeXQyNUdWNlEyaVBXNEtxVFVUQ0ZzcFNsa0dpQ3kxVFRaQU5sQVVxbkZhcm8xVDFRcjJBRkhQeTdEY2NB?oc=5"
   },
   {
-   "o": "FOREX.com",
-   "t": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery?",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa09wLTBxVkJtamItTlIwb2hTVE5JS3lSMi03dWR5S2l4MERRdUQ5dU5JVTlxd0k3RlFvYkxPcjlsUDFkVG9KTVlxTVRTa29TQU5NMmx3Z3NVSnY2UHB1UTV4MGEwTXFpRmh2ZU0yNUlSMXQzXzNVWG5kVXk1STVSS3NyZ3lfb2lyS0Z3TXlvaU5Zd2JSUzFPRmdYZnFPUjVHcG80Wk53?oc=5"
+   "o": "Clarin.com",
+   "t": "Regulador de la competencia en Francia multa a Meta con 275 millones de euros",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN3lQMzN5cWs0V2tvU0ZES0txN0FQZlJhSWYwTTJXZmlFcXBlRFhHTHFPdmlZckFXYmNqZG80SjNuRzZnVGh1SGNDeVNjdHZHbDVkcWF1a1g5cURSS0d2YUdEZmZUQzR6d0h4MVFLRlB2Y0swXzBTOWtWNUFlVGV6YzJONlFTN3BfZ19iRG9MZ0dKbkxaY1Rqb0w0UTBDMnI5VlVBTlJwVUNqMW9OMjNnZXhhVEttcTlNYnNYdHlvLWkyLXNvOFlpMTRfLU9qUQ?oc=5"
   },
   {
-   "o": "Structured Retail Products",
-   "t": "Volatility Shares launches six leveraged ETFs, debuts Bitcoin and Ether funds",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObjUwb0xlNGl6TVZVRTVSV0FENW1WOXlpbEpvQUFiWm5BaEhmZEZrMjhLTThhbWdHZk9md3JaUDdyS1hYeG0tNEFFalZZbW4wLUx1cm9lYURxdGRNMDRHWVZpM2szamNQNG1aMEZnU2dtejNPd2V3cmltOXM2SkJrb25HUjRHQzdUQ2tqazRMWlBBRWZMTnVlSzl0WkhlRXlIeTl1dkZDbHgzYV9MRWpPVWFxODJmdGhuSmhGTzBGWnoyQ2Z2RG10dkVqOWw?oc=5"
+   "o": "Negocios.com",
+   "t": "Francia asesta un golpe de 275 millones a Meta por abuso de poder",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQXBaUnFZLUtfbFl3VzdyZ2dhRW5Gc01vcHNxWW40X2hnSjg5dkVxdGNIUzJrNWtVa0tEcFNuZE9QU3JRZXVtNXZfa21OWDRIVUEtNmI4R1JMWkhSOGxST2lobTd0ZURmNUhIdWpObFpPci10THVZUnQ5WVhnRWNaZ2t0bEVrV2dvMVRvYkxyamNpLVp4UlNOQ1pyWW5aQlhsV2p1dlRnbzlpYV9pUWE0?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Key facts: Strategy lifts cap to $5 billion; sells shares for STRC and Bitcoin; buys STRC",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWmNaSWRzSmZQcUFMSEhsYjV3VmFqUXZjRkNIcDZaT0hPb3lKQVM3akozVl9lVWMxVlAzOUdKZEN4NkpWRUF4RE1MX09wdV9TSzBUVTV5MWRxc0hrNVpKX0FqclRUZ2hsUjVVcldnVjFtTlczQ0dnU1d6T0VZb01vMkthY05TSzZRVWtfVG9iQ3VoOWxUQVNmUUdaZ2lfSzM5NkRWY082TjFpbmtmSjd3SGg2VEwzWnhTZ2FoQTNOQWloS21hMzhqaWNqcFRWZ2plaU9JVlVkeFJGOXYyZFMxbQ?oc=5"
+   "o": "KarloBag.eu",
+   "t": "Tesla FSD obtiene respaldo en la UE: Francia apoya su aprobación, pero el despliegue todavía debe esperar",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3ZfMFNLTjVlUGg1cnRJWVhEOVpsMVlDQnlrNGdjeW5MeGVHZXJHRDR6VUZ5WkFrYkpWTFY3WEZ4MWM0VXZjSFVQNm81eTRJQ1haNGZ5WTFXdmdjTFBUcmk3RHZ5eWNrQk1ldWtKUk5saVNBOWJEeVMxX2tqdnAxOF91SWdoek5lbElIUEJucmFGN0ZNS0RTR3VETGw3UE9aRFVRVVp2U1JmOWRLT2dOSlZqbzNFSWNHNy1FZGVn?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Bitcoin cae por debajo de los 45.000 dólares mientras la ola de ventas tecnológicas se extiende a Asia",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CR2dBd1lfc1Z4bTUxb1NXVDVnSmIyeGFiWjJ1Z0VUYjN5WkFtemFyV21jalQ3V1daYTBOd1U2bTFkdWRaeVdBSzRoczBNOG1oS1pGWno2ZHJZNlh6emZZekFOSzRRNUVER3Z1X3Y0bw?oc=5"
+   "o": "KarloBag.eu",
+   "t": "Meta recibe una multa de 275 millones de euros en Francia por restringir la verificación de anuncios",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa0hEWkVFMXRiNTNucWRqX1lkbGQwXzJybXF5S2tjWm5pU1o3SFZRbnhtUGNjVnZUNU5LUmpqVndBRGdZandiUUdrWnJQdFllSkgtRF9GOUF5SGkwZ2hYM2lLSU1hUlNsMUNEYjEyTUdNMC0tY1YxU21MVW9JbFpwLWJMSjUydWRuMzJLbTZDTVA5NGRNNk1xTFVMMndCX0JJOC1kOTJZLTlGOWF4cUNONHFUMmJ1TERndWdWek93?oc=5"
   },
   {
-   "o": "Altcoin Buzz",
-   "t": "Bitcoin Faces Two 08:30 Prints After the Fed's 12-0 Hike",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNejRCQlZLcTR6VjI0b1ZkSmpqU3dJcmpSRk84WnIxZ0ZCQmppb01SZmxlck5vSVpMczZQNzRHc0xiT1lEV29TSG1IVFl6TWoza1QtbnlnVGVzZWMyZC01X2JiQldVWVY1dVBnVmxpQVYzY3RrQ2o4Rk9INGJCVWpYT0NKcXZZZGozZlVR?oc=5"
+   "o": "Infobae",
+   "t": "Francia multa con 275 millones de euros a Meta por abusar de su posición en la publicidad",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQk02elFXX1Mxc3p1WTd0cUF6VEhXWVNZamNrR2dtOENSZXUyU3pCTHJMd2N6bFJVX2w3ZE9MdDhMS1lXUDRmdUtiN2NaeGJTLXBxMlEzWktRNmJ4a2YzUW0xOU16SnpxcEU2QjY3dnlROWc1NlFkZE4zMWdHa2dkUnE1Q2MyRWtXRENUUkcwUUh6RWM1bHhmTklnRmVuQ3pKNF95RF9jb1VEcTZIOGxWMVo0VXljV0NvSW4wWDR3V3N3V2p3WnVaUVM1OWtiNHJLSjdPY1FySnpMZ9IB9AFBVV95cUxNdDhJYjZmajF2Y1dmZ2JtbEVyYmpqLW1XSGxLRzh4UFkxczNmMGltVlFvbTZDSEw5d0FtQmxvemcyek5uaS1weHU2TUZNUkpOWk1JWFFvNjUwRUxvOUlXZUVIMWFlYXB6VEloN3VKLWRNWEc2Ynl6S3loUEJxYUlaVndrSFcwWHV1RmQ1WGM2c2JzTzc1cGtRMmFmVW14UjFfS1Rkd2otOHNibzJ1S2hLNnh4RmVyTFJRM1lwQzNBMWtkTldvNHNXT3lQRVk1UnNqbkZCbktaWGhNRE1OcW55QXA5LXlaYjVxcHVvam9zSjJ0bzBF?oc=5"
   },
   {
-   "o": "Merca2.es",
-   "t": "Strategy (MSTR) cierra en mínimos de 52 semanas: las acciones bitcoin se hunden con BTC hacia 45.000 dólares",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRHBvQzdza1AtSGI3NzFPaEdFXzRJM0FuN0RnelBDenNXV19hdC1lVkNTVlU0eDF4aTRDbXJhTTl4MVJNeTlZdGs2VlF3SjRXcmtTREpuYmdibmFwdlNtYi1fR0xZbzZubFI2RGNsbFY4QllSaUl3WXFaNC11Nnl0eHdCS3B2RmM?oc=5"
+   "o": "MarketScreener España",
+   "t": "Francia celebra la decisión de la UE de respaldar el sistema de conducción asistida de Tesla",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRUllb2FiRlMxSlFHaXN4N0hlZ25WQ1RKSExxMl8xZzhoUWtTSDVQczl4LTE5VGViZl9sUDlxcG5DRTVkNEhiZUUxUXhSMW1JX1N0a2JLdmZNX3c4UTJqRE16Q1pYU2c1dkM0d1d0aExIMUQ2X25oOXJpLWFmTHpuRXRiVVdoM2JQT1BJY3dkeUY0Vld4T0RiZGpfcFBib21MU3YzWnEwTE1xVHJlWFVTVVdvZzd5R01Yamd5dWhjSmV1M2dBQ2lCa3VPY0gyWTY0RWRsbDZTOURWdWVubmo5NmlR?oc=5"
   }
  ],
  "en_espanol": [
-  "Bitcoin cae más de un 4% y vuelve a situarse por debajo de los 46.000 dólares",
-  "Bitcoin: hasta dónde puede caer y cómo invertir ahora",
-  "Bitcoin cae por debajo de los 45.000 dólares mientras la ola de ventas tecnológicas se extiende a Asia",
-  "Strategy (MSTR) cierra en mínimos de 52 semanas: las acciones bitcoin se hunden con BTC hacia 45.000 dólares"
+  "Meta recibe una multa de 275 millones EUR en Francia por abuso de posición dominante",
+  "Meta Platforms, multada con 295,4 millones USD en Francia por abuso de posición dominante en la publicidad digital",
+  "Meta, multada en Francia con 275 millones EUR por abuso de posición dominante en la publicidad digital",
+  "Regulador de la competencia en Francia multa a Meta con 275 millones de euros",
+  "Regulador de la competencia en Francia multa a Meta con 275 millones de euros"
  ],
- "investing": [
-  {
-   "t": "Bitcoin cae más de un 4% y vuelve a situarse por debajo de los 46.000 dólares",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-frena-en-los-47000-dolares-por-tipos-de-interes-e-incertidumbre-3963564"
-  }
- ]
+ "investing": []
 }
