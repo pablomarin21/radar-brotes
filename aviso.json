@@ -1,68 +1,86 @@
 {
- "ts": "2026-12-15T09:16:51+01:00",
+ "ts": "2026-12-15T09:37:51+01:00",
  "fichas": [
-  "inflacion",
-  "espana"
+  "ibex"
  ],
- "medios": 7,
- "normal": 0,
- "red": "investing",
- "titular": "La inflación armonizada de España cae al 4,1% en noviembre",
+ "medios": 16,
+ "normal": 1.3,
+ "titular": "Director de Ibex John William Jones vende 648.536 dólares en acciones",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/la-inflacion-armonizada-de-espana-cae-al-41-en-noviembre-93CH-3965283",
+ "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMUxxeFNQblp0MzhPb3djeTVRaUNYSExLSlFZR3I1TU55cXM4T0dmZ05DM0NVYjBoSFdNc003YmJmbXVnc3FTS3BqUnk0ekFfZHEwdl9LXzlCcW9UTGJPbUNnSEVUTVpVWTM2NVROZnhpZjlMNkVuUXNsRURydnV0OHRzc0RzVXlxSjdNR2VNRlJNcFYxQXNIMDhydENrQm9vekVEODZSVXhJTzZiOEY1LWNacFd0MFpkZHkyZ3pQbmRUWUV4YXA4Q2d2bVU?oc=5",
  "titulares": [
   {
+   "o": "Expansión",
+   "t": "El Ibex vuelve a poner en riesgo los 19.000 puntos",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORjZaT0pBR2FNLUFCRTg4RjVhMU1CWXlPRVlXeWNMWkJOTnBaV1E0R0JsZUI3dW12SldOdWs1cFVSdUdNbmxESG5RQ0lWSTR2eTBmZVgxNHRiRXZjQlI0aUJYclRuYkJrYVctUFdDN1g4b1hUcExHR0QtSk9xNW1NR3NhVlpDNkFWTWNvc1JhS1hhRjV3QURPZ1drSmNpRFlndGV5NjRR0gGmAUFVX3lxTFB2ekx5M040VnBOWEd5X1gyME04SDA3UlJqUXN1cW9TOXdEa2c5MTVIY2tmVzBEalpTOUxIaEFVNG5RaFktU3AzSThrUy1UQzdjWWpqNE1BMkhaU3VOajBadjZVYWVsdEJpOFBPZUhDT0NsWl9yVUdtc05Pc1RSVHFWVU9wdmZTZkJrejdNTzhhNWNDWHAtcjVraWFyR2tkOFlmZUdtclE?oc=5"
+  },
+  {
    "o": "Investing.com España",
-   "t": "La inflación armonizada de España cae al 4,1% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-armonizada-de-espana-cae-al-41-en-noviembre-93CH-3965283"
+   "t": "Director de Ibex John William Jones vende 648.536 dólares en acciones",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMUxxeFNQblp0MzhPb3djeTVRaUNYSExLSlFZR3I1TU55cXM4T0dmZ05DM0NVYjBoSFdNc003YmJmbXVnc3FTS3BqUnk0ekFfZHEwdl9LXzlCcW9UTGJPbUNnSEVUTVpVWTM2NVROZnhpZjlMNkVuUXNsRURydnV0OHRzc0RzVXlxSjdNR2VNRlJNcFYxQXNIMDhydENrQm9vekVEODZSVXhJTzZiOEY1LWNacFd0MFpkZHkyZ3pQbmRUWUV4YXA4Q2d2bVU?oc=5"
   },
   {
-   "o": "The Peninsula Qatar",
-   "t": "Fed’s Kashkari says officials will work to bring down inflation",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVHptbk1ZenVIUnNGSHRaQmdpbExWQkJ3dUYtdmxHa0VWUGhBSlhGMjlOc3dhQlhadTRETHU0b2hHc2tRWjdhbTBGYjZ6N0Zubi01TURkZ3VXRUx2aTBHdUxNMU9BWmJJUk40c1AzZUx0eG5MQmlEOXlMeEFyWU5Rc0JNRV9tQzZxX3ppRlVlNEpEV0lXSDFtYkpuQWoyV3hEa3pwcTlFaUYxaXhwWldibA?oc=5"
+   "o": "Investing.com UK",
+   "t": "Ibex director John William Jones sells $648,536 in common stock By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXZUZ3NUb3BCb0xaOHFyUHQ3OTUteGM4b2p3VUdqUDVJYjZ0V2pneDFiZHBQSDlPS2EySndhMUhLdUlGRWxnSjVreXZrYlFCZ3lSb3VGVHpvZHlKYm9fLXNqUUstbFpLSlIzRVBocUNkN2ZWMjF2ajFMNE03dTFxcDVPSEx4X3Ita0JoNmg5SGUtMmxmTkEwSjdEQjNVQTFmSU1lNWY3S1ItUnU3cl9IaGh6RUY5SFZTVkpJNF95cw?oc=5"
   },
   {
-   "o": "El Periódico Extremadura",
-   "t": "La inflación en España se mantiene en el 4% por cuarto mes consecutivo, pese a la bajada de los carburantes",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDhjT0M4TVpnTEkycERCTVR3dGlDT2xwcjhpdXhYblRzLWpVRk52VHp6d0tfMWFqdy1BY0FqVmpyczAzdGtBYncwNUx4WDJneDlwSDV5aFJCcUJHaDBfTXJWdEdlT3Buelp2MHVVWUh3UGh4SlFRZWRCeVJ1LXRVajNqZnE0dEtkdWY2aTF1dkpVc3hZMWU3REpLZWxlZnVmM0lKMzdIZ1pCdFBr0gGyAUFVX3lxTE10VTV4LWhqVUNERG9aTkdsUG0xYkkxM2dWclB6QlNWdDZFMGdIc015emdGSlZLelNXQWg3ZGdIM0loNE9HcURyRXRnZG1oUjV4V250NlQ4TUhrVENHY3BlYzN2UFliZ1lfN2tjMjY3LWdLY2dXUmpqZUFiaTAta3V0djhIQXU4RkNVU1h4cDBfeDRxcUdxbzMyc2h2a25Fbi1RUHgxaktkTlpCbXdheUJIT1E?oc=5"
+   "o": "El Confidencial",
+   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex apunta a leves caídas tras otra dosis de incertidumbre con la IA",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRENPM1hBOHhId1dZZUFmTGxJLVlPbTRYRnN6ZG1lWnRBSkpxWU0wbjk5eTZINS0wQThHb0NJZVJCNTRodWZsVmR0RURfcG5pd2NVN29TRURDaGxRanFMQ2x5bWJ4aFZJUWZWZXg1akJycnZzOWZjcVozY0pjSlZHdzhJaWFQSmIzcjhxMDNnTWlQWWtD?oc=5"
+  },
+  {
+   "o": "Merca2.es",
+   "t": "El Ibex 35 defiende los 19.000 puntos tras ceder un 0,13% y el rally de Navidad peligra",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWNNUkJoNER1dVVuWWlGVDBLbVVzMktaOWt1Vnk0UnppMzRObDV3SmJDbXA4RC1oZGJhSmdDOVAxM3ZGbDBsQTlLaWFWUnJKcGVBb0N0U0xQelJxQzZMR0FqNlFoVDAxSURDak1TNE1QT2xVanlaZGlRTXo0clJBU3JR?oc=5"
+  },
+  {
+   "o": "Merca2.es",
+   "t": "Cinco valores del Ibex 35 lideran la rentabilidad por dividendo para reforzar carteras en 2027",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOU5tUUxuQklDZWpOWVo3bkdwWG5id3pJWkt1NHIyekNMUFdpR0ROSzlHNGtySHBZZGY0bUUzMWp2TnRmek1fajZlX3BSMWQ1cl9NRlk2RS04SUJ2dVBiLUlfQ3QyeGN3UDFzV2NqSVMyVmNOTUVJUXM2c0pUa24tc1p1dnU?oc=5"
+  },
+  {
+   "o": "Investing.com Canada",
+   "t": "Ibex director John William Jones sells $648,536 in common stock By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ1F3dURhM0o2NEl1Z2JERFBqdEFrSHE2V2UybTRuR0J1Ylh0NV9LSXQxQ1RqZU5WYm9Ccl83LWlMMEdkbHJIeENOdThybDRFaEpfZVJ5VXd1SDRGTU5sMFhzXzdnOWZrV3dzSkxWTkhaSFZwTW9JdndjQVdMSEtTM0gtY1lJUWxadVFLWHhEM3B0RGdBRlpRUDhTVWNhOEtIWGN4WVB3azNnTUZtTXRtNGVlYm90QWdVbW0zM2JwZw?oc=5"
+  },
+  {
+   "o": "Investing.com",
+   "t": "Ibex director John William Jones sells $648,536 in common stock",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbkRMMjZQN3F2Y1EyQkNGaDVIZU1jVmhYRFoxVnQ3eG5oRVd2VEtnNVZScFQ4SkFoa3RZVE5CTDk3R3FSaENCNm83SlRlLWFvTmRaTGVjY0s0cXpGdXVtMmpwMy1fdmlXMHE0T1hSXy10US0yUTNNel9CVDdRWkpOM0pWTDVsbXZVd2FSNTFyOW8xeVRqc0EyLWZ1NUl4dkROOVlidEYyc2ZuY1NGLWJZYzVTc3BJZTBldmlNQmtEdjRpSGtW?oc=5"
+  },
+  {
+   "o": "Expansión",
+   "t": "Ibex 35 hoy, la Bolsa en Directo | El Ibex vuelve a poner en riesgo los 19.000 puntos",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3Z4SFFRQmNKcU9ScG0wODFPVEdCUmp3UUdpYUxfQmx6T2F6dG5VbmlsUWRrM3dETlE1RHkwS21LVVRvNzhGdkpqSzJycFJscDJQSEExaFpvem9TeGZReVU3VGJFdENJZXVjWVllTENsU1BvTm1Ralk2ZmlXSTJGTmNrRjFMY19HNUhF0gGLAUFVX3lxTE0tVXlhc25xVTh5SzdYb2h1Y3JxUXlwXzVtYk9wbjloRzUyMjBnVllvb1VIbnl1ZU4zQ0pSOFhlSndpTWZMaGtIbjFTTXJjeGhaNzFpLTNyUGZxSzA0TU9MeUc4Y1JkeURlVzRDdC1UMURDNUE0Nm1NWnN0c05yNGUydWVBTUlmMkQxcUU?oc=5"
+  },
+  {
+   "o": "Estrategias de Inversión",
+   "t": "El Ibex 35 pone en peligro los 19.000 puntos con las caídas de Acciona e Indra",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTUJDRlUyUUNQWGl4NW5DUlJORG4ydTBUMnhDVDFlekRYV2FCSDhCMHlCZXpSWm1DQmJoSTFJMThHbk5TXzBmcVZqei1vRmNDdW9oQm5ybi1lMHR3MW5ldWRQS0pUNE9iUmVCUHlJY0prMFRWeG11QVZxdnZ4MnlmV1NlWDRBbW5VeXJtdXl5T2U1N0czdXJnU0dPQWRxQ0Y1X1FDc2FYTjM5b1RRRGRMbGpxdEdVYjlsUzBJWDVCVGlDdlExRC1J0gGgAUFVX3lxTFAxeGMwOEMzc2xQOWMtUjl3NWM4RkxFWmloZEkya2kxemFkMUZTRU1VcnlVc0ljNF9iQWpwdlZhbjc2cHFONHlIWWFjWGw3akJocGZNTVh2dDBycWNEVzZIRjNhdDJMSXlVQnhybzlXMGdrYllleFczdUN5SjNDLXB2bVVjVHhHVXhvRkp6bExaVzZtd2dqa1hpUk5zemxhQUI?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "El IBEX 35 encara otra sesión a la baja en un mercado dominado por la cautela",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWp1VFhVdjdUM09VUmlwd1NnRmJVS3lWTkM0V19YTHg2RXhTV2RLNmgxTmNlYW8yUTZobFczdDFjMmJjZFFhU2FYb0NYVGM3UHdobEF5d2k1aTVoSlI2bHJVS3dIMlJ3Uk1HVVVpaE5Za2FFWGZDekR5cGxJQjhjNjdqRkdlNTRWQl9Ia1lWZm1fLW5qbGx5Qjd2bEFBUTZ0M203SnFtc0VVYjRSU1VUazl1UTdxZGlST0RQZ3VDd1lqQWc0UUxkZHpqN0JxQQ?oc=5"
   },
   {
    "o": "Europa Press",
-   "t": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
-   "link": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-decima-mas-esperado-noviembre-gasolinas-20261215090042.html"
-  },
-  {
-   "o": "Cinco Días",
-   "t": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-   "link": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html"
-  },
-  {
-   "o": "FXStreet",
-   "t": "Forex Today: US Dollar extends rally to 21-month high ahead of producer inflation data",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWhMLWVGTGFEU09zUlAySjYzUkpiSHpEY2dVLXVRRHN6Y18xVjVRZFdHZU9XU1hEOU1EQXREX3pybWh0Zk1ON0F3WVVEc0I5TVExTVMxUG5XVDFLempZcVlJS1FpNnYwc1RhSDNQNDhvRV9aMFl1MW4zbHpnNUZIUHBMOXI1aWJEcWZXaFlvajBPNl9NYV8yNE1rUDVxZXZhek9CRTNLNUpmeEtiSWZlWmNUc3VzV1Jub2VQV2Y1WjM1dzl4bUNN?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "Las expectativas de inflación del cuarto trimestre en Sudáfrica suben por los costes energéticos",
-   "link": "https://es.investing.com/news/economic-indicators/las-expectativas-de-inflacion-del-cuarto-trimestre-en-sudafrica-suben-por-los-costes-energeticos-93CH-3965230"
-  },
-  {
-   "o": "CNBC",
-   "t": "Treasury yields steady as traders brace for wholesale inflation data",
-   "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
+   "t": "El Ibex 35 abre con una bajada del 0,1% pero mantiene los 19.000 puntos, con el crudo al alza",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2NULU9nUmQ3emJIUm5vYk01OURnMGs5R0xVS2I0a19YelBXRElNbVlYWmh1YkM1dHVoWXk3bVduRHZaZGo3UkNaUE44dlp6UVk3a1RVVXpSdVRNYTFYbWZjNE9LYnZQVTR6NWw3Z1Rncm5xTk9yaHFmckszakpyU2VpSVZWR1NNZ2lkLU5JRlBEcm5ZZGJ4OXdyWUlmd3V5RWUyMHZGU3UzVkxkMU9Hb0czWEdoVTNhY3JzMk4zcEp1d293RmZYd0piNA?oc=5"
   }
  ],
  "en_espanol": [
-  "La inflación armonizada de España cae al 4,1% en noviembre",
-  "La inflación en España se mantiene en el 4% por cuarto mes consecutivo, pese a la bajada de los carburantes",
-  "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
-  "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-  "Las expectativas de inflación del cuarto trimestre en Sudáfrica suben por los costes energéticos"
+  "Bolsa e Ibex 35 hoy, en directo | El Ibex apunta a leves caídas tras otra dosis de incertidumbre con la IA",
+  "Director de Ibex John William Jones vende 648.536 dólares en acciones",
+  "El Ibex 35 defiende los 19.000 puntos tras ceder un 0,13% y el rally de Navidad peligra",
+  "Cinco valores del Ibex 35 lideran la rentabilidad por dividendo para reforzar carteras en 2027",
+  "Ibex 35 hoy, la Bolsa en Directo | El Ibex vuelve a poner en riesgo los 19.000 puntos"
  ],
  "investing": [
   {
-   "t": "La inflación armonizada de España cae al 4,1% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-armonizada-de-espana-cae-al-41-en-noviembre-93CH-3965283"
+   "t": "Director de Ibex John William Jones vende 648.536 dólares en acciones",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMUxxeFNQblp0MzhPb3djeTVRaUNYSExLSlFZR3I1TU55cXM4T0dmZ05DM0NVYjBoSFdNc003YmJmbXVnc3FTS3BqUnk0ekFfZHEwdl9LXzlCcW9UTGJPbUNnSEVUTVpVWTM2NVROZnhpZjlMNkVuUXNsRURydnV0OHRzc0RzVXlxSjdNR2VNRlJNcFYxQXNIMDhydENrQm9vekVEODZSVXhJTzZiOEY1LWNacFd0MFpkZHkyZ3pQbmRUWUV4YXA4Q2d2bVU?oc=5"
   }
  ]
 }
