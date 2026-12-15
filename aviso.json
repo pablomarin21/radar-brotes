@@ -1,88 +1,84 @@
 {
- "ts": "2026-12-15T14:47:57+01:00",
+ "ts": "2026-12-16T00:01:32+01:00",
  "fichas": [
-  "pfizer",
-  "elranatamab"
+  "dow",
+  "wallstreet",
+  "jones",
+  "nvidia"
  ],
- "medios": 6,
- "normal": 0,
- "red": "investing",
- "titular": "Elranatamab de Pfizer reduce el riesgo de progresión del mieloma en un 59%",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/company-news/elranatamab-de-pfizer-reduce-el-riesgo-de-progresion-del-mieloma-en-un-59-93CH-3965956",
+ "medios": 28,
+ "normal": 4.0,
+ "titular": "Dow Jones falls 780 points as Nvidia slides, Oracle jumps 10%",
+ "medio": "Invezz",
+ "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1ZBUWQxMGNJQVY0cXpBb3lmNnlCS1NQNW41QVNNU3o5NWluRUN4a2llWVUwcVZEelNSZzlCRFNJX2x0ekg2ay1ZZzFGQS1fZ2pCOGN6VklCb1UtQ05oZFI2MHhfRlVULTNHMUY3OC01TEdUazY2WHpnUjRjZVVXWk5fbkNERjliOVVhLTNOR3NxVlF3SEtWQy00dw?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Elranatamab de Pfizer reduce el riesgo de progresión del mieloma en un 59%",
-   "link": "https://es.investing.com/news/company-news/elranatamab-de-pfizer-reduce-el-riesgo-de-progresion-del-mieloma-en-un-59-93CH-3965956"
+   "o": "MarketWatch",
+   "t": "Dow ends nearly 800 points down, erases 2026 gains as U.S. stocks keep sliding",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b96a2c1-ce6b-491d-83df-c031be9262f3&mod=mw_rss_bulletins"
   },
   {
-   "o": "Investing.com España",
-   "t": "Pfizer ejerce su segunda opción de campo en el acuerdo Matrix-M con Novavax",
-   "link": "https://es.investing.com/news/company-news/pfizer-ejerce-su-segunda-opcion-de-campo-en-el-acuerdo-matrixm-con-novavax-93CH-3965867"
+   "o": "MarketWatch",
+   "t": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjI2cGhZclQwNUtMSDRfUkFuTm95Sy1NVnczTXlxRVFTOUlmaXE0akZIbEYzRm4yNkFLYndTYnZFT2RMVnh2NllfU0dxcXdRZnR5enpBMF93RzVCWEV4aU9nVEpoWUVVMXRHZUlkeEwyc3FMUnhrOWF6UUtoYkF3RnJMQmVzeTRTdU5lanR0UVJNMUt3dlNSSllacFBVN3JGMmVGeGhHWExxN3Q3TTk3UjZiTi10Q3ZCakRuejFCRzNpbU0?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Stocks making the biggest moves premarket: Oracle, Pfizer, Cloudflare & more",
-   "link": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html"
+   "o": "El Economista",
+   "t": "El Dow Jones cae un 1,6% con un 'pleno al rojo' y se despide de las ganancias en el año",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWWxFdVhOLWc0dGNSOEV3M1lXX3FiOExaMnhvSGhTdFBQMF81X0xlNU5mU19RTVlRVE14Uk5ONnUwcWd5WFVEbzhRbm9hSTZHbnVoZDlsRm9GdThMcWlSUG93Tld4RTd3b05rcnplMTd4NGpueEE5MFh5bEZ0Zk4weTUyTXNJYldHYTg2U0pzc1JqSzE1bktZUGNwUUl0cXBmNkdxWlZTa1RmX2ZLMGxRYS1pTHQxN1piN0pMbElGZUN3UnB2WDlmUkF4dWNlMmdqMjFNcnRaY29KclZYamg4QWQyUmxIX3JGUXkzbkFrYmV6R1NP?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "Pfizer Braces for $5 Billion Patent Cliff As 2027 Earnings Set to Shrink",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON2F4U1d5ekRZYS0yMmNaTGFYdWljX2pTRGJlVS12dWN6dWw3dWRBSWkwaFBsV0N0d1FpNGpKUEdUbVNTNGVrbU5EcHgxakE2eUo3VUtTem5nUU1EOXlMc3NFMFNQNmMxY2kwSGI2VzNjSUpTRjFOanQwbEczSUFTSk9fUnpzMFF3WUlybUxib0MyUmFBN2c3cDVsT0ZJc21wWElnLUY4ZVUxMVBETTBKTkZaZVZ4UXN2TGJXaEJwekFmbFJjUnhZ?oc=5"
+   "o": "El Economista",
+   "t": "El Dow Jones cae un 1,6% con un 'pleno al rojo' y se despide de las ganancias en el año",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWWxFdVhOLWc0dGNSOEV3M1lXX3FiOExaMnhvSGhTdFBQMF81X0xlNU5mU19RTVlRVE14Uk5ONnUwcWd5WFVEbzhRbm9hSTZHbnVoZDlsRm9GdThMcWlSUG93Tld4RTd3b05rcnplMTd4NGpueEE5MFh5bEZ0Zk4weTUyTXNJYldHYTg2U0pzc1JqSzE1bktZUGNwUUl0cXBmNkdxWlZTa1RmX2ZLMGxRYS1pTHQxN1piN0pMbElGZUN3UnB2WDlmUkF4dWNlMmdqMjFNcnRaY29KclZYamg4QWQyUmxIX3JGUXkzbkFrYmV6R1NP0gHfAUFVX3lxTE12cWwzcVJiSmduc1hBNzdPVm16d1dlZkwySkVycTNyZElTR0VVYUZtaVJkNjlPbUpLc3QwRE11RGpYUWdHZ19KamM5cFphQ2kzNkQtTkZzcTc4anR3UUlJRlBMcG9ISVFoUEVYc3o1U1VuZXpUYmVEY3pTa0g1cVpobm14UmlxV3VQc3hzVmZpeGJHdjFtT3I2NkdmN1IzMWtVOHVZeGNnVlozQWpSdnJ2V2M1eFo4a04ydkhreFRFMzFsTkhDbHhpak5odzFCVWJnX2NfSlIzMFJ3cmFJbXM?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
+   "o": "Kiplinger",
+   "t": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3lUUl9JZTVqN3FHeHVCZHJVMXp3RkRjTVZLVjQxRHdNNG91MmdTTHhZSXJXR1pxdXFFYS1wOGx4VjJTcFd2bUJPX09pNlp4Y2JhVVZEekRZX3k2WTdmeWJjdzdELTdyWTh3U05Qek9pR3RxcVcyMkZtbmhlazNPOUwzbUN4RUtNelFOTVZzT2NaUXNER0JnSkd4b2x3dUQ0OW8wMlZxdnhXRFVzVDZFQ292cw?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VX3g5UDNyS1QyeDB6REtEeG1BRGs5R1FWVlQzU1REWHFJdDkxeXRidmZfZ2J0c2xfQ1dXblQtZmlHZy1FVmZOLUtoeGVRRUhOUHBLX1VoOUdJX2ZQWVR2SjhmUmotNTIwaUFHMU0wYzFCZEtI0gF6QVVfeXFMT2x1TUE0N3RMclJqWmEzckJpNGt0Vjc4YUx6bnM3NmJwb0h3VHYwVERKd2pyYTFPckdOYW5oQW1HVGdRYnlRM3pjTVZSYjFhclVqdjJWV2NVd0ppUEpsaGtmTEdLRU9mWUduREt5SnVXaFdPeVpBNU5nRGc?oc=5"
+   "o": "SWI swissinfo.ch",
+   "t": "Wall Street cierra en rojo y el Dow Jones cae un 1,62 % y borra sus ganancias anuales",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY21aSnRPM1ZwR3hraUlXLVMyQTRSQkYtV2lSa0FHS2M2eXpSXzV2NXZqTG0zdU5YSjBOYlJFRk9FdE1hVW1veWxVall4U1pXN0R3UF9LN2l6cW5ENmxtLU1nV2VEQWN4RnV6aXRJOW90ZzVZUEFROE8zT0diSjNwVVdXcFRYdktxN3h5YzVrdlRtNG1QTWtfa05kNjhDWC04NUZ5RC0tYUxBeW9jWUhJc3AtQTZpSkVDRGtKM1JoMzM2V3hSaHc?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VX3g5UDNyS1QyeDB6REtEeG1BRGs5R1FWVlQzU1REWHFJdDkxeXRidmZfZ2J0c2xfQ1dXblQtZmlHZy1FVmZOLUtoeGVRRUhOUHBLX1VoOUdJX2ZQWVR2SjhmUmotNTIwaUFHMU0wYzFCZEtI?oc=5"
+   "o": "BeInCrypto",
+   "t": "El Dow Jones acaba de borrar toda su ganancia de 2026 mientras el miedo extremo se apodera de Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92am1SWk9GUm5iMDljUnRfNFQ5WmJXZXF6WGRLbnRDUTNEWTBpdDNXZnlDZnRxTFlRb2ZNRjBmS29oZVp3bktIcGtZQ2ZESjItRWQzendsNGlOU2ROa05FeERfMk96Q3hSQ2NOeA?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Pfizer 2027 earnings outlook trails consensus",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVdzSVllUE1pcUFmYVZnU2FOYlVJaVk4dFYtNllmTy1HY29BNFlWRHpZTmJQX1RJdnI1dWVvN1d5WGRKbFRRMTI5V3JBUGVmRy1fMmRLWUdnRlljdlhzOHdRbG41Y19rU3hqYlBlazZNTXVKcmc2R0ZvTHNuaURERUhxbC1SM3ZsM3FwQ1lWanJMbFhYS3ZNcS02WHM4VEpCWTR2QjNsdFZUUTd0?oc=5"
+   "o": "Yahoo",
+   "t": "El Dow Jones acaba de borrar toda su ganancia de 2026 mientras el miedo extremo se apodera de Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUlNLeERVRDFUMGkzOHp1Rld6WnJaY1BfcFFiQTAtMnRFUTZsSERGZnh0YTlXT3BFQVZpdHQxbHI5SlA4UmtFSmlLTE1Xb2x2RXdIdFdlQ01aeF95aU9FbGprc2ZxRnNiSXBPdUlBYlhRcnBmMWFLelZDMkdTVkRReWtOQ0xvSVVKcWlpZg?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Pfizer prevé un retroceso de sus resultados en 2027 por la pérdida de exclusividades",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYUFZNWdZU3EySHZXMkJuaG1LanRoX0xFdFVWWjFOcGdmdW1BT0s3T1poOUgzRzVHOEszRjR1VUpscjYxb3dHUXdtLUg3eHpzdEhnQ21nMWhLc0pZcjJydFBycy1tdFA0YWFaYjNraFpIOURVekJTZ3hVblMtX05Dakg2SmF4WWpFS3BmVHJXMnhvV3ZQcS1lei1HRFZnMzUzSHJicmM3b3dIck1rMjVlRG9IdkhaSUh6YUYyRXpnSVhFSE1kSzA3emJvVHBQd3JWakNNUXVINA?oc=5"
+   "o": "WSJ",
+   "t": "Dow Drifts Into Red Amid Inflation Fears While Oracle Stock Jumps | Markets P.M. for Dec. 15",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTGlXVXNSLWR4T1p2UXJ5dzJyaVV2MXAtSlVYU3F2UHBRSVA0Wl81OWY2anJkMVZZY1Y5dE1SdkxkNkk1OTRkcS1lNmZrUmNyZmMydXBUVmNWNklMaFRHTFRYS0ZwUXlVT1ZiQ25VNE5Oa282eDdyeURQY0tCNUtlUFVxQTZhbHRaR2RjLQ?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Las previsiones de ingresos de Pfizer para 2027 no alcanzan el consenso",
-   "link": "https://es.investing.com/news/stock-market-news/las-previsiones-de-ingresos-de-pfizer-para-2027-no-alcanzan-el-consenso-93CH-3965680"
+   "o": "Invezz",
+   "t": "Dow Jones falls 780 points as Nvidia slides, Oracle jumps 10%",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1ZBUWQxMGNJQVY0cXpBb3lmNnlCS1NQNW41QVNNU3o5NWluRUN4a2llWVUwcVZEelNSZzlCRFNJX2x0ekg2ay1ZZzFGQS1fZ2pCOGN6VklCb1UtQ05oZFI2MHhfRlVULTNHMUY3OC01TEdUazY2WHpnUjRjZVVXWk5fbkNERjliOVVhLTNOR3NxVlF3SEtWQy00dw?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Pfizer presenta guía para 2027 y prevé caída de ingresos por vencimiento de patentes",
-   "link": "https://es.investing.com/news/company-news/pfizer-presenta-guia-para-2027-y-preve-caida-de-ingresos-por-vencimiento-de-patentes-93CH-3965674"
+   "o": "MarketWatch",
+   "t": "Dow, Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=63d7f6ca-b8f3-4958-9ef9-6a11b12d9618&mod=mw_rss_bulletins"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "Pfizer forecasts 2027 profit below expectations",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONm95U1Y4R3ZyS1I5eDhUVnVPNE5LU2JfU3JXbFA3Unk4cHJReGRjdEE2T2JMZHo2MTM4WmswdlVZTm1PVW10ODM4ai0xXzcwb2JWUXBvZGVUVmhnaUJnRURRZzBNRzZJamtEQk41T1Y0am5ZQnNrQ1MyZHZSTmlYRXdDVVZHVnFZQzFnVU5jOGYwUXkwRzUweDVGbw?oc=5"
+   "o": "TradingKey",
+   "t": "El Dow cae casi 800 puntos, Nvidia toca un nuevo mínimo anual mientras Oracle desafía la tendencia y se dispara más de un 10%",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcWV2SkF4b1loTjhWT1p4WnNFcVNrRHY1Zmx1VWR2aEtIckJRU09JOTZ4MTJzOFFmNHA5amg4T1NMVmpSc095TDJqV19lX0JYbFN0azg5ekd3WnZlVmU4UXpRQUtRR3AzX29JaVFEUEx4UzlRakRLNVV2enlQVDRyRmtJWjBlYXFHdER2b1ViRGRQSU92M1dHNmt0cmRWZnYtWGktWWRrY2hKMGhGMjVCSm1rcklyLXctQ2o0eGVNUzRDSHVaUGl6MTdsaGRFYUxGSEJXTF80Rl9qUQ?oc=5"
   }
  ],
  "en_espanol": [
-  "Elranatamab de Pfizer reduce el riesgo de progresión del mieloma en un 59%",
-  "Pfizer ejerce su segunda opción de campo en el acuerdo Matrix-M con Novavax",
-  "Pfizer prevé un retroceso de sus resultados en 2027 por la pérdida de exclusividades",
-  "Las previsiones de ingresos de Pfizer para 2027 no alcanzan el consenso",
-  "Pfizer presenta guía para 2027 y prevé caída de ingresos por vencimiento de patentes"
+  "El Dow Jones cae un 1,6% con un 'pleno al rojo' y se despide de las ganancias en el año",
+  "El Dow Jones cae un 1,6% con un 'pleno al rojo' y se despide de las ganancias en el año",
+  "El Dow cae casi 800 puntos, Nvidia toca un nuevo mínimo anual mientras Oracle desafía la tendencia y se dispara más de un 10%",
+  "La inflación mayorista y Nvidia tumban a Wall Street: Dow Jones se desploma 786 puntos y borra lo ganado en 2026; S&P 500 cede 1.3% y Nasdaq 0.9%",
+  "El Dow Jones acaba de borrar toda su ganancia de 2026 mientras el miedo extremo se apodera de Wall Street"
  ],
- "investing": [
-  {
-   "t": "Elranatamab de Pfizer reduce el riesgo de progresión del mieloma en un 59%",
-   "link": "https://es.investing.com/news/company-news/elranatamab-de-pfizer-reduce-el-riesgo-de-progresion-del-mieloma-en-un-59-93CH-3965956"
-  }
- ]
+ "investing": []
 }
