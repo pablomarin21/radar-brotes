@@ -1,86 +1,86 @@
 {
- "ts": "2026-12-15T09:37:51+01:00",
+ "ts": "2026-12-15T10:18:34+01:00",
  "fichas": [
-  "ibex"
+  "bitcoin"
  ],
- "medios": 16,
- "normal": 1.3,
- "titular": "Director de Ibex John William Jones vende 648.536 dólares en acciones",
+ "medios": 9,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Bitcoin cae más de un 4% y vuelve a situarse por debajo de los 46.000 dólares",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMUxxeFNQblp0MzhPb3djeTVRaUNYSExLSlFZR3I1TU55cXM4T0dmZ05DM0NVYjBoSFdNc003YmJmbXVnc3FTS3BqUnk0ekFfZHEwdl9LXzlCcW9UTGJPbUNnSEVUTVpVWTM2NVROZnhpZjlMNkVuUXNsRURydnV0OHRzc0RzVXlxSjdNR2VNRlJNcFYxQXNIMDhydENrQm9vekVEODZSVXhJTzZiOEY1LWNacFd0MFpkZHkyZ3pQbmRUWUV4YXA4Q2d2bVU?oc=5",
+ "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-frena-en-los-47000-dolares-por-tipos-de-interes-e-incertidumbre-3963564",
  "titulares": [
   {
-   "o": "Expansión",
-   "t": "El Ibex vuelve a poner en riesgo los 19.000 puntos",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORjZaT0pBR2FNLUFCRTg4RjVhMU1CWXlPRVlXeWNMWkJOTnBaV1E0R0JsZUI3dW12SldOdWs1cFVSdUdNbmxESG5RQ0lWSTR2eTBmZVgxNHRiRXZjQlI0aUJYclRuYkJrYVctUFdDN1g4b1hUcExHR0QtSk9xNW1NR3NhVlpDNkFWTWNvc1JhS1hhRjV3QURPZ1drSmNpRFlndGV5NjRR0gGmAUFVX3lxTFB2ekx5M040VnBOWEd5X1gyME04SDA3UlJqUXN1cW9TOXdEa2c5MTVIY2tmVzBEalpTOUxIaEFVNG5RaFktU3AzSThrUy1UQzdjWWpqNE1BMkhaU3VOajBadjZVYWVsdEJpOFBPZUhDT0NsWl9yVUdtc05Pc1RSVHFWVU9wdmZTZkJrejdNTzhhNWNDWHAtcjVraWFyR2tkOFlmZUdtclE?oc=5"
+   "o": "Investing.com España",
+   "t": "Bitcoin cae más de un 4% y vuelve a situarse por debajo de los 46.000 dólares",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-frena-en-los-47000-dolares-por-tipos-de-interes-e-incertidumbre-3963564"
+  },
+  {
+   "o": "The Motley Fool",
+   "t": "Google's Quantum AI Researchers Just Outlined a New Attack Scenario For Bitcoin. Here's What They're Not Telling You.",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOc1J1ajFFdjRVY0hLcGM5R0tnVUhTUFNRQlowQUhiQlNHaGxQX254RTlLOFJ2bjNXZGJkU0FOTmg1M25oQldJUnVQbWd2cXowc2Z5VW9DXzhVVGRkTFFHQ2VjSlYzcWEzNVh2X2FTdUhvM3N4WU1MNmQtQzBPUTgxNTIxVi1vMTVFSXlGcTJJT0NfTTM0VWh6YXB2MnJ2MU8tZkk3aHl6Y3NtMnltQ1ZoZzNDRVV2bG1XNEM4YlgtZWZNem12S2c2cWxwMzRyX0hWdnhWS1NhNzlWZEdXUDBuLWdmZlFjNUlqc1VJ?oc=5"
   },
   {
    "o": "Investing.com España",
-   "t": "Director de Ibex John William Jones vende 648.536 dólares en acciones",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMUxxeFNQblp0MzhPb3djeTVRaUNYSExLSlFZR3I1TU55cXM4T0dmZ05DM0NVYjBoSFdNc003YmJmbXVnc3FTS3BqUnk0ekFfZHEwdl9LXzlCcW9UTGJPbUNnSEVUTVpVWTM2NVROZnhpZjlMNkVuUXNsRURydnV0OHRzc0RzVXlxSjdNR2VNRlJNcFYxQXNIMDhydENrQm9vekVEODZSVXhJTzZiOEY1LWNacFd0MFpkZHkyZ3pQbmRUWUV4YXA4Q2d2bVU?oc=5"
+   "t": "Bitcoin: hasta dónde puede caer y cómo invertir ahora",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-hasta-donde-puede-caer-y-como-invertir-ahora-3965361"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Ibex director John William Jones sells $648,536 in common stock By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWXZUZ3NUb3BCb0xaOHFyUHQ3OTUteGM4b2p3VUdqUDVJYjZ0V2pneDFiZHBQSDlPS2EySndhMUhLdUlGRWxnSjVreXZrYlFCZ3lSb3VGVHpvZHlKYm9fLXNqUUstbFpLSlIzRVBocUNkN2ZWMjF2ajFMNE03dTFxcDVPSEx4X3Ita0JoNmg5SGUtMmxmTkEwSjdEQjNVQTFmSU1lNWY3S1ItUnU3cl9IaGh6RUY5SFZTVkpJNF95cw?oc=5"
+   "o": "DiarioBitcoin",
+   "t": "Apple suspende a desarrolladores que dejaron Rusia por sus aplicaciones cripto",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZWlPRnQ2SEJWTUcyU0VTeWxNV2VYYXRfME1EdFNxQU8xSERNNWVoRTVWM2dqNnhpQVhsa2w4X1pPNzZZaUN3eHdnbFRrTkpISHF4Sk1IYWJFNjZHb3BSbEhGZzlhRk1qLWlLYzlMaS16dzMwTHg3R3VaN2xGc2t5YUlvNWVzUjlOYXlGTDk4aTBuTkFhSGtvUVZ0S1FnS204VC12WVBYTDVZcjZYMUhTNnlaT2xRQ3U0WENBQQ?oc=5"
   },
   {
-   "o": "El Confidencial",
-   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex apunta a leves caídas tras otra dosis de incertidumbre con la IA",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRENPM1hBOHhId1dZZUFmTGxJLVlPbTRYRnN6ZG1lWnRBSkpxWU0wbjk5eTZINS0wQThHb0NJZVJCNTRodWZsVmR0RURfcG5pd2NVN29TRURDaGxRanFMQ2x5bWJ4aFZJUWZWZXg1akJycnZzOWZjcVozY0pjSlZHdzhJaWFQSmIzcjhxMDNnTWlQWWtD?oc=5"
+   "o": "BigGo Finance",
+   "t": "Bitcoin Slips to $45,000 Range as AI Regulation Talk, Anthropic Stock Jitters Weigh on Prices",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83TzRRd1J5OGhiSEtNUktTd1I4cnZNRDdUZ0h0TkpyS250Z1NTUDItS3lRdklKQ0VoeUVjUU52SVMwWFhpNldoS3p5OGUtcFRRMHJvNnV6VWRIVkx3elhPV1BFaUlmaUg2N21RRWtaem5zSFVGdEE?oc=5"
+  },
+  {
+   "o": "FOREX.com",
+   "t": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObzFwMFBNMWdDbldBS1pZOWh6azMwMC1SdTdGaVgxeWZQOGRGZWNMS0d4cFBicVAza2N5M0hST0NIQ3dpZ1EtcXlXNTZEUFRHTlZVTzZuOXpiMVZyOWRSc3BHcEp5d2EwSDVDVUV0QWJpbTNDRmZta1ZsanJWOGNka3dwRXlxT0RESjFZZzJ4TkZOYS1SU0QwRm9hMEt3TEU1ZFE?oc=5"
+  },
+  {
+   "o": "FOREX.com",
+   "t": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa09wLTBxVkJtamItTlIwb2hTVE5JS3lSMi03dWR5S2l4MERRdUQ5dU5JVTlxd0k3RlFvYkxPcjlsUDFkVG9KTVlxTVRTa29TQU5NMmx3Z3NVSnY2UHB1UTV4MGEwTXFpRmh2ZU0yNUlSMXQzXzNVWG5kVXk1STVSS3NyZ3lfb2lyS0Z3TXlvaU5Zd2JSUzFPRmdYZnFPUjVHcG80Wk53?oc=5"
+  },
+  {
+   "o": "Structured Retail Products",
+   "t": "Volatility Shares launches six leveraged ETFs, debuts Bitcoin and Ether funds",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObjUwb0xlNGl6TVZVRTVSV0FENW1WOXlpbEpvQUFiWm5BaEhmZEZrMjhLTThhbWdHZk9md3JaUDdyS1hYeG0tNEFFalZZbW4wLUx1cm9lYURxdGRNMDRHWVZpM2szamNQNG1aMEZnU2dtejNPd2V3cmltOXM2SkJrb25HUjRHQzdUQ2tqazRMWlBBRWZMTnVlSzl0WkhlRXlIeTl1dkZDbHgzYV9MRWpPVWFxODJmdGhuSmhGTzBGWnoyQ2Z2RG10dkVqOWw?oc=5"
+  },
+  {
+   "o": "TradingView",
+   "t": "Key facts: Strategy lifts cap to $5 billion; sells shares for STRC and Bitcoin; buys STRC",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQWmNaSWRzSmZQcUFMSEhsYjV3VmFqUXZjRkNIcDZaT0hPb3lKQVM3akozVl9lVWMxVlAzOUdKZEN4NkpWRUF4RE1MX09wdV9TSzBUVTV5MWRxc0hrNVpKX0FqclRUZ2hsUjVVcldnVjFtTlczQ0dnU1d6T0VZb01vMkthY05TSzZRVWtfVG9iQ3VoOWxUQVNmUUdaZ2lfSzM5NkRWY082TjFpbmtmSjd3SGg2VEwzWnhTZ2FoQTNOQWloS21hMzhqaWNqcFRWZ2plaU9JVlVkeFJGOXYyZFMxbQ?oc=5"
+  },
+  {
+   "o": "TradingView",
+   "t": "Bitcoin cae por debajo de los 45.000 dólares mientras la ola de ventas tecnológicas se extiende a Asia",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CR2dBd1lfc1Z4bTUxb1NXVDVnSmIyeGFiWjJ1Z0VUYjN5WkFtemFyV21jalQ3V1daYTBOd1U2bTFkdWRaeVdBSzRoczBNOG1oS1pGWno2ZHJZNlh6emZZekFOSzRRNUVER3Z1X3Y0bw?oc=5"
+  },
+  {
+   "o": "Altcoin Buzz",
+   "t": "Bitcoin Faces Two 08:30 Prints After the Fed's 12-0 Hike",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNejRCQlZLcTR6VjI0b1ZkSmpqU3dJcmpSRk84WnIxZ0ZCQmppb01SZmxlck5vSVpMczZQNzRHc0xiT1lEV29TSG1IVFl6TWoza1QtbnlnVGVzZWMyZC01X2JiQldVWVY1dVBnVmxpQVYzY3RrQ2o4Rk9INGJCVWpYT0NKcXZZZGozZlVR?oc=5"
   },
   {
    "o": "Merca2.es",
-   "t": "El Ibex 35 defiende los 19.000 puntos tras ceder un 0,13% y el rally de Navidad peligra",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTWNNUkJoNER1dVVuWWlGVDBLbVVzMktaOWt1Vnk0UnppMzRObDV3SmJDbXA4RC1oZGJhSmdDOVAxM3ZGbDBsQTlLaWFWUnJKcGVBb0N0U0xQelJxQzZMR0FqNlFoVDAxSURDak1TNE1QT2xVanlaZGlRTXo0clJBU3JR?oc=5"
-  },
-  {
-   "o": "Merca2.es",
-   "t": "Cinco valores del Ibex 35 lideran la rentabilidad por dividendo para reforzar carteras en 2027",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOU5tUUxuQklDZWpOWVo3bkdwWG5id3pJWkt1NHIyekNMUFdpR0ROSzlHNGtySHBZZGY0bUUzMWp2TnRmek1fajZlX3BSMWQ1cl9NRlk2RS04SUJ2dVBiLUlfQ3QyeGN3UDFzV2NqSVMyVmNOTUVJUXM2c0pUa24tc1p1dnU?oc=5"
-  },
-  {
-   "o": "Investing.com Canada",
-   "t": "Ibex director John William Jones sells $648,536 in common stock By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ1F3dURhM0o2NEl1Z2JERFBqdEFrSHE2V2UybTRuR0J1Ylh0NV9LSXQxQ1RqZU5WYm9Ccl83LWlMMEdkbHJIeENOdThybDRFaEpfZVJ5VXd1SDRGTU5sMFhzXzdnOWZrV3dzSkxWTkhaSFZwTW9JdndjQVdMSEtTM0gtY1lJUWxadVFLWHhEM3B0RGdBRlpRUDhTVWNhOEtIWGN4WVB3azNnTUZtTXRtNGVlYm90QWdVbW0zM2JwZw?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Ibex director John William Jones sells $648,536 in common stock",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbkRMMjZQN3F2Y1EyQkNGaDVIZU1jVmhYRFoxVnQ3eG5oRVd2VEtnNVZScFQ4SkFoa3RZVE5CTDk3R3FSaENCNm83SlRlLWFvTmRaTGVjY0s0cXpGdXVtMmpwMy1fdmlXMHE0T1hSXy10US0yUTNNel9CVDdRWkpOM0pWTDVsbXZVd2FSNTFyOW8xeVRqc0EyLWZ1NUl4dkROOVlidEYyc2ZuY1NGLWJZYzVTc3BJZTBldmlNQmtEdjRpSGtW?oc=5"
-  },
-  {
-   "o": "Expansión",
-   "t": "Ibex 35 hoy, la Bolsa en Directo | El Ibex vuelve a poner en riesgo los 19.000 puntos",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV3Z4SFFRQmNKcU9ScG0wODFPVEdCUmp3UUdpYUxfQmx6T2F6dG5VbmlsUWRrM3dETlE1RHkwS21LVVRvNzhGdkpqSzJycFJscDJQSEExaFpvem9TeGZReVU3VGJFdENJZXVjWVllTENsU1BvTm1Ralk2ZmlXSTJGTmNrRjFMY19HNUhF0gGLAUFVX3lxTE0tVXlhc25xVTh5SzdYb2h1Y3JxUXlwXzVtYk9wbjloRzUyMjBnVllvb1VIbnl1ZU4zQ0pSOFhlSndpTWZMaGtIbjFTTXJjeGhaNzFpLTNyUGZxSzA0TU9MeUc4Y1JkeURlVzRDdC1UMURDNUE0Nm1NWnN0c05yNGUydWVBTUlmMkQxcUU?oc=5"
-  },
-  {
-   "o": "Estrategias de Inversión",
-   "t": "El Ibex 35 pone en peligro los 19.000 puntos con las caídas de Acciona e Indra",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTUJDRlUyUUNQWGl4NW5DUlJORG4ydTBUMnhDVDFlekRYV2FCSDhCMHlCZXpSWm1DQmJoSTFJMThHbk5TXzBmcVZqei1vRmNDdW9oQm5ybi1lMHR3MW5ldWRQS0pUNE9iUmVCUHlJY0prMFRWeG11QVZxdnZ4MnlmV1NlWDRBbW5VeXJtdXl5T2U1N0czdXJnU0dPQWRxQ0Y1X1FDc2FYTjM5b1RRRGRMbGpxdEdVYjlsUzBJWDVCVGlDdlExRC1J0gGgAUFVX3lxTFAxeGMwOEMzc2xQOWMtUjl3NWM4RkxFWmloZEkya2kxemFkMUZTRU1VcnlVc0ljNF9iQWpwdlZhbjc2cHFONHlIWWFjWGw3akJocGZNTVh2dDBycWNEVzZIRjNhdDJMSXlVQnhybzlXMGdrYllleFczdUN5SjNDLXB2bVVjVHhHVXhvRkp6bExaVzZtd2dqa1hpUk5zemxhQUI?oc=5"
-  },
-  {
-   "o": "MarketScreener España",
-   "t": "El IBEX 35 encara otra sesión a la baja en un mercado dominado por la cautela",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQWp1VFhVdjdUM09VUmlwd1NnRmJVS3lWTkM0V19YTHg2RXhTV2RLNmgxTmNlYW8yUTZobFczdDFjMmJjZFFhU2FYb0NYVGM3UHdobEF5d2k1aTVoSlI2bHJVS3dIMlJ3Uk1HVVVpaE5Za2FFWGZDekR5cGxJQjhjNjdqRkdlNTRWQl9Ia1lWZm1fLW5qbGx5Qjd2bEFBUTZ0M203SnFtc0VVYjRSU1VUazl1UTdxZGlST0RQZ3VDd1lqQWc0UUxkZHpqN0JxQQ?oc=5"
-  },
-  {
-   "o": "Europa Press",
-   "t": "El Ibex 35 abre con una bajada del 0,1% pero mantiene los 19.000 puntos, con el crudo al alza",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ2NULU9nUmQ3emJIUm5vYk01OURnMGs5R0xVS2I0a19YelBXRElNbVlYWmh1YkM1dHVoWXk3bVduRHZaZGo3UkNaUE44dlp6UVk3a1RVVXpSdVRNYTFYbWZjNE9LYnZQVTR6NWw3Z1Rncm5xTk9yaHFmckszakpyU2VpSVZWR1NNZ2lkLU5JRlBEcm5ZZGJ4OXdyWUlmd3V5RWUyMHZGU3UzVkxkMU9Hb0czWEdoVTNhY3JzMk4zcEp1d293RmZYd0piNA?oc=5"
+   "t": "Strategy (MSTR) cierra en mínimos de 52 semanas: las acciones bitcoin se hunden con BTC hacia 45.000 dólares",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRHBvQzdza1AtSGI3NzFPaEdFXzRJM0FuN0RnelBDenNXV19hdC1lVkNTVlU0eDF4aTRDbXJhTTl4MVJNeTlZdGs2VlF3SjRXcmtTREpuYmdibmFwdlNtYi1fR0xZbzZubFI2RGNsbFY4QllSaUl3WXFaNC11Nnl0eHdCS3B2RmM?oc=5"
   }
  ],
  "en_espanol": [
-  "Bolsa e Ibex 35 hoy, en directo | El Ibex apunta a leves caídas tras otra dosis de incertidumbre con la IA",
-  "Director de Ibex John William Jones vende 648.536 dólares en acciones",
-  "El Ibex 35 defiende los 19.000 puntos tras ceder un 0,13% y el rally de Navidad peligra",
-  "Cinco valores del Ibex 35 lideran la rentabilidad por dividendo para reforzar carteras en 2027",
-  "Ibex 35 hoy, la Bolsa en Directo | El Ibex vuelve a poner en riesgo los 19.000 puntos"
+  "Bitcoin cae más de un 4% y vuelve a situarse por debajo de los 46.000 dólares",
+  "Bitcoin: hasta dónde puede caer y cómo invertir ahora",
+  "Bitcoin cae por debajo de los 45.000 dólares mientras la ola de ventas tecnológicas se extiende a Asia",
+  "Strategy (MSTR) cierra en mínimos de 52 semanas: las acciones bitcoin se hunden con BTC hacia 45.000 dólares"
  ],
  "investing": [
   {
-   "t": "Director de Ibex John William Jones vende 648.536 dólares en acciones",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMUxxeFNQblp0MzhPb3djeTVRaUNYSExLSlFZR3I1TU55cXM4T0dmZ05DM0NVYjBoSFdNc003YmJmbXVnc3FTS3BqUnk0ekFfZHEwdl9LXzlCcW9UTGJPbUNnSEVUTVpVWTM2NVROZnhpZjlMNkVuUXNsRURydnV0OHRzc0RzVXlxSjdNR2VNRlJNcFYxQXNIMDhydENrQm9vekVEODZSVXhJTzZiOEY1LWNacFd0MFpkZHkyZ3pQbmRUWUV4YXA4Q2d2bVU?oc=5"
+   "t": "Bitcoin cae más de un 4% y vuelve a situarse por debajo de los 46.000 dólares",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-frena-en-los-47000-dolares-por-tipos-de-interes-e-incertidumbre-3963564"
   }
  ]
 }
