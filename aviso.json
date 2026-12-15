@@ -1,86 +1,68 @@
 {
- "ts": "2026-12-15T07:45:34+01:00",
+ "ts": "2026-12-15T09:16:51+01:00",
  "fichas": [
-  "nvidia",
-  "china"
+  "inflacion",
+  "espana"
  ],
- "medios": 74,
+ "medios": 7,
  "normal": 0,
  "red": "investing",
- "titular": "Nvidia suspende envíos a China: ¿qué esperar de la acción?",
+ "titular": "La inflación armonizada de España cae al 4,1% en noviembre",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZndsY0JkeXB3ZnRQQWh5NWFSVEV4ZU5qYW04WmFUOVhkb0duZXlvWlo1MlItT19XWGhaRFlDbEhSQkRXcU5kM0RqZ1JzOE5zbGxwdGZhZDFuMy0wVFI1ODEtNDE0QW5nemg2d0FQMDhJTnk4eEpOWUJlY24tY3V2RE1jNkdzcXdkRDhRekQ4anRDd0xjYWd3cDlqYU1RWjZ4eXRFaDBobzdEcVQxNEtWaA?oc=5",
+ "link": "https://es.investing.com/news/economic-indicators/la-inflacion-armonizada-de-espana-cae-al-41-en-noviembre-93CH-3965283",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Nvidia suspende envíos a China: ¿qué esperar de la acción?",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZndsY0JkeXB3ZnRQQWh5NWFSVEV4ZU5qYW04WmFUOVhkb0duZXlvWlo1MlItT19XWGhaRFlDbEhSQkRXcU5kM0RqZ1JzOE5zbGxwdGZhZDFuMy0wVFI1ODEtNDE0QW5nemg2d0FQMDhJTnk4eEpOWUJlY24tY3V2RE1jNkdzcXdkRDhRekQ4anRDd0xjYWd3cDlqYU1RWjZ4eXRFaDBobzdEcVQxNEtWaA?oc=5"
+   "t": "La inflación armonizada de España cae al 4,1% en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-armonizada-de-espana-cae-al-41-en-noviembre-93CH-3965283"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Nvidia suspende envíos a China de chips de IA que cumplen con las normas de EEUU",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbGw3WmJrNWpVeGFtM2JfSmZjZ3dtd0xxVTdqTFN0MEhIT1VVcnJQYVF1MXBTTll3N2hXYjczdHhRSjhiWTAzcm1EYU5fSDcyVzM4QjBsTlc4V0JYcWJMZEl2UXFUUXhzTzRfaGNtSGxPYTNvdzl6cXBiMHhfc2ZNN2s0VkdGSnpQVmwxWFczdHZaRTh6NzZlWHU4VEVaYlUtZ1ZFbGZTaTgyMk16MEN0STZRU0hzcWdDRzdtSkJlMTBSWHJOM21BVk5BQkg0dktyZEE?oc=5"
+   "o": "The Peninsula Qatar",
+   "t": "Fed’s Kashkari says officials will work to bring down inflation",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVHptbk1ZenVIUnNGSHRaQmdpbExWQkJ3dUYtdmxHa0VWUGhBSlhGMjlOc3dhQlhadTRETHU0b2hHc2tRWjdhbTBGYjZ6N0Zubi01TURkZ3VXRUx2aTBHdUxNMU9BWmJJUk40c1AzZUx0eG5MQmlEOXlMeEFyWU5Rc0JNRV9tQzZxX3ppRlVlNEpEV0lXSDFtYkpuQWoyV3hEa3pwcTlFaUYxaXhwWldibA?oc=5"
   },
   {
-   "o": "UA.NEWS",
-   "t": "Nvidia suspends AI chip shipments to China, sources say — Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGRFVWxraDU3cUhvb0w2WWdGU0RNVVR4cVdfSzBNUl9Mb1N3MWJNWUJwU2gyd1Q5bVRNVk9Lemp1VHE5RWk0VDMzX0t1UEoyNW9ubW8xMWdrSnVIeTdpUFZIbmp6aThrSktESTdmRG9SMUdFSV9Ua24xbTY1Qmg2enBLenJlaXBLOWhWQmJBLWNKNV8xWjFLXzc4SzVDUllQQkhmZ3d3d3RRb3NnQU9QQzA5NURaQktuNlE?oc=5"
+   "o": "El Periódico Extremadura",
+   "t": "La inflación en España se mantiene en el 4% por cuarto mes consecutivo, pese a la bajada de los carburantes",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcDhjT0M4TVpnTEkycERCTVR3dGlDT2xwcjhpdXhYblRzLWpVRk52VHp6d0tfMWFqdy1BY0FqVmpyczAzdGtBYncwNUx4WDJneDlwSDV5aFJCcUJHaDBfTXJWdEdlT3Buelp2MHVVWUh3UGh4SlFRZWRCeVJ1LXRVajNqZnE0dEtkdWY2aTF1dkpVc3hZMWU3REpLZWxlZnVmM0lKMzdIZ1pCdFBr0gGyAUFVX3lxTE10VTV4LWhqVUNERG9aTkdsUG0xYkkxM2dWclB6QlNWdDZFMGdIc015emdGSlZLelNXQWg3ZGdIM0loNE9HcURyRXRnZG1oUjV4V250NlQ4TUhrVENHY3BlYzN2UFliZ1lfN2tjMjY3LWdLY2dXUmpqZUFiaTAta3V0djhIQXU4RkNVU1h4cDBfeDRxcUdxbzMyc2h2a25Fbi1RUHgxaktkTlpCbXdheUJIT1E?oc=5"
   },
   {
-   "o": "联合早报",
-   "t": "DeepSeek upgrades its most advanced model using Nvidia and Huawei chips",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcnhiWW9USW9uVHFOUWVibnk2d3lIYjhjZkMwY0Y3MFUxMXJ6b3hMV2t3TDQ5dW9VaFJKRk5DVXpIWm95NllRdTduSG5uU3BQdmppS0Z1akRFb1FmN1pObW9sMzlJSkoyZ29DdTc4eF9wVFBhb3FHbHZQM0gwQ2NWRU1ScWFudTYtTHQ3NVFLQS1HWTZHVHNlNm5mdDJDMG5fZk1Scy01OUxPTktaZEZ4dA?oc=5"
+   "o": "Europa Press",
+   "t": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
+   "link": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-decima-mas-esperado-noviembre-gasolinas-20261215090042.html"
   },
   {
-   "o": "联合早报",
-   "t": "Nvidia chips reaching China: Five key questions facing Howard Lutnick",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRE91dnV6NUp3dlNJd0lEZktDZ18zNzRzUDdyMm9qTE8yR3RlaFUwaXJmdUJ4dE9ZVi1oVDhMXzVZWTJTVkVWSzhhTmFLZlN1Y19JcHZsRGF2c0tpTExYeHN2d0lhc19kV25xQUZobVRuTUtnZ0JSNzhuYldxODIxZ0p1RU5hM3haT1ZiQjdrTjAwd1hxMUFHYjdrdmdpM0VoZVQtSG9KNkwtV3pLSExHOTRTRGFjZF9LaWZYZ1FKUWNIOUpOM0Zkc3h1YmtGY1YtX1lndmVnSQ?oc=5"
+   "o": "Cinco Días",
+   "t": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+   "link": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html"
   },
   {
-   "o": "Yahoo",
-   "t": "Nvidia suspende envíos a China de chips de IA que cumplen con las normas de EEUU",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHdrRXVveUp0TG5zQlpkSGZSZWl5M1QxQnJmbEtWUThnd0ZSNEllTGptMktSdWJXSUtfdHB4bnd3LUdPa2dFUEE3LWZodkdNUnVmbF9helVreDVGOXlYalJxLVIwUHpsSm9ZdUlWcmlobjlFQnRqN3Q4TjFWWGZtRzQwVzk1bkhLWWtYY0s1RkZvU2o1YmUw?oc=5"
+   "o": "FXStreet",
+   "t": "Forex Today: US Dollar extends rally to 21-month high ahead of producer inflation data",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaWhMLWVGTGFEU09zUlAySjYzUkpiSHpEY2dVLXVRRHN6Y18xVjVRZFdHZU9XU1hEOU1EQXREX3pybWh0Zk1ON0F3WVVEc0I5TVExTVMxUG5XVDFLempZcVlJS1FpNnYwc1RhSDNQNDhvRV9aMFl1MW4zbHpnNUZIUHBMOXI1aWJEcWZXaFlvajBPNl9NYV8yNE1rUDVxZXZhek9CRTNLNUpmeEtiSWZlWmNUc3VzV1Jub2VQV2Y1WjM1dzl4bUNN?oc=5"
   },
   {
-   "o": "富途牛牛",
-   "t": "NVIDIA significantly extends payment terms: Amazon receives a 364-day payment period for AI chips, while Meta gets 90 days.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZjhiVXROTUh0MkxVOUl4U1BMWUVXVEZQSVM4aVpxOWQ4enJGMjM0dTdXUEEtMkpSSnJwaXFlS0R6VUNRZDJzbWVnOWhZVzhJeGFxRVQtcEZiMjNQbGJaUklheWlhUy05SVNEQTlMUUJkdzVoVjh5TjRuRF94aldiUEluS1lubnVoZGVwaWZNMEJOd3N2S1BIbjUzbDcyX2x2T0tSM1ZmZkdEeFdoVVZYeA?oc=5"
+   "o": "Investing.com España",
+   "t": "Las expectativas de inflación del cuarto trimestre en Sudáfrica suben por los costes energéticos",
+   "link": "https://es.investing.com/news/economic-indicators/las-expectativas-de-inflacion-del-cuarto-trimestre-en-sudafrica-suben-por-los-costes-energeticos-93CH-3965230"
   },
   {
-   "o": "Business Insider",
-   "t": "How to Pronounce Nvidia, According to Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXdjRUhTZ0VLSnNoRndCLVRpaGlXMWZwQnN6blRjTldsejV6eEM3Si04THlDTEZ5dFZvN3VGWWpBeGxYUDk4clY1WTh3Rk1vc3dsVFVCX0paVUtUNlQzc1NXLTdzYllTS2ZyYzRXRGdLNGpiMkI5cnlIdnNhRUFYUGtB?oc=5"
-  },
-  {
-   "o": "Latest news from Azerbaijan",
-   "t": "Nvidia suspends shipments of US-compliant AI chips to China",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVUdkYTFteENLcHJYdTBGazVQck5BcGFVeTBnaTJTTzVzV2EtdWNWYWRvdllyRElJN1RxVkJXZlVvbThDT25Xak05TW05OXFaOWQxekw5a0Z1blNqeTBBVEVMMVRvY3M3SkFLSXBybFdQcGRrM3BmQlpJWWNPSXJNZ18zaTRpeEk?oc=5"
-  },
-  {
-   "o": "The Standard (HK)",
-   "t": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRmlRZFV1NDNmWkc2WmV5UXNwdG5qQzJnaWNybHJRR0hCMUVhNTlFeVpOMzhqTDF6US0xT1F0U2JhNjNqYlgyemhsZ0VEak5iYkt3SC1xczhFLUhKazF3RzhpQWotSVMya1RxMEZxd1VjQ1cxU3JWcS1ubjB0YzVxRnliUm9NMlVGbkVOQmI2R0VOZnJzQU1yM2FEWFEzdEJEYlJCVDJYQ3paa2JOMVRZcHB6NEVJcjlRWkEyMHhOUFF0OUFacDlXNU5HZ1lCamE3WXpxb2Zjem5IQQ?oc=5"
-  },
-  {
-   "o": "GuruFocus",
-   "t": "Nvidia (NVDA) Offers Amazon Up to One-Year Payment Terms on AI Chips",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3E2eEcyWmVTbEtIYWF5ck1SSENoM0NESnJlS2FtQkVKQTJpdGlBNGhBUmZpRmx6Y0dRN0J4azNXVDR2OF9fXzkxeU1tX1lvZlg3NHdLR2FqLXQwdWg4SGo5dUlPMlA3bThTUTNDSnh5ZEdMUFNsT1ZUeHlROVdvQkJqc1VYamIxbl95bUNYcHRBdnUyUTZQMkJkc2lMV0p3cnRpTnkwZw?oc=5"
-  },
-  {
-   "o": "Yahoo Finance",
-   "t": "Nvidia offers Amazon one-year payment window for AI chips, FT reports",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2FYcDhUU1ZqWTY0T0VZQ2pGWjNVQzh2c0IzM0k0QlZEUE5JbXJLVXZGM09zSHpnX1hlZDRMVzJqd0dzUzFqOGJfR2UxWmlDTmRtM3VDNk5EUFJZRnM5RXFiQXItZmlIZjMxZG85LXZ2WXc2OUVRY0NaN0hkTnRPYXYza1FmT3E1R3d4TmJQSDZKSWpHX3NIbG1FNWI?oc=5"
+   "o": "CNBC",
+   "t": "Treasury yields steady as traders brace for wholesale inflation data",
+   "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html"
   }
  ],
  "en_espanol": [
-  "Nvidia suspende envíos a China: ¿qué esperar de la acción?",
-  "Nvidia suspende envíos a China de chips de IA que cumplen con las normas de EEUU",
-  "Nvidia suspende envíos a China de chips de IA que cumplen con las normas de EEUU"
+  "La inflación armonizada de España cae al 4,1% en noviembre",
+  "La inflación en España se mantiene en el 4% por cuarto mes consecutivo, pese a la bajada de los carburantes",
+  "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
+  "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+  "Las expectativas de inflación del cuarto trimestre en Sudáfrica suben por los costes energéticos"
  ],
  "investing": [
   {
-   "t": "Nvidia suspende envíos a China: ¿qué esperar de la acción?",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZndsY0JkeXB3ZnRQQWh5NWFSVEV4ZU5qYW04WmFUOVhkb0duZXlvWlo1MlItT19XWGhaRFlDbEhSQkRXcU5kM0RqZ1JzOE5zbGxwdGZhZDFuMy0wVFI1ODEtNDE0QW5nemg2d0FQMDhJTnk4eEpOWUJlY24tY3V2RE1jNkdzcXdkRDhRekQ4anRDd0xjYWd3cDlqYU1RWjZ4eXRFaDBobzdEcVQxNEtWaA?oc=5"
+   "t": "La inflación armonizada de España cae al 4,1% en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-armonizada-de-espana-cae-al-41-en-noviembre-93CH-3965283"
   }
  ]
 }
