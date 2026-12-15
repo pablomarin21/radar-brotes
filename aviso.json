@@ -1,22 +1,25 @@
 {
- "ts": "2026-12-15T13:51:46+01:00",
+ "ts": "2026-12-15T14:47:57+01:00",
  "fichas": [
-  "wallstreet",
-  "investingpro",
-  "global",
-  "valor"
+  "pfizer",
+  "elranatamab"
  ],
- "medios": 31,
+ "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "S&P Global logra un rendimiento del 67% tras la señal de Valor Justo de InvestingPro",
+ "titular": "Elranatamab de Pfizer reduce el riesgo de progresión del mieloma en un 59%",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/investment-ideas/sp-global-logra-un-rendimiento-del-67-tras-la-senal-de-valor-justo-de-investingpro-93CH-3965837",
+ "link": "https://es.investing.com/news/company-news/elranatamab-de-pfizer-reduce-el-riesgo-de-progresion-del-mieloma-en-un-59-93CH-3965956",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "S&P Global logra un rendimiento del 67% tras la señal de Valor Justo de InvestingPro",
-   "link": "https://es.investing.com/news/investment-ideas/sp-global-logra-un-rendimiento-del-67-tras-la-senal-de-valor-justo-de-investingpro-93CH-3965837"
+   "t": "Elranatamab de Pfizer reduce el riesgo de progresión del mieloma en un 59%",
+   "link": "https://es.investing.com/news/company-news/elranatamab-de-pfizer-reduce-el-riesgo-de-progresion-del-mieloma-en-un-59-93CH-3965956"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Pfizer ejerce su segunda opción de campo en el acuerdo Matrix-M con Novavax",
+   "link": "https://es.investing.com/news/company-news/pfizer-ejerce-su-segunda-opcion-de-campo-en-el-acuerdo-matrixm-con-novavax-93CH-3965867"
   },
   {
    "o": "CNBC",
@@ -24,63 +27,62 @@
    "link": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html"
   },
   {
-   "o": "Barron's",
-   "t": "Micron Stock’s New Resilience Defies Memory Warning",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MMk1KcGpXZHRDYUlUUERtb3huRERvMy1wMk9xbkpwdnhYZDlDT2xNWFdaM2dDbzY3M0tEVUFxRHBWLS1mazJSODlUcTNHNGlyQXUtdEhUNmR6Mk9JQW4wLWs5Z2pPYWljS2d1M21nbjJOX213Sm1Qc2E4OXN2dw?oc=5"
-  },
-  {
-   "o": "Barron's",
-   "t": "The Stock Market Passed the Oracle Test. Anthropic Is Next.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdy04X2RzSGx5M0g2Z3N6ZFhlX3ZUTUUwV1hDa1ZLb3dvbk8zeTYxY3pBTGxRX29PZW5SRDhzb3V0MVNjTDJ3NzZidWVLZkNodk1ZTlRpRDEwUEF4Vnh1U2NvempQeURiV0ctbUVaTHdLWEZIRHNqQkM3MmFiaUhKdg?oc=5"
-  },
-  {
    "o": "Benzinga",
-   "t": "Why Is Relay Therapeutics Stock Trading Higher Today? - Relay Therapeutics (NASDAQ:RLAY)",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPak5abFpPM0R5a2ZQZ3h3UUJjelplaGZiNUhxWjdtel81UldSLXZLUGVTMG1aeFJNMHBiQldLX3VsaDFqSWowRTEtWkdUZlhqQ0hWM1hrZ0FPSmo4b1FORXlWR1NUcXBkUkFuUk9yZ0JQRkFmNGpocEFUdVpVd2kzMXFGV0M3MWVIUzZ2RE9Bd2NzcEJiZVFGMzQycWpqdTZPVnRMVEpmbHZoeDU5c3pQZ1NOSm1PUUY4RmJZR0ZpeU9FZmlIbWRMX2xTNnZPeng4OU9hb1l5Ym95SHZheHRaR0pxb2c?oc=5"
-  },
-  {
-   "o": "JournalArta",
-   "t": "S&P 500 Falls 3.16% as Fed Hikes and AI Funding Doubts Grow",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb3BuOVBPRWs1R01RYlI4Z1JPMTdpOHRBVE90aGJ1X0sxS3RlYURCVjBVMzlBTFlIVndEd1luM2o3eFpWV2YxczJrRHJTazNmNzdES2xwcUE2T1pWaDlXdGJkZ3RsNDFLeWkyT0VPMFZ4ZWVSTG9zSzZHcU9oSzRxMW5Rdmg?oc=5"
-  },
-  {
-   "o": "Barchart.com",
-   "t": "Is Raymond James Financial Stock Underperforming the Nasdaq?",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQek1XcHBZVzdCM3dOWjVMYkVUUGRSR3hvM0xWV1cyRlVkOURwajFsdTFjZmc1bUUyNlM4VnJfdHUyZ2RsbGgyc2hvLWdLNU1Mem9aNGVhXzg4QllFNUhsckp5Zjk4dG42ckNRQ0xNTTZmcTZ4dXhTNThEeTd3MHJpN0FTYVFJWWV0YUx1cktvbW94YlE5Sk1UdTROTG42SEtvU0x1ZmZn?oc=5"
-  },
-  {
-   "o": "Benzinga",
-   "t": "Top Wall Street Forecasters Revamp Lennar Expectations Ahead Of Q4 Earnings",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdU14Vnl2UUg4MFZmYlVvN3NqZTVoQ3RsTXJzeW1qbkl1bE1KdzNJQ3BMUDBCVUxSRHJzck9lNmk1c25MSTVFVVQ3aElGTC1RR3BBbmxNZ1NaVnZYb1g4eGwyMjh3c21iWnI0UC0xeXBLbU5aNFZQVDF0Smx5LVJ6R18zSDNqMDBYS1Z1QUpRYTBRUVk5WGMzNExaaWljc0trR1NaMGV5SkVMenFCazgxZ256RGRiclpJcGZnVXptb0RXLXRoVlVuYjI2bERxUVJTN2pDd1I4M0pZM3JxcDNEbi1zSDhxZWs?oc=5"
-  },
-  {
-   "o": "Seeking Alpha",
-   "t": "Micron's Stock May Be Heading For Another Post-Earnings Plunge (NASDAQ:MU)",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTVKcVNGcHE0UDF5WFpNRzdGZFlpY0oyaXNfRzlWazdFQTVLR3V0TTB0SXJwVkZ1cUU1bFgzZTBlMktUc1B6X3FVS1NBRlBKX19tNkhUZFIxSzVLd1NZekJoRGcxa0JUcm5KUG5kWk1US01rVG4tc2c2ZG4xVkJTeEViaGMyeVgwckhYMjlJUTJ2T3pXcll1ek1hVEh1SkhWS2JEUQ?oc=5"
-  },
-  {
-   "o": "The Motley Fool",
-   "t": "Meet Under-the-Radar Biotech Stock That Has More Than Doubled the S&P 500's Return in 2026",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUh6dzN2OE5URlV6cEFva3FyZFd4UW9XbUpQT01DbVZWNWFZazYtczhiMm5fVkx2bEs3S1NXREJPYXdYZlF2a2RGLU1iSzRLZXIyRVhzZWxKSm0xUDA4MndORTBLYm9yVjlGNGxhb25nZndzaVNwcnNVN2t3WmZUWFJxczZ3ckxybkZVeDQwWnFhMUdrUHNxY0pSOFdEZG1fLXVaSjdYb1RVWHJYOHN4YXBJUllndi1xdmc?oc=5"
+   "t": "Pfizer Braces for $5 Billion Patent Cliff As 2027 Earnings Set to Shrink",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON2F4U1d5ekRZYS0yMmNaTGFYdWljX2pTRGJlVS12dWN6dWw3dWRBSWkwaFBsV0N0d1FpNGpKUEdUbVNTNGVrbU5EcHgxakE2eUo3VUtTem5nUU1EOXlMc3NFMFNQNmMxY2kwSGI2VzNjSUpTRjFOanQwbEczSUFTSk9fUnpzMFF3WUlybUxib0MyUmFBN2c3cDVsT0ZJc21wWElnLUY4ZVUxMVBETTBKTkZaZVZ4UXN2TGJXaEJwekFmbFJjUnhZ?oc=5"
   },
   {
    "o": "CNBC",
-   "t": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-   "link": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html"
+   "t": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html"
   },
   {
    "o": "CNBC",
-   "t": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zeDZFRXRuWXgzakZQczBuWjNhbFJVSkphM3p4WW56UzdPckxVOVcyOWxJWWE0bVZJbFE3Wkp6YVhCSUdYUGRvRmw0Y3ItV3pQT1FzSFBYR2g1NGNXU1IyWG96bi1FV1VLcDlraXhqZ1JwSk4tS053UzNhd9IBgAFBVV95cUxPM1d5Q2l4b1lLOG5xdTl2Y0ZqR2VseTRvTENJZF9tZE4yaVhTdUJqN0g2NmJZdi1JWlMxYVJuOU5UQlo4N3kxbTBRalZURGVRVmM1djczQU5HdXh6cXh3MklhVDJmQlhtVXZ2Mk5MbVNmdVQtajBhQ0EzV3NCQVYwcw?oc=5"
+   "t": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VX3g5UDNyS1QyeDB6REtEeG1BRGs5R1FWVlQzU1REWHFJdDkxeXRidmZfZ2J0c2xfQ1dXblQtZmlHZy1FVmZOLUtoeGVRRUhOUHBLX1VoOUdJX2ZQWVR2SjhmUmotNTIwaUFHMU0wYzFCZEtI0gF6QVVfeXFMT2x1TUE0N3RMclJqWmEzckJpNGt0Vjc4YUx6bnM3NmJwb0h3VHYwVERKd2pyYTFPckdOYW5oQW1HVGdRYnlRM3pjTVZSYjFhclVqdjJWV2NVd0ppUEpsaGtmTEdLRU9mWUduREt5SnVXaFdPeVpBNU5nRGc?oc=5"
+  },
+  {
+   "o": "CNBC",
+   "t": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VX3g5UDNyS1QyeDB6REtEeG1BRGs5R1FWVlQzU1REWHFJdDkxeXRidmZfZ2J0c2xfQ1dXblQtZmlHZy1FVmZOLUtoeGVRRUhOUHBLX1VoOUdJX2ZQWVR2SjhmUmotNTIwaUFHMU0wYzFCZEtI?oc=5"
+  },
+  {
+   "o": "TradingView",
+   "t": "Pfizer 2027 earnings outlook trails consensus",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZVdzSVllUE1pcUFmYVZnU2FOYlVJaVk4dFYtNllmTy1HY29BNFlWRHpZTmJQX1RJdnI1dWVvN1d5WGRKbFRRMTI5V3JBUGVmRy1fMmRLWUdnRlljdlhzOHdRbG41Y19rU3hqYlBlazZNTXVKcmc2R0ZvTHNuaURERUhxbC1SM3ZsM3FwQ1lWanJMbFhYS3ZNcS02WHM4VEpCWTR2QjNsdFZUUTd0?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "Pfizer prevé un retroceso de sus resultados en 2027 por la pérdida de exclusividades",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYUFZNWdZU3EySHZXMkJuaG1LanRoX0xFdFVWWjFOcGdmdW1BT0s3T1poOUgzRzVHOEszRjR1VUpscjYxb3dHUXdtLUg3eHpzdEhnQ21nMWhLc0pZcjJydFBycy1tdFA0YWFaYjNraFpIOURVekJTZ3hVblMtX05Dakg2SmF4WWpFS3BmVHJXMnhvV3ZQcS1lei1HRFZnMzUzSHJicmM3b3dIck1rMjVlRG9IdkhaSUh6YUYyRXpnSVhFSE1kSzA3emJvVHBQd3JWakNNUXVINA?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Las previsiones de ingresos de Pfizer para 2027 no alcanzan el consenso",
+   "link": "https://es.investing.com/news/stock-market-news/las-previsiones-de-ingresos-de-pfizer-para-2027-no-alcanzan-el-consenso-93CH-3965680"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Pfizer presenta guía para 2027 y prevé caída de ingresos por vencimiento de patentes",
+   "link": "https://es.investing.com/news/company-news/pfizer-presenta-guia-para-2027-y-preve-caida-de-ingresos-por-vencimiento-de-patentes-93CH-3965674"
+  },
+  {
+   "o": "Yahoo Finance",
+   "t": "Pfizer forecasts 2027 profit below expectations",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONm95U1Y4R3ZyS1I5eDhUVnVPNE5LU2JfU3JXbFA3Unk4cHJReGRjdEE2T2JMZHo2MTM4WmswdlVZTm1PVW10ODM4ai0xXzcwb2JWUXBvZGVUVmhnaUJnRURRZzBNRzZJamtEQk41T1Y0am5ZQnNrQ1MyZHZSTmlYRXdDVVZHVnFZQzFnVU5jOGYwUXkwRzUweDVGbw?oc=5"
   }
  ],
  "en_espanol": [
-  "S&P Global logra un rendimiento del 67% tras la señal de Valor Justo de InvestingPro"
+  "Elranatamab de Pfizer reduce el riesgo de progresión del mieloma en un 59%",
+  "Pfizer ejerce su segunda opción de campo en el acuerdo Matrix-M con Novavax",
+  "Pfizer prevé un retroceso de sus resultados en 2027 por la pérdida de exclusividades",
+  "Las previsiones de ingresos de Pfizer para 2027 no alcanzan el consenso",
+  "Pfizer presenta guía para 2027 y prevé caída de ingresos por vencimiento de patentes"
  ],
  "investing": [
   {
-   "t": "S&P Global logra un rendimiento del 67% tras la señal de Valor Justo de InvestingPro",
-   "link": "https://es.investing.com/news/investment-ideas/sp-global-logra-un-rendimiento-del-67-tras-la-senal-de-valor-justo-de-investingpro-93CH-3965837"
+   "t": "Elranatamab de Pfizer reduce el riesgo de progresión del mieloma en un 59%",
+   "link": "https://es.investing.com/news/company-news/elranatamab-de-pfizer-reduce-el-riesgo-de-progresion-del-mieloma-en-un-59-93CH-3965956"
   }
  ]
 }
