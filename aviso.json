@@ -1,82 +1,86 @@
 {
- "ts": "2026-12-15T13:14:48+01:00",
+ "ts": "2026-12-15T13:51:46+01:00",
  "fichas": [
-  "francia",
-  "meta"
+  "wallstreet",
+  "investingpro",
+  "global",
+  "valor"
  ],
- "medios": 13,
- "normal": 1.3,
- "titular": "Francia multa a Meta con 275 millones por abuso de posición en el mercado publicitario en redes sociales",
- "medio": "Europa Press",
- "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNjN3V3packZNRjVvc1VJQzVua20xaWRNbDJEYVpkS2Uwel90MDA1N3ZqY3h3Y1UyOFZZb3ltV1E3a1JsVHlxNjdoTUJjcXZ2WXMwbU01b2RQSXdqdmE0UlU1Q1NPY1RpQnVsX3RvLUdocWh2VVhKNWctdTRvWTJCazFFTHJ0dVNBUjBjd05hWHU2YjAzdmhJYXZ2SXRGRko1am13UXFoU3VyT1ZiVXBsd3dOTWZPRGQ4V0hjb19nb0xaV0pRMzhnUVlaVlVlQzRSbGR1dmNjR29kWHJTZlE2Zk5DSmhsUFRQeW93Mk1XZw?oc=5",
+ "medios": 31,
+ "normal": 0,
+ "red": "investing",
+ "titular": "S&P Global logra un rendimiento del 67% tras la señal de Valor Justo de InvestingPro",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/investment-ideas/sp-global-logra-un-rendimiento-del-67-tras-la-senal-de-valor-justo-de-investingpro-93CH-3965837",
  "titulares": [
   {
-   "o": "MarketScreener España",
-   "t": "Meta recibe una multa de 275 millones EUR en Francia por abuso de posición dominante",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbV83RzNxWndHMG01SHJLWWg5TnU4MUpIOWUzV2RPc0E4dlp3bzBhS0kyS0tQX1Z5b2xhc1JjNG9PR3FSN1RNaXVQSzNtT2UxOFZSRWZUUUc0VXp0cXNWSHNzQ1dSVDhIRDE2WVMzQWI0ZGpMenJ1bTJQaXlVdC1mTEVkQjNlWjAzcWtjYnctOWV5eEk2Q1VpYjJ6R2s5d3FuRXVweWxaVm9wYkFoU2llOFlta0FOdWJ1N0ZMaDR4Xy1jN2VkQ2QzZ3loU0huZ2ZxU0l2ZUtJaw?oc=5"
+   "o": "Investing.com España",
+   "t": "S&P Global logra un rendimiento del 67% tras la señal de Valor Justo de InvestingPro",
+   "link": "https://es.investing.com/news/investment-ideas/sp-global-logra-un-rendimiento-del-67-tras-la-senal-de-valor-justo-de-investingpro-93CH-3965837"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Meta Platforms, multada con 295,4 millones USD en Francia por abuso de posición dominante en la publicidad digital",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUUVMTEF3TllGUDQ4NjIyVVdINTRrejdNVFdqXy0yTzZmdjJMLWpSZ0lEOWlxcFZWdUgwbFZmYkFFa0I3UGlTUWxaSl9QQVZEVWpuR242NGFISUJ5VXRSelVibEJaclRRbEY0eHVqRFJZUno1ZGhDdURGTVlic2RIbURDRXlnTi1ZNHp5Sm90aVI0eEdvY1M2TGx3M09QSTZDYXFYSTI3U1dHMDIxYmI1ak9GVHdqYmNZNS1SdDgtX2JEZlYxaWZJdE1WYmpNeGpvMmJ2cmtlbTYtT1NNSXFoeTMtTkt5QTlGN1FR?oc=5"
+   "o": "CNBC",
+   "t": "Stocks making the biggest moves premarket: Oracle, Pfizer, Cloudflare & more",
+   "link": "https://www.cnbc.com/2026/12/15/stocks-moving-the-most-today-live-updates.html"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Meta, multada en Francia con 275 millones EUR por abuso de posición dominante en la publicidad digital",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUHhxUFB3MFhZNXZ6a01USkkwWlMtVmlOVDFkMFZPX1NQaE5vSmUxSUI1X0xfOWtMV2x1NzFDbWdYbWwwd1VfMHdmWlNaSjNidlhkaktQemdWRzhZeU1JRUs3djlkdGpKOUdWSWI0QTVUZV93Yko3RGZkUlFjN2RNMTZURUtfQUJsRmlSQVV6cDhaOEI0anBGN2hfclBXZkpCN2Q0U083Mk9NUmNITUlBMHg3YjdZYkIwdWdhRW13eGpuTjhEUG5tYTB0dmdBZWw5MEctUk5XdmFxNlpzWndFVWdxWVdBck9EeGRB?oc=5"
+   "o": "Barron's",
+   "t": "Micron Stock’s New Resilience Defies Memory Warning",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MMk1KcGpXZHRDYUlUUERtb3huRERvMy1wMk9xbkpwdnhYZDlDT2xNWFdaM2dDbzY3M0tEVUFxRHBWLS1mazJSODlUcTNHNGlyQXUtdEhUNmR6Mk9JQW4wLWs5Z2pPYWljS2d1M21nbjJOX213Sm1Qc2E4OXN2dw?oc=5"
   },
   {
-   "o": "SWI swissinfo.ch",
-   "t": "Regulador de la competencia en Francia multa a Meta con 275 millones de euros",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUNudm13aG9lUjEtZ1h0ekRpQTQtSTcwUTJ2THBhTV9mSnI3eU1iWjUtcGpoVnV3WVR4SXUxVkN6bXFWaGJSSEswSEdrd21ualV3RTYyOVpsRWNIUHRBcFJlM3JuMWtORzZVVGVfRWxWdTdidjhpdFdpUVY5Mk1wTHoxVU5CRWhEU3dTN21fLUoySjJmTWswLWJQdmRHeHRHa2xtU1doTU9nczdVSi1BcGpRRXg5Zw?oc=5"
+   "o": "Barron's",
+   "t": "The Stock Market Passed the Oracle Test. Anthropic Is Next.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdy04X2RzSGx5M0g2Z3N6ZFhlX3ZUTUUwV1hDa1ZLb3dvbk8zeTYxY3pBTGxRX29PZW5SRDhzb3V0MVNjTDJ3NzZidWVLZkNodk1ZTlRpRDEwUEF4Vnh1U2NvempQeURiV0ctbUVaTHdLWEZIRHNqQkM3MmFiaUhKdg?oc=5"
   },
   {
-   "o": "Yahoo Finanzas",
-   "t": "Regulador de la competencia en Francia multa a Meta con 275 millones de euros",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1U0VjBxc0w4dXp3eTZrdkJ4M1hnQm5SR3g2OXZOeVEtaDBMWTZ1bFdRN195MjZUcnJFOERnb1ozVWJCelp3aDVuU2w3Z1Z4aHc1NDNaUmVWdFctaFllcTB1c3FndGhIeUN6X0NjcW85V2hPUXNVR2JxRy1jSWM1aTllMFBrQlZyci1RNkJHUjI3bXRPbmxJZU5wd0hldw?oc=5"
+   "o": "Benzinga",
+   "t": "Why Is Relay Therapeutics Stock Trading Higher Today? - Relay Therapeutics (NASDAQ:RLAY)",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPak5abFpPM0R5a2ZQZ3h3UUJjelplaGZiNUhxWjdtel81UldSLXZLUGVTMG1aeFJNMHBiQldLX3VsaDFqSWowRTEtWkdUZlhqQ0hWM1hrZ0FPSmo4b1FORXlWR1NUcXBkUkFuUk9yZ0JQRkFmNGpocEFUdVpVd2kzMXFGV0M3MWVIUzZ2RE9Bd2NzcEJiZVFGMzQycWpqdTZPVnRMVEpmbHZoeDU5c3pQZ1NOSm1PUUY4RmJZR0ZpeU9FZmlIbWRMX2xTNnZPeng4OU9hb1l5Ym95SHZheHRaR0pxb2c?oc=5"
   },
   {
-   "o": "France 24",
-   "t": "Regulador de la competencia en Francia multa a Meta con 275 millones de euros",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMXNXYzBMUm1EMkNqOEd0ZDdkMktsMElHSWRSSUlCTnFBWGVPOF9XYUZjZE9vR3h4N0RuNUJlNm52dmwwXzdyLUc5aHVSRUxHSGtUcHFIX2R4ZUNZNEQxcWhXdW5aNDNWTFo5NEFJLTgxN3RNOXR2WllVOEY2aVg4cENfUWxha2wzMGtURFRVeXQyNUdWNlEyaVBXNEtxVFVUQ0ZzcFNsa0dpQ3kxVFRaQU5sQVVxbkZhcm8xVDFRcjJBRkhQeTdEY2NB?oc=5"
+   "o": "JournalArta",
+   "t": "S&P 500 Falls 3.16% as Fed Hikes and AI Funding Doubts Grow",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb3BuOVBPRWs1R01RYlI4Z1JPMTdpOHRBVE90aGJ1X0sxS3RlYURCVjBVMzlBTFlIVndEd1luM2o3eFpWV2YxczJrRHJTazNmNzdES2xwcUE2T1pWaDlXdGJkZ3RsNDFLeWkyT0VPMFZ4ZWVSTG9zSzZHcU9oSzRxMW5Rdmg?oc=5"
   },
   {
-   "o": "Clarin.com",
-   "t": "Regulador de la competencia en Francia multa a Meta con 275 millones de euros",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN3lQMzN5cWs0V2tvU0ZES0txN0FQZlJhSWYwTTJXZmlFcXBlRFhHTHFPdmlZckFXYmNqZG80SjNuRzZnVGh1SGNDeVNjdHZHbDVkcWF1a1g5cURSS0d2YUdEZmZUQzR6d0h4MVFLRlB2Y0swXzBTOWtWNUFlVGV6YzJONlFTN3BfZ19iRG9MZ0dKbkxaY1Rqb0w0UTBDMnI5VlVBTlJwVUNqMW9OMjNnZXhhVEttcTlNYnNYdHlvLWkyLXNvOFlpMTRfLU9qUQ?oc=5"
+   "o": "Barchart.com",
+   "t": "Is Raymond James Financial Stock Underperforming the Nasdaq?",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQek1XcHBZVzdCM3dOWjVMYkVUUGRSR3hvM0xWV1cyRlVkOURwajFsdTFjZmc1bUUyNlM4VnJfdHUyZ2RsbGgyc2hvLWdLNU1Mem9aNGVhXzg4QllFNUhsckp5Zjk4dG42ckNRQ0xNTTZmcTZ4dXhTNThEeTd3MHJpN0FTYVFJWWV0YUx1cktvbW94YlE5Sk1UdTROTG42SEtvU0x1ZmZn?oc=5"
   },
   {
-   "o": "Negocios.com",
-   "t": "Francia asesta un golpe de 275 millones a Meta por abuso de poder",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQXBaUnFZLUtfbFl3VzdyZ2dhRW5Gc01vcHNxWW40X2hnSjg5dkVxdGNIUzJrNWtVa0tEcFNuZE9QU3JRZXVtNXZfa21OWDRIVUEtNmI4R1JMWkhSOGxST2lobTd0ZURmNUhIdWpObFpPci10THVZUnQ5WVhnRWNaZ2t0bEVrV2dvMVRvYkxyamNpLVp4UlNOQ1pyWW5aQlhsV2p1dlRnbzlpYV9pUWE0?oc=5"
+   "o": "Benzinga",
+   "t": "Top Wall Street Forecasters Revamp Lennar Expectations Ahead Of Q4 Earnings",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdU14Vnl2UUg4MFZmYlVvN3NqZTVoQ3RsTXJzeW1qbkl1bE1KdzNJQ3BMUDBCVUxSRHJzck9lNmk1c25MSTVFVVQ3aElGTC1RR3BBbmxNZ1NaVnZYb1g4eGwyMjh3c21iWnI0UC0xeXBLbU5aNFZQVDF0Smx5LVJ6R18zSDNqMDBYS1Z1QUpRYTBRUVk5WGMzNExaaWljc0trR1NaMGV5SkVMenFCazgxZ256RGRiclpJcGZnVXptb0RXLXRoVlVuYjI2bERxUVJTN2pDd1I4M0pZM3JxcDNEbi1zSDhxZWs?oc=5"
   },
   {
-   "o": "KarloBag.eu",
-   "t": "Tesla FSD obtiene respaldo en la UE: Francia apoya su aprobación, pero el despliegue todavía debe esperar",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3ZfMFNLTjVlUGg1cnRJWVhEOVpsMVlDQnlrNGdjeW5MeGVHZXJHRDR6VUZ5WkFrYkpWTFY3WEZ4MWM0VXZjSFVQNm81eTRJQ1haNGZ5WTFXdmdjTFBUcmk3RHZ5eWNrQk1ldWtKUk5saVNBOWJEeVMxX2tqdnAxOF91SWdoek5lbElIUEJucmFGN0ZNS0RTR3VETGw3UE9aRFVRVVp2U1JmOWRLT2dOSlZqbzNFSWNHNy1FZGVn?oc=5"
+   "o": "Seeking Alpha",
+   "t": "Micron's Stock May Be Heading For Another Post-Earnings Plunge (NASDAQ:MU)",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTVKcVNGcHE0UDF5WFpNRzdGZFlpY0oyaXNfRzlWazdFQTVLR3V0TTB0SXJwVkZ1cUU1bFgzZTBlMktUc1B6X3FVS1NBRlBKX19tNkhUZFIxSzVLd1NZekJoRGcxa0JUcm5KUG5kWk1US01rVG4tc2c2ZG4xVkJTeEViaGMyeVgwckhYMjlJUTJ2T3pXcll1ek1hVEh1SkhWS2JEUQ?oc=5"
   },
   {
-   "o": "KarloBag.eu",
-   "t": "Meta recibe una multa de 275 millones de euros en Francia por restringir la verificación de anuncios",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa0hEWkVFMXRiNTNucWRqX1lkbGQwXzJybXF5S2tjWm5pU1o3SFZRbnhtUGNjVnZUNU5LUmpqVndBRGdZandiUUdrWnJQdFllSkgtRF9GOUF5SGkwZ2hYM2lLSU1hUlNsMUNEYjEyTUdNMC0tY1YxU21MVW9JbFpwLWJMSjUydWRuMzJLbTZDTVA5NGRNNk1xTFVMMndCX0JJOC1kOTJZLTlGOWF4cUNONHFUMmJ1TERndWdWek93?oc=5"
+   "o": "The Motley Fool",
+   "t": "Meet Under-the-Radar Biotech Stock That Has More Than Doubled the S&P 500's Return in 2026",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQUh6dzN2OE5URlV6cEFva3FyZFd4UW9XbUpQT01DbVZWNWFZazYtczhiMm5fVkx2bEs3S1NXREJPYXdYZlF2a2RGLU1iSzRLZXIyRVhzZWxKSm0xUDA4MndORTBLYm9yVjlGNGxhb25nZndzaVNwcnNVN2t3WmZUWFJxczZ3ckxybkZVeDQwWnFhMUdrUHNxY0pSOFdEZG1fLXVaSjdYb1RVWHJYOHN4YXBJUllndi1xdmc?oc=5"
   },
   {
-   "o": "Infobae",
-   "t": "Francia multa con 275 millones de euros a Meta por abusar de su posición en la publicidad",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQk02elFXX1Mxc3p1WTd0cUF6VEhXWVNZamNrR2dtOENSZXUyU3pCTHJMd2N6bFJVX2w3ZE9MdDhMS1lXUDRmdUtiN2NaeGJTLXBxMlEzWktRNmJ4a2YzUW0xOU16SnpxcEU2QjY3dnlROWc1NlFkZE4zMWdHa2dkUnE1Q2MyRWtXRENUUkcwUUh6RWM1bHhmTklnRmVuQ3pKNF95RF9jb1VEcTZIOGxWMVo0VXljV0NvSW4wWDR3V3N3V2p3WnVaUVM1OWtiNHJLSjdPY1FySnpMZ9IB9AFBVV95cUxNdDhJYjZmajF2Y1dmZ2JtbEVyYmpqLW1XSGxLRzh4UFkxczNmMGltVlFvbTZDSEw5d0FtQmxvemcyek5uaS1weHU2TUZNUkpOWk1JWFFvNjUwRUxvOUlXZUVIMWFlYXB6VEloN3VKLWRNWEc2Ynl6S3loUEJxYUlaVndrSFcwWHV1RmQ1WGM2c2JzTzc1cGtRMmFmVW14UjFfS1Rkd2otOHNibzJ1S2hLNnh4RmVyTFJRM1lwQzNBMWtkTldvNHNXT3lQRVk1UnNqbkZCbktaWGhNRE1OcW55QXA5LXlaYjVxcHVvam9zSjJ0bzBF?oc=5"
+   "o": "CNBC",
+   "t": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+   "link": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Francia celebra la decisión de la UE de respaldar el sistema de conducción asistida de Tesla",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRUllb2FiRlMxSlFHaXN4N0hlZ25WQ1RKSExxMl8xZzhoUWtTSDVQczl4LTE5VGViZl9sUDlxcG5DRTVkNEhiZUUxUXhSMW1JX1N0a2JLdmZNX3c4UTJqRE16Q1pYU2c1dkM0d1d0aExIMUQ2X25oOXJpLWFmTHpuRXRiVVdoM2JQT1BJY3dkeUY0Vld4T0RiZGpfcFBib21MU3YzWnEwTE1xVHJlWFVTVVdvZzd5R01Yamd5dWhjSmV1M2dBQ2lCa3VPY0gyWTY0RWRsbDZTOURWdWVubmo5NmlR?oc=5"
+   "o": "CNBC",
+   "t": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zeDZFRXRuWXgzakZQczBuWjNhbFJVSkphM3p4WW56UzdPckxVOVcyOWxJWWE0bVZJbFE3Wkp6YVhCSUdYUGRvRmw0Y3ItV3pQT1FzSFBYR2g1NGNXU1IyWG96bi1FV1VLcDlraXhqZ1JwSk4tS053UzNhd9IBgAFBVV95cUxPM1d5Q2l4b1lLOG5xdTl2Y0ZqR2VseTRvTENJZF9tZE4yaVhTdUJqN0g2NmJZdi1JWlMxYVJuOU5UQlo4N3kxbTBRalZURGVRVmM1djczQU5HdXh6cXh3MklhVDJmQlhtVXZ2Mk5MbVNmdVQtajBhQ0EzV3NCQVYwcw?oc=5"
   }
  ],
  "en_espanol": [
-  "Meta recibe una multa de 275 millones EUR en Francia por abuso de posición dominante",
-  "Meta Platforms, multada con 295,4 millones USD en Francia por abuso de posición dominante en la publicidad digital",
-  "Meta, multada en Francia con 275 millones EUR por abuso de posición dominante en la publicidad digital",
-  "Regulador de la competencia en Francia multa a Meta con 275 millones de euros",
-  "Regulador de la competencia en Francia multa a Meta con 275 millones de euros"
+  "S&P Global logra un rendimiento del 67% tras la señal de Valor Justo de InvestingPro"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "S&P Global logra un rendimiento del 67% tras la señal de Valor Justo de InvestingPro",
+   "link": "https://es.investing.com/news/investment-ideas/sp-global-logra-un-rendimiento-del-67-tras-la-senal-de-valor-justo-de-investingpro-93CH-3965837"
+  }
+ ]
 }
