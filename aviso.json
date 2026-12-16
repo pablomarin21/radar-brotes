@@ -1,84 +1,86 @@
 {
- "ts": "2026-12-16T00:01:32+01:00",
+ "ts": "2026-12-16T04:37:47+01:00",
  "fichas": [
-  "dow",
-  "wallstreet",
-  "jones",
-  "nvidia"
+  "fed",
+  "ia"
  ],
- "medios": 28,
- "normal": 4.0,
- "titular": "Dow Jones falls 780 points as Nvidia slides, Oracle jumps 10%",
- "medio": "Invezz",
- "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1ZBUWQxMGNJQVY0cXpBb3lmNnlCS1NQNW41QVNNU3o5NWluRUN4a2llWVUwcVZEelNSZzlCRFNJX2x0ekg2ay1ZZzFGQS1fZ2pCOGN6VklCb1UtQ05oZFI2MHhfRlVULTNHMUY3OC01TEdUazY2WHpnUjRjZVVXWk5fbkNERjliOVVhLTNOR3NxVlF3SEtWQy00dw?oc=5",
+ "medios": 31,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las bolsas asiáticas caen por preocupaciones sobre la IA y la Fed",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzE5LWlvVkI2MWF3d2lRaHhDTi16WEJvcm1lMVYxNVl1QjNNcHRHRUZpY29vOVRLZ2IxbzR2c0lJakk4R1hXcGp6V1FOUlVDUExFRVdMWmFQdmdmLUZfXzI5V3d5RzRzSC1WY0R1Q011WXAyaDJtMURVa1AwUjU3T1U1cVRubWh5dXRPRFdab2NMX0cwYmZtMXJlTUpROVExT3JLSUtodzZDb21xZ21kOHJZNmlUc0VqMUdRRDNn?oc=5",
  "titulares": [
   {
-   "o": "MarketWatch",
-   "t": "Dow ends nearly 800 points down, erases 2026 gains as U.S. stocks keep sliding",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b96a2c1-ce6b-491d-83df-c031be9262f3&mod=mw_rss_bulletins"
+   "o": "Investing.com España",
+   "t": "Las bolsas asiáticas caen por preocupaciones sobre la IA y la Fed",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzE5LWlvVkI2MWF3d2lRaHhDTi16WEJvcm1lMVYxNVl1QjNNcHRHRUZpY29vOVRLZ2IxbzR2c0lJakk4R1hXcGp6V1FOUlVDUExFRVdMWmFQdmdmLUZfXzI5V3d5RzRzSC1WY0R1Q011WXAyaDJtMURVa1AwUjU3T1U1cVRubWh5dXRPRFdab2NMX0cwYmZtMXJlTUpROVExT3JLSUtodzZDb21xZ21kOHJZNmlUc0VqMUdRRDNn?oc=5"
   },
   {
-   "o": "MarketWatch",
-   "t": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWjI2cGhZclQwNUtMSDRfUkFuTm95Sy1NVnczTXlxRVFTOUlmaXE0akZIbEYzRm4yNkFLYndTYnZFT2RMVnh2NllfU0dxcXdRZnR5enpBMF93RzVCWEV4aU9nVEpoWUVVMXRHZUlkeEwyc3FMUnhrOWF6UUtoYkF3RnJMQmVzeTRTdU5lanR0UVJNMUt3dlNSSllacFBVN3JGMmVGeGhHWExxN3Q3TTk3UjZiTi10Q3ZCakRuejFCRzNpbU0?oc=5"
+   "o": "Investing.com",
+   "t": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2tMcmFSZng5amdCX3lyR1FMYlVrdVR5dFY1bDkycEFBaGc0ai1FeGxyLXlMbkxJV1ZBQk9NNm9idFgwUVAtUEsyTzdnZmhiaVhDb2thV1VaRVVtYXdlU0c2TXI2OEU5NFM3eTc0Z3NZVlJtMlozQVluTUtyVlg5MHA4NGNBYUdyMGU0Q0VZd0JIb05XTjZpUEJnbngyMmhXcEMtdk9LdXhPZFlvX3l4ZnZJbw?oc=5"
   },
   {
-   "o": "El Economista",
-   "t": "El Dow Jones cae un 1,6% con un 'pleno al rojo' y se despide de las ganancias en el año",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWWxFdVhOLWc0dGNSOEV3M1lXX3FiOExaMnhvSGhTdFBQMF81X0xlNU5mU19RTVlRVE14Uk5ONnUwcWd5WFVEbzhRbm9hSTZHbnVoZDlsRm9GdThMcWlSUG93Tld4RTd3b05rcnplMTd4NGpueEE5MFh5bEZ0Zk4weTUyTXNJYldHYTg2U0pzc1JqSzE1bktZUGNwUUl0cXBmNkdxWlZTa1RmX2ZLMGxRYS1pTHQxN1piN0pMbElGZUN3UnB2WDlmUkF4dWNlMmdqMjFNcnRaY29KclZYamg4QWQyUmxIX3JGUXkzbkFrYmV6R1NP?oc=5"
+   "o": "marketscreener.com",
+   "t": "South Korea shares edge up after losses on Fed tightening prospects",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ0g5RUFNa0VZSXZjRFgtWTNCMktuel91Qkpsa1phOXNWNDhVeHFJYVJqQ19aRExhQWoyQ0ZYNHp3T0cxbmJVTkVyaTY2UDJzMTRFeHV6MXNvV3R3R1lsMmVCVkVpeFRZYTFCbjBrZV94eEpGRzZrQjJZM2k4MHcwMVk4THgwdXctYXRIRGdXUml3eGpOZEhhN08zY2hMZFRoektjUWpDM2pVblM1dHpRYUFRaXMzM0JoSmd6VA?oc=5"
   },
   {
-   "o": "El Economista",
-   "t": "El Dow Jones cae un 1,6% con un 'pleno al rojo' y se despide de las ganancias en el año",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWWxFdVhOLWc0dGNSOEV3M1lXX3FiOExaMnhvSGhTdFBQMF81X0xlNU5mU19RTVlRVE14Uk5ONnUwcWd5WFVEbzhRbm9hSTZHbnVoZDlsRm9GdThMcWlSUG93Tld4RTd3b05rcnplMTd4NGpueEE5MFh5bEZ0Zk4weTUyTXNJYldHYTg2U0pzc1JqSzE1bktZUGNwUUl0cXBmNkdxWlZTa1RmX2ZLMGxRYS1pTHQxN1piN0pMbElGZUN3UnB2WDlmUkF4dWNlMmdqMjFNcnRaY29KclZYamg4QWQyUmxIX3JGUXkzbkFrYmV6R1NP0gHfAUFVX3lxTE12cWwzcVJiSmduc1hBNzdPVm16d1dlZkwySkVycTNyZElTR0VVYUZtaVJkNjlPbUpLc3QwRE11RGpYUWdHZ19KamM5cFphQ2kzNkQtTkZzcTc4anR3UUlJRlBMcG9ISVFoUEVYc3o1U1VuZXpUYmVEY3pTa0g1cVpobm14UmlxV3VQc3hzVmZpeGJHdjFtT3I2NkdmN1IzMWtVOHVZeGNnVlozQWpSdnJ2V2M1eFo4a04ydkhreFRFMzFsTkhDbHhpak5odzFCVWJnX2NfSlIzMFJ3cmFJbXM?oc=5"
+   "o": "Newsquawk",
+   "t": "[MARKET ANALYSIS] Dollar is flat after the recent mixed US PPI data and as the selling in stocks unwound some of the hawkish Fed bets",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZ190SWR1emhSX1lFNnhsbGlCZEU0cmlvNTRzLVUwMnNYNGx2Z0FFZGtYeGQtVHFZNGdNS3dHQ0VjUGFoQV9iakY5NU1lcGhSclloZ3lIQnp6bzBLaS1CVlFnRlV1bXdYQUluMDFGWUtGdXVmTW9sbWFfeVcxckl2TndpTm1OVzdqQjRZajN4WEx3YnREX283XzN2M01QZFNseS1NZzJqdjZyVVRPYnROcHRMTFZMaVZaTG82XzN5ZGNCUFcwTzg5UklqQVVzd2kycFgzNGJzaFA2UUhhYThtUDF3dXlHQlk4RHFPWkJBVHdSVlZqMm42eHFoMA?oc=5"
   },
   {
-   "o": "Kiplinger",
-   "t": "Dow Dives 786 Points as American Express, Visa Slide: Stock Market Today",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV3lUUl9JZTVqN3FHeHVCZHJVMXp3RkRjTVZLVjQxRHdNNG91MmdTTHhZSXJXR1pxdXFFYS1wOGx4VjJTcFd2bUJPX09pNlp4Y2JhVVZEekRZX3k2WTdmeWJjdzdELTdyWTh3U05Qek9pR3RxcVcyMkZtbmhlazNPOUwzbUN4RUtNelFOTVZzT2NaUXNER0JnSkd4b2x3dUQ0OW8wMlZxdnhXRFVzVDZFQ292cw?oc=5"
+   "o": "Malay Mail",
+   "t": "The AI boom has an inflation problem, and the US Fed is taking notice",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWNXMU5HWVhjQS1WTUN4eG1obk83UHAwVWJlVnFfWjJBNDJkODBuY2lRU3U1V25ZaU1POEJtNlNPaUNrS1F4SHJWRHNORFd3QnNkX09ZNHBQd0oyS2dMRVRHOXhHUW1CR2xzeS1FM3N3T3lLTzVEUU50d1lKNjhsRzU2Wnl2cjBmdkpZd3owTG9JaDZqUHdyQ0RxY1Z5TmtVT1B4TDlINHUzV1ZURm1nZXB4LTFrT0U0Y2JtS1BYVkfSAcYBQVVfeXFMUGdjX2h0LTJSZDA0Mzhtd3A0MTF4dl9qdzJHTUoxVDV2TE5HSldwQnNOVmVUSmhGQ0xrSmxvVmpFQ0FwVzdxT1lUbTU3b2NGQWF5cjBZVWpRTl9qaUlJVzZHbkJHTzRsQmFPUHpXelpxZThLODdWTERyemp1QkQ4bzl5SGhGd1BYeUlVWVFYR2J6M25IeEtXQnZNdVcwT1hORXZwMTlWQUtzMnltYjJWWmh2bFl5d1o5U3ZqWml0YjhDa2hSNER3?oc=5"
   },
   {
-   "o": "SWI swissinfo.ch",
-   "t": "Wall Street cierra en rojo y el Dow Jones cae un 1,62 % y borra sus ganancias anuales",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY21aSnRPM1ZwR3hraUlXLVMyQTRSQkYtV2lSa0FHS2M2eXpSXzV2NXZqTG0zdU5YSjBOYlJFRk9FdE1hVW1veWxVall4U1pXN0R3UF9LN2l6cW5ENmxtLU1nV2VEQWN4RnV6aXRJOW90ZzVZUEFROE8zT0diSjNwVVdXcFRYdktxN3h5YzVrdlRtNG1QTWtfa05kNjhDWC04NUZ5RC0tYUxBeW9jWUhJc3AtQTZpSkVDRGtKM1JoMzM2V3hSaHc?oc=5"
+   "o": "Ambito",
+   "t": "Diálogos de Wall Street: el mercado no pudo zafar de la desconfianza de la Fed por el boom de la IA",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHNycWpZclRHeXQ5Qld6R0FtRGc1TzFWLTZIcUFWY1dCWE13SVRPdURkaTctRjJUM0s3aklCclo5SC0yQnk0UWl4UVJtdjlDN1g0eUZId01iR0J1T2tVcGt3WUsyQTk2cVYxbUNxQkZGeTFoUXZPU3Y2a2hta2xkV0lXRFR3eVN1VWFLZjZzNHBxdXNsQUVsRVZpUkZQVzJNdU1TeThYRDZEVlh0UGdNMXc4QXdRNm1JQUFBSmdtM2zSAcYBQVVfeXFMUEpxc2VJeUhaRDQtY2E0Tl9sTnNzeTNUZHp3bzZEclRvaHFsWnBpTVotcXBuTlF0VEFkOTNBVUp6eDdHY21CNHU1T1puV3pTaEEzYi1jS2ZVRVQ2eldYOEhWOHVndWtIX0s0MVdSUzc2LW9OeFhQZl9kTTlWSVZKaGN4cDBKdTd6Wm45WTJHbnpqb0NPNnZ3cGdKUlJVc2JGbm1rQk1FS0xzb0pEVzZOeWJMbmFDY0dLYWlsakdlWVFLSFlzb1ln?oc=5"
   },
   {
-   "o": "BeInCrypto",
-   "t": "El Dow Jones acaba de borrar toda su ganancia de 2026 mientras el miedo extremo se apodera de Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92am1SWk9GUm5iMDljUnRfNFQ5WmJXZXF6WGRLbnRDUTNEWTBpdDNXZnlDZnRxTFlRb2ZNRjBmS29oZVp3bktIcGtZQ2ZESjItRWQzendsNGlOU2ROa05FeERfMk96Q3hSQ2NOeA?oc=5"
+   "o": "FXStreet",
+   "t": "El Dólar australiano se debilita por debajo de 0.6450 ante la postura de línea dura de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV3d2bURRWUVZQ1lfOFhSd2lFX2YwR2tjM0p6cHpuUVljajBkbFV1cVNDWVVyOTAyeFBLUEhJVzNOVWducjRKVlc5bDBWSkgwY2ZGbG9vYUdOZXFxVTVLRG1iT0FpcTBGWmtYYzRFYXJ1RXp3QkVCR3JWZGpCVmpPNUQ1NTk4bjRIODlNeDM3SklXODNoaEN5WDNhY29LdHdCTlE4dnNCVzA5N3lpOVBKVlAxOU95T2J1NzYtUHRyYWNnYWpYQ3pDR3dIN21La0k?oc=5"
   },
   {
-   "o": "Yahoo",
-   "t": "El Dow Jones acaba de borrar toda su ganancia de 2026 mientras el miedo extremo se apodera de Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUlNLeERVRDFUMGkzOHp1Rld6WnJaY1BfcFFiQTAtMnRFUTZsSERGZnh0YTlXT3BFQVZpdHQxbHI5SlA4UmtFSmlLTE1Xb2x2RXdIdFdlQ01aeF95aU9FbGprc2ZxRnNiSXBPdUlBYlhRcnBmMWFLelZDMkdTVkRReWtOQ0xvSVVKcWlpZg?oc=5"
+   "o": "FXStreet",
+   "t": "Australian Dollar softens below 0.6450 on hawkish Fed stance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFBqdWwtS3NnTDBFQ1dVUFlsTFZWYUZPVlZkdFFYQl9kNXpGdG8xZW5IM2QyVjBrcV92RUllc1hDcXhtbEVEczJyZ0s3UlhZRkk2a2ZncEFjSjMtcmNDRU1KMG82M0tsbmdvZnZNY243aGp5ZldzQ1JvSnZIbUE0bXIzNHF2LXBWVUcyeGFiZVJmSGZCMVNFLXBqbDllVVRTNzJaZw?oc=5"
   },
   {
-   "o": "WSJ",
-   "t": "Dow Drifts Into Red Amid Inflation Fears While Oracle Stock Jumps | Markets P.M. for Dec. 15",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTGlXVXNSLWR4T1p2UXJ5dzJyaVV2MXAtSlVYU3F2UHBRSVA0Wl81OWY2anJkMVZZY1Y5dE1SdkxkNkk1OTRkcS1lNmZrUmNyZmMydXBUVmNWNklMaFRHTFRYS0ZwUXlVT1ZiQ25VNE5Oa282eDdyeURQY0tCNUtlUFVxQTZhbHRaR2RjLQ?oc=5"
+   "o": "Business Recorder",
+   "t": "Gold slips on Fed rate-hike bets",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fcGpZZk1kX2VhWDQ0STIwdmlUckhYRDN4QURjekNwcG5vdWk2cURJS0xuLWRqTjZycnJjNFV4NkdBVzBwT2ZBR25tZlpwUWlaOGw2MDJKS3BqX09wU0pWYi1SMlFsZGlJcS1ZRXNrdG9mM0lHTVBON1pBeUzSAVZBVV95cUxQMTR3a1BsMjdsRmdPNmx4S0t1bnJpbkEtSTZwR1BDRlFwa3N0SkR2cFh3bTZmVjlZZUpma3hMdzhLOHhRYVE1TEFkekRScHlkSm8wODYyZw?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "Dow Jones falls 780 points as Nvidia slides, Oracle jumps 10%",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1ZBUWQxMGNJQVY0cXpBb3lmNnlCS1NQNW41QVNNU3o5NWluRUN4a2llWVUwcVZEelNSZzlCRFNJX2x0ekg2ay1ZZzFGQS1fZ2pCOGN6VklCb1UtQ05oZFI2MHhfRlVULTNHMUY3OC01TEdUazY2WHpnUjRjZVVXWk5fbkNERjliOVVhLTNOR3NxVlF3SEtWQy00dw?oc=5"
+   "o": "Investify",
+   "t": "Gold slips on Fed rate-hike bets",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLU9ScURHa1VzSXRHek5CSWxEaXJHOTFKVjYybk9FemNRQTU0MTdncVRLeU9ncC1obExNVkVYVHZmb2NQeDIwb25FRHhUR1daT3p3THhtOWNtemZidERoT0prUk1MWW8yTUkzdXFuaVQwTXVDQXR2b1lTd3B1ODNXag?oc=5"
   },
   {
-   "o": "MarketWatch",
-   "t": "Dow, Nasdaq turn negative for 2026 as sellers seize control of the stock market",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=63d7f6ca-b8f3-4958-9ef9-6a11b12d9618&mod=mw_rss_bulletins"
+   "o": "TIKR.com",
+   "t": "Western Digital Falls 5%, Sandisk Down 7% as AI Financing Fears and Hawkish Fed Hit Storage",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmlkcEdmd0R3c2lxTWRSQ1J0alJiN0c0WDFqR1oyTE5wcUdsdW10VHZPZ2FRSFBYSzFydTZqNHFuZVlwOFhxVy1laVZKQXQ0SzdmUUgzSVJERW9kRjU5MmRxc1lzY2hGcTczaGU0eVFQUTU1ZzhYQ3BJc0RiQmRIaEt3ZjF5TFM3NnhlTmlnSUJ3M2w0TVdRVEt1XzNLRi1jVU41bFN5eUJJYV8zd3JMZHdoUmQ?oc=5"
   },
   {
-   "o": "TradingKey",
-   "t": "El Dow cae casi 800 puntos, Nvidia toca un nuevo mínimo anual mientras Oracle desafía la tendencia y se dispara más de un 10%",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcWV2SkF4b1loTjhWT1p4WnNFcVNrRHY1Zmx1VWR2aEtIckJRU09JOTZ4MTJzOFFmNHA5amg4T1NMVmpSc095TDJqV19lX0JYbFN0azg5ekd3WnZlVmU4UXpRQUtRR3AzX29JaVFEUEx4UzlRakRLNVV2enlQVDRyRmtJWjBlYXFHdER2b1ViRGRQSU92M1dHNmt0cmRWZnYtWGktWWRrY2hKMGhGMjVCSm1rcklyLXctQ2o0eGVNUzRDSHVaUGl6MTdsaGRFYUxGSEJXTF80Rl9qUQ?oc=5"
+   "o": "www.tmgm.com",
+   "t": "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNenVqQUZDbXZsX0pwUUhVc0piV1ZCLUhqT0g5UE1RbmRFMG1JalZYWVNkQlNhR3FtanI5WmstcE1UUDZiY0tMdHU0ZEZWaTZaTzlYTHpRUWEzck1QNndId2RiVjEtc1lIdmFlQTFKMVI3OWpEN25RNm9KQmp5S1VvcDhXM1E5NnlBRWFzc2k1QWl2ZzJnY19CblcyQzliNVlmZUlSQkNPMTRZdnNVQkRhSHh4T1FNVHRtOUxQclV2TVc3NDJ6ai1RbWFmYjR3Z2kyc3MybHpYTzdFMXJ3bGJqbVlSSlI?oc=5"
   }
  ],
  "en_espanol": [
-  "El Dow Jones cae un 1,6% con un 'pleno al rojo' y se despide de las ganancias en el año",
-  "El Dow Jones cae un 1,6% con un 'pleno al rojo' y se despide de las ganancias en el año",
-  "El Dow cae casi 800 puntos, Nvidia toca un nuevo mínimo anual mientras Oracle desafía la tendencia y se dispara más de un 10%",
-  "La inflación mayorista y Nvidia tumban a Wall Street: Dow Jones se desploma 786 puntos y borra lo ganado en 2026; S&P 500 cede 1.3% y Nasdaq 0.9%",
-  "El Dow Jones acaba de borrar toda su ganancia de 2026 mientras el miedo extremo se apodera de Wall Street"
+  "Las bolsas asiáticas caen por preocupaciones sobre la IA y la Fed",
+  "Diálogos de Wall Street: el mercado no pudo zafar de la desconfianza de la Fed por el boom de la IA",
+  "El Dólar australiano se debilita por debajo de 0.6450 ante la postura de línea dura de la Fed"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Las bolsas asiáticas caen por preocupaciones sobre la IA y la Fed",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzE5LWlvVkI2MWF3d2lRaHhDTi16WEJvcm1lMVYxNVl1QjNNcHRHRUZpY29vOVRLZ2IxbzR2c0lJakk4R1hXcGp6V1FOUlVDUExFRVdMWmFQdmdmLUZfXzI5V3d5RzRzSC1WY0R1Q011WXAyaDJtMURVa1AwUjU3T1U1cVRubWh5dXRPRFdab2NMX0cwYmZtMXJlTUpROVExT3JLSUtodzZDb21xZ21kOHJZNmlUc0VqMUdRRDNn?oc=5"
+  }
+ ]
 }
