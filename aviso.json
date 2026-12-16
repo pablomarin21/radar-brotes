@@ -1,86 +1,63 @@
 {
- "ts": "2026-12-16T04:37:47+01:00",
+ "ts": "2026-12-16T06:04:59+01:00",
  "fichas": [
+  "january",
   "fed",
-  "ia"
+  "sachs",
+  "goldman"
  ],
- "medios": 31,
- "normal": 0,
- "red": "investing",
- "titular": "Las bolsas asiáticas caen por preocupaciones sobre la IA y la Fed",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzE5LWlvVkI2MWF3d2lRaHhDTi16WEJvcm1lMVYxNVl1QjNNcHRHRUZpY29vOVRLZ2IxbzR2c0lJakk4R1hXcGp6V1FOUlVDUExFRVdMWmFQdmdmLUZfXzI5V3d5RzRzSC1WY0R1Q011WXAyaDJtMURVa1AwUjU3T1U1cVRubWh5dXRPRFdab2NMX0cwYmZtMXJlTUpROVExT3JLSUtodzZDb21xZ21kOHJZNmlUc0VqMUdRRDNn?oc=5",
+ "medios": 9,
+ "normal": 0.5,
+ "titular": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks By Reuters",
+ "medio": "Investing.com",
+ "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHY4YV8ybVcyZUNVa2ZNQzhCUENRNTlrYk82T3AzbFZOb1N1cF9LOXZ3YU02RTBscnpDNFU1OEVwNjhJY24tMVZicC1BdXIxbXpVUERMeS1KRUdLQlZSWWMzOVUyQTVneVZEMGR3aEVfVXcwcV9XQWZ0NmhuVlhCczFuWk5WbGtrZjcyWFc4MnNwdW1KWlhNUGg1Rkt3UzNLMWdCWkoweEE0Q3RNd2dnUDZCMHJzUVlJcXo1NXlYOVprSGtyWEtKYg?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Las bolsas asiáticas caen por preocupaciones sobre la IA y la Fed",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzE5LWlvVkI2MWF3d2lRaHhDTi16WEJvcm1lMVYxNVl1QjNNcHRHRUZpY29vOVRLZ2IxbzR2c0lJakk4R1hXcGp6V1FOUlVDUExFRVdMWmFQdmdmLUZfXzI5V3d5RzRzSC1WY0R1Q011WXAyaDJtMURVa1AwUjU3T1U1cVRubWh5dXRPRFdab2NMX0cwYmZtMXJlTUpROVExT3JLSUtodzZDb21xZ21kOHJZNmlUc0VqMUdRRDNn?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQT2tMcmFSZng5amdCX3lyR1FMYlVrdVR5dFY1bDkycEFBaGc0ai1FeGxyLXlMbkxJV1ZBQk9NNm9idFgwUVAtUEsyTzdnZmhiaVhDb2thV1VaRVVtYXdlU0c2TXI2OEU5NFM3eTc0Z3NZVlJtMlozQVluTUtyVlg5MHA4NGNBYUdyMGU0Q0VZd0JIb05XTjZpUEJnbngyMmhXcEMtdk9LdXhPZFlvX3l4ZnZJbw?oc=5"
+   "o": "TradingView",
+   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSlBRS2ZsMWlBRElHWDJpNUttR1k3ZS1URnoxNDZjUFVmc1BsLWhpNWpUdFVONi10OVBkSmE0SWVSWHZoOVFPS1B1ajNJTUM3ZDYwdmhmMzltYXY0Z1pQRDFwb0pORFlmYXk0WmN3WmliU2xLb2pOMzhVbVJSNkYyWFQzZmhMdVhKdjVNRmF4bFM1a3E2Mk51WUpwVXNINU5uUEFwNUNDMll2Z3ZRc0g5c3pvV2xzeHNKT0pCdGJXempXeWIxNmJLWnRTTVBqQWJ1MlBId0ozTDM1cVR4MWMzRA?oc=5"
   },
   {
    "o": "marketscreener.com",
-   "t": "South Korea shares edge up after losses on Fed tightening prospects",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ0g5RUFNa0VZSXZjRFgtWTNCMktuel91Qkpsa1phOXNWNDhVeHFJYVJqQ19aRExhQWoyQ0ZYNHp3T0cxbmJVTkVyaTY2UDJzMTRFeHV6MXNvV3R3R1lsMmVCVkVpeFRZYTFCbjBrZV94eEpGRzZrQjJZM2k4MHcwMVk4THgwdXctYXRIRGdXUml3eGpOZEhhN08zY2hMZFRoektjUWpDM2pVblM1dHpRYUFRaXMzM0JoSmd6VA?oc=5"
+   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ09PaldiQnhjOW9MdDZDcml6Qm9ValZPa3NjZ3kxeFFCSU5tdkJIZVdUaWtWRmlGRzVuclhHUWNMY3JWZUpDbGRBN2VjYVh5WUZRcnlpQ0hRbWt3Qmd5d3huLTJMSkdGOF91eWVZS2hwX3doRXBkNm5wS0RESmtpSTdSX3E5SWkyQnRXQWt4TEVZbnBONGFDNGRRMVN0c2ZadEZWUjg1OVlFbGI1OGMtN21HaTNmaVR6cFBGQjJTcjBhTXRuZ1pSVUVR?oc=5"
   },
   {
-   "o": "Newsquawk",
-   "t": "[MARKET ANALYSIS] Dollar is flat after the recent mixed US PPI data and as the selling in stocks unwound some of the hawkish Fed bets",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZ190SWR1emhSX1lFNnhsbGlCZEU0cmlvNTRzLVUwMnNYNGx2Z0FFZGtYeGQtVHFZNGdNS3dHQ0VjUGFoQV9iakY5NU1lcGhSclloZ3lIQnp6bzBLaS1CVlFnRlV1bXdYQUluMDFGWUtGdXVmTW9sbWFfeVcxckl2TndpTm1OVzdqQjRZajN4WEx3YnREX283XzN2M01QZFNseS1NZzJqdjZyVVRPYnROcHRMTFZMaVZaTG82XzN5ZGNCUFcwTzg5UklqQVVzd2kycFgzNGJzaFA2UUhhYThtUDF3dXlHQlk4RHFPWkJBVHdSVlZqMm42eHFoMA?oc=5"
+   "o": "StreetInsider",
+   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaWN5ZkcxSU11UzJPRkdDaFBXYk1wRkpfNTVacXRVM0czVmJwYmtUQUYzYWNzMmhjZDY5dURKNWhxdHM5ZUpTdExSdzFxekhBZ2FLYUlJU2dsT2JmbHIzNUZ6cXdQM2dWTGpJMnNNSTU3SmNybFZGMVFPQWdSM2Z4bVRTZHRjeTktdkFwQmRQZ2dJUTBDYkNGMVdnU0RfV0dJOHN1cDR2Njdqcmd3MWZNeVpSR0ZCZkFHalBmTjBEbkd3N3R5bWJHWA?oc=5"
   },
   {
-   "o": "Malay Mail",
-   "t": "The AI boom has an inflation problem, and the US Fed is taking notice",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWNXMU5HWVhjQS1WTUN4eG1obk83UHAwVWJlVnFfWjJBNDJkODBuY2lRU3U1V25ZaU1POEJtNlNPaUNrS1F4SHJWRHNORFd3QnNkX09ZNHBQd0oyS2dMRVRHOXhHUW1CR2xzeS1FM3N3T3lLTzVEUU50d1lKNjhsRzU2Wnl2cjBmdkpZd3owTG9JaDZqUHdyQ0RxY1Z5TmtVT1B4TDlINHUzV1ZURm1nZXB4LTFrT0U0Y2JtS1BYVkfSAcYBQVVfeXFMUGdjX2h0LTJSZDA0Mzhtd3A0MTF4dl9qdzJHTUoxVDV2TE5HSldwQnNOVmVUSmhGQ0xrSmxvVmpFQ0FwVzdxT1lUbTU3b2NGQWF5cjBZVWpRTl9qaUlJVzZHbkJHTzRsQmFPUHpXelpxZThLODdWTERyemp1QkQ4bzl5SGhGd1BYeUlVWVFYR2J6M25IeEtXQnZNdVcwT1hORXZwMTlWQUtzMnltYjJWWmh2bFl5d1o5U3ZqWml0YjhDa2hSNER3?oc=5"
+   "o": "Traders Union",
+   "t": "Goldman Sachs shifted its forecast for the final Fed rate hike to January",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3NjUjUyU1FzaC10bUlQQXYtZTFLdk5pVDBPTVB0UFQxTGVWOEgycUN1NUNnejFuM2g0Q2ptVlVORXAyUUpwUEpzQXppcmxCWVRWc3Q4cmdrZGVZQmhjVklTQ2Fzb2hlNTV5ZEFQVjhpemN0bDl6RUVzcVl3bkVwVTFwOWhoZWtqVWtORVBpYVpzLW1wSFdzWGw2cHp4RFE?oc=5"
   },
   {
-   "o": "Ambito",
-   "t": "Diálogos de Wall Street: el mercado no pudo zafar de la desconfianza de la Fed por el boom de la IA",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRHNycWpZclRHeXQ5Qld6R0FtRGc1TzFWLTZIcUFWY1dCWE13SVRPdURkaTctRjJUM0s3aklCclo5SC0yQnk0UWl4UVJtdjlDN1g0eUZId01iR0J1T2tVcGt3WUsyQTk2cVYxbUNxQkZGeTFoUXZPU3Y2a2hta2xkV0lXRFR3eVN1VWFLZjZzNHBxdXNsQUVsRVZpUkZQVzJNdU1TeThYRDZEVlh0UGdNMXc4QXdRNm1JQUFBSmdtM2zSAcYBQVVfeXFMUEpxc2VJeUhaRDQtY2E0Tl9sTnNzeTNUZHp3bzZEclRvaHFsWnBpTVotcXBuTlF0VEFkOTNBVUp6eDdHY21CNHU1T1puV3pTaEEzYi1jS2ZVRVQ2eldYOEhWOHVndWtIX0s0MVdSUzc2LW9OeFhQZl9kTTlWSVZKaGN4cDBKdTd6Wm45WTJHbnpqb0NPNnZ3cGdKUlJVc2JGbm1rQk1FS0xzb0pEVzZOeWJMbmFDY0dLYWlsakdlWVFLSFlzb1ln?oc=5"
+   "o": "Reuters",
+   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5"
   },
   {
-   "o": "FXStreet",
-   "t": "El Dólar australiano se debilita por debajo de 0.6450 ante la postura de línea dura de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV3d2bURRWUVZQ1lfOFhSd2lFX2YwR2tjM0p6cHpuUVljajBkbFV1cVNDWVVyOTAyeFBLUEhJVzNOVWducjRKVlc5bDBWSkgwY2ZGbG9vYUdOZXFxVTVLRG1iT0FpcTBGWmtYYzRFYXJ1RXp3QkVCR3JWZGpCVmpPNUQ1NTk4bjRIODlNeDM3SklXODNoaEN5WDNhY29LdHdCTlE4dnNCVzA5N3lpOVBKVlAxOU95T2J1NzYtUHRyYWNnYWpYQ3pDR3dIN21La0k?oc=5"
+   "o": "The Economic Times",
+   "t": "MCX Gold prices drop Rs 1,200/10 grams; silver dips Rs 3,260/kg as US Fed rate hike bets in January rise.",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOX3QyZk5QbFJSRVZxakljZDRmdHhkckdUblpSM3JyY3I3dHZiZE44R2tjUTZMLU5hdFFabzdPZjY4NngzZ1hHRXJTdjlZMjJpOGF1Z3V4TTB1eURNcEFPVEVYbzFuYmEzTnZZZEdfOVZhNXA2UUtYM1V0M3JvMHdKd040VHp6d0hzbXlNUnhiUW5hNDNkc1VickZLbWZJRjBKaTR6Z0UwRWlHaGd5bl9UMXBwLUdSSzdFa3hlV24wblAweGtrMlFvdXp6YkpRYXJhSXFzX2g0RVA3VFpvVTdxbDVYZnBpQWRvbmE0MHlHRGFBcXAxWm0xc2pyazdCX2tMVDgwQVVzS0xuWVNUSk56dnZqRDhJY3VZOElSZ3l5al9ncG11MG1R0gGsAkFVX3lxTE1ZMGx5X1I4TG5EZVpUcHVjRExVT18zdW1YMjNQd1l3TXpnbkVUZGt5dUZMYzB3OTJLRlozUFB6RTlaVVpQYkVtVXlpZDIzblF4bWt3WXdWUkg5TlFJeFpfdjkwd09VTFpUMUd5Z0tTUjZZbGY2VmZoZnRUZkNnZ202YjhMdUloaW1UMmhTdGdVVXVTM2F0WkRLQWRRSGxaMTByakx4bHpSVHg1ZHlXUk9vc1Bab2laVjBVOWR0WjVxS2gyMHRUVUpHR2tZNzVmMDd2SGlNMVJ4RUZlOVRRcEYwTGFJV0FVWXB1YmhWa1lZaWM2eXA4Qzc0QnFmWTZhdmp2SWV6aUI2SEdTYkJ5LU5qQXpiay00WVozYkJNREJ2a212ekdwS29Sald4cg?oc=5"
   },
   {
-   "o": "FXStreet",
-   "t": "Australian Dollar softens below 0.6450 on hawkish Fed stance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFBqdWwtS3NnTDBFQ1dVUFlsTFZWYUZPVlZkdFFYQl9kNXpGdG8xZW5IM2QyVjBrcV92RUllc1hDcXhtbEVEczJyZ0s3UlhZRkk2a2ZncEFjSjMtcmNDRU1KMG82M0tsbmdvZnZNY243aGp5ZldzQ1JvSnZIbUE0bXIzNHF2LXBWVUcyeGFiZVJmSGZCMVNFLXBqbDllVVRTNzJaZw?oc=5"
+   "o": "NST Online",
+   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNFlCRl9Zb3F1NHBjdURkejdiTGFzYkJsUXBFR0tidkxmbVFPZnRYVmpDbVYxQkRSYnlzY3dLQWluN1dDOFhReFJnTHJWYjJmREFEbXpGcm1Fdm1UQk1oQ3FMajF4bTNVbTRuSWhpRE9CUlVZSHA1cUhkRTJYZENNdmNKdjJ2ZGVRTG9td1R4YTk3YUZSdmlyNHZXbFpPeng0ald0QUpaZGhXdmRNV1JMWndMdzg4UdIBuwFBVV95cUxPLXAtNmFaeEkyQkNHcTNpdG9ubG1ad2Q1a0hmMEFDQ1lIXzMwYm9SNUpZSjRMcVlBTFZGWlVOVy1wRVA2UVdVZ2hSVWNORXJiR2FUa3RZck0yZW1va0h3cm9XQ1Y1WndfbnBuQnhNNjRfeHFiWnhEdFR3QXFLZ2k1dnNuWVlnX3gxWlB6SS1BR2VQRm9XNl9JMlVtYnQzWi1IMGg4ZHZ1X09fRU1OdDBQTktIMW1DeS1UTFdv?oc=5"
   },
   {
-   "o": "Business Recorder",
-   "t": "Gold slips on Fed rate-hike bets",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9fcGpZZk1kX2VhWDQ0STIwdmlUckhYRDN4QURjekNwcG5vdWk2cURJS0xuLWRqTjZycnJjNFV4NkdBVzBwT2ZBR25tZlpwUWlaOGw2MDJKS3BqX09wU0pWYi1SMlFsZGlJcS1ZRXNrdG9mM0lHTVBON1pBeUzSAVZBVV95cUxQMTR3a1BsMjdsRmdPNmx4S0t1bnJpbkEtSTZwR1BDRlFwa3N0SkR2cFh3bTZmVjlZZUpma3hMdzhLOHhRYVE1TEFkekRScHlkSm8wODYyZw?oc=5"
+   "o": "The Mighty 790 KFGO",
+   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkZuNHlyRTJTazREWk9GdmRJdnVvTTZOY1p5ckxHc1dPZXNMRk95a3ZLR0o5cWFqcnotbFJfRHUxOGpDX2J3VDdhUERWS3o3cHo4d3BlNFJLd1lZa3NxSHN2Qm1heWdrcVZMVkdkR19LaWd6d0pldmtBOUtHMUd0SHdISkt4VVl1dHFSdUxOYklnaGJZQmhta2hqbWFPSEtjUWdSWHlqSFIwdw?oc=5"
   },
   {
-   "o": "Investify",
-   "t": "Gold slips on Fed rate-hike bets",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLU9ScURHa1VzSXRHek5CSWxEaXJHOTFKVjYybk9FemNRQTU0MTdncVRLeU9ncC1obExNVkVYVHZmb2NQeDIwb25FRHhUR1daT3p3THhtOWNtemZidERoT0prUk1MWW8yTUkzdXFuaVQwTXVDQXR2b1lTd3B1ODNXag?oc=5"
-  },
-  {
-   "o": "TIKR.com",
-   "t": "Western Digital Falls 5%, Sandisk Down 7% as AI Financing Fears and Hawkish Fed Hit Storage",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORmlkcEdmd0R3c2lxTWRSQ1J0alJiN0c0WDFqR1oyTE5wcUdsdW10VHZPZ2FRSFBYSzFydTZqNHFuZVlwOFhxVy1laVZKQXQ0SzdmUUgzSVJERW9kRjU5MmRxc1lzY2hGcTczaGU0eVFQUTU1ZzhYQ3BJc0RiQmRIaEt3ZjF5TFM3NnhlTmlnSUJ3M2w0TVdRVEt1XzNLRi1jVU41bFN5eUJJYV8zd3JMZHdoUmQ?oc=5"
-  },
-  {
-   "o": "www.tmgm.com",
-   "t": "United States Dollar Index gains as hot core inflation reinforces Fed rate hike bets",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNenVqQUZDbXZsX0pwUUhVc0piV1ZCLUhqT0g5UE1RbmRFMG1JalZYWVNkQlNhR3FtanI5WmstcE1UUDZiY0tMdHU0ZEZWaTZaTzlYTHpRUWEzck1QNndId2RiVjEtc1lIdmFlQTFKMVI3OWpEN25RNm9KQmp5S1VvcDhXM1E5NnlBRWFzc2k1QWl2ZzJnY19CblcyQzliNVlmZUlSQkNPMTRZdnNVQkRhSHh4T1FNVHRtOUxQclV2TVc3NDJ6ai1RbWFmYjR3Z2kyc3MybHpYTzdFMXJ3bGJqbVlSSlI?oc=5"
+   "o": "Investing.com",
+   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHY4YV8ybVcyZUNVa2ZNQzhCUENRNTlrYk82T3AzbFZOb1N1cF9LOXZ3YU02RTBscnpDNFU1OEVwNjhJY24tMVZicC1BdXIxbXpVUERMeS1KRUdLQlZSWWMzOVUyQTVneVZEMGR3aEVfVXcwcV9XQWZ0NmhuVlhCczFuWk5WbGtrZjcyWFc4MnNwdW1KWlhNUGg1Rkt3UzNLMWdCWkoweEE0Q3RNd2dnUDZCMHJzUVlJcXo1NXlYOVprSGtyWEtKYg?oc=5"
   }
  ],
- "en_espanol": [
-  "Las bolsas asiáticas caen por preocupaciones sobre la IA y la Fed",
-  "Diálogos de Wall Street: el mercado no pudo zafar de la desconfianza de la Fed por el boom de la IA",
-  "El Dólar australiano se debilita por debajo de 0.6450 ante la postura de línea dura de la Fed"
- ],
- "investing": [
-  {
-   "t": "Las bolsas asiáticas caen por preocupaciones sobre la IA y la Fed",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzE5LWlvVkI2MWF3d2lRaHhDTi16WEJvcm1lMVYxNVl1QjNNcHRHRUZpY29vOVRLZ2IxbzR2c0lJakk4R1hXcGp6V1FOUlVDUExFRVdMWmFQdmdmLUZfXzI5V3d5RzRzSC1WY0R1Q011WXAyaDJtMURVa1AwUjU3T1U1cVRubWh5dXRPRFdab2NMX0cwYmZtMXJlTUpROVExT3JLSUtodzZDb21xZ21kOHJZNmlUc0VqMUdRRDNn?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
