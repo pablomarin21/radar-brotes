@@ -1,98 +1,61 @@
 {
- "ts": "2026-12-16T08:25:59+01:00",
+ "ts": "2026-12-16T09:09:32+01:00",
  "fichas": [
-  "bce"
+  "fed",
+  "bets"
  ],
- "medios": 12,
- "normal": 3.7,
- "titular": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlY3QUJXRU1OakZJOHNRYkVfUTB2RlJ3NVNaTjVybi1DcGZKR0dVaTFNbVBaOWlGUWc0ZjlCZm5laDBWTjhzTzdkREVKTXV4SGZmRHlBc2xUMU5kZklQRDFOd3d3MkdMaGNCc3A0R0E0NXp5b2szZVdtaVlTU3JFRHkzVlFFVWwxUkFlYnlQOEdvUmFxaFd2VUZicDlpVVplamN4OG9uaEF5dl9xd0hLRU1iRVhFQ01Wc0FyQQ?oc=5",
+ "medios": 8,
+ "normal": 1.3,
+ "titular": "AUD/USD Drops on Hawkish Fed Rhetoric and Rate Bets",
+ "medio": "TradingPedia",
+ "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXVydldNdmNzLXdjamZYb09TNzd4Mjg0SzJrZVZyMFJROG4tVUk0bFhLNGFzd00zSUlyQXl0SHZ6eFFlMEFldlRUMlNwc1ZqX0hLeEZqa0pDeGMwd0lZT3lSTURrcUcxN0NJQ01YVWE2UlFZazlrc0MtVi1YeVhSM3JSQTB3V1pzdFE4TXQyblpJc2hZaWdj?oc=5",
  "titulares": [
   {
-   "o": "Territorio Fintech",
-   "t": "Qonto obtiene licencia bancaria del BCE y la ACPR para impulsar su expansión en Europa",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSzhZUldhcHNiY293UXVOWHg3NnAzbnNJSHcxVEtPZGxjeG5haVl4TFR0c3lrV1ozaU8yQW1GZ1VNRDduY2RFMGFDZ0VncmFrOG45WmdfX1ZBWkI1OFJYVkNuOWhqckdYckJ5bWE3NUhJVDFrSkxac19jRzRxSjhHM0VBZGJvYXp4S1NyOUxBOHZ6Y0NhTUozSm5YVTFaOFdNSWtRVw?oc=5"
+   "o": "https://www.businesstimes-bd.com/",
+   "t": "US Dollar Rallies Toward 21-Month High on Fed Rate Hike Expectations - https://www.businesstimes-bd.com/",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12eDFpcElqVktnellPeXZYa2NRNUN3cDlqZllBUURBQ09MT1JnTHM5dWJvTkZTTjdYdU5qU2J1WjdhYXBMbG9EZTRGcF9WRFdtamNLTHl5bUM3X3VTZV9uZDhZX0xwQVR2WWNtbzFqMA?oc=5"
   },
   {
-   "o": "Estrategias de Inversión",
-   "t": "El BCE sube tipos y el euro se hunde: ¿no debería ser al revés?",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeElKRHJ3XzJRa29EM0NIbXNhWmY3X3hBZmttYmxGSGlZbmpzM1prNER1OC1lR0xVT0xrVU1VdmxCTTlhM1pQaG5lTG1zVzBDTFc0VVQ5Q2UzaUtOTUdpd0hLZGIyMVpsS2I3czl2NU1FajUwSWppWEhabEZVQmdfTnZXcTEwSTN2ZEp4YlJaREpMRThkOElpT1JfYmhWQWVTMUNxSEFTa3V6QmRJWFNvRVhlbkMxYzdjM0JQYkZaZzBtekdBR2lMc1Z30gGgAUFVX3lxTE8wU2xxc1lhQTQxckxfQjFRdFkzODlIdkVRNUx4dWNxZUhDZkVkQ0lVSDFTWUxVQzE1OURKSWNXYWYyaV9jZkhiZ2F2cVFXM2xzTWx6VVJxdVh1aHNOOTZHbnZwRkVzd2xLdmppMFpVLU4wVGdJU2tjVE13VDdjTHJRY0VDTE9tUVJKREl0RmtTVW5xQUdWckptSmc3SmJPU3U?oc=5"
+   "o": "www.tokenpost.com",
+   "t": "Markets Price 80% Chance of 25-Basis-Point January 2027 Fed Hike",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qVWlTbTQ2MmVOMzhrbGIyZ240V2UyQ0ZzV1Z2S19fSVExWFJITzZGVElMZGRSWTVOcWpzRWwybmRCazRzX0tzYUlsWWxHc3FrY3hJeGNVRmJwdw?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlY3QUJXRU1OakZJOHNRYkVfUTB2RlJ3NVNaTjVybi1DcGZKR0dVaTFNbVBaOWlGUWc0ZjlCZm5laDBWTjhzTzdkREVKTXV4SGZmRHlBc2xUMU5kZklQRDFOd3d3MkdMaGNCc3A0R0E0NXp5b2szZVdtaVlTU3JFRHkzVlFFVWwxUkFlYnlQOEdvUmFxaFd2VUZicDlpVVplamN4OG9uaEF5dl9xd0hLRU1iRVhFQ01Wc0FyQQ?oc=5"
+   "o": "Business Recorder",
+   "t": "Japan's Nikkei falls as hawkish Fed outlook weighs on sentiment",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTkROZjFoQnk3NjlOVHZBZUVINEVVSXdkMVkyWVhncDJNUWZKYzN4Mko2RTN1YlVHT2JXM2lRSm96RWdiSjVfN1hOeF92SkRodDZVRWxjTHYyZTBSSVJnMlZNYmxxUzZOdXMtblV0cjhtdnYtb0xlU0N2YWpJaGNuUFlOMWMzQVpuOTJPZ0dGSkZFZUROMWU5cW8wYmpzTUd1OUJDX9IBVkFVX3lxTE12cWR3cWVDNmdFdEpHa0hHM1hLSjFMSUNPMjFqckZDYmwxdXk1bzZHQW1oU0lNVlE2T1pIcUZhVWdpSUl4NERQblJjR184dUd3OWlDVEFR?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
-   "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-pendientes-del-bce-bitcoin-y-vix-3966712"
+   "o": "TradingPedia",
+   "t": "AUD/USD Drops on Hawkish Fed Rhetoric and Rate Bets",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXVydldNdmNzLXdjamZYb09TNzd4Mjg0SzJrZVZyMFJROG4tVUk0bFhLNGFzd00zSUlyQXl0SHZ6eFFlMEFldlRUMlNwc1ZqX0hLeEZqa0pDeGMwd0lZT3lSTURrcUcxN0NJQ01YVWE2UlFZazlrc0MtVi1YeVhSM3JSQTB3V1pzdFE4TXQyblpJc2hZaWdj?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1NCVERHSGpsR2NDTWtIWGtmazZOSk9VTTVhVG9NUXlWcktRSndWbkJOWkd4ZmpaUWM4MnRaSjRIaWJSOEhnSlZjUVdXNHA3ZTdWT0VGZzB6cU5mTG9iR2J0ZmNyOTFSajdJSVNKc1JaWXRqT1lZTTZXZ2hUVjlZcFJLX0FHN09jc3Z6UHNSRnFJVUNQWi04OGxDRlZucGZEYVFrMWZYZ29NTmM4?oc=5"
+   "o": "شبكة تواصل الإخبارية",
+   "t": "Gold Slips on Fed Rate-Hike Bets",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wSUQ0ZlhsUEdseldmOXZsek9xYjZYV0NCemM2SkNrbmN4N090aktqM0RndDZYN0k3eGhKdDE1enhmckxjOXBMNm1EOXZWcG1FWjlz?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
-   "link": "https://es.investing.com/news/stock-market-news/bce-subira-tipos-al-275-que-esperar-y-donde-invertir-3966716"
+   "o": "CurrencyNews.co.uk",
+   "t": "Pound to Dollar Forecast: GBP Under Pressure as Hawkish Fed Bets Persist",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZHFKLUdZaGcyZDYxdzNVdDhGQ3hrb2Z6cXVOWU00U2hVUmtnNUY0cXdTUjZPLUs1bDV3elV0N09vZENqRHpPNTNSUW44ckpVZ0Y0UVBVbzQwdHFsdzlUS3NPdUZnRkJqTW15NmxDVkVhOG9Td1pFSlFLVnpYZGJZU3FNV0hqOC1OZ3N4WEZSbE96TDF4bFkyWTdDbnp2aF9oMWxXR0tGaDBiTl92MXg0bmhCeGF3LV9sdGM5RFhjQllVN05tY0hNanpmZw?oc=5"
   },
   {
-   "o": "El Economista",
-   "t": "Las bolsas europeas se acercan al soporte del miedo antes del BCE",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYVZqZ1ZoN0gtR0tyZ1NxcXdTaTFJcEF4R0JtSW1lYXBoOEoyeWlJZ1drdEhVOFFRdWFraVdxazE3cjNOMHV4aTJBd2dCQkpkWGFFOXMxb2p6VWFJYl8xaWc2QlU2QkR0bk83ZjlMWUNzdjFURVJEY056SklQdHNRZ1JkUnp4TGpHYlhVdVkwc2NkUmhxeGt6bk41cmdJdXpPeVljMmtocV9JenU0MVZfT3QtTlNEbFBEZlYtNjNjQVV1MnQ5Y2dvV1JKM01qTWtVR1A0Mlg3ZzJyNlNN0gHHAUFVX3lxTFAyNHFWUWlvbExZSldmYTNLNTVELXRhYUZ3UE56dFFQOHRtdFFqUHhTUURWSDM1Q0QtQkJyTnZ4OHpURUdQX202bXU3LVYtR3FONFk3N2QxTm0xenNwdXNsRVJncHQ0MkxUZG1GQ1daRjJycExsYTl1V2wtZnloYTJkSlN2aUdOTjRYYThkLWJaZE9TelFTaFp1RWVZaHNWUnhzd1BIVGxVeUhiOWNsc003ZDVaVVQ1OHNiZ2lSQjR1TlFBQWNvYU0?oc=5"
+   "o": "Bloomberg",
+   "t": "Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/pimco-bonds-signal-confidence-in-fed-s-inflation-fight-video"
   },
   {
-   "o": "Rankia",
-   "t": "Euríbor hoy 16 de diciembre de 2026: repunta justo cuando el BCE empieza a decidir si vuelve a subir los tipos",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcE5XR2R4bl9STmd2eFF3OEhqRmhGd0daSUdIZW5mYXh0VmR3eEJQRklCQngtNDVPSHVRelZ6TDJ6UG9KNEF0eFFScFFjdFF2bXh3eXQtT25KWG5EcDhmUkxseDNKdl9YRS15SEM0ZG5CREpoWm1KOHJFTU00T2VTWHU3aGpCX0F6MTEw?oc=5"
+   "o": "Bloomberg",
+   "t": "Watch Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm1udFRwVjl0eXNMS21oWUMzN2oydmYzMXVId2JzUlNYajB0S2J5X2w2YTlEQ1JDQ3JyTGt0S3Z2TmpoYmVRUzhzS1cxd1RFY0pLdTZHejhZcW9GNFRLTVgyOXlsZHpUWHpqR1pnRk9URnI3S1pOYkxyZmM3TndOLWYzOGVHN2VrXzhYWi0zUXc0Yy1fdjIzeGkyQ0EtSGlieEhxd2dDR0MxRWJCV0E?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "ROI-Would the ECB do whatever it takes to save France? Maybe not: Mike Peacock",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY1NqTlhzd0Q1bnl2SDRNVU9wOVpTdzVxVHBKQk5yOFBtZUFNUkoyd0tCWUtXU0x1bHNqQzBLRzVXZnNkYzhpeXNHZFVCMjN2eWF0aEllZG5KTi0zc1R0TWJ4d21HeTBiMEUxakZ6N1dOWTNYUlcwS3A1VG44WGFNUjdhekREY042T1kxV01uOWpKRHZXRjJCWWlWdjh2ZHdvdHcyNkJVdHdQeWxiN1FkOGhpSnY4NGJQMWRtc3Z4eUZ2aXdNMUZFVA?oc=5"
-  },
-  {
-   "o": "MarketScreener España",
-   "t": "ROI: ¿Haría el BCE lo que fuera necesario para salvar a Francia? Quizá no, por Mike Peacock",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcUQzM2V1eEtqLVl6Qkwwdm5mcVFudTdTdG85dlR4aEtESVBDTFN2bUpVRldIYVNGcERTLTdqdm5jMlFRcEdtWGF5cnh1MGRSd3VDRk5FX203LXNZMG5qbF8xNFYyQ3BOY3NYUWFiUHFEUUtJclJCME5XSGk5X0JTSUFBX290MEc0Ry1VckxhajlTQnd2U2FZWmdzMTlzR0VnMUF2Ny14aEduVVdxbkhzaEJuZ2ktVE5tOUJ4ZFptS3pWR1ByZHFONzFnbzlocVlJMDhZRzNqSTlVQQ?oc=5"
-  },
-  {
-   "o": "Reuters",
-   "t": "COMMENTARY: Would the ECB do whatever it takes to save France? Maybe not",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMVI0bWsyX2hYVDlFdHRkLVlQdGwyc3l0RElyNU4yRWxsMmFqelJBV2VPVU9UZEFLSHlEVTlyMC1LVzdrcWpiQ3JvSjNsazFoeGlyUWNxRGp6N0pjVTN4OGlLNjFnX0Nvd3I3ODBsWlFObUZaYVZ4Y0YyOEZXT2p0am9tSE5EVzE0aEpsSDRVdWgybUJQM2lZa0lURV9lOWJkMGdhVFkxZGx2Mk45RnZLZXlkZ3B0cmFRMDlvMnVHU05Ra2JLVWZraFUxdEZuVXM?oc=5"
-  },
-  {
-   "o": "Modern Diplomacy",
-   "t": "Can the European Central Bank Rescue France from a Debt Crisis? Growing Political Risks Complicate Its Options",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRXJZT2ZZN1h2X1dVNTJHcjY5NjBSa3h5UG9IcFFpWmlHWTdZZm5oZHNNZENrb3g4T3cwZktqaUo2ZVlQQUJCSEE4b19ZWEJvdFFkdGkzVWVieFZIelpZQWNUTk9UTFRHakYxc0hfN2ZYdlJ3cjVCZ0NPal9hR2dvUkE3TkZLZ1lwd0pjZGExRTFsZ1lHdnQtLUZuRm5nZnJiYV9UVUkwRkVoblpiWW1nQXJYRlhqSV9KTkNkbVVTNDQ1dTBnYVpzZWlkMmhackRtV291WXNMd0pMZzRyancycEpR?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "South Korea shares edge up as chipmakers shake off Fed rate-hike, AI jitters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkxmb3d5eGFtdTBLcFVUS0VrZlVWcEQzUjQ5a1lXclBwMUlfRHF0T3NFTEMxSEVvekRWZXVxUk1wZVZ1a19rMzVaTjFYSHBpb2s2ZEY5TTlNZHhZeHFlcG9QamZ0WFlGcEhOV1lQWDJFMzExV29oYVphUWxSMVlaQ3JkUmctb3NtMDd1Nmo4d3N1YnlUMzBINmtOUTJTSGM1U2w1c1ozUTRJQVhqcml3NGpFYXQ5ZkVYak9LbGQtSmtNdDJVeWl3?oc=5"
   }
  ],
- "en_espanol": [
-  "Qonto obtiene licencia bancaria del BCE y la ACPR para impulsar su expansión en Europa",
-  "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
-  "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
-  "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
-  "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX"
- ],
- "investing": [
-  {
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlY3QUJXRU1OakZJOHNRYkVfUTB2RlJ3NVNaTjVybi1DcGZKR0dVaTFNbVBaOWlGUWc0ZjlCZm5laDBWTjhzTzdkREVKTXV4SGZmRHlBc2xUMU5kZklQRDFOd3d3MkdMaGNCc3A0R0E0NXp5b2szZVdtaVlTU3JFRHkzVlFFVWwxUkFlYnlQOEdvUmFxaFd2VUZicDlpVVplamN4OG9uaEF5dl9xd0hLRU1iRVhFQ01Wc0FyQQ?oc=5"
-  },
-  {
-   "t": "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1NCVERHSGpsR2NDTWtIWGtmazZOSk9VTTVhVG9NUXlWcktRSndWbkJOWkd4ZmpaUWM4MnRaSjRIaWJSOEhnSlZjUVdXNHA3ZTdWT0VGZzB6cU5mTG9iR2J0ZmNyOTFSajdJSVNKc1JaWXRqT1lZTTZXZ2hUVjlZcFJLX0FHN09jc3Z6UHNSRnFJVUNQWi04OGxDRlZucGZEYVFrMWZYZ29NTmM4?oc=5"
-  },
-  {
-   "t": "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
-   "link": "https://es.investing.com/news/stock-market-news/bce-subira-tipos-al-275-que-esperar-y-donde-invertir-3966716"
-  },
-  {
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
-   "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-pendientes-del-bce-bitcoin-y-vix-3966712"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
