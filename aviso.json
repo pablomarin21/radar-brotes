@@ -1,63 +1,89 @@
 {
- "ts": "2026-12-16T06:04:59+01:00",
+ "ts": "2026-12-16T07:01:59+01:00",
  "fichas": [
-  "january",
-  "fed",
-  "sachs",
-  "goldman"
+  "aranceles",
+  "unido",
+  "reino"
  ],
- "medios": 9,
- "normal": 0.5,
- "titular": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks By Reuters",
- "medio": "Investing.com",
- "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHY4YV8ybVcyZUNVa2ZNQzhCUENRNTlrYk82T3AzbFZOb1N1cF9LOXZ3YU02RTBscnpDNFU1OEVwNjhJY24tMVZicC1BdXIxbXpVUERMeS1KRUdLQlZSWWMzOVUyQTVneVZEMGR3aEVfVXcwcV9XQWZ0NmhuVlhCczFuWk5WbGtrZjcyWFc4MnNwdW1KWlhNUGg1Rkt3UzNLMWdCWkoweEE0Q3RNd2dnUDZCMHJzUVlJcXo1NXlYOVprSGtyWEtKYg?oc=5",
+ "medios": 12,
+ "normal": 0,
+ "red": "investing",
+ "titular": "UE y Reino Unido cerca de un acuerdo para reducir aranceles sobre el acero",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/world-news/ue-y-reino-unido-cerca-de-un-acuerdo-para-reducir-aranceles-sobre-el-acero-93CH-3966706",
  "titulares": [
   {
-   "o": "TradingView",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSlBRS2ZsMWlBRElHWDJpNUttR1k3ZS1URnoxNDZjUFVmc1BsLWhpNWpUdFVONi10OVBkSmE0SWVSWHZoOVFPS1B1ajNJTUM3ZDYwdmhmMzltYXY0Z1pQRDFwb0pORFlmYXk0WmN3WmliU2xLb2pOMzhVbVJSNkYyWFQzZmhMdVhKdjVNRmF4bFM1a3E2Mk51WUpwVXNINU5uUEFwNUNDMll2Z3ZRc0g5c3pvV2xzeHNKT0pCdGJXempXeWIxNmJLWnRTTVBqQWJ1MlBId0ozTDM1cVR4MWMzRA?oc=5"
+   "o": "Investing.com España",
+   "t": "UE y Reino Unido cerca de un acuerdo para reducir aranceles sobre el acero",
+   "link": "https://es.investing.com/news/world-news/ue-y-reino-unido-cerca-de-un-acuerdo-para-reducir-aranceles-sobre-el-acero-93CH-3966706"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ09PaldiQnhjOW9MdDZDcml6Qm9ValZPa3NjZ3kxeFFCSU5tdkJIZVdUaWtWRmlGRzVuclhHUWNMY3JWZUpDbGRBN2VjYVh5WUZRcnlpQ0hRbWt3Qmd5d3huLTJMSkdGOF91eWVZS2hwX3doRXBkNm5wS0RESmtpSTdSX3E5SWkyQnRXQWt4TEVZbnBONGFDNGRRMVN0c2ZadEZWUjg1OVlFbGI1OGMtN21HaTNmaVR6cFBGQjJTcjBhTXRuZ1pSVUVR?oc=5"
-  },
-  {
-   "o": "StreetInsider",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaWN5ZkcxSU11UzJPRkdDaFBXYk1wRkpfNTVacXRVM0czVmJwYmtUQUYzYWNzMmhjZDY5dURKNWhxdHM5ZUpTdExSdzFxekhBZ2FLYUlJU2dsT2JmbHIzNUZ6cXdQM2dWTGpJMnNNSTU3SmNybFZGMVFPQWdSM2Z4bVRTZHRjeTktdkFwQmRQZ2dJUTBDYkNGMVdnU0RfV0dJOHN1cDR2Njdqcmd3MWZNeVpSR0ZCZkFHalBmTjBEbkd3N3R5bWJHWA?oc=5"
-  },
-  {
-   "o": "Traders Union",
-   "t": "Goldman Sachs shifted its forecast for the final Fed rate hike to January",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3NjUjUyU1FzaC10bUlQQXYtZTFLdk5pVDBPTVB0UFQxTGVWOEgycUN1NUNnejFuM2g0Q2ptVlVORXAyUUpwUEpzQXppcmxCWVRWc3Q4cmdrZGVZQmhjVklTQ2Fzb2hlNTV5ZEFQVjhpemN0bDl6RUVzcVl3bkVwVTFwOWhoZWtqVWtORVBpYVpzLW1wSFdzWGw2cHp4RFE?oc=5"
-  },
-  {
-   "o": "Reuters",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5"
-  },
-  {
-   "o": "The Economic Times",
-   "t": "MCX Gold prices drop Rs 1,200/10 grams; silver dips Rs 3,260/kg as US Fed rate hike bets in January rise.",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOX3QyZk5QbFJSRVZxakljZDRmdHhkckdUblpSM3JyY3I3dHZiZE44R2tjUTZMLU5hdFFabzdPZjY4NngzZ1hHRXJTdjlZMjJpOGF1Z3V4TTB1eURNcEFPVEVYbzFuYmEzTnZZZEdfOVZhNXA2UUtYM1V0M3JvMHdKd040VHp6d0hzbXlNUnhiUW5hNDNkc1VickZLbWZJRjBKaTR6Z0UwRWlHaGd5bl9UMXBwLUdSSzdFa3hlV24wblAweGtrMlFvdXp6YkpRYXJhSXFzX2g0RVA3VFpvVTdxbDVYZnBpQWRvbmE0MHlHRGFBcXAxWm0xc2pyazdCX2tMVDgwQVVzS0xuWVNUSk56dnZqRDhJY3VZOElSZ3l5al9ncG11MG1R0gGsAkFVX3lxTE1ZMGx5X1I4TG5EZVpUcHVjRExVT18zdW1YMjNQd1l3TXpnbkVUZGt5dUZMYzB3OTJLRlozUFB6RTlaVVpQYkVtVXlpZDIzblF4bWt3WXdWUkg5TlFJeFpfdjkwd09VTFpUMUd5Z0tTUjZZbGY2VmZoZnRUZkNnZ202YjhMdUloaW1UMmhTdGdVVXVTM2F0WkRLQWRRSGxaMTByakx4bHpSVHg1ZHlXUk9vc1Bab2laVjBVOWR0WjVxS2gyMHRUVUpHR2tZNzVmMDd2SGlNMVJ4RUZlOVRRcEYwTGFJV0FVWXB1YmhWa1lZaWM2eXA4Qzc0QnFmWTZhdmp2SWV6aUI2SEdTYkJ5LU5qQXpiay00WVozYkJNREJ2a212ekdwS29Sald4cg?oc=5"
-  },
-  {
-   "o": "NST Online",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNFlCRl9Zb3F1NHBjdURkejdiTGFzYkJsUXBFR0tidkxmbVFPZnRYVmpDbVYxQkRSYnlzY3dLQWluN1dDOFhReFJnTHJWYjJmREFEbXpGcm1Fdm1UQk1oQ3FMajF4bTNVbTRuSWhpRE9CUlVZSHA1cUhkRTJYZENNdmNKdjJ2ZGVRTG9td1R4YTk3YUZSdmlyNHZXbFpPeng0ald0QUpaZGhXdmRNV1JMWndMdzg4UdIBuwFBVV95cUxPLXAtNmFaeEkyQkNHcTNpdG9ubG1ad2Q1a0hmMEFDQ1lIXzMwYm9SNUpZSjRMcVlBTFZGWlVOVy1wRVA2UVdVZ2hSVWNORXJiR2FUa3RZck0yZW1va0h3cm9XQ1Y1WndfbnBuQnhNNjRfeHFiWnhEdFR3QXFLZ2k1dnNuWVlnX3gxWlB6SS1BR2VQRm9XNl9JMlVtYnQzWi1IMGg4ZHZ1X09fRU1OdDBQTktIMW1DeS1UTFdv?oc=5"
-  },
-  {
-   "o": "The Mighty 790 KFGO",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkZuNHlyRTJTazREWk9GdmRJdnVvTTZOY1p5ckxHc1dPZXNMRk95a3ZLR0o5cWFqcnotbFJfRHUxOGpDX2J3VDdhUERWS3o3cHo4d3BlNFJLd1lZa3NxSHN2Qm1heWdrcVZMVkdkR19LaWd6d0pldmtBOUtHMUd0SHdISkt4VVl1dHFSdUxOYklnaGJZQmhta2hqbWFPSEtjUWdSWHlqSFIwdw?oc=5"
+   "o": "Yieh Corp.",
+   "t": "UK prepares higher import tariffs on Chinese EVs to join EU scheme",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTVlTUVE4WkY0QlROelRmME1EcjNjc25tYmtUbWFnNS1TeEVubGVpdTRPSUI1N1RXcF8teGJIR3JiVjhPUzJ4LWpvZTg5aFlZYUJtN0ZXeDlhUEFWRkVoaC1SZGY0WkxPSHJBTzlYTDVfbG5laFpyZWU0dndRQ1o4NWFXRzR0OWRnM2RnbDVfRUgwLU5yVzE3dDZEWV9fS28?oc=5"
   },
   {
    "o": "Investing.com",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks By Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHY4YV8ybVcyZUNVa2ZNQzhCUENRNTlrYk82T3AzbFZOb1N1cF9LOXZ3YU02RTBscnpDNFU1OEVwNjhJY24tMVZicC1BdXIxbXpVUERMeS1KRUdLQlZSWWMzOVUyQTVneVZEMGR3aEVfVXcwcV9XQWZ0NmhuVlhCczFuWk5WbGtrZjcyWFc4MnNwdW1KWlhNUGg1Rkt3UzNLMWdCWkoweEE0Q3RNd2dnUDZCMHJzUVlJcXo1NXlYOVprSGtyWEtKYg?oc=5"
+   "t": "EU and UK near deal to ease steel tariffs, avert EV duties - report",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFBRUTBLakhLbC1CamtmM3J1MzJkc1R2d1h5YzlPLWlNQVBDRDRvclVrdFl0Y1N5eDBWd3dVYVhIR0M3Z2ZTSEhJN1pqRUtHY3VFZ09zeUlfU0ZRRFJzTE9ib1hab3pFOFI2WmFTWHBhc2puNk9ybTdlblpxZVRJRlVKTnhPcFRTREcwNXlxWHNfOWZIT2VyYWdyRlZ2bExVd3hXT1dTcDVGb3hudTRlcDh4cDV6RUtGamdiZQ?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "UE y Reino Unido cerca de un acuerdo para reducir aranceles sobre el acero",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVmltYmw4WWt0RFlTbGcyOHlEbDJ6SWZUUFZCUXdxQ3YyMHlURGtSaUpfRWF3UVRxVFJ5ZGtHZE9IUlVlMEVKUDRFTWxmSmN3aXRaQkdoY3JmS1YxMHRUWFRNX3RUMmM2WWd1ME42ZzdoT1F2aUtFZFpIVy1CY19kWnV6Z3pwMWtXSF9UQU1TLWdzaUs1LU1KeWRBZjFHWjZBUU1ObWE4WFdmc3lyU3BfUUtNRUpyTkpVeGtfbzhzaU80c1l0b1NB?oc=5"
+  },
+  {
+   "o": "The Logan Banner",
+   "t": "Tahera Christy: How the tariffs stole Christmas (Opinion)",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVBtNlplcFRZalppOG41cHNPckpxYkFoRGp3YUs5RkZVd01vaGZhbXBNb1lxY3JuNGpTa2pVU0Q1blNrTWpkdXVfTi1GWTBCSTY3RTlWbDZNbDdfcUxkM1p2dDNsb2I5SXZSdlRYWEpBLThOUDJyWXBvLXJQenRNM2wwSmJIZERwakZHbzN4bG1tc0FaQlVwNTdIQXl0SUwwdmJhVDlzQ2hsZ3dQdE5fRUxZc2FTa2l4bkZQRlNnX2FqMnZrc0NZZ2QtNmJ4ZEZmNWVzQ0JlZw?oc=5"
+  },
+  {
+   "o": "Williamson Daily News",
+   "t": "Tahera Christy: How the tariffs stole Christmas (Opinion)",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSWE3ZW1LaGc2bEFJXzY3NkdqTnE3dmxhX1lzbTZkRGw0OHIwM1NuN2dWUVFiYTBjOHYxMm01VlFTWWgxZWhUcm1HWV9RdkVPeE9Ld3prNi0tRnl3UlZGeGRKUGdxYjgzUkVsRElfbHNIbjFzaGMweURnSzFnUW5hVTc3Z05jQU5WenNYZmJ6N1EzT2lLVDFlTW1wNVJLMW9LcHZibDd1OVBTdGZPcUNEN1lHZE9qMW1wMlJzeGx5WUxkc25sZWwzMkF5MFZqUmdvaVB4dUFaU1hZS2ZYTGc1YzRR?oc=5"
+  },
+  {
+   "o": "waynecountynews.com",
+   "t": "Tahera Christy: How the tariffs stole Christmas (Opinion)",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS09GaC0wNVJBZWZUY1JzZmFmM0QyTTVWSG5ncXZ6Mk5rNElNc0tQcUV1XzhGYVVNUmlkS1J0eUJWOUdTanFBbWN4Nml4OUJPSWVjdWVaMDFhRVlneHFpZjJrb3dKY3lFOVdfR1diNl8tT2ZNYmVWeW5FcXFmQkw4bzBXMDI4OFRxRkFyalkzZS1KU0lsWmRtdVZaajBLcGdRVDUxblJlWENFSWhoMzViZzZ6TC1uNERpYk9WYVE2S0Vva3BvSlNyZFhXU0Q1MnNHRVAzbFMzaVlhQWxV?oc=5"
+  },
+  {
+   "o": "Quinta Fuerza",
+   "t": "Corea del Sur busca que México elimine los aranceles a los cosméticos K-Beauty",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmlIbHRTbmFmb3VmOU1PbTlUbmptMlA2OGV5NmYwdGI2Qm9wVzZpNUQ3UW9LSk5DVVdablZqMnQxVUJOV2lqVDhiSUFzaWl3SVFNMnFOcWVST3NyUVNaQWNHWUN4aWM2dDY3cW5pVjhCTEQxU19WOWdGMDJZTTAxX2tzQXBxb0JIWGdXNmpkUHBmSmt3d01DZzQxX1A1cnByMkFJZ2owWGlITVNfNEEtWg?oc=5"
+  },
+  {
+   "o": "Quinta Fuerza",
+   "t": "Corea del Sur busca que México elimine los aranceles a los cosméticos K-Beauty",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOElad01hN0llOEllaElWMkNab0xxSFhJMmcwMzBhRWxYSENkUTVNYkVRWFlINFpSTG94cG51TGZPYmFVajVGN3o4aVZjU0xsVVVJaHN6eG1mNElmVVczSnJKREQ4ZHV4ZTF1YVAyTGtBQlVMVU4xUldjc2luWGVRRDNHenU4MnZYeEN5S1dheGtvTGhnU25ZdzNnY3U2ajBSQXkyS2VyT1B2TlZnRm1qOTlR?oc=5"
+  },
+  {
+   "o": "Noventa Grados",
+   "t": "Presidente de Corea del Sur pide a Sheinbaum eliminar aranceles a cosméticos de K-beauty",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNblFhZ3AxSHhrQ0FCdk1IVG5aLVQyVURPN1RiVHNxeVhjTjRxN2Z2eGpVa2ZjSk5Oa2V1WVN6VXlyNmJNTm13YXVNbkNsUWdmbHYtWmI3dHRoZGJ5OXM4V0NGT2JLc0x5MFUzU3pCV3M2LTZDcEpnUk5WcFd0NVB1VFZuUzJ5elAwMjJkNU9Ha2sxN1FOeHRVWVA0UDI2Y1pfWW1MZmpZbi14Z3JFZThfbTJNNW9laVc0SUEwVDJOSzRXV0lSckIyMVhQRHhwdENkcnRzRg?oc=5"
+  },
+  {
+   "o": "InformaOriente",
+   "t": "Presidente de Corea del Sur pide a Sheinbaum eliminar aranceles a cosméticos de K-beauty",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZXhUR3lhMG1hX0Q1YzFyV3pOWDFVMVpyZUcxR3M0S3VUMFZiallZTnNUU2JRcG1NaFZnMUdoQXBYeHJ2M05mYWZNb1FVdV82dlNPOWRGc0M5WXhfOEJzb2dYLTc0LUlmMlNlRWNGRngyTWNyZ3M1Mkx2VFpSZkI1YmtMYkRxVmhONldQdlFqMGNoaUpIMFlaYlRxbzU0M0ZPSHViV3F1bVNUWk1xSTNqNU54RHhlNm5ZNkZXa3NxeTBHVGNINEZoU1owRE1LcEpnOF9iOGJ3?oc=5"
+  },
+  {
+   "o": "Deccan Chronicle",
+   "t": "Trump Says India Agreed to Slash Tariffs, Buy Most of Its Coal from US",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcWlkWlMza1dmLXM2cjA4VnFLWDEyYl85M2pMbFlKNE1WeW8ya0NES1JQcHZPbXJfRkpCbFdGZ0xnTXNCeEZQQkZNS2NPSG9ab3phMFdsUXRmY3hDM2V3dXkwOTJXd0lWWW5OdWFrNUJjUmd5UExwd1hOY3lrYUpNc2RJcUJVQXYtbk9ZbHV5UUV1MEhydDdzRm8ycXZ2eW5BU1ZYZ2wxOTJOZzJ2dVhvR1lEZS1IZk9pYVJzNGd4d9IBxAFBVV95cUxNVXI3Wm1lX0VyZkxZLWhRd2RMNHdXenRsN29xUlBzN2N3MkxCOE0wMHNpTTEzMUJ3dHFqSFFicUZPMGhIRS1nYVpxcWxBeVNOMWpaNnhJVVpXLUwwaDhsRXJFRFgzNHVQcXI1VjZNbndMcTBMbEVSYWRlRDZyRnJvbkVxcU13eF9pTG4zNGhHemswOU1CY2ROWkxPYVUwV21MX0FSMU1RR2FhXzlVdVRQN3RDMm5Ea0ptUkFtUXpraUo2cUdZ?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "UE y Reino Unido cerca de un acuerdo para reducir aranceles sobre el acero",
+  "UE y Reino Unido cerca de un acuerdo para reducir aranceles sobre el acero",
+  "Corea del Sur busca que México elimine los aranceles a los cosméticos K-Beauty",
+  "Corea del Sur busca que México elimine los aranceles a los cosméticos K-Beauty",
+  "Presidente de Corea del Sur pide a Sheinbaum eliminar aranceles a cosméticos de K-beauty"
+ ],
+ "investing": [
+  {
+   "t": "UE y Reino Unido cerca de un acuerdo para reducir aranceles sobre el acero",
+   "link": "https://es.investing.com/news/world-news/ue-y-reino-unido-cerca-de-un-acuerdo-para-reducir-aranceles-sobre-el-acero-93CH-3966706"
+  }
+ ]
 }
