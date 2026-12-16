@@ -1,80 +1,98 @@
 {
- "ts": "2026-12-16T07:22:59+01:00",
+ "ts": "2026-12-16T08:25:59+01:00",
  "fichas": [
-  "williams",
-  "fed",
-  "sachs",
-  "january"
+  "bce"
  ],
- "medios": 13,
- "normal": 2.0,
- "titular": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks By Reuters",
- "medio": "Investing.com",
- "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHY4YV8ybVcyZUNVa2ZNQzhCUENRNTlrYk82T3AzbFZOb1N1cF9LOXZ3YU02RTBscnpDNFU1OEVwNjhJY24tMVZicC1BdXIxbXpVUERMeS1KRUdLQlZSWWMzOVUyQTVneVZEMGR3aEVfVXcwcV9XQWZ0NmhuVlhCczFuWk5WbGtrZjcyWFc4MnNwdW1KWlhNUGg1Rkt3UzNLMWdCWkoweEE0Q3RNd2dnUDZCMHJzUVlJcXo1NXlYOVprSGtyWEtKYg?oc=5",
+ "medios": 12,
+ "normal": 3.7,
+ "titular": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlY3QUJXRU1OakZJOHNRYkVfUTB2RlJ3NVNaTjVybi1DcGZKR0dVaTFNbVBaOWlGUWc0ZjlCZm5laDBWTjhzTzdkREVKTXV4SGZmRHlBc2xUMU5kZklQRDFOd3d3MkdMaGNCc3A0R0E0NXp5b2szZVdtaVlTU3JFRHkzVlFFVWwxUkFlYnlQOEdvUmFxaFd2VUZicDlpVVplamN4OG9uaEF5dl9xd0hLRU1iRVhFQ01Wc0FyQQ?oc=5",
  "titulares": [
   {
-   "o": "TradingView",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSlBRS2ZsMWlBRElHWDJpNUttR1k3ZS1URnoxNDZjUFVmc1BsLWhpNWpUdFVONi10OVBkSmE0SWVSWHZoOVFPS1B1ajNJTUM3ZDYwdmhmMzltYXY0Z1pQRDFwb0pORFlmYXk0WmN3WmliU2xLb2pOMzhVbVJSNkYyWFQzZmhMdVhKdjVNRmF4bFM1a3E2Mk51WUpwVXNINU5uUEFwNUNDMll2Z3ZRc0g5c3pvV2xzeHNKT0pCdGJXempXeWIxNmJLWnRTTVBqQWJ1MlBId0ozTDM1cVR4MWMzRA?oc=5"
+   "o": "Territorio Fintech",
+   "t": "Qonto obtiene licencia bancaria del BCE y la ACPR para impulsar su expansión en Europa",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSzhZUldhcHNiY293UXVOWHg3NnAzbnNJSHcxVEtPZGxjeG5haVl4TFR0c3lrV1ozaU8yQW1GZ1VNRDduY2RFMGFDZ0VncmFrOG45WmdfX1ZBWkI1OFJYVkNuOWhqckdYckJ5bWE3NUhJVDFrSkxac19jRzRxSjhHM0VBZGJvYXp4S1NyOUxBOHZ6Y0NhTUozSm5YVTFaOFdNSWtRVw?oc=5"
+  },
+  {
+   "o": "Estrategias de Inversión",
+   "t": "El BCE sube tipos y el euro se hunde: ¿no debería ser al revés?",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeElKRHJ3XzJRa29EM0NIbXNhWmY3X3hBZmttYmxGSGlZbmpzM1prNER1OC1lR0xVT0xrVU1VdmxCTTlhM1pQaG5lTG1zVzBDTFc0VVQ5Q2UzaUtOTUdpd0hLZGIyMVpsS2I3czl2NU1FajUwSWppWEhabEZVQmdfTnZXcTEwSTN2ZEp4YlJaREpMRThkOElpT1JfYmhWQWVTMUNxSEFTa3V6QmRJWFNvRVhlbkMxYzdjM0JQYkZaZzBtekdBR2lMc1Z30gGgAUFVX3lxTE8wU2xxc1lhQTQxckxfQjFRdFkzODlIdkVRNUx4dWNxZUhDZkVkQ0lVSDFTWUxVQzE1OURKSWNXYWYyaV9jZkhiZ2F2cVFXM2xzTWx6VVJxdVh1aHNOOTZHbnZwRkVzd2xLdmppMFpVLU4wVGdJU2tjVE13VDdjTHJRY0VDTE9tUVJKREl0RmtTVW5xQUdWckptSmc3SmJPU3U?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlY3QUJXRU1OakZJOHNRYkVfUTB2RlJ3NVNaTjVybi1DcGZKR0dVaTFNbVBaOWlGUWc0ZjlCZm5laDBWTjhzTzdkREVKTXV4SGZmRHlBc2xUMU5kZklQRDFOd3d3MkdMaGNCc3A0R0E0NXp5b2szZVdtaVlTU3JFRHkzVlFFVWwxUkFlYnlQOEdvUmFxaFd2VUZicDlpVVplamN4OG9uaEF5dl9xd0hLRU1iRVhFQ01Wc0FyQQ?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
+   "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-pendientes-del-bce-bitcoin-y-vix-3966712"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1NCVERHSGpsR2NDTWtIWGtmazZOSk9VTTVhVG9NUXlWcktRSndWbkJOWkd4ZmpaUWM4MnRaSjRIaWJSOEhnSlZjUVdXNHA3ZTdWT0VGZzB6cU5mTG9iR2J0ZmNyOTFSajdJSVNKc1JaWXRqT1lZTTZXZ2hUVjlZcFJLX0FHN09jc3Z6UHNSRnFJVUNQWi04OGxDRlZucGZEYVFrMWZYZ29NTmM4?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
+   "link": "https://es.investing.com/news/stock-market-news/bce-subira-tipos-al-275-que-esperar-y-donde-invertir-3966716"
+  },
+  {
+   "o": "El Economista",
+   "t": "Las bolsas europeas se acercan al soporte del miedo antes del BCE",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYVZqZ1ZoN0gtR0tyZ1NxcXdTaTFJcEF4R0JtSW1lYXBoOEoyeWlJZ1drdEhVOFFRdWFraVdxazE3cjNOMHV4aTJBd2dCQkpkWGFFOXMxb2p6VWFJYl8xaWc2QlU2QkR0bk83ZjlMWUNzdjFURVJEY056SklQdHNRZ1JkUnp4TGpHYlhVdVkwc2NkUmhxeGt6bk41cmdJdXpPeVljMmtocV9JenU0MVZfT3QtTlNEbFBEZlYtNjNjQVV1MnQ5Y2dvV1JKM01qTWtVR1A0Mlg3ZzJyNlNN0gHHAUFVX3lxTFAyNHFWUWlvbExZSldmYTNLNTVELXRhYUZ3UE56dFFQOHRtdFFqUHhTUURWSDM1Q0QtQkJyTnZ4OHpURUdQX202bXU3LVYtR3FONFk3N2QxTm0xenNwdXNsRVJncHQ0MkxUZG1GQ1daRjJycExsYTl1V2wtZnloYTJkSlN2aUdOTjRYYThkLWJaZE9TelFTaFp1RWVZaHNWUnhzd1BIVGxVeUhiOWNsc003ZDVaVVQ1OHNiZ2lSQjR1TlFBQWNvYU0?oc=5"
+  },
+  {
+   "o": "Rankia",
+   "t": "Euríbor hoy 16 de diciembre de 2026: repunta justo cuando el BCE empieza a decidir si vuelve a subir los tipos",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcE5XR2R4bl9STmd2eFF3OEhqRmhGd0daSUdIZW5mYXh0VmR3eEJQRklCQngtNDVPSHVRelZ6TDJ6UG9KNEF0eFFScFFjdFF2bXh3eXQtT25KWG5EcDhmUkxseDNKdl9YRS15SEM0ZG5CREpoWm1KOHJFTU00T2VTWHU3aGpCX0F6MTEw?oc=5"
   },
   {
    "o": "marketscreener.com",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ09PaldiQnhjOW9MdDZDcml6Qm9ValZPa3NjZ3kxeFFCSU5tdkJIZVdUaWtWRmlGRzVuclhHUWNMY3JWZUpDbGRBN2VjYVh5WUZRcnlpQ0hRbWt3Qmd5d3huLTJMSkdGOF91eWVZS2hwX3doRXBkNm5wS0RESmtpSTdSX3E5SWkyQnRXQWt4TEVZbnBONGFDNGRRMVN0c2ZadEZWUjg1OVlFbGI1OGMtN21HaTNmaVR6cFBGQjJTcjBhTXRuZ1pSVUVR?oc=5"
+   "t": "ROI-Would the ECB do whatever it takes to save France? Maybe not: Mike Peacock",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY1NqTlhzd0Q1bnl2SDRNVU9wOVpTdzVxVHBKQk5yOFBtZUFNUkoyd0tCWUtXU0x1bHNqQzBLRzVXZnNkYzhpeXNHZFVCMjN2eWF0aEllZG5KTi0zc1R0TWJ4d21HeTBiMEUxakZ6N1dOWTNYUlcwS3A1VG44WGFNUjdhekREY042T1kxV01uOWpKRHZXRjJCWWlWdjh2ZHdvdHcyNkJVdHdQeWxiN1FkOGhpSnY4NGJQMWRtc3Z4eUZ2aXdNMUZFVA?oc=5"
   },
   {
-   "o": "StreetInsider",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaWN5ZkcxSU11UzJPRkdDaFBXYk1wRkpfNTVacXRVM0czVmJwYmtUQUYzYWNzMmhjZDY5dURKNWhxdHM5ZUpTdExSdzFxekhBZ2FLYUlJU2dsT2JmbHIzNUZ6cXdQM2dWTGpJMnNNSTU3SmNybFZGMVFPQWdSM2Z4bVRTZHRjeTktdkFwQmRQZ2dJUTBDYkNGMVdnU0RfV0dJOHN1cDR2Njdqcmd3MWZNeVpSR0ZCZkFHalBmTjBEbkd3N3R5bWJHWA?oc=5"
-  },
-  {
-   "o": "Durham Herald Sun",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43eERXQ3FSTnpaVlIwSVgyMUxEOG1pbFo1QjdkbUJSWXo2UVNoNU9ZSTZzTnhoa2o0UjVuemdhQzM0N2JuUDByV1NsZGtCMkZzM3N2d1lRSE13VVphdmxhZ29ZR1lQYmV4R1Z5MkpB?oc=5"
+   "o": "MarketScreener España",
+   "t": "ROI: ¿Haría el BCE lo que fuera necesario para salvar a Francia? Quizá no, por Mike Peacock",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcUQzM2V1eEtqLVl6Qkwwdm5mcVFudTdTdG85dlR4aEtESVBDTFN2bUpVRldIYVNGcERTLTdqdm5jMlFRcEdtWGF5cnh1MGRSd3VDRk5FX203LXNZMG5qbF8xNFYyQ3BOY3NYUWFiUHFEUUtJclJCME5XSGk5X0JTSUFBX290MEc0Ry1VckxhajlTQnd2U2FZWmdzMTlzR0VnMUF2Ny14aEduVVdxbkhzaEJuZ2ktVE5tOUJ4ZFptS3pWR1ByZHFONzFnbzlocVlJMDhZRzNqSTlVQQ?oc=5"
   },
   {
    "o": "Reuters",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5"
+   "t": "COMMENTARY: Would the ECB do whatever it takes to save France? Maybe not",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMVI0bWsyX2hYVDlFdHRkLVlQdGwyc3l0RElyNU4yRWxsMmFqelJBV2VPVU9UZEFLSHlEVTlyMC1LVzdrcWpiQ3JvSjNsazFoeGlyUWNxRGp6N0pjVTN4OGlLNjFnX0Nvd3I3ODBsWlFObUZaYVZ4Y0YyOEZXT2p0am9tSE5EVzE0aEpsSDRVdWgybUJQM2lZa0lURV9lOWJkMGdhVFkxZGx2Mk45RnZLZXlkZ3B0cmFRMDlvMnVHU05Ra2JLVWZraFUxdEZuVXM?oc=5"
   },
   {
-   "o": "NST Online",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNFlCRl9Zb3F1NHBjdURkejdiTGFzYkJsUXBFR0tidkxmbVFPZnRYVmpDbVYxQkRSYnlzY3dLQWluN1dDOFhReFJnTHJWYjJmREFEbXpGcm1Fdm1UQk1oQ3FMajF4bTNVbTRuSWhpRE9CUlVZSHA1cUhkRTJYZENNdmNKdjJ2ZGVRTG9td1R4YTk3YUZSdmlyNHZXbFpPeng0ald0QUpaZGhXdmRNV1JMWndMdzg4UdIBuwFBVV95cUxPLXAtNmFaeEkyQkNHcTNpdG9ubG1ad2Q1a0hmMEFDQ1lIXzMwYm9SNUpZSjRMcVlBTFZGWlVOVy1wRVA2UVdVZ2hSVWNORXJiR2FUa3RZck0yZW1va0h3cm9XQ1Y1WndfbnBuQnhNNjRfeHFiWnhEdFR3QXFLZ2k1dnNuWVlnX3gxWlB6SS1BR2VQRm9XNl9JMlVtYnQzWi1IMGg4ZHZ1X09fRU1OdDBQTktIMW1DeS1UTFdv?oc=5"
-  },
-  {
-   "o": "The Mighty 790 KFGO",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZkZuNHlyRTJTazREWk9GdmRJdnVvTTZOY1p5ckxHc1dPZXNMRk95a3ZLR0o5cWFqcnotbFJfRHUxOGpDX2J3VDdhUERWS3o3cHo4d3BlNFJLd1lZa3NxSHN2Qm1heWdrcVZMVkdkR19LaWd6d0pldmtBOUtHMUd0SHdISkt4VVl1dHFSdUxOYklnaGJZQmhta2hqbWFPSEtjUWdSWHlqSFIwdw?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks By Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcHY4YV8ybVcyZUNVa2ZNQzhCUENRNTlrYk82T3AzbFZOb1N1cF9LOXZ3YU02RTBscnpDNFU1OEVwNjhJY24tMVZicC1BdXIxbXpVUERMeS1KRUdLQlZSWWMzOVUyQTVneVZEMGR3aEVfVXcwcV9XQWZ0NmhuVlhCczFuWk5WbGtrZjcyWFc4MnNwdW1KWlhNUGg1Rkt3UzNLMWdCWkoweEE0Q3RNd2dnUDZCMHJzUVlJcXo1NXlYOVprSGtyWEtKYg?oc=5"
-  },
-  {
-   "o": "SRN News",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams’ remarks",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN25jQnJYalZjTVhDeWkzNTJpT2VfS1BGeGozQnJJaFhrY0tFY3lMU0pSUC1LaGNKN0FjQzIwYXRGVHFnNFczVjVzaERkeDJ5bVo2aHpFWk1WcG4tTzE0d1hsZ2FoSFFNMmRlSGlFV3J2R0prLVNfSGk2X3lfWW9oNjJWQmlwXzh6TW1Ub1RyUzllZy1Ec096N1VkbEtaYkE?oc=5"
-  },
-  {
-   "o": "BigGo Finance",
-   "t": "Williams' Hawkish Remarks Take Effect as Goldman Sachs Bets Early on a January Fed Rate Hike",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vLWhISkZtcmQwalY1c3VTZWZZMjcydWU0S1A1SEZUM3BGdkcxNDBST1kxUU94U2NZQTNpUkNiMzVXSlNJWVhPbERVQ20xWFR5T1lmc0J6NGVid0pDdnFVeWpYQ3d5U09RTlZCS0xDbkMyNDFzd2c?oc=5"
-  },
-  {
-   "o": "The Daily News | Texas' Oldest Newspaper",
-   "t": "New York Federal Reserve Bank President John Williams speaks in New York",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTGdlTThSWkdfM25JX0lXeU1lSWE2d2lNSVZfN1VXZ05OaktTQlBXR3lGcWdWcTdLTDROX09GWW01OVREVDB2Mm8yYjZqelNLYUxMYmJPMVE5M1FtNnBOVGVCOU9SRXU4T25JeU9yZlVoNGlHalpuNUF6aVVJYS1jbWRjWVFiOTMyU1UtOHZpUWF3c0xwU2N2XzJKbzBuMER2dHlKN2J5VngzT2NpNTRQV3ZZcVVYTUJlNWl0dU0xZXVpeThkR3JyWGFFQmFBZmw1Y09haHhMRU5zYVVwTXhxbGFRNEpkNGpla0gwaGJ0VVllTFZVeEZ3OHIwTQ?oc=5"
-  },
-  {
-   "o": "The Edge Malaysia",
-   "t": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45ODVYUUhMYTZobmlFQ3AzbFlmUTZRcHR6NHVsSUs0Z21EMkpNRWZHWFBpanFnNDBVQTlmUk5zeU82NkYxYldvS0dZTHhNaTA4?oc=5"
+   "o": "Modern Diplomacy",
+   "t": "Can the European Central Bank Rescue France from a Debt Crisis? Growing Political Risks Complicate Its Options",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRXJZT2ZZN1h2X1dVNTJHcjY5NjBSa3h5UG9IcFFpWmlHWTdZZm5oZHNNZENrb3g4T3cwZktqaUo2ZVlQQUJCSEE4b19ZWEJvdFFkdGkzVWVieFZIelpZQWNUTk9UTFRHakYxc0hfN2ZYdlJ3cjVCZ0NPal9hR2dvUkE3TkZLZ1lwd0pjZGExRTFsZ1lHdnQtLUZuRm5nZnJiYV9UVUkwRkVoblpiWW1nQXJYRlhqSV9KTkNkbVVTNDQ1dTBnYVpzZWlkMmhackRtV291WXNMd0pMZzRyancycEpR?oc=5"
   }
  ],
  "en_espanol": [
-  "J. Williams, de la Fed, prevé mayor endurecimiento monetario en 2027"
+  "Qonto obtiene licencia bancaria del BCE y la ACPR para impulsar su expansión en Europa",
+  "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
+  "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
+  "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
+  "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlY3QUJXRU1OakZJOHNRYkVfUTB2RlJ3NVNaTjVybi1DcGZKR0dVaTFNbVBaOWlGUWc0ZjlCZm5laDBWTjhzTzdkREVKTXV4SGZmRHlBc2xUMU5kZklQRDFOd3d3MkdMaGNCc3A0R0E0NXp5b2szZVdtaVlTU3JFRHkzVlFFVWwxUkFlYnlQOEdvUmFxaFd2VUZicDlpVVplamN4OG9uaEF5dl9xd0hLRU1iRVhFQ01Wc0FyQQ?oc=5"
+  },
+  {
+   "t": "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1NCVERHSGpsR2NDTWtIWGtmazZOSk9VTTVhVG9NUXlWcktRSndWbkJOWkd4ZmpaUWM4MnRaSjRIaWJSOEhnSlZjUVdXNHA3ZTdWT0VGZzB6cU5mTG9iR2J0ZmNyOTFSajdJSVNKc1JaWXRqT1lZTTZXZ2hUVjlZcFJLX0FHN09jc3Z6UHNSRnFJVUNQWi04OGxDRlZucGZEYVFrMWZYZ29NTmM4?oc=5"
+  },
+  {
+   "t": "BCE subirá tipos al 2,75%: qué esperar y dónde invertir",
+   "link": "https://es.investing.com/news/stock-market-news/bce-subira-tipos-al-275-que-esperar-y-donde-invertir-3966716"
+  },
+  {
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, pendientes del BCE, Bitcoin y VIX",
+   "link": "https://es.investing.com/news/stock-market-news/la-bolsa-hoy-ibex-35-euro-dolar-pendientes-del-bce-bitcoin-y-vix-3966712"
+  }
+ ]
 }
