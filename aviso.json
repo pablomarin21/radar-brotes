@@ -1,61 +1,60 @@
 {
- "ts": "2026-12-16T09:09:32+01:00",
+ "ts": "2026-12-16T09:55:59+01:00",
  "fichas": [
-  "fed",
-  "bets"
+  "run",
+  "ia",
+  "nvidia",
+  "court"
  ],
  "medios": 8,
- "normal": 1.3,
- "titular": "AUD/USD Drops on Hawkish Fed Rhetoric and Rate Bets",
- "medio": "TradingPedia",
- "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXVydldNdmNzLXdjamZYb09TNzd4Mjg0SzJrZVZyMFJROG4tVUk0bFhLNGFzd00zSUlyQXl0SHZ6eFFlMEFldlRUMlNwc1ZqX0hLeEZqa0pDeGMwd0lZT3lSTURrcUcxN0NJQ01YVWE2UlFZazlrc0MtVi1YeVhSM3JSQTB3V1pzdFE4TXQyblpJc2hZaWdj?oc=5",
+ "normal": 0.5,
+ "titular": "EU Court Annuls Commission Review of Nvidia's Run: ai Acquisition",
+ "medio": "www.marketscreener.com",
+ "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNam1TZmJpSUp5S2RWUjRFWEtHdmlqWXVSS2tjS05HdjAybHhUV2dwYTFjVzFkdDlUT2xCV1lUNV9DZWdOYi01QkF3WUlqZ1N3UnoyMzV4NF9xN0pob1NDdlJoblZlenpXSVFaQ2pRZVBVNWRlWnNEcXotU1VscVpPTENqREltbGg1ZjVUZlM5ZUN6Q3BTdS0xWmdYUjdwdVNyR3FaQ0NETF9aM3M0enc5SmE3bkczZnBq?oc=5",
  "titulares": [
   {
-   "o": "https://www.businesstimes-bd.com/",
-   "t": "US Dollar Rallies Toward 21-Month High on Fed Rate Hike Expectations - https://www.businesstimes-bd.com/",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12eDFpcElqVktnellPeXZYa2NRNUN3cDlqZllBUURBQ09MT1JnTHM5dWJvTkZTTjdYdU5qU2J1WjdhYXBMbG9EZTRGcF9WRFdtamNLTHl5bUM3X3VTZV9uZDhZX0xwQVR2WWNtbzFqMA?oc=5"
+   "o": "marketscreener.com",
+   "t": "Nvidia wins its court fight against EU antitrust scrutiny of its Run: AI deal",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOTlXUXdUNF9vcGZYZTduU3B5c1RQS3d5aF9Cd3g0VTdLV3hyN3U5N0hPYXRseE40M0lQQ3Z0c0JwNktDSmk5Y0RibjYzX1RaSER6Wk9kNGRlNVRVNll1X3doUHpmQ2F0dXc2RVNYcjZGcnc1U3JsbDhOUi1RLXRRODk2Y1hxT3lWN3M5bmdaVDJnX0FuTjBUYTFta3A5Xzhjb3JhTGt5NUJ4QTcyNEZZai0yX1hNSnVTTDJuVnhkSUt4MDBiWkw2Sg?oc=5"
   },
   {
-   "o": "www.tokenpost.com",
-   "t": "Markets Price 80% Chance of 25-Basis-Point January 2027 Fed Hike",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qVWlTbTQ2MmVOMzhrbGIyZ240V2UyQ0ZzV1Z2S19fSVExWFJITzZGVElMZGRSWTVOcWpzRWwybmRCazRzX0tzYUlsWWxHc3FrY3hJeGNVRmJwdw?oc=5"
+   "o": "MarketScreener España",
+   "t": "Nvidia gana su batalla judicial frente al control antimonopolio de la UE sobre la compra de Run:AI",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcC1GMUMwa0lKSkpnOXNla01lOFFhSmV4YUdhWjM3cUUxVHdpand0VVhONEtINGVtMnFnZndBTjlHRF85a1BGNVdzZWxRc3dTMHVNdXktblU4NnJvX0VOYVpZN1JYd1k2NlQzSk9zS3ZVbG9uYUdfWEN0UHpHTGJaUzFuSUFHZFhpVEFhWjc3c0tITXlUclAxOVZLMmtUV0tIWUV2Y0ZyczNtMTJKMmhIaUgyWUMxaVhpWFRnSTRJLVQ2NW5kR2k5eUUzV3VnSGFBb1NVQklQV2c3ZllUYWs1SVNCWnhDSnFFdkE?oc=5"
   },
   {
-   "o": "Business Recorder",
-   "t": "Japan's Nikkei falls as hawkish Fed outlook weighs on sentiment",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTkROZjFoQnk3NjlOVHZBZUVINEVVSXdkMVkyWVhncDJNUWZKYzN4Mko2RTN1YlVHT2JXM2lRSm96RWdiSjVfN1hOeF92SkRodDZVRWxjTHYyZTBSSVJnMlZNYmxxUzZOdXMtblV0cjhtdnYtb0xlU0N2YWpJaGNuUFlOMWMzQVpuOTJPZ0dGSkZFZUROMWU5cW8wYmpzTUd1OUJDX9IBVkFVX3lxTE12cWR3cWVDNmdFdEpHa0hHM1hLSjFMSUNPMjFqckZDYmwxdXk1bzZHQW1oU0lNVlE2T1pIcUZhVWdpSUl4NERQblJjR184dUd3OWlDVEFR?oc=5"
+   "o": "Crypto Briefing",
+   "t": "Nvidia wins court challenge to EU antitrust scrutiny of Run:ai deal",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYLUdsNG9YQUJlU1ZyZXpILXpfRjFKYkdsUlc1bHZ0QlFjeFVqUkVNcmg1MzFDLUZtcnhTZWJlQlZwb3EydV9SUlBlZnBzMV9wcFBiWjhtUHlSZkFlUnhuOERPa0dicW9XeTJn?oc=5"
   },
   {
-   "o": "TradingPedia",
-   "t": "AUD/USD Drops on Hawkish Fed Rhetoric and Rate Bets",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXVydldNdmNzLXdjamZYb09TNzd4Mjg0SzJrZVZyMFJROG4tVUk0bFhLNGFzd00zSUlyQXl0SHZ6eFFlMEFldlRUMlNwc1ZqX0hLeEZqa0pDeGMwd0lZT3lSTURrcUcxN0NJQ01YVWE2UlFZazlrc0MtVi1YeVhSM3JSQTB3V1pzdFE4TXQyblpJc2hZaWdj?oc=5"
+   "o": "Investing.com UK",
+   "t": "EU court sides with Nvidia in Run:ai antitrust challenge By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYS1YMDQtSXhjV2dpNGdldjhnVEJGdFVjcnRfTGtiNzNmdVF3T01oREg2aHZSYXRUY19ZVkRSMng4WmItZ0JjOW1tZ2h6UlVHMW44WGtDUzd6eDRUUTAzZzhtYjJZV0JCcjBaM0JFTUl5eEtQa1RHU1NGc3dWajJPMUpDTFU3bFlwRFZJQVRfY0VHeWZWWHB1eWp5NVZzUnN4cW40WnpHcFc3NWhYMTFUR1JMRkNCTVU?oc=5"
   },
   {
-   "o": "شبكة تواصل الإخبارية",
-   "t": "Gold Slips on Fed Rate-Hike Bets",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wSUQ0ZlhsUEdseldmOXZsek9xYjZYV0NCemM2SkNrbmN4N090aktqM0RndDZYN0k3eGhKdDE1enhmckxjOXBMNm1EOXZWcG1FWjlz?oc=5"
-  },
-  {
-   "o": "CurrencyNews.co.uk",
-   "t": "Pound to Dollar Forecast: GBP Under Pressure as Hawkish Fed Bets Persist",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZHFKLUdZaGcyZDYxdzNVdDhGQ3hrb2Z6cXVOWU00U2hVUmtnNUY0cXdTUjZPLUs1bDV3elV0N09vZENqRHpPNTNSUW44ckpVZ0Y0UVBVbzQwdHFsdzlUS3NPdUZnRkJqTW15NmxDVkVhOG9Td1pFSlFLVnpYZGJZU3FNV0hqOC1OZ3N4WEZSbE96TDF4bFkyWTdDbnp2aF9oMWxXR0tGaDBiTl92MXg0bmhCeGF3LV9sdGM5RFhjQllVN05tY0hNanpmZw?oc=5"
-  },
-  {
-   "o": "Bloomberg",
-   "t": "Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/pimco-bonds-signal-confidence-in-fed-s-inflation-fight-video"
-  },
-  {
-   "o": "Bloomberg",
-   "t": "Watch Pimco Says Bonds Signal Confidence in Fed’s Inflation Fight",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm1udFRwVjl0eXNMS21oWUMzN2oydmYzMXVId2JzUlNYajB0S2J5X2w2YTlEQ1JDQ3JyTGt0S3Z2TmpoYmVRUzhzS1cxd1RFY0pLdTZHejhZcW9GNFRLTVgyOXlsZHpUWHpqR1pnRk9URnI3S1pOYkxyZmM3TndOLWYzOGVHN2VrXzhYWi0zUXc0Yy1fdjIzeGkyQ0EtSGlieEhxd2dDR0MxRWJCV0E?oc=5"
+   "o": "Investing.com",
+   "t": "EU court sides with Nvidia in Run:ai antitrust challenge",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmFXQ0w1TWpoWThMZHZLU2ZhVi10dEd6T1k5T21uNVY4Y25sWGxBNE5XV2RtMl9nWkNuTjJPY016emMtRGlDcXhzVVA5M2dsMTl6azluTzVtNmg4cDllT3pERTdKaXdpT1hDRGk4LVNYUzV1Ny0yRDBzZHZyQ19PQ2RZcWQ1TkwzNEhwZXc0YVZpaERxa0xOdHhKYy1xQlN4QlNGUzctZnRZcEtpLUpHMERBNDZRSEgw?oc=5"
   },
   {
    "o": "www.marketscreener.com",
-   "t": "South Korea shares edge up as chipmakers shake off Fed rate-hike, AI jitters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTkxmb3d5eGFtdTBLcFVUS0VrZlVWcEQzUjQ5a1lXclBwMUlfRHF0T3NFTEMxSEVvekRWZXVxUk1wZVZ1a19rMzVaTjFYSHBpb2s2ZEY5TTlNZHhZeHFlcG9QamZ0WFlGcEhOV1lQWDJFMzExV29oYVphUWxSMVlaQ3JkUmctb3NtMDd1Nmo4d3N1YnlUMzBINmtOUTJTSGM1U2w1c1ozUTRJQVhqcml3NGpFYXQ5ZkVYak9LbGQtSmtNdDJVeWl3?oc=5"
+   "t": "EU Court Annuls Commission Review of Nvidia's Run: ai Acquisition",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNam1TZmJpSUp5S2RWUjRFWEtHdmlqWXVSS2tjS05HdjAybHhUV2dwYTFjVzFkdDlUT2xCV1lUNV9DZWdOYi01QkF3WUlqZ1N3UnoyMzV4NF9xN0pob1NDdlJoblZlenpXSVFaQ2pRZVBVNWRlWnNEcXotU1VscVpPTENqREltbGg1ZjVUZlM5ZUN6Q3BTdS0xWmdYUjdwdVNyR3FaQ0NETF9aM3M0enc5SmE3bkczZnBq?oc=5"
+  },
+  {
+   "o": "Investing.com Nigeria",
+   "t": "EU court sides with Nvidia in Run:ai antitrust challenge By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnB1dzBUaHBKbTcyZUIxYk1SWkhjVjVQM2hEN0tRUG5SUG9vd1BCRnNNYmJ4bExBZUVHYzQtMWNHNzdidE5nUGQ2UnlOSk51TDFSdnV2a1ZEeWV3cml5UmlHUktIMDlpN3hhMTF1U3JELWRzU0tRWF9uZjlMVVh4X1VQcHc1T1pfSng2OGhUM3JTdVZxVHA0cmJpN2ktMjV1VGM1eF9ZbHRqZC1XMTl5ZDhlVDk5MTQ?oc=5"
+  },
+  {
+   "o": "Global Competition Review",
+   "t": "General Court annuls EU review of Nvidia/Run:ai",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlFZYldmcVVQT3JxYmdpWVZ3QnZhLVQtdlpyYlhERlg4RU9WbXBCaXVxdnU5UGR6NmdzY1g2S0JVVU9UQk41MkphTTVVOTJtUm81aFFhdF93YmVRa1lITUdRMXFfbC1VcEtFUm5KYzZkMGg4akNMdV9OcnB5YWZCalk5bFN1Znh2TzJPOWhGcnotbG8?oc=5"
   }
  ],
- "en_espanol": [],
+ "en_espanol": [
+  "Nvidia gana su batalla judicial frente al control antimonopolio de la UE sobre la compra de Run:AI"
+ ],
  "investing": []
 }
