@@ -1,94 +1,85 @@
 {
- "ts": "2026-12-18T00:00:52+01:00",
+ "ts": "2026-12-18T00:21:52+01:00",
  "fichas": [
-  "micron"
+  "nike"
  ],
- "medios": 30,
- "normal": 9.0,
- "titular": "Las acciones de Micron caen un 5% pese a un trimestre récord",
+ "medios": 18,
+ "normal": 2.7,
+ "titular": "Las acciones de Nike caen tras resultados del Q2 y débil perspectiva para 2027",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONG5EaDlSakpPalJLcU52LXNxejlOZW11VkVkSnhhUmtyWmFuYS1TSXdpQ3ZmaVp4OUJkR0NYZHA4a2N5R2JsOWtzTTRTWEdFc3hQeXI4VUpjcElJRmZNT2ZfM2tiYWp4Z2lzcmZzMDdldmpocDE2cWpMbVpkV2p1N2REdzUwdFh2UHBWZVFURTFwUUFqb1pzMktiSkxJMmZ5TlBlcTFyOFQtb2FIODdMdW54VWd5Zw?oc=5",
+ "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXdjRkUzSlUtUy01LXlmU3RUd2xkRFpMejZnYWYxNzFwQjMteW9tRHRzOU84WWlxeVktRWZRQU1LWnQ0RG10Q3dJUDc4dTgtZUljcHlNcVZFUE9QQzFhbGtLaE40UVYwXzZMb211by1pT19kZkJud3ZBMWY5b09xZldXc0ZIckx5ckpQZWVocDFQeHhZdFlScUc4R0U3Tk5zNkxKaWVyQi1zYlJYZnZEc3BhcjhNTG1hNGQxLUJ1dGRDdEE?oc=5",
  "titulares": [
   {
-   "o": "StockTitan",
-   "t": "Micron Posts Record $63.61 Billion in Fiscal Q1 2027 Revenue",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX19pVXp4Xy1uUG5IVVNSTWF3M01VUUVhc0VCa3F0RTlUUTZ0Q2pDSVRoQWk3WXFLNEhmLWdnRnh2c25wbi0yZEI4anAyLTZMV3p1azlLZF9nY09qTWktVjQ5cW5uTWRoamFpaFFiODMxazN2NnpVQkU5dlpPc200Z1dJMHk3Y3RzYU1uZTR3dUpqdlMyXzd4RFp3YjJSQ3dzRVdTMW9TVmVORVJhNkYxZktITU5JLV9IRjZN?oc=5"
+   "o": "Investing.com España",
+   "t": "Las acciones de Nike caen tras resultados del Q2 y débil perspectiva para 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXdjRkUzSlUtUy01LXlmU3RUd2xkRFpMejZnYWYxNzFwQjMteW9tRHRzOU84WWlxeVktRWZRQU1LWnQ0RG10Q3dJUDc4dTgtZUljcHlNcVZFUE9QQzFhbGtLaE40UVYwXzZMb211by1pT19kZkJud3ZBMWY5b09xZldXc0ZIckx5ckpQZWVocDFQeHhZdFlScUc4R0U3Tk5zNkxKaWVyQi1zYlJYZnZEc3BhcjhNTG1hNGQxLUJ1dGRDdEE?oc=5"
+  },
+  {
+   "o": "marketscreener.com",
+   "t": "Nike Fiscal Q2 Earnings, Revenue Fall",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMDFUdEhjWDMwRWhLS0RPQUlhMWxUZkFWUFV2VlVFYjVLLTlQNWtwd09aS2JUTlZWVThyQ28za1k0cWYyc2RVVlhONXlhZ1ltUFk1LThtQ3dpOUZOYldYUFdYTGFNeTN6U2pNMU4wSk54YWpGaFZVbkRqVXIwQkRnRGVMbG1qc2RDdzVEeGpjcUVsOFk?oc=5"
+  },
+  {
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Acciones de Nike caen tras resultados del Q2 y débil perspectiva 2027 - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc3V4eGZNRDNBY05zcEdJem1DaEZZMEdEc0pPYVBXNnNuUTdZeTVvS3ZmNkdsb3V3bGtZNGVoYm5nX1U5M3JiNmZEZzJLVnROYWUtSkVMellzX2ZmclJTdFVXcm53UGR5MmtWY2MtSTlzaGpONjdHVzg3TGczbk1vZzZZX3hvNkdjYnd6Qm1ERGxfWE0zMURYSUxuRjhSckdxa1QybldUQ01pQU1ZeElsSjVjVWU3Q2c?oc=5"
+  },
+  {
+   "o": "TradingNEWS",
+   "t": "XLY ETF Price Forecast — XLY ($113.33) $117.19 Upside Target on Tesla Bid and Nike Earnings Tonight",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVVMwQnBMUHB6X1hJWGlmMmFUdzlNWTVGbm5hWnVHZlIxOVh2MXJxZ2tuZTJNYVhVdWxIRUh0N2FlTWl3dFc1ZzIyZ1g0YXJnUTlYY3VPR0Z3cWQ0NktqQjVFZGhEWjk0VURNOTBmc2lSM1NNTVRVUzFKcTZDazZNQXI5U2ZjLUVmaUVZZ3hQV2d0SWlma2lVcVpvUkYzOVdsdjkyM0pXbGwwR0RXMS1rcm1xOVd1aTRaNFFwOUYtbw?oc=5"
+  },
+  {
+   "o": "Yahoo Finance",
+   "t": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMkR3VlYwTk1wbkpJR19qWFlNUHE0NkUzVkxYU0NacVlrdWJJV2hIUlNGamNCWmEzZFNKMGd5T3dIcGVXSVJOWlZjeEhLa21LMjZObFB0V3NsZmczQTBJQUJXUkFnT1Ywd1N2YWxIWjZkc3A0Yl9jZXpSOUNKVW9XNXJZcmJCNE53aThXR3F2Tm4zZFo2ZGZ0ZURNcWRxeENEQmRrdThvTko2MFBIWHY3bm81TlR5SGVxZWtXNUQ4eVRaVXN1TWJ6cGJJX0VjOV8zbVFoRUN3NGtxUjNwVWo4VGYzaw?oc=5"
+  },
+  {
+   "o": "KVUE",
+   "t": "Nike: Fiscal Q2 Earnings Snapshot",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDlUbVdZOFIyNzU3MVFsN3BhN3lGa00yZWZPbXM0dlhId2UzM0x6em9xenVKQjNtaUQ3ejR3MnRPSUQtWFhzR2FoZHRIeWx3aTlnQjBLU0hMbmtvWUZvUFJfcmYweTJ2Q044TFo1MHVyMnRUeW01Ums4OVpfdTNFd1FpQTVQdC1QekFFRENqZHJzb0ttLU0yVzhGdXktVW1LUG5JWWo1eWVvZVpmTmlQQ0ZvQnBoZFVTT0dvWm4wNUpxV0lRWlhTV253?oc=5"
+  },
+  {
+   "o": "TradingView",
+   "t": "Nike Q2 2027 Earnings Call Is Live",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllLZDRBLUR6NE03ZVJtbmhsbDJtaHZocUh6M0pLX3FuY1pIUWZQSGU5U3pxUVp0bVphaWdjOVRBdXprYWltRkU0VF9CTEExWGNiREVSRk9ycEplbEpwM095Y190Z3FnZkNwY0YtM0hGTG50dFYyb0QwVDBGRHR5QTBGOUxaZTZ2aGFBWlM2S2hwSEhsTHhHWHVpcEgwWTlBbUFOY2p3?oc=5"
   },
   {
    "o": "Invezz",
-   "t": "Evening digest: Lutnick faces bipartisan criticism; Micron shares gain",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnlLU0JNMlk4dDZOWU16UlJtTzdhU0s0VTdrU0NLZm9FY2JGTDdKdzNaVERMMTRvNWF5ME1MZVVKSzIxcFI2dUdRUmtYWnpkcHJoRE5Bd0s3S1VBeGZ5ZVZ5NnBJQ1A2WVZzamNOQ0F6RTR1RmY1SXN5dncxQ0I1c2NuSzZ2S0k2ak9NWHNyUWpvQWU0VVFNN050cldZcFNjTTNsSlZ1WHlYNWc?oc=5"
+   "t": "Nike quedó solo 80 millones por debajo: su problema real es mucho mayor",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR21Qbmxody10LTk1QlNWdXBmM0xOV3FPWnZNQnFXM1ZkNGJ2QWwyWDViako2NjVKekNXN184UFJocEowdy03Q3dGTUh6VVl3SGlxbFcySkZhMHF3REt2TEY2cDF5RXc4ZjVEeUkyOEE3cW1VUjB5NHhvTURJUzVwYjkxR2FReExtZ0xuekl1N3JCcU0zakxxeFpTd3pUWGlWakZsaWlyelIzb0hqQ3RVeVRmTQ?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Earnings Flash (MU) Micron Technology, Inc. Posts Q1 Adjusted EPS $39.93 per Share",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGYwZWI0TzUtb0VqWGxwNENvaml5RVBySGdBcGFVVV82UUFaUmlQWG9BcDRYSWllMHJqS1c3Q2ZtRVIzSDZiQTYzWEd2WkNUUXNqUFpDZjFxeEUtWUpYanZaeGNEelc1S0tNeVFJU3c0UkhJOXViMnE0RlVTd1NtRWNzOVhxSEc3UWpSRmpBWG9pdzRYTU8xcWhYVW50UVBRd3ZmUHdQYWQ1OW9FQUFLVmM3TTRwTzlLVUVNSVRILWdEdXNKSTVNYU5n?oc=5"
+   "o": "WWD",
+   "t": "Nike Narrowly Misses Q2 Expectations as Multi-year Turnaround Persists",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMXpjNGduM19LTXFMM1MzWWJVOXRVR3FoMFAxZXpWelpMRVVQcWR5R2F6MHJrYXRXNHkycU9vckNGWTUzUEpOVUVlYTZIWmJMZEFrUE9BWnBpZHR3T2tSeXFHTWw4MmhUeDU0bzczbjJfeDNCNGlEelNDM1VVeTJPc19ETmhraDRCQ2YzbWNFX2FjbjJYcE92dDFZalpfTkt2UUxPb1ZB?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Earnings Flash (MU) Micron Technology, Inc. Reports Q1 Revenue $63.61B, vs. FactSet Est of $62.28B",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaElNMWN6X2MtSlgyZEpYX3ZIcFAwb0M0dmFWQmU5S0JSbWh5V25laEpCdWNqWXZ0SXZvQXQyRGJRaVlhZ3JLWnhxTFJVYzlIa2F1MGlPNVMwb0hIalUzWFZmX3BkWTNjSFVGbUswV1JZcFNrTFlIR2RvOU9DLXAtQnZGWUlPd3ZPQmNFWGJjcUozcFRoOTlTSU1jV0lGTHdsc1FCQU4xV3JkS3NTdlc1M3FKZkJlQ2NxSWUtbzdCUjZDTHdOeWlSZy1zYlYzUWdrLUJRNmRmaDlvR1k?oc=5"
+   "o": "TradingView",
+   "t": "NIKE, Inc. reports results for the quarter ended November 30 - Earnings Summary",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMVhzdTEtOVlFczJGVUM3REdlel84M2p4Q0ZUUXF4bmlCSmhXWVNuSFVjZm50Q2R0UTAtSzY3Wk9lODNELXcxOUZwNDhKekFvZGR2ODdFWE85dlNkaE13Z25Vd0diRExBZ2I5N2xxcDJlM3hSaVQ3dWZQTVhfWk1xMG5SM0s3YXVtRFdXM3pTQUZlVlQ5QUFEYUtmYnBVUlM5NE5mSks4UVNRaV9TNGp4eF9BcW5TbFpsdE5telhMdmljUWpjNklIbUx4T2JrVGRZWjIzOHJCZnpwOFQ1UWc?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Flash de resultados (MU): Micron Technology, Inc. presenta unos ingresos de 63.610 millones USD en el primer trimestre, frente a los 62.280 millones previstos por FactSet",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNajhKZ0ZONkNTMGFCem5JeGI5eE9SODNETWFnSkVpcUJMZ19FMUh4QmxSeDZoclJITEVaSEIyRXJOZ2ZvYU8tWVFoSnk5MlMtUGE2bFI5RkJ6OXN1ZEtTaDh1ODZySDJhanlVUHdMSUs0d1JReXBzbWdvUUtjZDJxbC1vb05wTy1XY2ZpclFPSFB3VnBPb3I2aGdRQ29BT0Fvd3RiZnl5MUxVVU1OMk5Pc3g2X1FLbjBwVjJTWkZCR0ZYME1Ra09wMERZQ2w5VGNaT0hXcmpzYWZ3bU9xYllGc01uWjFQUQ?oc=5"
+   "o": "OregonLive.com",
+   "t": "Nike reports weak quarterly sales as turnaround push drags on",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcDlMR3h6ZmdPOFFCcHBrZktBRXhuY0txR25GRVJNSGdGWEdYM3pGN3kwYzZkTVhTdVBUb1ZHeGtPZzh0UldEYWU1bFlxcTMzbXRoOW0yTzZaV0wzQzNNYWRjZ1M2Nmp0alJrMmVycEw4eVpyaGp0cW41c05hTlZvY0t6UmlRVlZIQmdoOWZZQk1RQ3NnWVoyUXZNMUx6dWVQZVNyREdCVXHSAbwBQVVfeXFMTUpHMDJNZFVrZ3IwUEtLN3NYVVlEOXlLMkpfVzBBcEdwLWYwelpfNkxoQUtEb2VmRTBtZDZxaHJvTVM3Vmx6WVIyTnc5VmJmcmxJc1MwZzBFSXpQTGdEdVhHS2xpWHVsblpGZ0ZHU3MxVkRKbXV0UjBBLVlvYXlaakdqTHR0RkVvSUFFN0pLWXk2cm5BQ0tJcS1OOE0zaW94SGhIdEFYalNkN3lwYWdVNHVNX1Ewd3laMVhVWjI?oc=5"
   },
   {
-   "o": "MarketWatch",
-   "t": "Micron earnings are out. Here’s what investors need to know.",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=690f2f16-7222-49c0-bf50-3f7e169d058c&mod=mw_rss_bulletins"
-  },
-  {
-   "o": "TipRanks",
-   "t": "Micron Stock (MU) Slips Despite a Strong Q1 Report",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa3dVNW1ocnZEVzNrRHBCTmllZHhZX2V1OVB6V21SNW83OXg5MGlOY0VvQWZzYlotSWhVSGJacWdNaHlIWDFkd1dRR1ZIdi1sR245Q3NUdXphQ2k2QUZBUEdMZ3Z1MHZPQ3pZRGprNDZNNlhDU3BYSkk3MXZKcENlZUFzeHA?oc=5"
-  },
-  {
-   "o": "CNBC",
-   "t": "Micron beats on earnings as revenue more than quadruples",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2UzVxZ2I0Znk5ZHVyR1ZMV3hHX1d4d3NWaWRLUVhZbEs2bVFhT0pFT1poMmJsenFwaUtHSjZCS0h1eDB2OXNITlZzZGpyQ2hTZUtEOFhLZzFaWnNneGdYTm92ZUJqUzBrVmhBejdzekpfcE54V0RNaUdB0gF_QVVfeXFMTTZzaG1qNlItenNsbjd6ZVBaU1dGRFBaNjViXzJwRlcyVTBjVjJRaUwtMkJzOXhYWVpyMERDaTdUa3Z3ajJMUkRoZG9pcURnTnE5X3hjMGZmRm5OMkpqSnJhSXFSR3I4Y0RLN2g4dzY0Q1ZCekExSmtlYjhjaDRvSQ?oc=5"
-  },
-  {
-   "o": "Bloomberg.com",
-   "t": "Micron Earnings: (MU) Outlook Underwhelms Investors After AI-Fueled Stock Rally",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5"
-  },
-  {
-   "o": "Bloomberg",
-   "t": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
-  },
-  {
-   "o": "www.marketscreener.com",
-   "t": "Micron Technology Fiscal Q1 Adjusted Earnings, Revenue Rise; Q2 Guidance Set",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSnJoN0pDLXFvNkY5X2ttMVQ5OHVtU0NkdzVoT080U2xzLS1CT1RReXJJX1VRTjVZOGJseGNVRFZVM1ZNRkdNbm5GM0FKY05IbTZmVmZqSDN3RC11UTBKYkdCX1FLWGJUdU5xMFhhMlFTbzZYTm1IbVFVQWttMzV0YmxEeGVpYlJZRnROcW1uMGl3TTRIa0stNHNQR0VHR0RDYzFSc2t5akVmbXY3WHE3aUlMcmRuMzFjX1lzRUJpTURjdHVhOVE?oc=5"
-  },
-  {
-   "o": "CNBC",
-   "t": "Micron beats on earnings as revenue more than quadruples",
-   "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+   "o": "Pulzo",
+   "t": "Nike ofrece combo de 3 bóxers infantiles con tecnología Dri-FIT por menos de $ 52.000",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQVRJYTcwdEFDUm9FSkhtMkdaTzFpZko1T0hKeUFNMzlJelhldGR3SDUwbDc1TkxnX1FXcy1TMHdwSkZ1LUlBT1N3eW11ZWZHZmFDclQwWkVjNDVzMmlMU1k1enluUHZHVW1aeEg5MkRGQWVJcUFvRk5KdmNNZVhjZHNMMDkyRW0wUUQ2YUp1T01CZnFNNUpxTUdOcEFveVRGdWlzT1laONIBrAFBVV95cUxPbWdkZ0hnWXB4Z3FVMFhQeGgyU1FYTWV5V1k0M2FsTC1YZ1Q4c0I5dW9iTFVfeTMxeXJCVmRVbE10WTJQZmdBLVJQcnV3cnFMUFMzdXZta3N2S0M3cGlDT19BNUpsazlBRVVUYjB1RTBoakxKYjBBbFFpY2tTajBzOFV3YnFjWndSYV9FSUNrNU5iUmJYVDQ2dEQ4c2NzZl9zbnlrSHdFMnZ3bXZL?oc=5"
   }
  ],
  "en_espanol": [
-  "Flash de resultados (MU): Micron Technology, Inc. presenta unos ingresos de 63.610 millones USD en el primer trimestre, frente a los 62.280 millones previstos por FactSet",
-  "Las acciones de Micron caen un 5% pese a un trimestre récord",
-  "Acciones de Micron caen 5% pese a trimestre récord y perspectivas - Investing.com México",
-  "Resultados fiscales de Micron del Q1 2027: ingresos récord superan las previsiones",
-  "Las acciones de Micron caen un 5% pese a un trimestre récord y perspectivas sólidas"
+  "Las acciones de Nike caen tras resultados del Q2 y débil perspectiva para 2027",
+  "Acciones de Nike caen tras resultados del Q2 y débil perspectiva 2027 - Investing.com México",
+  "Nike quedó solo 80 millones por debajo: su problema real es mucho mayor",
+  "Nike ofrece combo de 3 bóxers infantiles con tecnología Dri-FIT por menos de $ 52.000"
  ],
  "investing": [
   {
-   "t": "Las acciones de Micron caen un 5% pese a un trimestre récord",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONG5EaDlSakpPalJLcU52LXNxejlOZW11VkVkSnhhUmtyWmFuYS1TSXdpQ3ZmaVp4OUJkR0NYZHA4a2N5R2JsOWtzTTRTWEdFc3hQeXI4VUpjcElJRmZNT2ZfM2tiYWp4Z2lzcmZzMDdldmpocDE2cWpMbVpkV2p1N2REdzUwdFh2UHBWZVFURTFwUUFqb1pzMktiSkxJMmZ5TlBlcTFyOFQtb2FIODdMdW54VWd5Zw?oc=5"
-  },
-  {
-   "t": "Las acciones de Micron caen un 5% pese a un trimestre récord y perspectivas sólidas",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-micron-caen-un-5-pese-a-un-trimestre-record-3969409"
-  },
-  {
-   "t": "Informe de resultados de Micron: supera estimaciones del primer trimestre fiscal 2026, pero sus acciones caen",
-   "link": "https://es.investing.com/news/transcripts/informe-de-resultados-de-micron-supera-estimaciones-del-primer-trimestre-fiscal-2026-pero-sus-acciones-caen-93CH-3969534"
+   "t": "Las acciones de Nike caen tras resultados del Q2 y débil perspectiva para 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXdjRkUzSlUtUy01LXlmU3RUd2xkRFpMejZnYWYxNzFwQjMteW9tRHRzOU84WWlxeVktRWZRQU1LWnQ0RG10Q3dJUDc4dTgtZUljcHlNcVZFUE9QQzFhbGtLaE40UVYwXzZMb211by1pT19kZkJud3ZBMWY5b09xZldXc0ZIckx5ckpQZWVocDFQeHhZdFlScUc4R0U3Tk5zNkxKaWVyQi1zYlJYZnZEc3BhcjhNTG1hNGQxLUJ1dGRDdEE?oc=5"
   }
  ]
 }
