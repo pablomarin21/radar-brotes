@@ -1,90 +1,88 @@
 {
- "ts": "2026-12-17T02:29:43+01:00",
+ "ts": "2026-12-17T06:20:55+01:00",
  "fichas": [
-  "aranceles",
-  "fed",
-  "inflacion",
-  "williams"
+  "nvidia",
+  "anthropic"
  ],
- "medios": 47,
+ "medios": 89,
  "normal": 0,
  "red": "investing",
- "titular": "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
+ "titular": "Anthropic negocia la compra de chips de Nvidia por 17.000 millones de dólares",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economy-news/williams-fed-dice-que-los-aranceles-impactaron-la-inflacion-en-eeuu-3966384",
+ "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbkNOWFRzZVVFbWdtUnBha25xV0hYWVFTN1ZwUXQza2NTUWRqLXg2NWozWG9rRDVmeDFCaXNGRmdBdnduUEt4T3hvRno3Z1ZOT0t4RWJiOUlTaGdqTXZmLXhZV3RsLWFFUDRGbVFycC1xdUVyRF8tVk9NY2RwM25Rb1RXUS1Dem44VjdTZ2xUd3djU290WXRPTmlQdlZPcmd2Rk54T250a3puU1FjRmFjOWV6Wm5oZC1zdjFlMm9zWmt2aW55UDJrcXVHb28?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
-   "link": "https://es.investing.com/news/economy-news/williams-fed-dice-que-los-aranceles-impactaron-la-inflacion-en-eeuu-3966384"
+   "t": "Anthropic negocia la compra de chips de Nvidia por 17.000 millones de dólares",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbkNOWFRzZVVFbWdtUnBha25xV0hYWVFTN1ZwUXQza2NTUWRqLXg2NWozWG9rRDVmeDFCaXNGRmdBdnduUEt4T3hvRno3Z1ZOT0t4RWJiOUlTaGdqTXZmLXhZV3RsLWFFUDRGbVFycC1xdUVyRF8tVk9NY2RwM25Rb1RXUS1Dem44VjdTZ2xUd3djU290WXRPTmlQdlZPcmd2Rk54T250a3puU1FjRmFjOWV6Wm5oZC1zdjFlMm9zWmt2aW55UDJrcXVHb28?oc=5"
   },
   {
-   "o": "Quinta Fuerza",
-   "t": "Empresas globales piden a Estados Unidos excluir a México de nuevos aranceles",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjZKTGxmd2pKSGRnbXBSV0tndndKQkVkQXNlbm0wM1lUUU5xcWx4SDFqREJxaEN4Y0ZmWEN3U0ZCNG9EdXhIWmRBWDZoWFpvVy1DbWRFbE43SlowNkRZVlg4ckI5bm9pRmo5WVg3eGJvRW9iMFAzcUlIWGhjdktVRFJ2NmZnaFhxTWRXajNCaW0xell5bW9qSGI2ZU1NNlA1V3FyMQ?oc=5"
+   "o": "Investing.com Canada",
+   "t": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2J2S3pDUXR1alczRkpCcDBsUGFJazF6X1lOVElGcThENkdBSkVLTFUweGpEdjVXXzAxX2tUSU9tUm0yQVlYSDZpcjVoaWx2eGRhbnp4T2ZvRHVrb1d4TVdHOFFkOV9lU1Ata25VNnhHVU1qNlV6LUFJQUhLMkFvdUREWHlSbjI4T2wtS0tPYU1pemdobGEtRVBoNjVvU1IzNkZMaFFMMzZBZ1N1Q1Atdw?oc=5"
   },
   {
-   "o": "El País",
-   "t": "Colombia y Estados Unidos acordaron eliminar aranceles para flores, textiles y otros productos; estos son los beneficios",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWWVnSnVtVnZBdEtQRTNfdVBFVXpnS1FJSmstcUxqbHN3TVhYdkxoWHVMS0c5aFNfTE5pVGM5cTQ2VndPdHhlS29JVWhJWWZMMEZuNGd4M0NBQTE5S3owbll0NUN6N0YzbGVHMFpjdXVFVFUydFZHVGJxWkpOWjNwWlZNemtVYjJka0hSYVJMSE1SckhIWXJ5Wmo4M2FDTTBhaU1jdkxVU0ZaY2pDTnpXdkQwUXh5YmZIVkdvb1pMbWZrRWtDUnoyY2hvV1dqUzIyOTlJRTlNVXFGeWptUnFCWGFoMDZqTXFXMUZwUUd4Q1NyakhUTVHSAfsBQVVfeXFMTlZjaGtzQ0RNNHZPWDMyaW9jNVZHYk1tOUpYdGlkYnZSMzFHd0YxQUxwZUU4alFPem9fWFg0Q1hNd2FGR0dzbkV6QzhnZkZkRG1LY3VoeWlKV1FtMFUxOThfaG9EZm1LS1NBUkJSSGhoZVlQaXRZR21oSjRUd1Jlb0I0cXh1Tm16aEtaN2x5OElCM0lIZXRxdnhNcmxiMlU0cHZKaGtlWWRaMGQzNmx6bUQ3NnRtRTgwalNlV2lRU2Q0a0JPcW9qOXJoVF8ybndic1RwdUNJUGppSExJRDViTkMtSzJPUXVkSU1oY2xyeDRVd0hVeGR6WDk4SHc?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Anthropic negocia compra de chips Nvidia por $17 mil millones - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXBtTjNva3BBd0VHN3VjcFhmYXZlUmZKcUV1LWxoZWZTQU1xa1AxcmFnSHVmdnFnNmxlZTAxd0xOSlVvZWtESEFIQzlUOVMzY2FWZ09ZNWpnUnZ4STlJR0I5RFhKUXh4WVpOQ2V0YzEtS2tDdFRuV2JWNHVLZUppcTFkVGxzSHBIdHdKWmlkdWtZRndoRklLcFQ2aHctQ3lVWTl6ckZNSnJjbVRtdEJlbC1OSjJ2ZlU?oc=5"
   },
   {
-   "o": "LatinUS",
-   "t": "México sin acuerdo con EU: Ebrard asegura que el gobierno de Sheibaum negocia la reducción de aranceles",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcEZMNFhOZkdySHhMT0huRndISDhOemFDb1Zxck9LdENDVUZJZVRjNHNENndYWHpYaktJaVBMaHMycGpRb2NPOTQ1ZGhlZVhiUFNOQ0hIQ2dhY2NiRG0yOHZ5dWZ0RTlWV3NPdGJOS1NhMmZxT2QxR1RMc182dGg0Z283SkNJX1FyME1kTEd4N3Q5RnNZcFBpZUdOeWpkalBkSkltdWVuczBtR0hPT2hETGV4a2p2ZUpTSVpmVjhBdXVDSTRBWXZ0MlhEV0p1OHdESGJVV25QNjBjS2EtV29TWU5vWEpmMkdo?oc=5"
+   "o": "Investing.com",
+   "t": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3NNT0lqX2xQZ3l6U3ZsZEVzUXZsRnl1bTljQnpMbE1jRGQ1WG5fRy1Ld29Sb1BkeHlUdU1Da3hsRFUxVTFESnY3UGJEeUJ6S0ExeHY2NkZpc1c4TTVTWkhHMVJIbXhjR2hIN1o4aEstWmNnWEdWV0l1ZFgxRENyY1ZJSGlPdEEyVmxpYlhYWVhJcXFnUVphNjM4WUJqbzdjdFZoajk4TTZEd1Ixd2o0NUZn?oc=5"
   },
   {
-   "o": "Tabasco HOY",
-   "t": "Canadá insiste en negociar con Trump para frenar aranceles",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYndkc21EaFBkcWtrcUxSNGlJMHBjM01DVnl5WWpPcERkYVpRN0w4elJZWWZwZHhReG5TYWFXR1RqQkdNRmdyOFZ3emNyS3kwNzBpOG44UFVudG5Ba3RxNGliNGFwWkcwckY1MDZYamd5NE5tTHl3cUJ1b1RnQlZkdHFxVUdKV3RFUk1oZjBFYw?oc=5"
+   "o": "Diario El Día de La Plata",
+   "t": "El CEO de Nvidia confesó más affaires extramatrimoniales",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2prSE5QUkpyQW04ZERVeWI4endpejhObE96YWlTNmMybDg0S3ZzeGwwc05SWUFacXlHRXZxS0w3Wi1pcURyb24tWFpPaDNyUU93Tl9DMVEzOWE0S09NNnAyM3pieUpVREw5eDdHOXJpbjk5c3U0c0FwT2s2dXVCRjJjQzZ3RU5fNEpkUzFCMXVIcmVBMUtzem5iTlZHajBhQmxtWWtFMlViZFU?oc=5"
   },
   {
-   "o": "Infobae",
-   "t": "EEUU y Colombia finalizan negociación de acuerdo comercial que elimina aranceles agrícolas",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFF3U2N0WVVQX3N5ZVhrQjI1T3M1NlpfTTFDV0gwa2pfUFpfNVRmTEtSTXl5ZWIzTmphVUJ1SFJ1UEJZbnpUdWFRQ1NBWmw4ZmJhS2F3aDZjQlhpdHM1Z2RUZGpnX1YyN0RDb2hmcGhka3R6N25uM3RJek9MMk5vMUxQa0ZwMUtTQk9hQkRqN2FUMHpiZjRfTW40ZG9rc3ZfaDZfNk5GdVBhUElpVDdpYXluak9oMlVCeDFmNHJyLWN0VlQtSWNIQnNoU2hCbzNtNml0d3RtMGdqWWfSAfYBQVVfeXFMTjFtV2M4aUIxTUI4ZjJOOTdCenBFcWY5eGIyUFZNU01WRndnWDJzTC1QVW9DUjJ1QlV4XzNiTDJPbTZLNFQ4SHBUVjRJa0FQZVZIWkMybkhXZ09QOXprVVJsVC1SV25hM2hJTXZwTjZmaFViTnlMYjdwaWJVRWJXc19ZakZwWFlDa0x4X1ZKeWV4SXp1V3lES05NME9mcDVFRzhtQWpHZEtNVWVWZWVkQWRldklOcWVxLUtTcXluY0JsRlFKOFQ1UVNaS2lxRXBhdEpVTjRaSWhBaVJXTGlWUjA4Y0g3MzhLMndKeVg3alNVUlQ5VlFB?oc=5"
+   "o": "The Edwardsville Intelligencer",
+   "t": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbnZ0VU9LVnY4ZHBzN1BLbGI4VFUtaHp1VF9rc3lLVmM5cTVyNjg4c0tRcnViN1dOdjYyYUpiQ0F2ZkNjYW9tT1hxekFFTUl6MWE0Y25fWWJyOEtPbktSOFVFT1hsb0l2eEtxRUU3VDZZVFg2TGwyTnhCTTVvN2hvbnUyWThCYXhaUG1ZaDVxWkt2b2paTVRJMzB5UnBvdUxoSUpDZUVEN0VkR2FT?oc=5"
   },
   {
-   "o": "Clarin.com",
-   "t": "EEUU y Colombia finalizan negociación de acuerdo comercial que elimina aranceles agrícolas",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFFkdXFoR1gtVnhMUlZDcjVyQ3dpNEhEeVczRVlYS3RYS1p4MzhFNzZ1RGFGNXBYS3dqVWdMb19tRW1CNWNDTmVoNkpSZjFGN2VpbUNoRU1IeWdNQldHeGJpZ3lnM2NQVlhwYWdGRVZvblpNSXJ3aXVpSWhUd1g1Wm03THBuaWJpNlJST09kQjFZVzFfODhGS2liVm8xWm5UUTItclJzUTIyTGhCOTZ3VExfOWU1aVNCOWFHeF9hN1MwWU9qVEU1bUtib0NnSHJTMTRnNXlyUTNtR3JrX19F?oc=5"
+   "o": "Business Insider España",
+   "t": "La fortuna de Jensen Huang de Nvidia se desploma: pierde casi 100.000 millones tras los escándalos",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWTE3YWMxaUVBcFpzSHF0SjdubFZCaldGTXFheEdadS1GU1NDbFFpV0tTaFR4am8zUVFjRnpHbDl2NFAwNHMyb2dReXRHekp2cWU1dUlkRXhfZlNmaGp0RGZab2xFcTJDWldXZWs1UjZNdG1QWlNsZjRXeWhTamNCZnd1aEZhdnFRQzhBcWtsZFdMcUZkbXJNenlEUUR4UkFGbkxrR1RqZjFaV2lKdHlwb0g3UkZVelRGSmZELWlrcHBRYjI4UXFlUWhTY3hEeWx2WXpzai1rd01FNUlWSmfSAeMBQVVfeXFMUDBleFhnNGNUcUJneWlzc3lZdlBtR0tuZzgxaDlWSGNnN1hWWndvSDhFMW9Rdl9ER1ViNG1vLXBsMmlhM0phdy0zdXlMOElPMGFGWEQzT09pOElVYjREVWRKeWZMZG5BaFFQT29lUzFWTTNwcVVBVlRRbF8xQUJISHM1a3ZRNTBQX19EYWxFNlkyQVctalMyZjNqeExVNUtjNnNISnFfTWcyZ1UyQ1lOVUQxR3JGcG9zclVyMmlyQ0c4ZnVpcFJYOVBvY1FEUzdaLUllcFhQcmN4UXR0UE1aajJRTWM?oc=5"
   },
   {
-   "o": "Tvn Panamá",
-   "t": "Colombia anuncia acuerdo comercial con EEUU que pone fin a algunos aranceles",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc2cydGF3S1RIdVJSREZrNmNjMzFJVWhyN0dxeF8tUmw2N2JYYVN1MTFCUkRZOWZkWGlQUnNYYzdQYjIzOXJqaHI2TldaaDAyd0JqT2dmM05jN1pBTl9wUFk1c1U5ZVA3ZDJfZzdpcFQ0MHNheTM5TkhTZzhWSGtyUzQ3RUxBZmhHMnA2NmdKLUpycG5wRXMyTtIBngFBVV95cUxOU01GZGE2ZmozekJyUXduYXVVOEFMT2VLMjRacFhQUl9OaXF5dGdKT1p4NVk2UFBLeWphblZJLWFHbWx1STc0STdjRVRtQmNaeUszUEcxOTY3ajRBNlJMOE9VNzRKRHFDLXhGYkpwc3Vxem5aMGlGTEYzRkhNeDZDNkRJWlByV25fWjdBMUJENUVlUjR3eEdQUVIyUXZXZw?oc=5"
+   "o": "THV11",
+   "t": "New investigations stir over NVIDIA's AI chip exports",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRUFZYlMtSjgza3VWYkNOMVEtaUJ5Z1Q1T2lvSkhDb1h5c01CVHc1RjI0YktfVFJGa1Z6YnRIa004SWVKOXZDQ1VuNEphUFZqbWFycXJuWmMwVjEzUVo0UndaUFNMX1V0YTlySzFmNzd4endSX1B1bVZROF9MZmtabDNfRDZJSklsQi1FUFQyc3U4bmp6aElwVWcyOXRYcGpSZW1ZeHIzNUNVamxSQld3QzB4LWFpZl9aRW5jZzhBc1JqTW5VcWFmdlpB?oc=5"
   },
   {
-   "o": "360 Radio",
-   "t": "Colombia y los Estados Unidos llegan a acuerdo comercial: se levantan los aranceles a exportaciones colombianas",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xN295SHgyTkoyalRQWVRkMG1sV0xyd1A1dWY3T216TGU3RGwzVTB3LTB0aVZrZ0xnaWJCX0ZjcE5HOWZjY2V6WWNkZXdkY1VRSE4yVTRSa0JiOVZMYm9vb25wSzZheng5dnd3RGRBQ01BdmI1X0duNXFpekFrZw?oc=5"
+   "o": "Al Jazeera",
+   "t": "California police recover $200m in stolen Nvidia chips in freeway chase",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelAzRExVcUhWNDlNcjlpLXlJM0hjX0ZUQ3UzUEduRDRLNUVKVlVBZHF3bS1xZ0NlWTNPOWJSZW9ueEpqbFZuY2xURGhuRG5ZWV8zWGdlVWhXQXlLWkJCRlctYTZPSk44ZUhwamExYTR6TjhsRFBFS2RVV2JyYkRneEl0d3c0ODQwQ0hoTEp2NXR4VXAxMEVUc0xSRXZ2TlZwMDBtN05ZQkZRaC0wMllvSkJn0gG3AUFVX3lxTFBDc1Vuc3JzMnNWeV8xdjZCUnVvdlNrQkxFemtKSnVZLVBTd0w4UnhIV0xqTEhJZU01REIxWkNFQU5xQUwxeHE2WmtDQkkzV1MyRlF6d3otcWNSMHRhNlBfazE0VHdkYjNrSm8zMjdvM2p4dDlpdHZnaXM3MGp5aDZaaU9ZRnlvVE52c3I4cDZEUVNfY21IZXRTLWZKa3ZTX05VSk5Uam4yelZfTUNyNFBYb1NhVmh1VQ?oc=5"
   },
   {
-   "o": "France 24",
-   "t": "EE. UU. y Colombia cierran un acuerdo que pone fin a los aranceles de exportaciones claves",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ3VPRVkwSl9PVkM0VXBmSTIxanN2QnVFTHJSVXJJS0Q2ZHBfN3kzT0VIUDYycUZVanozM09UVVJacmtUQnNhNUlHWVFPMzRPTi1WM1JDWFJRN0dMYkJ1QzhSU0VWeWZrc1QyeE5wd0NHaUtpSmpqek8xbGpNaEFZYUg0R1RuUUdjSUpoU2JSdXluXzkzRGRMMW15cWExMXdnTGFYZlMtSG5tZkFYZkQ5MFVuVkVkZXFXYjNtOE93aDViR1QxWE5EdWNlaTFVTEJoT1ltekVaZHZDek1rQTk2U2RVVDlZSlpLMndJQnZB?oc=5"
+   "o": "Murcia Plaza",
+   "t": "A Nvidia se le esfuman 2,7 billones de euros de capitalización desde el pasado 6 de octubre",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU1hUYzNfTlpzVUMtX2R0TTZQUk1lOGdrYWRCZDkzOXk5NU9teFFBekN1QWFjSHlBaV9fRU52ZVNoX19namE2T1VSZ2hTMFMxUlBBS294cjVjTXVfNlhjVndUWFh5Sml1LWFWXzhfWmdma2dMbG03UnZFZ1BtQ0tpNzEyNGd6RHh3b2gyWkFpeHNrZVhtbV9CcW15Z0RUU1FGc3BjUHhLR3MwOERvR0ZFZmduT2tUb3RTSV9EVUVhOVdFT3dsUWY5c2I3R21ibC1RTVlCLU1HbUxJQQ?oc=5"
   },
   {
-   "o": "China Daily",
-   "t": "EU, UK aim to strike deal on steel tariffs by year-end",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FbDgtWHRQa0FxU2pHU3FEZ0g4TE1kRkNYRkZ5SjhEYWtKaDdkR3NiZURjZ1Nfdk9CMHBXQUVFY3BPT3BMaFI2QTFxcUVxODNzbERTS1lEQW5TMExDQmVUUjljVVZsV2d0YVlJdWNnR25ORHhzNEo5Nm10Z0ljZw?oc=5"
+   "o": "Toronto Star",
+   "t": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOb0Z3ZVk1Sl9hNUI2bUc2dTJpTnpXa2xlUkpfdl9RdHNEdG51SEp4Q3RUd2ZsU080dTE3VmVleUhlQnNpX0FhYm5XRFAxS1I3LUFhU0JIM1JEamNiU19Xanp2dFVvb0JjS0kxempZTVREelFodjh0X0RKT0FHbzRtcjZ1WGdDaVM1MjJ6dXB0Z3NuOW13NUR1T3BOd2VLclBVZ2tGWTdzUVJPdzNxeFdrVVNVNl9WVktlVlJKME44THEzWU9TbzhuajZfelhmUjc3czIzSWNoRENLcmsteEZ1QmJ2ek1rSWF0bmNKU3pOYnVvT0lJdUR1WU5fLThkRllGQk5tLXJTa1hGcXVEcW9SN08xVQ?oc=5"
   },
   {
-   "o": "Yahoo Finanzas",
-   "t": "EE. UU. y Colombia cierran un acuerdo que pone fin a aranceles de exportaciones claves",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGhUMktWZFdZVVRmWFlkQXM1Nk5rbzA5dmhXZHNqZHhlcTliUUNad2JTUFpiUXdSVE5RZGRNMzZrSnhSbV9zNF9YaWc5ei03c3l5OWhGZ2NySnZZa0VjMFJiWGRZUWRyQjR6bkZPSDRDN05IN09NYWhsWmd6YXZlMmljZzBfQ3J4MFp3a05neTU?oc=5"
+   "o": "PennLive.com",
+   "t": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOFZzaEpKc0VvSXVkY1lFSGFfN2lDZHFyNW51dU9scGd4VFhScFZyYkJnalgzdDFfaDZHdklhbW4weU90aWExMVB0c0xpM2twRGZ0LVBfUW5iMXk0dzJjWnF5Y01hVjI4YV9rdjJ2bWtCOWdJSTFTcXBjZDBkNTAzVzkwZjdvV244cmtVMmstaHFqejY3S3NVdFFURjRBTHF3ZGJpZUFmUkJyVjhkNDJQQnJOd3RONVR2VHdV0gHPAUFVX3lxTE1FUUt6X2R5elFpTHI4TGxDYmVIY2g3Z1JaU1d5SGVTS1dPaXVaNV9HVkRQQXBOOERGRnQ3M2JMbmdlazh1VjR2c2gzQVVGcHdiNnlPVXA1ckI2VTh2NzgxSDVxSUliM2o5dExJQkN5d2xqMlVZeFZDcTlJZUE3b2RSb1prLUk1MFhLdW84b1AxYjVzbEQ5YU1vdjhuNXBUaVpqenM2WDFmd0RlV3l5dkM2ZzNLUFpuV0JzUThOZ0ptamViNHpxMXZEaXpFVlE2QQ?oc=5"
   }
  ],
  "en_espanol": [
-  "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
-  "Empresas globales piden a Estados Unidos excluir a México de nuevos aranceles",
-  "Colombia y Estados Unidos acordaron eliminar aranceles para flores, textiles y otros productos; estos son los beneficios",
-  "México sin acuerdo con EU: Ebrard asegura que el gobierno de Sheibaum negocia la reducción de aranceles",
-  "Canadá insiste en negociar con Trump para frenar aranceles"
+  "Anthropic negocia la compra de chips de Nvidia por 17.000 millones de dólares",
+  "Anthropic negocia compra de chips Nvidia por $17 mil millones - Investing.com México",
+  "El CEO de Nvidia confesó más affaires extramatrimoniales",
+  "La fortuna de Jensen Huang de Nvidia se desploma: pierde casi 100.000 millones tras los escándalos",
+  "A Nvidia se le esfuman 2,7 billones de euros de capitalización desde el pasado 6 de octubre"
  ],
  "investing": [
   {
-   "t": "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
-   "link": "https://es.investing.com/news/economy-news/williams-fed-dice-que-los-aranceles-impactaron-la-inflacion-en-eeuu-3966384"
+   "t": "Anthropic negocia la compra de chips de Nvidia por 17.000 millones de dólares",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbkNOWFRzZVVFbWdtUnBha25xV0hYWVFTN1ZwUXQza2NTUWRqLXg2NWozWG9rRDVmeDFCaXNGRmdBdnduUEt4T3hvRno3Z1ZOT0t4RWJiOUlTaGdqTXZmLXhZV3RsLWFFUDRGbVFycC1xdUVyRF8tVk9NY2RwM25Rb1RXUS1Dem44VjdTZ2xUd3djU290WXRPTmlQdlZPcmd2Rk54T250a3puU1FjRmFjOWV6Wm5oZC1zdjFlMm9zWmt2aW55UDJrcXVHb28?oc=5"
   }
  ]
 }
