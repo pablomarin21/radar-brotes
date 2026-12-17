@@ -1,82 +1,94 @@
 {
- "ts": "2026-12-17T11:43:35+01:00",
+ "ts": "2026-12-18T00:00:52+01:00",
  "fichas": [
-  "anthropic",
-  "ia"
+  "micron"
  ],
- "medios": 23,
- "normal": 7.7,
- "titular": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
- "medio": "WTAQ",
- "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONHBOdkZHbjA4Z0FLNDJ5RDRYLU81emdwM0o4UGpTT2laYmRWUXdGQ2F6NDI5cWNmWVUtQVpsLWJuSnpOYmR6M3V3RGRCWWlOcWRXQnVmamZTOWEzT01ydlg0dnNCZVhhZHk2VFNRR3ZwWmpjYmdtX2xCNFE0aVBzeGVQdEdVUURYSldCYlR0VnFseEdybXE3aC1XcVVwN3VVcV9pdVB3cjlQbng3N1JN?oc=5",
+ "medios": 30,
+ "normal": 9.0,
+ "titular": "Las acciones de Micron caen un 5% pese a un trimestre récord",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONG5EaDlSakpPalJLcU52LXNxejlOZW11VkVkSnhhUmtyWmFuYS1TSXdpQ3ZmaVp4OUJkR0NYZHA4a2N5R2JsOWtzTTRTWEdFc3hQeXI4VUpjcElJRmZNT2ZfM2tiYWp4Z2lzcmZzMDdldmpocDE2cWpMbVpkV2p1N2REdzUwdFh2UHBWZVFURTFwUUFqb1pzMktiSkxJMmZ5TlBlcTFyOFQtb2FIODdMdW54VWd5Zw?oc=5",
  "titulares": [
   {
-   "o": "GuruFocus",
-   "t": "WULF: TeraWulf Issues $5.25B Bonds for Anthropic Data Center",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEI4czlXS1VQSjk3X1dodG1Hd3V0Wm8wdmdaRmd1Z0dBcUlXd29mdGVMN1FtYVhJWUxZSGRRcHcwV3FUakFMbWhRdGNCVUFqMTl2amFNSU8tQWh3OXM5WnVKcTQ2b3pGVldIbkt0cGNnRU9ZVVhMTC10Y21vekhvYXgxOGVCYWFzWkFrVHRNODYtZDlBajJUc1R3NE8?oc=5"
+   "o": "StockTitan",
+   "t": "Micron Posts Record $63.61 Billion in Fiscal Q1 2027 Revenue",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX19pVXp4Xy1uUG5IVVNSTWF3M01VUUVhc0VCa3F0RTlUUTZ0Q2pDSVRoQWk3WXFLNEhmLWdnRnh2c25wbi0yZEI4anAyLTZMV3p1azlLZF9nY09qTWktVjQ5cW5uTWRoamFpaFFiODMxazN2NnpVQkU5dlpPc200Z1dJMHk3Y3RzYU1uZTR3dUpqdlMyXzd4RFp3YjJSQ3dzRVdTMW9TVmVORVJhNkYxZktITU5JLV9IRjZN?oc=5"
   },
   {
-   "o": "WTAQ",
-   "t": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONHBOdkZHbjA4Z0FLNDJ5RDRYLU81emdwM0o4UGpTT2laYmRWUXdGQ2F6NDI5cWNmWVUtQVpsLWJuSnpOYmR6M3V3RGRCWWlOcWRXQnVmamZTOWEzT01ydlg0dnNCZVhhZHk2VFNRR3ZwWmpjYmdtX2xCNFE0aVBzeGVQdEdVUURYSldCYlR0VnFseEdybXE3aC1XcVVwN3VVcV9pdVB3cjlQbng3N1JN?oc=5"
+   "o": "Invezz",
+   "t": "Evening digest: Lutnick faces bipartisan criticism; Micron shares gain",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnlLU0JNMlk4dDZOWU16UlJtTzdhU0s0VTdrU0NLZm9FY2JGTDdKdzNaVERMMTRvNWF5ME1MZVVKSzIxcFI2dUdRUmtYWnpkcHJoRE5Bd0s3S1VBeGZ5ZVZ5NnBJQ1A2WVZzamNOQ0F6RTR1RmY1SXN5dncxQ0I1c2NuSzZ2S0k2ak9NWHNyUWpvQWU0VVFNN050cldZcFNjTTNsSlZ1WHlYNWc?oc=5"
   },
   {
-   "o": "CEOWORLD magazine",
-   "t": "Anthropic Seeks $17 Billion to Buy Nvidia Chips in a Test of Nvidia’s Financing Model",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0ZjS295bHJsVmozZFFncDNDVlhBZmE0cEpGeXVIWEM3b2RUeXVqQnMwTHNSanRIM3RMaFBxUVhpbVZKUUtESTNnTVFaUVpnWTRkMk8zSGF4U1BsOEV2VnNIdWp6SDE3bkdhMVJDRmpzYnBfZGdyMHd4SWlPS3Q3OA?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Earnings Flash (MU) Micron Technology, Inc. Posts Q1 Adjusted EPS $39.93 per Share",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRGYwZWI0TzUtb0VqWGxwNENvaml5RVBySGdBcGFVVV82UUFaUmlQWG9BcDRYSWllMHJqS1c3Q2ZtRVIzSDZiQTYzWEd2WkNUUXNqUFpDZjFxeEUtWUpYanZaeGNEelc1S0tNeVFJU3c0UkhJOXViMnE0RlVTd1NtRWNzOVhxSEc3UWpSRmpBWG9pdzRYTU8xcWhYVW50UVBRd3ZmUHdQYWQ1OW9FQUFLVmM3TTRwTzlLVUVNSVRILWdEdXNKSTVNYU5n?oc=5"
   },
   {
-   "o": "WHBL News",
-   "t": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWtqZ0NLclVHcXBDOE1abnU3bmZDMDhOY0NuWFJkSlpJRG1fTzcwcS1JaUhBN0lBaThTMDVnbk4tbTBxNER4NXp3UGloOHZ2enpfSW9HZzlFOFR6RU5pR29ablhvNE1kdjBGSnMwMXVfMHRsYXN6dElHVFNfN2hiV1JjNkpPaWRFai1obVZmVVpuMk42a0pMMDFhOG85VTdBSmpRYUdtdGZ0d0xnRDU4?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Earnings Flash (MU) Micron Technology, Inc. Reports Q1 Revenue $63.61B, vs. FactSet Est of $62.28B",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaElNMWN6X2MtSlgyZEpYX3ZIcFAwb0M0dmFWQmU5S0JSbWh5V25laEpCdWNqWXZ0SXZvQXQyRGJRaVlhZ3JLWnhxTFJVYzlIa2F1MGlPNVMwb0hIalUzWFZmX3BkWTNjSFVGbUswV1JZcFNrTFlIR2RvOU9DLXAtQnZGWUlPd3ZPQmNFWGJjcUozcFRoOTlTSU1jV0lGTHdsc1FCQU4xV3JkS3NTdlc1M3FKZkJlQ2NxSWUtbzdCUjZDTHdOeWlSZy1zYlYzUWdrLUJRNmRmaDlvR1k?oc=5"
   },
   {
-   "o": "The Cool Down",
-   "t": "Anthropic CEO worth $27 billion says tech elites look 'above the law' and fuel AI backlash",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzRXLXQ1RXU3N0lvTlR0MVpnNGw0akZ4SUVzREl6Zi11VF8tZnVJdURCRExwLVJmUUNZeWpLQjBBenJrWVRBTUQ4RzlRelh0bTJVSno2R3NCSk0wRHhuS0hwbzJteTVFU3RBUmVZNEROUzcydWpCdzlNX1l1eUVQZ0JR?oc=5"
+   "o": "MarketScreener España",
+   "t": "Flash de resultados (MU): Micron Technology, Inc. presenta unos ingresos de 63.610 millones USD en el primer trimestre, frente a los 62.280 millones previstos por FactSet",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNajhKZ0ZONkNTMGFCem5JeGI5eE9SODNETWFnSkVpcUJMZ19FMUh4QmxSeDZoclJITEVaSEIyRXJOZ2ZvYU8tWVFoSnk5MlMtUGE2bFI5RkJ6OXN1ZEtTaDh1ODZySDJhanlVUHdMSUs0d1JReXBzbWdvUUtjZDJxbC1vb05wTy1XY2ZpclFPSFB3VnBPb3I2aGdRQ29BT0Fvd3RiZnl5MUxVVU1OMk5Pc3g2X1FLbjBwVjJTWkZCR0ZYME1Ra09wMERZQ2w5VGNaT0hXcmpzYWZ3bU9xYllGc01uWjFQUQ?oc=5"
   },
   {
-   "o": "AI Weekly",
-   "t": "Fortune: OpenAI $20B Round at $1.25T Valuation Stalls With Only $11B Closed as Investors Buy Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOWRmZTB6dS1MYTNPaVduU2NPdHd0TlZoUFRDY2dNOElVMFJma1VFRGtzeERZZExzQzZWZWVTSlRzeEptaXBKWFZ2bjl6MmM0MEdkRGY4TVYzRE9JTWljaHJub0NNekEtOFN6Q3dMRkdvSG5jTlphbmNPRl9yc0pRV0d5aFpvdnpCQlJtVmdNVG9PNXFkY1pBSUo0cDFmZk03aVE?oc=5"
+   "o": "MarketWatch",
+   "t": "Micron earnings are out. Here’s what investors need to know.",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=690f2f16-7222-49c0-bf50-3f7e169d058c&mod=mw_rss_bulletins"
   },
   {
-   "o": "AI Weekly",
-   "t": "OpenAI $20B Raise Stalls at $1.25T as Anthropic Stock Climbs",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbXFmcWdfeVZvN3VELUE1ZEFiNTRyNkg2aEJRU3Vhdktsc2FNMTVQeUxRWE4xUGR5NUVyQzhLVkI3X2hHTC1EUkVmbU9PRVl1Z2xvZ2xuWjg0TERsZVpKYW5qbVpzUjV3UHZicEFzNEV2aTZmYXhVcDJYNFc5VUs4YkRRNmREZHlZbld5bg?oc=5"
+   "o": "TipRanks",
+   "t": "Micron Stock (MU) Slips Despite a Strong Q1 Report",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa3dVNW1ocnZEVzNrRHBCTmllZHhZX2V1OVB6V21SNW83OXg5MGlOY0VvQWZzYlotSWhVSGJacWdNaHlIWDFkd1dRR1ZIdi1sR245Q3NUdXphQ2k2QUZBUEdMZ3Z1MHZPQ3pZRGprNDZNNlhDU3BYSkk3MXZKcENlZUFzeHA?oc=5"
   },
   {
-   "o": "La Razón",
-   "t": "La advertencia de Jack Clark, cofundador de Anthropic sobre la inteligencia artificial: \"Dormid bien esta Navidad, Yo haré lo mismo, que en 2027 la IA será diez veces más intensa\"",
-   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxORzRUZWR5azFIY29BQlVxZDlkOVVyRjVkaHpnVUZuRi1lbjdZblpFNGtlbUVUVDhUcURYYk5UN29GSHcxQnNyVFhGajI2N21YdGVtWEtiaDFaT2ozUGFuUGJIb1p2ZENHZEI4aDBIWnhVRXZQNV9fNUVrMngzYkgxUkZYVHFnc05xdDNnQVgxY2dTSTE3OWVTSDNEWC1SWURjUExlN18tSlQzdUVWckNOR3owdVB0UnN2aWR4blpaVWQwdFhPQURhYXVzRi1OWDZ3T2ZaSTRIeEs2UVBxSmRYS3M2WDBLWDdiSzZ6d0h2eDdjb21hOGxNUGdkRVQ1MjdSRDM0YnFMSTg0ZjdZQ2psaFVGSm5PLVc2dmV4VE5tWHJYYkNUUTFueUNlSElnNnotUm9KaGQ2WHhUZXPSAc8CQVVfeXFMT0dzbGNmQ1dEcElFOGx1N0NpSHNSWGdjbEJXWUhZQTZSLXNWa0JLN3ZGY2M1cFhoNjloV3NfdU5yLWNVZ0V1MGJwYzhzN1dKZTI4WWJDTDVaaVJ5TG9CVG9pM0FNa3FDWk5tRkxIaGRVNWFsYTdGUmpBNkhZYTdBUUlOYTliQ1h1Y0sxS0JsMWtMcl9WRXpTMG9RR2ZhakFxRkJwLTd3SFNiZ29kOUtLZ3ZQTVJNUDZZSzE2ZUJ2VFkwWjcxSUNramJfNV9Cb2pyV1FQZ1FVcDRMaGlyRktLR2Z4ZFg3ZTh1ZUVZV2ZncXBVU3NtVng4Vkwwdm4zLU1pQTI0SUFWeXFwNmVjZ0hJUUUta3hTVnFaRlliRXhvYi1LRlliTjVUSEFPU3AtOTBhUGY1aDVJZXlrR0N5MkVybjJrbEhaT1B0ckItNmpiaVk?oc=5"
+   "o": "CNBC",
+   "t": "Micron beats on earnings as revenue more than quadruples",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2UzVxZ2I0Znk5ZHVyR1ZMV3hHX1d4d3NWaWRLUVhZbEs2bVFhT0pFT1poMmJsenFwaUtHSjZCS0h1eDB2OXNITlZzZGpyQ2hTZUtEOFhLZzFaWnNneGdYTm92ZUJqUzBrVmhBejdzekpfcE54V0RNaUdB0gF_QVVfeXFMTTZzaG1qNlItenNsbjd6ZVBaU1dGRFBaNjViXzJwRlcyVTBjVjJRaUwtMkJzOXhYWVpyMERDaTdUa3Z3ajJMUkRoZG9pcURnTnE5X3hjMGZmRm5OMkpqSnJhSXFSR3I4Y0RLN2g4dzY0Q1ZCekExSmtlYjhjaDRvSQ?oc=5"
   },
   {
-   "o": "Computing UK",
-   "t": "US states sue OpenAI, Meta and Anthropic over AI safety risks",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanVzUVRfZXJ2OVl4RUlEUTIyb0R5NFFZb2tmdEVIa19CcE9zdnpIWmhjWE9SVng0Rk9aUTlBOWVDOEE3VWVTbm5fYWRTTmNjcVZTMTh2a2ZXM3FSeHIxWnpMcjBGemY4MTNKcHpfbWpMOU9ZS0ZVMVdtdWZBUnpxOGJnVVZ2bDlBaFBr?oc=5"
+   "o": "Bloomberg.com",
+   "t": "Micron Earnings: (MU) Outlook Underwhelms Investors After AI-Fueled Stock Rally",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbTVGSXNERTVZNDJTRnk1S2o1bnlBQWNUYWNMMDdEbjhLZVBhRDhEMVZvR2YtZWMteGVTMUh0MEd2VUF5TzVtbW9KaVgtQWJpd2Qza09EblBRUk1ydEJxbG1iQk1sYThQOUhGV3JvVEZSMVNuNFpDUXFZdUZBU2JFQ3lLQkdsTnhHTmpEZXlyOTBkdUNqTUwyWUVfaFVtS200Ny1iZ3AyUGhiSFZhVWtDbVpra2kzZw?oc=5"
   },
   {
-   "o": "Caspian Post",
-   "t": "Anthropic Uncovers AI-Powered Scheme to Recruit Africans for Russia's War in Ukraine",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2lHY21VY3RBQnZfb3VXV1k1R3d0S2htaHRIdk5NRThqeXVkRnFNdkdHWjlLOWloaEQxYm5lRTV4UkdCenZfb3JGYmtzYnRKald4MXU1cXdOSXVoQ1diSVU0NlFzNmlNNW5pV2RnU3pBdkpEOGtUTkJIempibkYyc0trVlNEYV9UMW9oQ2hRVjdJVjl0MnZSenNWanFaVEZmZVFYTHpISjdtdjh2eS1CR2pJT2ZJVUU?oc=5"
+   "o": "Bloomberg",
+   "t": "Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally"
   },
   {
-   "o": "AiThority",
-   "t": "ICF Achieves Select Partner Status in Anthropic’s Claude Partner Network",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYWdocUdFTmQyMEE2b0VMZF9SSnZaVmZWekxXbF9BTG1sRUM2c0gxQUlhM2hMeDJVSl8tOVdwRmlFNll0M0RyQjgyZ3FyQndPdzRubUhaaDZaYlR4X09rRVB4WTFtNGEzdkV6TVNnQXJsck4xNWp1RHFpb3BqUThfc2VtTXdNdE1wSXN0Vk1TY2NsZkJzM1g1eHUzTklVa09wMXZDR1JyU1paaExaOVVLUw?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Micron Technology Fiscal Q1 Adjusted Earnings, Revenue Rise; Q2 Guidance Set",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSnJoN0pDLXFvNkY5X2ttMVQ5OHVtU0NkdzVoT080U2xzLS1CT1RReXJJX1VRTjVZOGJseGNVRFZVM1ZNRkdNbm5GM0FKY05IbTZmVmZqSDN3RC11UTBKYkdCX1FLWGJUdU5xMFhhMlFTbzZYTm1IbVFVQWttMzV0YmxEeGVpYlJZRnROcW1uMGl3TTRIa0stNHNQR0VHR0RDYzFSc2t5akVmbXY3WHE3aUlMcmRuMzFjX1lzRUJpTURjdHVhOVE?oc=5"
   },
   {
-   "o": "digitimes",
-   "t": "Anthropic names Arm co-developer of standard for AI agents to operate physical devices",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWNNSjVka2lRVzQ5MVkwYjFqWFVNNTFoSGRzYkxOTUpNcXpKZjlJMGRJd1pHMEprTXdvb2dMR3FVbm4tYnFlMEZaQ05lUWxjcHl2UnZsX05zMk5CWkF6Yi1hdHpZMkd4akltc0kwQTlqVm5ZZ0pGVlE3RUw2UlRzTkdhUzFSdS1xRkNhSC1n?oc=5"
+   "o": "CNBC",
+   "t": "Micron beats on earnings as revenue more than quadruples",
+   "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
   }
  ],
  "en_espanol": [
-  "La advertencia de Jack Clark, cofundador de Anthropic sobre la inteligencia artificial: \"Dormid bien esta Navidad, Yo haré lo mismo, que en 2027 la IA será diez veces más intensa\"",
-  "Anthropic suspende su colaboración con Mercor tras el ciberataque de noviembre",
-  "Anthropic negocia compra de chips Nvidia por $17 mil millones - Investing.com México",
-  "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
-  "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento"
+  "Flash de resultados (MU): Micron Technology, Inc. presenta unos ingresos de 63.610 millones USD en el primer trimestre, frente a los 62.280 millones previstos por FactSet",
+  "Las acciones de Micron caen un 5% pese a un trimestre récord",
+  "Acciones de Micron caen 5% pese a trimestre récord y perspectivas - Investing.com México",
+  "Resultados fiscales de Micron del Q1 2027: ingresos récord superan las previsiones",
+  "Las acciones de Micron caen un 5% pese a un trimestre récord y perspectivas sólidas"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Las acciones de Micron caen un 5% pese a un trimestre récord",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONG5EaDlSakpPalJLcU52LXNxejlOZW11VkVkSnhhUmtyWmFuYS1TSXdpQ3ZmaVp4OUJkR0NYZHA4a2N5R2JsOWtzTTRTWEdFc3hQeXI4VUpjcElJRmZNT2ZfM2tiYWp4Z2lzcmZzMDdldmpocDE2cWpMbVpkV2p1N2REdzUwdFh2UHBWZVFURTFwUUFqb1pzMktiSkxJMmZ5TlBlcTFyOFQtb2FIODdMdW54VWd5Zw?oc=5"
+  },
+  {
+   "t": "Las acciones de Micron caen un 5% pese a un trimestre récord y perspectivas sólidas",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-micron-caen-un-5-pese-a-un-trimestre-record-3969409"
+  },
+  {
+   "t": "Informe de resultados de Micron: supera estimaciones del primer trimestre fiscal 2026, pero sus acciones caen",
+   "link": "https://es.investing.com/news/transcripts/informe-de-resultados-de-micron-supera-estimaciones-del-primer-trimestre-fiscal-2026-pero-sus-acciones-caen-93CH-3969534"
+  }
+ ]
 }
