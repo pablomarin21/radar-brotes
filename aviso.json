@@ -1,78 +1,80 @@
 {
- "ts": "2026-12-17T08:44:55+01:00",
+ "ts": "2026-12-17T09:29:48+01:00",
  "fichas": [
-  "worth",
-  "nvidia",
-  "now",
-  "high"
+  "micron",
+  "apple"
  ],
  "medios": 12,
- "normal": 4.0,
- "titular": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
- "medio": "The Motley Fool",
- "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaGwxdkxfa0wycy1RVTBUaDR5bFZxRjdRcFNOV1NBU09pczdEQ3dyWUQwcDBqZkFLa2oyNnl3Y01hbFFERGNRYUx6M2RVRENBNWZVQWh2bjk2RV9kSHpFN2VHcVNqUFNMVkJXaFNwa3Q2SFVnVlR5MUdlRWNZX0ROeDhhSS1ra2xlZU1aRnhRWmFWMmQtSC1WazVUT0x2RnVvakdsRDgwU0tFWjRlRXRIMTdVeEZQeEZ5bWxEWDM2eDM5akZPVTVmLTkyUjZmeG04OGNkbUNwaTdmeDRNTFJKYnBIa21kT3V5aU9uMklyeFdFNEo0QUd2UTdzcVRJdW0yMUE?oc=5",
+ "normal": 0.5,
+ "titular": "Apple signs an $8.5 billion deal with Micron for American-made memory",
+ "medio": "Neowin",
+ "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTRxME9USlRfYzJFeGhXQnR6Vm10SHE3V3VzT2w0VTJ1Y1J5QzZRZVcxU05GTnBUd0ZwYkdhbXZNNkEzcHZLYk9aUkJUWGtXd1d1eW5JS0RIOExSQURTOTZYMzZwYWRVZ3lfVlh4ZWZmY0tLaGRzMXpwVXZVQUlkYlYtUWZUZndaN1RmYTNOOVpVRVlFd0xIUC1CX2w?oc=5",
  "titulares": [
   {
-   "o": "NDTV Profit",
-   "t": "Social Worth Technologies Shares List At 2.18% Discount To IPO Price On BSE; Stock Opens At Rs 177.95 On NSE",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWRWNVRkWVBKTlZnTzN2ZWJYR0JrMkpEcEhWbExMY3puSnFoVkh3LXZyeWlXTEpvWVN5TlliY1JaZkZXWkFRaEhsVVdVYVZkd2xqdGluV1VQX1pWb0NzMTVrMkZLSDRhdkdqY3JoVE10N25ycF9pU25kTTdweTlOanNoWUhFbjdCZG9RZjVwcGgyaGNGb2FjOVNKeG9PMDhEampmTmF1SXJ0UzJjRUlhOTdHa05UMGktdUpDU1RhRGYyWGwwNlFNeXNPU2t6eWx0Vkpna1FUclBUY1NIb3dZTFRnT2I?oc=5"
+   "o": "Neowin",
+   "t": "Apple signs an $8.5 billion deal with Micron for American-made memory",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTRxME9USlRfYzJFeGhXQnR6Vm10SHE3V3VzT2w0VTJ1Y1J5QzZRZVcxU05GTnBUd0ZwYkdhbXZNNkEzcHZLYk9aUkJUWGtXd1d1eW5JS0RIOExSQURTOTZYMzZwYWRVZ3lfVlh4ZWZmY0tLaGRzMXpwVXZVQUlkYlYtUWZUZndaN1RmYTNOOVpVRVlFd0xIUC1CX2w?oc=5"
   },
   {
-   "o": "The Motley Fool",
-   "t": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaGwxdkxfa0wycy1RVTBUaDR5bFZxRjdRcFNOV1NBU09pczdEQ3dyWUQwcDBqZkFLa2oyNnl3Y01hbFFERGNRYUx6M2RVRENBNWZVQWh2bjk2RV9kSHpFN2VHcVNqUFNMVkJXaFNwa3Q2SFVnVlR5MUdlRWNZX0ROeDhhSS1ra2xlZU1aRnhRWmFWMmQtSC1WazVUT0x2RnVvakdsRDgwU0tFWjRlRXRIMTdVeEZQeEZ5bWxEWDM2eDM5akZPVTVmLTkyUjZmeG04OGNkbUNwaTdmeDRNTFJKYnBIa21kT3V5aU9uMklyeFdFNEo0QUd2UTdzcVRJdW0yMUE?oc=5"
+   "o": "The Korea Daily",
+   "t": "US memory — Apple and Micron Forge Alliance for Domestic Production",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pcWd1NHpjelRlNTFFazAwTXRCMU5ENkNMWmVYOHRKdFBvUmQxU1BHNkJkOTJKMHk1eG9TeHhwYXg1MnVzOWtWLXpkUVIxVHRDT19wSFY2YUJlN09lM2NyOEFpeFJuS1ZyZnc?oc=5"
+  },
+  {
+   "o": "XTB.com",
+   "t": "Economic Calendar: ECB and BoE Expected to Hike Rates, Micron Earnings Ahead",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdTJVNVUxalpqaGdVSGZwLVlNVnhnY3YxbWNNU2NvcjhxcTY4M2FONUl0Njc0WnVxVWZLQnJ3WmM3WWxnMUo1Zm1rUDBmOTFqZzB6RVZ4ZGo1T0RjOVB1OHVGWmQweXJpNjJCb1ZyVlZfSVFqZmxXZmVLcHZvSTBRUDNqS0tFVVRYZWR5T0NaRFlndTd3dW1LMWVwazdkR3BYZV91ZDI3NzNuVmhrQTZWU1N0NXduQVA2YU1pVk9XaUxIV2dvYTgzRUtNMA?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "El Nikkei se dispara impulsado por la alianza entre Micron y Apple y los informes sobre semiconductores en Estados Unidos",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZWpYMHhZeVVjN3lKMlhOUF94M0FmMWhPRlZUdjZ2NzR4dmVKQ2ZKZDl0U1B0ZVhBTlAwbmZTczNlYmV2cHRTcXRTZG4tSGhibXgtcC1QTnVHYlZBekVONjZhVU9BQmk4aXU1UHZDeHlUY3lLaHVaMzljNU1YT09VMklzMHU3aldaMFc0OTktTnlTa2liNTE2b0ZRaGFBVlNKTHFMWDVESU55VW9uX3Nfb0czdHRGODZ3RnppS0MwNkxBaW1VdTB0YkxVVXFRa3RkLTlPMlpVOVVIcjVVNExjZVlqV2lJTTV3bWhodA?oc=5"
+  },
+  {
+   "o": "BigGo Finance",
+   "t": "Ahead of Micron's Earnings, the 'Memory Peak' Debate Rages… Stock Rebounds 35% in a Month",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqRFlUVlg1bjV5Q3BrT3Y5eTM2aURoS0JWR0I2Y1FYLXdVblJwbGQzOEZxLVdhdWpNSUhjQ1dNRFgwU0lMU1FaT2dnbm45WUlWTG50dTY1eW5HTDl3NGoxSUlWUVpOdXc0OHRWT3hIVHVFeVBNdnc?oc=5"
+  },
+  {
+   "o": "شبكة تواصل الإخبارية",
+   "t": "Micron earnings put AI memory demand and pricing in focus | FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rTEJTdnVKTVNLT19pY0VfX01WTEJ0Y1RyNjlfenpfeXViQ19WMWxIS2V2RU56T2l4NE9DYXcwTHhCM2tVWl9vRG5mLUVUSkFscjFN?oc=5"
+  },
+  {
+   "o": "머니투데이",
+   "t": "KOSPI regains 5,150 mark as focus shifts to Micron earnings",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yaTVlRDNfeVFkUnR2bWctbXlhUDl5aG41bXNQWW9pUXNha1lmNVRlQ29MVGh0Q2VKTjhQZE9uZ25pRE9kYUxiTGx2eGdwQXNGMEdQYTZiaGdJRTFlcUZtLXZzWnVBSVNYN283Mg?oc=5"
+  },
+  {
+   "o": "TipRanks",
+   "t": "Earnings Today, 12/17/26 – Micron, Nike, General Mills, and More Report Earnings",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWc3YURMeHUtWk1FUjFWMTlrQ3FHMHphUTFKVEc0OHhlUkFkUDNWYU9YeldZeXFRQTB5REJSRUZ2cUhfcVVKWUItTTdKTHdJSGxwNmxJcm43MlRFWTNzTjFSNTQ2dnVUVDB1SEdHQnZZUUpGVnhsbWl4cFVtWmdPZXB1YlpISW5wS1d6U3BqV3IwMDVxdUJrTF9MTHFNd0JiU2JVZ2VPSQ?oc=5"
   },
   {
    "o": "TradingView",
-   "t": "Kiwoom Securities To Acquire 22.4 Billion Won Worth Of Own Shares",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWEFNUHFDanRnUzZSX1Vuc2RtUmtETkQydm5WYlNoS2gtOVdVWXlUcHBRSXVPUWc3amV1NnYtY1h1cHJ2NlJtbkJ4a2ZGWXNiR1E4b0RaTUZLLUl1M2ZXY1NpVlZwZWxxdFYtVjh4a0FTVXRaM3ZWSDJKRkVvQ2wweGZWWEJPazkyTkVBVEdGaGJJOG95eTlwSGl5TUVLMFd4RlNUZ280VFFJUVhFTWpGU1pXaHQ2bE0wNUJCcmlaVHhpMTlBR3BUN2trVnNlZlpH?oc=5"
+   "t": "Key facts: Micron agrees to Apple memory deal; sets Dec. 17 results; tests HBM sample",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcTk5NzJ6M0Fxd2VtWDF2dVJTcFQ2Z25GSFNzdVBWNWFNSDM5WkY4LW9uSFFOVHFGOEpEd09XNko5NDRyVzZCWG93Q203c2tPMnRPUWhFMkxHT194VDJPSU5PbXlEVFREdUJudXZzNUFTdHFjMXJJTU5LeVBfc3J2UnltSzR6cFh2X1Q4bS1Ra3ZkZ0kybWNnaFB1NTYyRi1sQnhiOWVBeHFtQ0YzZS1aVEJTekIwYkVNUUhjZm50UW56dW1BZS1OVl9BWUtCbXRGemgzcXdzMzB2RzQ?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Noritake Co Ltd - To Buy Back Up To 4% Of Shares Worth 5 Billion Yen",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNenpEeDR3WklWRnhJYmxMTnRMQ002cWwwSmdlSlJabHFBRS0tNUZuZXpzOHM4NFBPYXV6cklTS0ZmRGRrd3pacFNQMnBZVTBmdWV2QkY3UVoybmVWbUQwNld6c3lLYkU3RkM5THFublgtQzRxaVZnVXd0RTRacHZLTFZ0TkxXdzByNEFNeXN1c0d3NjNTbDVpalpGQ1BWTzhiclJuSkhLaTVaMHVFNjkzZ1YteXpSNDd4MHBOY2VMR1FRUGRxeXY0YWhXYVRURjlh?oc=5"
+   "o": "Geeknetic",
+   "t": "Apple llega a un acuerdo con Micron para comprar memoria fabricada en Estados Unidos por valor de 8.500 millones de dólares",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaTQ0Tld4RldKYjZrVHdldzRGX2F3U05mT0RnWUVwZ2NWVElrYVlaMzlfUWRPVVo4eTBPV2ZnV041YU9XZkVSQ3lHc3gzdDZFQ3hYeXRpb2pEeEhYVm9hd1piZjJTbUhHUktXQnZLNmNTQXRSUUYzNC1PaE5WWDFhbU9EWWhWTTVYanV2Z0JzR0tOdFFnUEJISWtSRGF2VlM3aWFqdnY4UlhOa3hNYlRPdjluZzdfR2dpS2g1VXZKWHBfV2tJU00ycTNWS3BEWHctQmhyeE1iX1dnVk8tUmxid3lPd3hGd2pXTVhvRWd2MjBuYUVFOUI0QXJB?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Keiwa Incorporated - To Retire Treasury Shares Worth 3.37% Of Outstanding Stock On December 30",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSGZ5anJYUWxqN3NWdXFpT25seW92d3FzeVhER3E3QkRwNG9GMElsS3dhWjJDbTd0Rk5Ra2ozczJJNG9QUm12YmdqeHZJR2JIR3EzY21fZzlLQ0s4LVFUYTQ1Z2R2UjZLMzZUWWJRRlJuTFc3S2RQaU9VTjBKcG1RVGRLa1ZvLXZNWGthMEtwNGNZdGl1bmZCQzFHMkxocnBhcDFpNXJPcWpzRHVPOHB1dUxmWWQwdFlTZjNxMEFXV0JuR1lQanNzTnlmY3NDYkQtT0NFQXltTldVbnQxTW1fSGozNm43SklJZUs4QUJNX3U3OGc?oc=5"
+   "o": "XTB.com",
+   "t": "Economic Calendar: ECB and BoE Expected to Hike Rates, Micron Earnings Ahead",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRUoySFNUZVRVaUFFOExBWE5ZNXNQcUM2bHlxUTJRZ1BXRFNnZzNHS1NxY1lYUVNiSEZCc0JsMHZEaFJjdkJrZkl1ZHFaVFUxMVBsYlJ1TUtEZ3hGVmVPYlJNZk1XUmF4ZTRPUmt6SzR2Q0c3VXlhZTAwWVdsb1YxWjBOUFE1bEw5OEt1V09fNC10cVhOa3pwSEV6X1dDR21zTzRpSjRpeG1CUmlYMldxWkNfc1k1eHpGWlc2ZUI4dG9MQ2RzaVBUR3BkRFk?oc=5"
   },
   {
-   "o": "StratNews Global",
-   "t": "Two Indians Arrested in US Over Alleged Theft of Nvidia Chips Worth More Than $200 Million",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWnBwWlJsQXBoNlR1R2NmME5XVl93b3RmOTd4MEs1WC00ekxDc1Q0ckhnbGdHYVc5S3NtQnBBSjdBTVpwYlRxOHF2cWxpSE9WWVdMSHJTQWxJR05XVjFETGg3WFhaWjVNMjdrV1ZWQng0UndRVWZWX25SWkdXbnF1UjBBS2JyOV9pT2FwSjI5RV85MnM?oc=5"
-  },
-  {
-   "o": "Nasdaq",
-   "t": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGdTZWFaWE8wWEY3SGRaZ21qbk9HRWc2bGFSbWZka2dxNlRZMm1tLUh6M0o2akxUajNWUXF1MTN0MW5pbzItcVZvSUd2MWdoR0RKbVVTVkptUGRubHpwQXpsQTltRkJSdmNtdTJWRjF2U2otVDAzTl83ZDRLYUFLbmhCQWlSMW9EZlBWWjFnY2sxODcwSVpjYTlzVU1XT1VkYXlGblVJa1RtSWxuSkt2ZlBoNkp5ZnF4bHc?oc=5"
-  },
-  {
-   "o": "The Globe and Mail",
-   "t": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOWEhDRUJPNmdFMC1Gay1YODc2NDNzSDVGal9hNUxNTnpBX1pSYTdLeThXZXdWeGJ1ak5xd1hqVk90OURyVzVvWGFQVEdiX2EzSEg5T2hPWlBhUENDSDk5NDZ4MEFqZGRYdlNwUHNZZngtYXVPQ2o4eVRvZ3JzTzZrb0lRNTRLS2xYMHhNOTZaWmFKZERTS2FDalYtNUVGR1NZRVlzOVpzZDhkcl8wMzVsaXVJNmNyNVJUQ1IyMWdWWFdmdzdZSUJTb0ZscTluWEhCNzFGWkgtM2VEU1phVGVRWERLTEVVZENMV1preWhXYkVYZndWUlVRS2FYRXBINzZDZ3Q5a1VXaGRYSWdnRVNGLWVDcEdIQXlILVlRalpxUmtfVjBiUVd6YWdVVEo5alVFS2ZRb2xEVQ?oc=5"
-  },
-  {
-   "o": "The Globe and Mail",
-   "t": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNc1l3ZTh2SWhiQmswaDhhTDQtcUF3dmgwMmg4ZW05dDRyc0lBT3NLYlNNTEZPSVlkcEZjV1h2eFNtSzhEcWZOaHFSUXRDWjBoYTdvdnpyYTEwRUppbmdqRDJzRjVwN0UyRUVNZjhLMVRZamVCbVNGUmRUb0xTMkF1a3lYUVZieTdPRGlQYml0ak5ObEJxTjV5WWtqM09NVkFyN244bHVHUk9tYTB1dlVHZFJwazd5SEdwb01OTzEwT3hEZ3pfbG1rMHpOTXlLczh2d0NIMkVRWmpLSU1MSEhFR2FPSGI5cUdWVE1lSktVYnNfaGdad24tVVRjSmhwZ1MxOUM5cVV5UlA1RkdXOEN5X0xOMlBBazQxZ2gxdjNNTU1MRU5mUllDN09LcjdPMEtNVk9JSUNKUm4?oc=5"
-  },
-  {
-   "o": "The Globe and Mail",
-   "t": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOdjJNU3l4Z1NaZjJKcUdjV20tTXVXeVhmb0x6OXExNkgyZjNSQTU4Y2w4NUVTWC1YY0hJVUlDOXc0bG9HZlNGNW54NF9wTVVnNjJUVklKb1B1WkVPSk92RnVmT1EyT2NGR3BOQXZ6MTBkdnNzY291VTdmWTBSS2xoSWJGeTBGOWtGZWcwZmRZMzgybk1QaFB3cjg0RGhGNG1qUWNlYTZZOXF1WlF0MEF3UDZKQmdQczY3YW4yMXppOG84QlhnYUdhQTNsd0s2WVVtNzBzcG05bTNGLVhYOFlrOWoyb2EzRWpWX3F2T09rbHRjbHZIRzMyVWgwcTRKWFY2dVBlOUx3ZTQtYW56Wk1oQ2FIb0w1dFdaNHVxWUFyUEFzTm1iWENNeEpyOGNRZw?oc=5"
-  },
-  {
-   "o": "FourWeekMBA",
-   "t": "Berkshire’s Apple Stake Cost $6.26B; It’s Worth $74.4B Now",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVZSTnpmWkktdnNEUUdaTjlRT0dndTBaNmF2RXNIaW5ZWXdhNi02Um5MTk11SWw0dVd1OHlVMVFHVkd4aW54ck1tcU9yUmNPZHhORmdxUlZSYXU4WXRrd3V0a25FM1VOOTAwV0w5UkZPeTB2a0pWcWE4Wm02OHpMclJnb3pzQTVv?oc=5"
-  },
-  {
-   "o": "Yahoo Finance",
-   "t": "3 US AI Compliance Stocks Worth Watching After Microsoft and Amazon Back Trump Accord",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOek9PckdDeTRuc3AzbjNMOFgtbzdpWHlrbGpTWU4ybXVNVVNzYURhZ3A4OF82S2JzSmRsM1RKdVFraVd2aV9NZFI1M3J5ci1ZLWFWV1Bwc1FTS1BFNE5wMkYzSlcyd0hSdmhFblNwT0Q4em1RQ2ZyczdHWjE1ZGZUaE16NEp2NVJwcHdCSjl4Z0VCMVU?oc=5"
+   "o": "XTB.com",
+   "t": "Las acciones de SanDisk se disparan arrastradas por el megaacuerdo de Micron con Apple y el impulso del sector de memoria",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxONDBjdU9UTGJLUWNOX1FnYXFfTXpuTldILUUwZC03dnY5b0FRdVBmYkloNzBMVVo1TlZqeU14dWZiVXZEXy1QbGlDejRXUGJ0aHRwVEtrT240ZUdJQWt1Y3dFOUlJcnlEemFGLUZtbHR0V3VUeHY5Nkd6N2FqaTVjYUJ3NnZiem9IYjJ4Vl85QTB1YTNsU1dDTWtwUVh3MW9ZNVVvWXl3TW9EaU5MZmhyUEJHX1BFS1hGQ0JkNHVkUmpVOVJ5R3BpZl9wVmI5NjN4Vkw4UmFOamt2U0ZqZ19ydF9GWTgtWlV0YTFGNExWb3Y4T0Eta1Zn?oc=5"
   }
  ],
- "en_espanol": [],
+ "en_espanol": [
+  "El Nikkei se dispara impulsado por la alianza entre Micron y Apple y los informes sobre semiconductores en Estados Unidos",
+  "Apple llega a un acuerdo con Micron para comprar memoria fabricada en Estados Unidos por valor de 8.500 millones de dólares",
+  "Las acciones de SanDisk se disparan arrastradas por el megaacuerdo de Micron con Apple y el impulso del sector de memoria"
+ ],
  "investing": []
 }
