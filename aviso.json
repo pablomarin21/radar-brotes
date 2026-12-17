@@ -1,82 +1,82 @@
 {
- "ts": "2026-12-17T09:50:25+01:00",
+ "ts": "2026-12-17T11:43:35+01:00",
  "fichas": [
-  "ibex",
-  "bce"
+  "anthropic",
+  "ia"
  ],
- "medios": 12,
- "normal": 0.5,
- "titular": "El Ibex 35 sube un 0,6% en la apertura, hasta los 18.757 puntos, a la espera del BCE y con el crudo al alza",
- "medio": "Europa Press",
- "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY2dWMElXcXEya2laVmNrd3VfNTNtbDNOMVBWSXJfZ2tDZGhuZXg4MnRMOC1lY3ExM2sxNm0tLWR0R29DUDdUb3cydU5fbVZMM0Z2N3JpYnRFSXktdUhsMFh3R0xUajJrQ3RzdjJ5ZldBdV9jMjMwWkZOT01wVGE4bEZWLTY0ek9BbXRuQU9lUE5rd2tSemY5X0FnMzM4NnpsdDU4S1hvdEZHd2FWWXJuNzZ6bm40YVIzWUcwYkpaRS12X2d4YkxtQV80WFU0QkQz?oc=5",
+ "medios": 23,
+ "normal": 7.7,
+ "titular": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+ "medio": "WTAQ",
+ "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONHBOdkZHbjA4Z0FLNDJ5RDRYLU81emdwM0o4UGpTT2laYmRWUXdGQ2F6NDI5cWNmWVUtQVpsLWJuSnpOYmR6M3V3RGRCWWlOcWRXQnVmamZTOWEzT01ydlg0dnNCZVhhZHk2VFNRR3ZwWmpjYmdtX2xCNFE0aVBzeGVQdEdVUURYSldCYlR0VnFseEdybXE3aC1XcVVwN3VVcV9pdVB3cjlQbng3N1JN?oc=5",
  "titulares": [
   {
-   "o": "El Confidencial",
-   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex apunta a subidas en el día del BCE y el petróleo despunta más del 2%",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQmVwR3p0bnlzTHVIMUY5d1VvdFZmMlltTm9xamJTYm02OUFlNTFNb3JETDllbHZGcjFyVjRWSW9TcG0xek85cU9ocFhXSGozOGc0TFR6RVpaa0lTMzZSYklQdkhKYnJhSXA3OU1la1FFNmt6d0cyeUpKRkdVU2FUUFM4WjN0OU1fVGotNnJwTk8xSHcy?oc=5"
+   "o": "GuruFocus",
+   "t": "WULF: TeraWulf Issues $5.25B Bonds for Anthropic Data Center",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEI4czlXS1VQSjk3X1dodG1Hd3V0Wm8wdmdaRmd1Z0dBcUlXd29mdGVMN1FtYVhJWUxZSGRRcHcwV3FUakFMbWhRdGNCVUFqMTl2amFNSU8tQWh3OXM5WnVKcTQ2b3pGVldIbkt0cGNnRU9ZVVhMTC10Y21vekhvYXgxOGVCYWFzWkFrVHRNODYtZDlBajJUc1R3NE8?oc=5"
   },
   {
-   "o": "Expansión",
-   "t": "Ibex 35 hoy, la Bolsa en Directo | El Ibex sale del bache antes del BCE",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZTFCVmVrSXBFTWwtbWlITWZPem5NVlVPSHF1TW9xY3NlZElxQV80OWw3bWpwbWd1MVB5cDhPWWlwUElWNkZNOTZacEozS1g1ZnBOTi1UWDBqY3hOQ2JTVEZ4UEVIX0lsY2dYN2JkYnZkS3dlQXBNSUk1Z216SkNqM2h4bFEyTFhSQ3dV0gGLAUFVX3lxTE9XTXN3dFhyMEZkUHhWeGRCSU11aHdWdzBWNy1qQXAtNHVpOHBrWWhOLUtIZzRiOWN1WTFONzg3WEFfQ0liYmliSFBOX3hKNFBHWE1jb2JhUG1NWWQ3eUJ4QzJlNGlJQ3JZQXFmUUVSVWtmY0lOLXlUeHBZenZudnpLaGE3ajgwWElpa1k?oc=5"
+   "o": "WTAQ",
+   "t": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONHBOdkZHbjA4Z0FLNDJ5RDRYLU81emdwM0o4UGpTT2laYmRWUXdGQ2F6NDI5cWNmWVUtQVpsLWJuSnpOYmR6M3V3RGRCWWlOcWRXQnVmamZTOWEzT01ydlg0dnNCZVhhZHk2VFNRR3ZwWmpjYmdtX2xCNFE0aVBzeGVQdEdVUURYSldCYlR0VnFseEdybXE3aC1XcVVwN3VVcV9pdVB3cjlQbng3N1JN?oc=5"
   },
   {
-   "o": "Estrategias de Inversión",
-   "t": "El Ibex 35 quiere cambiar por fin el signo; los futuros repuntan",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd2RlemsyV0hJaUM5LVliaFMxS3ZuXzJNZlRxMU9wUzcxZ1Z6bVZuSlBKd3dqdEhsZ3YtMFUwNHp2bWExNk9IUnN3MlpMV01RWlhyV3hUM0txenJTLWI2X0hBdUJrUWd3MEw2Q1BGOXVXUmpCVTZHWTlhamxycUh1aXdpRnNzeFR3Z2Z3WXRTUFZMczRUYkR1a1k5QUVYQktYOWRhN2JjUFhoNGFBTzBFOXQ2c2lJX2FJU2tkVEVsek1XRlRTX0o4TdIBnwFBVV95cUxONk9VMW9VYThna1FmdlZuanVUemo3TWJ1Wmw3QVRvdG9vRzcwbXR1QmE0OXlPWFNHdWFVelhzdGVicE04ZVJaQV9qNnRvb1VuWnBsc3VqbmFYbHZzR3BnczVwdlRPQ3JSeXc0Qkl4MlpPSmMxNnJSMXF1emtNd3JlcFFjclJRUHh4STRWMjVGMkxCZWEyQ2dycHpZbXB6NXM?oc=5"
+   "o": "CEOWORLD magazine",
+   "t": "Anthropic Seeks $17 Billion to Buy Nvidia Chips in a Test of Nvidia’s Financing Model",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0ZjS295bHJsVmozZFFncDNDVlhBZmE0cEpGeXVIWEM3b2RUeXVqQnMwTHNSanRIM3RMaFBxUVhpbVZKUUtESTNnTVFaUVpnWTRkMk8zSGF4U1BsOEV2VnNIdWp6SDE3bkdhMVJDRmpzYnBfZGdyMHd4SWlPS3Q3OA?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "El Ibex recupera posiciones tras cinco jornadas de recortes",
-   "link": "https://cincodias.elpais.com/mercados-financieros/2026-12-17/la-bolsa-y-el-ibex-35.html"
+   "o": "WHBL News",
+   "t": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSWtqZ0NLclVHcXBDOE1abnU3bmZDMDhOY0NuWFJkSlpJRG1fTzcwcS1JaUhBN0lBaThTMDVnbk4tbTBxNER4NXp3UGloOHZ2enpfSW9HZzlFOFR6RU5pR29ablhvNE1kdjBGSnMwMXVfMHRsYXN6dElHVFNfN2hiV1JjNkpPaWRFai1obVZmVVpuMk42a0pMMDFhOG85VTdBSmpRYUdtdGZ0d0xnRDU4?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "El IBEX 35 rebota tras cinco sesiones de castigo con la atención en Fráncfort y Londres",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOFVjNmFTalY4aTdBOXBvVHlGSHhhWVpIYU4xZ25CQU9kTTM2blVtWFZJY2xqek1WT0VXSUE5RVhDMUt5ZFF6NkVNQVdROVpKcmoyclBSeGNsQnhxQ0lRaXhtNjdkeU9Fa1JvOU1fc2JzLVN3d2R1aWE1V01peDd5NkVobHlJRVZTbk5TQTVGbGZhWGV6WjY0MlNldjVBeFdpV2dwcVF5cFU1TnlJcFBQaHRqT3d5WFRBZlhoZUpyaVViMVFHX3cxOFRjRDFxc1Qtek05aGo4M25sdXM?oc=5"
+   "o": "The Cool Down",
+   "t": "Anthropic CEO worth $27 billion says tech elites look 'above the law' and fuel AI backlash",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbzRXLXQ1RXU3N0lvTlR0MVpnNGw0akZ4SUVzREl6Zi11VF8tZnVJdURCRExwLVJmUUNZeWpLQjBBenJrWVRBTUQ4RzlRelh0bTJVSno2R3NCSk0wRHhuS0hwbzJteTVFU3RBUmVZNEROUzcydWpCdzlNX1l1eUVQZ0JR?oc=5"
   },
   {
-   "o": "OkDiario",
-   "t": "El Ibex 35 recupera terreno tras cinco jornadas de caídas con la mirada puesta en el BCE",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZWkweHpQcHNEZ0JCVWM4N3MzTFlYQzc3aDdvYXdQdnREMUpsekkxN1VTYTFSaTA5SjFRdFlNUF9YekpoZUFlM1ZqU2ZVVWNpMW1BbVdhdV8yZkZSZXlUTHRxTkpBWGRJY0dUa1hLSFhJSFJFdk1zNkRmX2R5Q3F1M2FRaVNGWnhlbk1CTjJ0YjRDS2RmQ3ZlNDJVeTlxbzZaeU9XdWZ1RzBjdFViak40ck1R0gG3AUFVX3lxTE96X3BnZXk1SGR3Mm12Z1d3RG5uV1ZoSHVia0M1NmkwUDVScXhrTTYtYU1zZm4zWkszcm5LeWVWS08xTXVsalNlRTZGbnN1aDk4NGRoa2d0LWVXSzFhdE9PWUdTY295WjctQ09sYXBGMHBQNnppMXdMTDNnUE1iWFRhdmxlOFA0dDJ3QWpjNU1mNU9kdjdoTTQ0d3FMbWZiY2dLNGx6QlotWE1qemNUMDJvQ0oyTFZMRQ?oc=5"
+   "o": "AI Weekly",
+   "t": "Fortune: OpenAI $20B Round at $1.25T Valuation Stalls With Only $11B Closed as Investors Buy Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOWRmZTB6dS1MYTNPaVduU2NPdHd0TlZoUFRDY2dNOElVMFJma1VFRGtzeERZZExzQzZWZWVTSlRzeEptaXBKWFZ2bjl6MmM0MEdkRGY4TVYzRE9JTWljaHJub0NNekEtOFN6Q3dMRkdvSG5jTlphbmNPRl9yc0pRV0d5aFpvdnpCQlJtVmdNVG9PNXFkY1pBSUo0cDFmZk03aVE?oc=5"
   },
   {
-   "o": "OkDiario",
-   "t": "El Ibex 35 recupera terreno tras cinco jornadas de caídas con la mirada puesta en el BCE",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZWkweHpQcHNEZ0JCVWM4N3MzTFlYQzc3aDdvYXdQdnREMUpsekkxN1VTYTFSaTA5SjFRdFlNUF9YekpoZUFlM1ZqU2ZVVWNpMW1BbVdhdV8yZkZSZXlUTHRxTkpBWGRJY0dUa1hLSFhJSFJFdk1zNkRmX2R5Q3F1M2FRaVNGWnhlbk1CTjJ0YjRDS2RmQ3ZlNDJVeTlxbzZaeU9XdWZ1RzBjdFViak40ck1R?oc=5"
+   "o": "AI Weekly",
+   "t": "OpenAI $20B Raise Stalls at $1.25T as Anthropic Stock Climbs",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbXFmcWdfeVZvN3VELUE1ZEFiNTRyNkg2aEJRU3Vhdktsc2FNMTVQeUxRWE4xUGR5NUVyQzhLVkI3X2hHTC1EUkVmbU9PRVl1Z2xvZ2xuWjg0TERsZVpKYW5qbVpzUjV3UHZicEFzNEV2aTZmYXhVcDJYNFc5VUs4YkRRNmREZHlZbld5bg?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "El Ibex 35 sube un 0,6% en la apertura, hasta los 18.757 puntos, a la espera del BCE y con el crudo al alza",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY2dWMElXcXEya2laVmNrd3VfNTNtbDNOMVBWSXJfZ2tDZGhuZXg4MnRMOC1lY3ExM2sxNm0tLWR0R29DUDdUb3cydU5fbVZMM0Z2N3JpYnRFSXktdUhsMFh3R0xUajJrQ3RzdjJ5ZldBdV9jMjMwWkZOT01wVGE4bEZWLTY0ek9BbXRuQU9lUE5rd2tSemY5X0FnMzM4NnpsdDU4S1hvdEZHd2FWWXJuNzZ6bm40YVIzWUcwYkpaRS12X2d4YkxtQV80WFU0QkQz?oc=5"
+   "o": "La Razón",
+   "t": "La advertencia de Jack Clark, cofundador de Anthropic sobre la inteligencia artificial: \"Dormid bien esta Navidad, Yo haré lo mismo, que en 2027 la IA será diez veces más intensa\"",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxORzRUZWR5azFIY29BQlVxZDlkOVVyRjVkaHpnVUZuRi1lbjdZblpFNGtlbUVUVDhUcURYYk5UN29GSHcxQnNyVFhGajI2N21YdGVtWEtiaDFaT2ozUGFuUGJIb1p2ZENHZEI4aDBIWnhVRXZQNV9fNUVrMngzYkgxUkZYVHFnc05xdDNnQVgxY2dTSTE3OWVTSDNEWC1SWURjUExlN18tSlQzdUVWckNOR3owdVB0UnN2aWR4blpaVWQwdFhPQURhYXVzRi1OWDZ3T2ZaSTRIeEs2UVBxSmRYS3M2WDBLWDdiSzZ6d0h2eDdjb21hOGxNUGdkRVQ1MjdSRDM0YnFMSTg0ZjdZQ2psaFVGSm5PLVc2dmV4VE5tWHJYYkNUUTFueUNlSElnNnotUm9KaGQ2WHhUZXPSAc8CQVVfeXFMT0dzbGNmQ1dEcElFOGx1N0NpSHNSWGdjbEJXWUhZQTZSLXNWa0JLN3ZGY2M1cFhoNjloV3NfdU5yLWNVZ0V1MGJwYzhzN1dKZTI4WWJDTDVaaVJ5TG9CVG9pM0FNa3FDWk5tRkxIaGRVNWFsYTdGUmpBNkhZYTdBUUlOYTliQ1h1Y0sxS0JsMWtMcl9WRXpTMG9RR2ZhakFxRkJwLTd3SFNiZ29kOUtLZ3ZQTVJNUDZZSzE2ZUJ2VFkwWjcxSUNramJfNV9Cb2pyV1FQZ1FVcDRMaGlyRktLR2Z4ZFg3ZTh1ZUVZV2ZncXBVU3NtVng4Vkwwdm4zLU1pQTI0SUFWeXFwNmVjZ0hJUUUta3hTVnFaRlliRXhvYi1LRlliTjVUSEFPU3AtOTBhUGY1aDVJZXlrR0N5MkVybjJrbEhaT1B0ckItNmpiaVk?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "El Ibex 35 sube un 0,6% en la apertura, hasta los 18.757 puntos, a la espera del BCE y con el crudo al alza",
-   "link": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-sube-06-apertura-18757-puntos-espera-bce-crudo-alza-20261217092352.html"
+   "o": "Computing UK",
+   "t": "US states sue OpenAI, Meta and Anthropic over AI safety risks",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanVzUVRfZXJ2OVl4RUlEUTIyb0R5NFFZb2tmdEVIa19CcE9zdnpIWmhjWE9SVng0Rk9aUTlBOWVDOEE3VWVTbm5fYWRTTmNjcVZTMTh2a2ZXM3FSeHIxWnpMcjBGemY4MTNKcHpfbWpMOU9ZS0ZVMVdtdWZBUnpxOGJnVVZ2bDlBaFBr?oc=5"
   },
   {
-   "o": "Demócrata",
-   "t": "El Ibex 35 avanza un 0,61% hasta los 18.757 puntos pendiente del BCE y del petróleo",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY2psSjdlZGNuY0w3ZGVQdGRwZGI3Z1RtLThXbmRUQkM3ei1jQnFxb2VzWjNfYWdJVGNlZ1ZNZUNqbXlkREZQTnR0RkNYbjNfLURodHVUandvcVA5MTU2ZzFwWm1nNldoTDVJMGNxZmMxOW5tWUdiMnp2Y1RwS3J1T1ZnNG5qRzRLbkh1Mkt6OUJ0ODZ0T3JPWVJjRHNzUGNHLTNISzdNMzdwUUxqTEJWX1c1YTBJWHZV0gG-AUFVX3lxTE5NRzl2eTV6ZmtGaG11OV9GRnQxcklmM01ZZkx2RDkzR1d4ZEdscUNMWGRmbzJ6MGVYWG81ME5PdXVaSU96ZEZ1N3VSRFhiR3F0NDZOVW1jWDBtRVBGOEhpSFV3MjY0a2hIZkUtNVZFMFctZHktMlJvTnFJQndubl9yQVRRRW05cktpMGkxSXlJdGJhQXhkdzU2bWtobk5vQk56cnA2VlF3b1lZZ2hZaXZPaVQ0dHZpb1hJMnZXS1E?oc=5"
+   "o": "Caspian Post",
+   "t": "Anthropic Uncovers AI-Powered Scheme to Recruit Africans for Russia's War in Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2lHY21VY3RBQnZfb3VXV1k1R3d0S2htaHRIdk5NRThqeXVkRnFNdkdHWjlLOWloaEQxYm5lRTV4UkdCenZfb3JGYmtzYnRKald4MXU1cXdOSXVoQ1diSVU0NlFzNmlNNW5pV2RnU3pBdkpEOGtUTkJIempibkYyc0trVlNEYV9UMW9oQ2hRVjdJVjl0MnZSenNWanFaVEZmZVFYTHpISjdtdjh2eS1CR2pJT2ZJVUU?oc=5"
   },
   {
-   "o": "Demócrata",
-   "t": "The Ibex 35 advances 0.61% to 18,757 points pending the ECB and oil",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQWVNeVBIZnpERm5fWm5mcHY2WGUxLVNBZmt6azlKX2VpbHluNDFBNjAxREtGbU5VVzdFRVhaYzI0MjR1LWpJTk5VY01UT281a3ozOHJrdFhkUi1NRk9vb0ZwVzRUUlJMb2VnMTdTY0FSSm9NUFl0VU5COExPTVkzOEloWUdoNnZna1R0N1pZdHRNQkc2QnZVLWhBUFNZNVZlSlVaS3BR0gGrAUFVX3lxTFBYa045ZTNqSWhNSFZISHVkQ24wUjhlV2M2d01uYUhPXzMtWXMwTjkwNFQ2X1NaQzdEM1dzbkNwY0lqWEpLamhIbmYwTFJyeU1hc0hvc1luM1dxSURINFFXNUE1TWJHNVNLUjd0UDB2WjdnbnRpOG1IWWlwWlJqWTJyZXBnYWQyZlNubUVoTG5sN1NPYXNMaWtzMllDbzJ0VllYcjNET09yOVBZTQ?oc=5"
+   "o": "AiThority",
+   "t": "ICF Achieves Select Partner Status in Anthropic’s Claude Partner Network",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYWdocUdFTmQyMEE2b0VMZF9SSnZaVmZWekxXbF9BTG1sRUM2c0gxQUlhM2hMeDJVSl8tOVdwRmlFNll0M0RyQjgyZ3FyQndPdzRubUhaaDZaYlR4X09rRVB4WTFtNGEzdkV6TVNnQXJsck4xNWp1RHFpb3BqUThfc2VtTXdNdE1wSXN0Vk1TY2NsZkJzM1g1eHUzTklVa09wMXZDR1JyU1paaExaOVVLUw?oc=5"
   },
   {
-   "o": "Valencia Plaza",
-   "t": "La banca amanece al alza en el parqué bursátil e impulsa al Ibex 35 arriba de los 18.700 puntos",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOenVQdUlYRGpCTHNRbzJFX29BajJzd012cDBjczVmb1ZXMnVWUEVGQWFfRHlOX3NUUkcxVEtteWtvOEo1SVNyWUUxRzdZcjh4Wm1xcUhSNVNHV1U0eDlvY0JCSWI4cjBjQ1dXaVhRQ0I5Y2tUMXdVbXJNRkUtRUVEaUZmOU1Od3BTQUNWSlRzMkx5d2FfRnNOemIweUZLY1ItYXJSenE2b3pnTi1PNkhvUzIwZW1sYllSeEttcmJfZkZqbnF6bmt4Q09MY2hfRF80ZjFXV3Atblk?oc=5"
+   "o": "digitimes",
+   "t": "Anthropic names Arm co-developer of standard for AI agents to operate physical devices",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWNNSjVka2lRVzQ5MVkwYjFqWFVNNTFoSGRzYkxOTUpNcXpKZjlJMGRJd1pHMEprTXdvb2dMR3FVbm4tYnFlMEZaQ05lUWxjcHl2UnZsX05zMk5CWkF6Yi1hdHpZMkd4akltc0kwQTlqVm5ZZ0pGVlE3RUw2UlRzTkdhUzFSdS1xRkNhSC1n?oc=5"
   }
  ],
  "en_espanol": [
-  "Bolsa e Ibex 35 hoy, en directo | El Ibex apunta a subidas en el día del BCE y el petróleo despunta más del 2%",
-  "El Ibex 35 quiere cambiar por fin el signo; los futuros repuntan",
-  "Ibex 35 hoy, la Bolsa en Directo | El Ibex sale del bache antes del BCE",
-  "El Ibex recupera posiciones tras cinco jornadas de recortes",
-  "El IBEX 35 rebota tras cinco sesiones de castigo con la atención en Fráncfort y Londres"
+  "La advertencia de Jack Clark, cofundador de Anthropic sobre la inteligencia artificial: \"Dormid bien esta Navidad, Yo haré lo mismo, que en 2027 la IA será diez veces más intensa\"",
+  "Anthropic suspende su colaboración con Mercor tras el ciberataque de noviembre",
+  "Anthropic negocia compra de chips Nvidia por $17 mil millones - Investing.com México",
+  "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
+  "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento"
  ],
  "investing": []
 }
