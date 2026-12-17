@@ -1,60 +1,85 @@
 {
- "ts": "2026-12-16T09:55:59+01:00",
+ "ts": "2026-12-17T01:29:43+01:00",
  "fichas": [
-  "run",
-  "ia",
-  "nvidia",
-  "court"
+  "fed",
+  "inflacion",
+  "williams"
  ],
- "medios": 8,
- "normal": 0.5,
- "titular": "EU Court Annuls Commission Review of Nvidia's Run: ai Acquisition",
- "medio": "www.marketscreener.com",
- "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNam1TZmJpSUp5S2RWUjRFWEtHdmlqWXVSS2tjS05HdjAybHhUV2dwYTFjVzFkdDlUT2xCV1lUNV9DZWdOYi01QkF3WUlqZ1N3UnoyMzV4NF9xN0pob1NDdlJoblZlenpXSVFaQ2pRZVBVNWRlWnNEcXotU1VscVpPTENqREltbGg1ZjVUZlM5ZUN6Q3BTdS0xWmdYUjdwdVNyR3FaQ0NETF9aM3M0enc5SmE3bkczZnBq?oc=5",
+ "medios": 27,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Williams (Fed) pide más subidas de tipos para controlar la inflación",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/economy-news/williams-fed-pide-mas-subidas-de-tipos-para-controlar-la-inflacion-3966361",
  "titulares": [
   {
-   "o": "marketscreener.com",
-   "t": "Nvidia wins its court fight against EU antitrust scrutiny of its Run: AI deal",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOTlXUXdUNF9vcGZYZTduU3B5c1RQS3d5aF9Cd3g0VTdLV3hyN3U5N0hPYXRseE40M0lQQ3Z0c0JwNktDSmk5Y0RibjYzX1RaSER6Wk9kNGRlNVRVNll1X3doUHpmQ2F0dXc2RVNYcjZGcnc1U3JsbDhOUi1RLXRRODk2Y1hxT3lWN3M5bmdaVDJnX0FuTjBUYTFta3A5Xzhjb3JhTGt5NUJ4QTcyNEZZai0yX1hNSnVTTDJuVnhkSUt4MDBiWkw2Sg?oc=5"
+   "o": "Investing.com España",
+   "t": "Williams (Fed) pide más subidas de tipos para controlar la inflación",
+   "link": "https://es.investing.com/news/economy-news/williams-fed-pide-mas-subidas-de-tipos-para-controlar-la-inflacion-3966361"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Nvidia gana su batalla judicial frente al control antimonopolio de la UE sobre la compra de Run:AI",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcC1GMUMwa0lKSkpnOXNla01lOFFhSmV4YUdhWjM3cUUxVHdpand0VVhONEtINGVtMnFnZndBTjlHRF85a1BGNVdzZWxRc3dTMHVNdXktblU4NnJvX0VOYVpZN1JYd1k2NlQzSk9zS3ZVbG9uYUdfWEN0UHpHTGJaUzFuSUFHZFhpVEFhWjc3c0tITXlUclAxOVZLMmtUV0tIWUV2Y0ZyczNtMTJKMmhIaUgyWUMxaVhpWFRnSTRJLVQ2NW5kR2k5eUUzV3VnSGFBb1NVQklQV2c3ZllUYWs1SVNCWnhDSnFFdkE?oc=5"
+   "o": "CNBC",
+   "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NXZfLTlEU3FzVzdkbWlVVmNQUm5EMUV0WW0tY2VCeW9pUTMxZ1RfUkQ3cThhLXBteEpzZ3ZwVkpQZUFValZ0ZWdIVmJZWGhleDRiRzRTUElZYWpDRmpwZHZJNlhXWGxSTmlrR2JBUGdzdVE0UHBuOHNMSS3SAYIBQVVfeXFMTU55VnZRaDUwSzFPWXZRMUY0NVdzRmNjRi1iUEEyNlJJNU96NXNQcG1SZDZNRVV5X01ObTlTWElYcTRaQ3dLVGpSSXgtRXNlQTFfTDFCbTdYUThLU3Rhd2tLUXdRamhoM08xaUp1ZVdsbk9tV2cxNU1BV0I5aElLME94UQ?oc=5"
   },
   {
-   "o": "Crypto Briefing",
-   "t": "Nvidia wins court challenge to EU antitrust scrutiny of Run:ai deal",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYLUdsNG9YQUJlU1ZyZXpILXpfRjFKYkdsUlc1bHZ0QlFjeFVqUkVNcmg1MzFDLUZtcnhTZWJlQlZwb3EydV9SUlBlZnBzMV9wcFBiWjhtUHlSZkFlUnhuOERPa0dicW9XeTJn?oc=5"
+   "o": "Business Recorder",
+   "t": "Dollar scales new highs on hawkish Fed projections",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTVdOQk1rZ19qaExvMW9SclI5T3BjRUltRFhuNzI1UjYxMjdMU1FoUEZOc3IxbmxmRjFlQTBhQ0dodDNRcTl6bHdTa0NxTW1pa3FkTlBQRWNvdjJCSGRRUTNkOHFJaVNMWjNTUDlrbEl3QXZuRHRmSW5kQXZyMjBuRlhnN21RVnpuaEFBMGtLbVFWdmtK0gFWQVVfeXFMTnRrS2t4S0JVNlU5Mkw3R0dPVzdKUERBQnFsY2hydlh1RVM2cVAycm9wamVlZ2hCTjVMTmptQ1hrVGlUdW84VWdhTDUxVWZ5SVM0RWE1a2c?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "EU court sides with Nvidia in Run:ai antitrust challenge By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYS1YMDQtSXhjV2dpNGdldjhnVEJGdFVjcnRfTGtiNzNmdVF3T01oREg2aHZSYXRUY19ZVkRSMng4WmItZ0JjOW1tZ2h6UlVHMW44WGtDUzd6eDRUUTAzZzhtYjJZV0JCcjBaM0JFTUl5eEtQa1RHU1NGc3dWajJPMUpDTFU3bFlwRFZJQVRfY0VHeWZWWHB1eWp5NVZzUnN4cW40WnpHcFc3NWhYMTFUR1JMRkNCTVU?oc=5"
+   "o": "Business Recorder",
+   "t": "Nikkei dips as hawkish Fed outlook weighs on sentiment",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjhHbFlkS0ZHb2c5M3p4Y0hvZTNUUGp2eVdtWDlLa0duMmRrVk1JY1FhVFVjZFJ4Z0NaTWlKb2tkWUxaQVd0RndwdG9GdDhJM0UyWGxhdEdtRGNvOHF5UkJIZkdyTnEtY2drSjlrLU55b3ZBVFFFMEN0WVZsRlhfM200Y1RsRVFYZmkwR2NnMlJFZS1DLWQtRktR0gFWQVVfeXFMTXRMRGR3d3Z1dDh6LUFmOEU5dlVCSVpXY1BvZU9CM1djUHh6QlhxQlkxLTRMeTJJc3NOZk1UOXRoM1BXTjRrUHpDLVB4TjBNTDNjQkctclE?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "EU court sides with Nvidia in Run:ai antitrust challenge",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmFXQ0w1TWpoWThMZHZLU2ZhVi10dEd6T1k5T21uNVY4Y25sWGxBNE5XV2RtMl9nWkNuTjJPY016emMtRGlDcXhzVVA5M2dsMTl6azluTzVtNmg4cDllT3pERTdKaXdpT1hDRGk4LVNYUzV1Ny0yRDBzZHZyQ19PQ2RZcWQ1TkwzNEhwZXc0YVZpaERxa0xOdHhKYy1xQlN4QlNGUzctZnRZcEtpLUpHMERBNDZRSEgw?oc=5"
+   "o": "Business Recorder",
+   "t": "Gulf equities fall on hawkish Fed signals",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEZZMG1zdkxfRUROMjhaa2MyU3RVV2tEYm1qT2c2YWtqRU1RamgwZWRHOXBQMjMxR09RRVlqWGZtY09oUGowNENvU2szUzREakRiODkxZTRGWDZJT1RZNnJYYXZyRzFnTDBCVktFOWhxWlo5ZWtUbE5ucVc3TFA3SzBYRTNHSWV40gFWQVVfeXFMTU9XU0xUU0I3M016dUlpSzMwN1E5Y2JhcFZBWFBheDZUbjJNUTdyYkpCZUtHMEZhVXc4eWtqbjQ2QmtzcWJvNUZqZU1NTlo1b0hqUlljY0E?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "EU Court Annuls Commission Review of Nvidia's Run: ai Acquisition",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNam1TZmJpSUp5S2RWUjRFWEtHdmlqWXVSS2tjS05HdjAybHhUV2dwYTFjVzFkdDlUT2xCV1lUNV9DZWdOYi01QkF3WUlqZ1N3UnoyMzV4NF9xN0pob1NDdlJoblZlenpXSVFaQ2pRZVBVNWRlWnNEcXotU1VscVpPTENqREltbGg1ZjVUZlM5ZUN6Q3BTdS0xWmdYUjdwdVNyR3FaQ0NETF9aM3M0enc5SmE3bkczZnBq?oc=5"
+   "o": "IDNFinancials",
+   "t": "Goldman Sachs brings forward forecast for final Fed rate hike",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaG9leVJLaTN5dFlaWU1lQVJ3Q1RJY3JROHRGMC1VVE9SallXVU5aSFNBbHVsQ0xOM1pBMGVLV29HUExzXzlTN1NoeS0tbXN6bkZlWHgzTXpPYVVmSXBsNjF6dmpCdl9HUzM0bS1relVDS2I1MlFHSkpfSGt4WHh4dkxDOGwzWl9ETVFLNXpHckZMYVhGMGoyeG9ucnpmNWFMMXlCbQ?oc=5"
   },
   {
-   "o": "Investing.com Nigeria",
-   "t": "EU court sides with Nvidia in Run:ai antitrust challenge By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnB1dzBUaHBKbTcyZUIxYk1SWkhjVjVQM2hEN0tRUG5SUG9vd1BCRnNNYmJ4bExBZUVHYzQtMWNHNzdidE5nUGQ2UnlOSk51TDFSdnV2a1ZEeWV3cml5UmlHUktIMDlpN3hhMTF1U3JELWRzU0tRWF9uZjlMVVh4X1VQcHc1T1pfSng2OGhUM3JTdVZxVHA0cmJpN2ktMjV1VGM1eF9ZbHRqZC1XMTl5ZDhlVDk5MTQ?oc=5"
+   "o": "The Spokesman-Review",
+   "t": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks - The Spokesman-Review",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa1BHZmN2VWhiQzlXeDVDNmJUSUtqQmQ4RFI4Uk5JdmJneGxLeE9zbDk3YTJwM3owaGtqdC10V0Yybkd3UnRDLWNXeGdTWHlLWnhlc2JCRHVfWU1yY3ZpdGM4aDhSUFZUeGtwT0I0dWNIaUJRWHZBbVI5OU1wbEZCM0VhbDBNQ0lFRERlUlhhSjN3bE1ObDdnQVg5UHFGdw?oc=5"
   },
   {
-   "o": "Global Competition Review",
-   "t": "General Court annuls EU review of Nvidia/Run:ai",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWlFZYldmcVVQT3JxYmdpWVZ3QnZhLVQtdlpyYlhERlg4RU9WbXBCaXVxdnU5UGR6NmdzY1g2S0JVVU9UQk41MkphTTVVOTJtUm81aFFhdF93YmVRa1lITUdRMXFfbC1VcEtFUm5KYzZkMGg4akNMdV9OcnB5YWZCalk5bFN1Znh2TzJPOWhGcnotbG8?oc=5"
+   "o": "The Korea Times",
+   "t": "Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXhLVEI3RVBwSmdCcDhRXzRPMmYxajhEOU03UHdfVVJGbXI3RVRwNGp3dGVIeDN6SHY2THU1cWk3TTdRYzlKaEhkYUh3WWFuS3Z4c3R6Vl9fcEFNby1BTTJUZnp1VXVZWVNzaTdNNGVYelJVclh0ZjMwdkJJUGpBSHdoUDB4bS15bFlTM3FyaU9zUkRfWVN1TF9XaW9OMXJNaDAyUVc1MDlKb3EwTDk3MGpyOTd4SUFxMXZScDh6d9IBxAFBVV95cUxOVEx6YVJsekRWa0syRkluVXVDUlFSRko2MkxMZ1dxVlVCeTY1N25wSzBXc1JYZFFiT1llQ05WeUhnU3dBeXFpZzNpR2c3bDExb2pYMjBsVjRLMk9sbEpWUGY4QVZNbENhOWt2MWRnX1ZBTWRvSEk4ako5RVFHQmNlREJSc0dkUkZJa19VYWxtejlZNTZYT3JzRHNEUUZUSFhsdnV2dnQ0X0tWSENKV2ozRTdrZklIdzNOZ1g5QlFGWmQ0aWFF?oc=5"
+  },
+  {
+   "o": "Rebellion Research",
+   "t": "When the Fed Speaks, Liquidity Vanishes: Inside Polymarket’s Order Book",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUU5DRjRsSWZ3M1BCRUhTVDZYelpQX0MzNUlmLUVsNnNUSzdtUGNxVC1ONjdjY1dNakZOS3pEa0N3Mm44U1VBblRaUGdSeHhfaWdKUzRscUZ4a2R2MkV4UnFTSWFPNWVIQVlOZ3FwbDNkM3owN2gxM044bjFQMUpuaVhYZTE4RVhjd09KZ0RrWGNtcTZTLTZ3di1hOFRVcDZtSHE1bg?oc=5"
+  },
+  {
+   "o": "CNBC",
+   "t": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5"
+  },
+  {
+   "o": "BigGo Finance",
+   "t": "Democratic Party's Midterm Landslide Reshapes Texas Politics; Dallas Fed Energy Survey: Oil and Gas Industry Confidence Plummets",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WQWFhUWZTOUcwVFFMbU5wYmdWcWxaSUtqNmZfdVVTS0lUOFBISF9NLVkzSU84ZW42QU1KN0ZIZC1FMHlCWG9nbE1vV3c0MF9kcmJEUnJnRjhCXzNpUUZ1VndNX3IybmNENlB6Q3BRSmpycWozVmc?oc=5"
+  },
+  {
+   "o": "BigGo Finance",
+   "t": "Yen Weakness Eyes 163 Level as US-Japan Rate Gap Weighs on Dollar; Between Fed Rate-Hike Bets and Priced-In BOJ Additional Hike",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lWUFySVJDUURDcGlQcHpJRUxMcS1lRmYwdnVGSC01M2puaFRmeEdqUnlMX0Z1ZjNXMWlSZzNEeWV4QVp5d1lKb3YtWGtxdG9yTEl2NlduMTN1VG9wY21QdkJBdGFaSjZOaVJKemxwemQySTdBSnc?oc=5"
   }
  ],
  "en_espanol": [
-  "Nvidia gana su batalla judicial frente al control antimonopolio de la UE sobre la compra de Run:AI"
+  "Williams (Fed) pide más subidas de tipos para controlar la inflación"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Williams (Fed) pide más subidas de tipos para controlar la inflación",
+   "link": "https://es.investing.com/news/economy-news/williams-fed-pide-mas-subidas-de-tipos-para-controlar-la-inflacion-3966361"
+  }
+ ]
 }
