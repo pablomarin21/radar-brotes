@@ -1,88 +1,80 @@
 {
- "ts": "2026-12-17T06:20:55+01:00",
+ "ts": "2026-12-17T08:23:55+01:00",
  "fichas": [
-  "nvidia",
-  "anthropic"
+  "boe",
+  "bce",
+  "dollar"
  ],
- "medios": 89,
- "normal": 0,
- "red": "investing",
- "titular": "Anthropic negocia la compra de chips de Nvidia por 17.000 millones de dólares",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbkNOWFRzZVVFbWdtUnBha25xV0hYWVFTN1ZwUXQza2NTUWRqLXg2NWozWG9rRDVmeDFCaXNGRmdBdnduUEt4T3hvRno3Z1ZOT0t4RWJiOUlTaGdqTXZmLXhZV3RsLWFFUDRGbVFycC1xdUVyRF8tVk9NY2RwM25Rb1RXUS1Dem44VjdTZ2xUd3djU290WXRPTmlQdlZPcmd2Rk54T250a3puU1FjRmFjOWV6Wm5oZC1zdjFlMm9zWmt2aW55UDJrcXVHb28?oc=5",
+ "medios": 15,
+ "normal": 4.3,
+ "titular": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
+ "medio": "www.marketscreener.com",
+ "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHlBb2p4Wld5R09pYzBsRG9uVkotSXd1c0NjQ09raXNSVnRxYWFaenV0djhKdHJ1UWtKeWpJeEIyQUl0RnFGc1FIYVh0WGhobEt0RTg1ckxVR01rYWxhWkJxS1dwNW15THVKcUxPY1JMWnZfWWJYZnpKNTJkTFFRam9oSWpMSUdLWnNGOFNudFJKVko4X0FDZWhQSjNQb1NOMFo5VUdzSHM3Tng5a0pPeEpn?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Anthropic negocia la compra de chips de Nvidia por 17.000 millones de dólares",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbkNOWFRzZVVFbWdtUnBha25xV0hYWVFTN1ZwUXQza2NTUWRqLXg2NWozWG9rRDVmeDFCaXNGRmdBdnduUEt4T3hvRno3Z1ZOT0t4RWJiOUlTaGdqTXZmLXhZV3RsLWFFUDRGbVFycC1xdUVyRF8tVk9NY2RwM25Rb1RXUS1Dem44VjdTZ2xUd3djU290WXRPTmlQdlZPcmd2Rk54T250a3puU1FjRmFjOWV6Wm5oZC1zdjFlMm9zWmt2aW55UDJrcXVHb28?oc=5"
+   "o": "investingLive",
+   "t": "The BOE and ECB take centre stage as the central bank bonanza comes back into focus today",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYjJYc0FMajVXaTk4NUZhbE1mYm5UOHdYTFFyRm56QkFOejNqWUhZVGJhMG53ZjFMM3V1ZHR6S1FnWG5RVTJNbFo4Qll5cGtzNktlZDMzYUVhQ2NrQkdGazZmeUx4OGU5dDZJVDJGWFN4RmNhelI2RnhRdjVlN1BYTmdDa1VCdEtUSnNoMC1RcE5pQ3N6R01vc0Q4ekIxbEk4LTdqbXRmUjQ5bk9HZGVZUDVxdDdwRW9IR0VieWh4SE9pWmdqRXM4enBB?oc=5"
   },
   {
-   "o": "Investing.com Canada",
-   "t": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2J2S3pDUXR1alczRkpCcDBsUGFJazF6X1lOVElGcThENkdBSkVLTFUweGpEdjVXXzAxX2tUSU9tUm0yQVlYSDZpcjVoaWx2eGRhbnp4T2ZvRHVrb1d4TVdHOFFkOV9lU1Ata25VNnhHVU1qNlV6LUFJQUhLMkFvdUREWHlSbjI4T2wtS0tPYU1pemdobGEtRVBoNjVvU1IzNkZMaFFMMzZBZ1N1Q1Atdw?oc=5"
+   "o": "Nasdaq",
+   "t": "European Shares Seen Higher At Open Ahead Of ECB, BoE Meetings",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUhJSUZjYnpRSHRqTmg5eHliYW9GaG1iUlJlcU56b1Q5d2FVaHBFRXhydU5sUUpLMVQyWVptYUdNcjRJYmxwaFRQZXFORkhhYUZrdHdZYXdtTTBzYmJYWUpSYkNlVUtpUF92TEJVSFpsMlNfU1dPbl93cFpuVldvbnhQQWd0ZndwN3NHUU9yZ1A?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Anthropic negocia compra de chips Nvidia por $17 mil millones - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeXBtTjNva3BBd0VHN3VjcFhmYXZlUmZKcUV1LWxoZWZTQU1xa1AxcmFnSHVmdnFnNmxlZTAxd0xOSlVvZWtESEFIQzlUOVMzY2FWZ09ZNWpnUnZ4STlJR0I5RFhKUXh4WVpOQ2V0YzEtS2tDdFRuV2JWNHVLZUppcTFkVGxzSHBIdHdKWmlkdWtZRndoRklLcFQ2aHctQ3lVWTl6ckZNSnJjbVRtdEJlbC1OSjJ2ZlU?oc=5"
+   "o": "TradingView",
+   "t": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRESnJUTWI0dWNrM3MzM1RQZVU0NXE3aDBYQjZ2M0ozWFNycVVkeE1VT19pLXY0VEtfUU8xcVZNeEdqWHhsbktBd2t6cGdTbUhvX3UxaXFDT3F0UHJ2OUNvNXBvRmNrQ1RqdzdhdjVOQmFLTmFyLS1CenNKYXVBMnR1bHJTQzAweDd4aVYtQ1ZTRTFuNHJsVzVvcmtVVDJlMGxRVGY0UXZvdW5NaGMxRWhEenZxZWdLQmwzTGdjWXBEajJNWTBxVA?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Anthropic in talks to buy $17 bln Nvidia chips- Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3NNT0lqX2xQZ3l6U3ZsZEVzUXZsRnl1bTljQnpMbE1jRGQ1WG5fRy1Ld29Sb1BkeHlUdU1Da3hsRFUxVTFESnY3UGJEeUJ6S0ExeHY2NkZpc1c4TTVTWkhHMVJIbXhjR2hIN1o4aEstWmNnWEdWV0l1ZFgxRENyY1ZJSGlPdEEyVmxpYlhYWVhJcXFnUVphNjM4WUJqbzdjdFZoajk4TTZEd1Ixd2o0NUZn?oc=5"
+   "o": "The Lufkin Daily News",
+   "t": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaUlkMklxbF9mbF9aOVdrTC1KSUp0YkNfVE0tc0xYZDdmTDZDM0NKQVhCX2dCM3JPLUp3OFBBcXJfa3ZMemdBdDJ2SEZRNzBCcG83aFFqNXdrYUY5X3BSOFRSc3M5UjRfU2NPTTFTMDFmNVBTUzU1X1laRFdZNUw5S3NiODhYZGlsVS0tRGlpbC02akRkR3VWMXpZYVNRTHcwb1NUSGZHZm5vOExHRnRzZno2NDZSRWpQYl9lekdoaHVZM25ReDVCbnBSQVYxTUpxMXRiejExbmU1amh5V0pfZmhOM2JVbG1SckMyMkZ3MkE?oc=5"
   },
   {
-   "o": "Diario El Día de La Plata",
-   "t": "El CEO de Nvidia confesó más affaires extramatrimoniales",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb2prSE5QUkpyQW04ZERVeWI4endpejhObE96YWlTNmMybDg0S3ZzeGwwc05SWUFacXlHRXZxS0w3Wi1pcURyb24tWFpPaDNyUU93Tl9DMVEzOWE0S09NNnAyM3pieUpVREw5eDdHOXJpbjk5c3U0c0FwT2s2dXVCRjJjQzZ3RU5fNEpkUzFCMXVIcmVBMUtzem5iTlZHajBhQmxtWWtFMlViZFU?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHlBb2p4Wld5R09pYzBsRG9uVkotSXd1c0NjQ09raXNSVnRxYWFaenV0djhKdHJ1UWtKeWpJeEIyQUl0RnFGc1FIYVh0WGhobEt0RTg1ckxVR01rYWxhWkJxS1dwNW15THVKcUxPY1JMWnZfWWJYZnpKNTJkTFFRam9oSWpMSUdLWnNGOFNudFJKVko4X0FDZWhQSjNQb1NOMFo5VUdzSHM3Tng5a0pPeEpn?oc=5"
   },
   {
-   "o": "The Edwardsville Intelligencer",
-   "t": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbnZ0VU9LVnY4ZHBzN1BLbGI4VFUtaHp1VF9rc3lLVmM5cTVyNjg4c0tRcnViN1dOdjYyYUpiQ0F2ZkNjYW9tT1hxekFFTUl6MWE0Y25fWWJyOEtPbktSOFVFT1hsb0l2eEtxRUU3VDZZVFg2TGwyTnhCTTVvN2hvbnUyWThCYXhaUG1ZaDVxWkt2b2paTVRJMzB5UnBvdUxoSUpDZUVEN0VkR2FT?oc=5"
+   "o": "MarketScreener España",
+   "t": "El dólar se mantiene firme cerca de máximos de 21 meses antes de las decisiones del BCE y del Banco de Inglaterra",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQmZjWFFNRDBabWlnS3lpaEQ0ZHF0VWVIX2UyODBqVHhJMURCMDhpaGVZUzlBQnhhUXBxbHRBMU5aM1pNRjQzSFlqcUR0ei1jblNlU0h6Q2hxaE5CWnFSSm9fM1d4RENER29YNXlYMVFaYXJDSE5VZHVmeHdiLU42R0V4S1NrUVVHNFYyc3V3emlDdlNWdlI5RGV2ZWRzYmtGenRBSTE3d2sya1Q5QWxzb3Z4R1BSNjZDV3RBb3dRejBqbzJmRlNxb1F2VlVsaVpvTDFIU3MwdVRKbGVKTVNVN1R1VVR4LUpfUTdV?oc=5"
   },
   {
-   "o": "Business Insider España",
-   "t": "La fortuna de Jensen Huang de Nvidia se desploma: pierde casi 100.000 millones tras los escándalos",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWTE3YWMxaUVBcFpzSHF0SjdubFZCaldGTXFheEdadS1GU1NDbFFpV0tTaFR4am8zUVFjRnpHbDl2NFAwNHMyb2dReXRHekp2cWU1dUlkRXhfZlNmaGp0RGZab2xFcTJDWldXZWs1UjZNdG1QWlNsZjRXeWhTamNCZnd1aEZhdnFRQzhBcWtsZFdMcUZkbXJNenlEUUR4UkFGbkxrR1RqZjFaV2lKdHlwb0g3UkZVelRGSmZELWlrcHBRYjI4UXFlUWhTY3hEeWx2WXpzai1rd01FNUlWSmfSAeMBQVVfeXFMUDBleFhnNGNUcUJneWlzc3lZdlBtR0tuZzgxaDlWSGNnN1hWWndvSDhFMW9Rdl9ER1ViNG1vLXBsMmlhM0phdy0zdXlMOElPMGFGWEQzT09pOElVYjREVWRKeWZMZG5BaFFQT29lUzFWTTNwcVVBVlRRbF8xQUJISHM1a3ZRNTBQX19EYWxFNlkyQVctalMyZjNqeExVNUtjNnNISnFfTWcyZ1UyQ1lOVUQxR3JGcG9zclVyMmlyQ0c4ZnVpcFJYOVBvY1FEUzdaLUllcFhQcmN4UXR0UE1aajJRTWM?oc=5"
+   "o": "Ticker News",
+   "t": "U.S. dollar holds near 21-month high ahead of ECB, BoE decisions",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkE0RUtTemdld3NRTko4Y0R5TGFNVjdmRUlPUkJFVkNEaHdXdGNYcXJLNGFJX1NidjBmNlc3Z0FDdVJOZHVnUGFCdDNYQWJtLVFqX1ZCeGdkd3dsSVV1TzdfLTkyd01RbGNwYWMyV2NTMTVua1BLOVRsNzNUQ2Q1SjNfdDN4Mmt6SlE?oc=5"
   },
   {
-   "o": "THV11",
-   "t": "New investigations stir over NVIDIA's AI chip exports",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRUFZYlMtSjgza3VWYkNOMVEtaUJ5Z1Q1T2lvSkhDb1h5c01CVHc1RjI0YktfVFJGa1Z6YnRIa004SWVKOXZDQ1VuNEphUFZqbWFycXJuWmMwVjEzUVo0UndaUFNMX1V0YTlySzFmNzd4endSX1B1bVZROF9MZmtabDNfRDZJSklsQi1FUFQyc3U4bmp6aElwVWcyOXRYcGpSZW1ZeHIzNUNVamxSQld3QzB4LWFpZl9aRW5jZzhBc1JqTW5VcWFmdlpB?oc=5"
+   "o": "Bloomberg",
+   "t": "What to Expect From Today's Knife-Edge BOE Decision",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-17/what-to-expect-from-today-s-knife-edge-boe-decision-video"
   },
   {
-   "o": "Al Jazeera",
-   "t": "California police recover $200m in stolen Nvidia chips in freeway chase",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelAzRExVcUhWNDlNcjlpLXlJM0hjX0ZUQ3UzUEduRDRLNUVKVlVBZHF3bS1xZ0NlWTNPOWJSZW9ueEpqbFZuY2xURGhuRG5ZWV8zWGdlVWhXQXlLWkJCRlctYTZPSk44ZUhwamExYTR6TjhsRFBFS2RVV2JyYkRneEl0d3c0ODQwQ0hoTEp2NXR4VXAxMEVUc0xSRXZ2TlZwMDBtN05ZQkZRaC0wMllvSkJn0gG3AUFVX3lxTFBDc1Vuc3JzMnNWeV8xdjZCUnVvdlNrQkxFemtKSnVZLVBTd0w4UnhIV0xqTEhJZU01REIxWkNFQU5xQUwxeHE2WmtDQkkzV1MyRlF6d3otcWNSMHRhNlBfazE0VHdkYjNrSm8zMjdvM2p4dDlpdHZnaXM3MGp5aDZaaU9ZRnlvVE52c3I4cDZEUVNfY21IZXRTLWZKa3ZTX05VSk5Uam4yelZfTUNyNFBYb1NhVmh1VQ?oc=5"
+   "o": "WHBL News",
+   "t": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTjdvNWJtUEZSX3l3bDdUU1BuOGlpNnYxZzduYUtrRTgzTnA0ckI2VWlrck44ai1hSHVMeDNTUFJSZ1hoVXg1emtkZUI0UFlvcW9BR0R3UHB3RVZiTWNxcFBvQlFnalRSVDJ4NWk5SHdDSDV1VHBtWUFLTC1YTVBkQTJlQndXd2VsaG9qZjdEa2tOZENJWWNFQ1FHTQ?oc=5"
   },
   {
-   "o": "Murcia Plaza",
-   "t": "A Nvidia se le esfuman 2,7 billones de euros de capitalización desde el pasado 6 de octubre",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQU1hUYzNfTlpzVUMtX2R0TTZQUk1lOGdrYWRCZDkzOXk5NU9teFFBekN1QWFjSHlBaV9fRU52ZVNoX19namE2T1VSZ2hTMFMxUlBBS294cjVjTXVfNlhjVndUWFh5Sml1LWFWXzhfWmdma2dMbG03UnZFZ1BtQ0tpNzEyNGd6RHh3b2gyWkFpeHNrZVhtbV9CcW15Z0RUU1FGc3BjUHhLR3MwOERvR0ZFZmduT2tUb3RTSV9EVUVhOVdFT3dsUWY5c2I3R21ibC1RTVlCLU1HbUxJQQ?oc=5"
+   "o": "Bloomberg",
+   "t": "FTSE 100 Live: Pound Rises Ahead of Bank of England Decision",
+   "link": "https://www.bloomberg.com/news/live-blog/2026-12-17/ftse-100-live-updates-boe-rate-decision-pound-bonds-bailey-burnham-speech-ai-stocks-ecb-what-s-moving-uk-markets-right-now-markets-today"
   },
   {
-   "o": "Toronto Star",
-   "t": "Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOb0Z3ZVk1Sl9hNUI2bUc2dTJpTnpXa2xlUkpfdl9RdHNEdG51SEp4Q3RUd2ZsU080dTE3VmVleUhlQnNpX0FhYm5XRFAxS1I3LUFhU0JIM1JEamNiU19Xanp2dFVvb0JjS0kxempZTVREelFodjh0X0RKT0FHbzRtcjZ1WGdDaVM1MjJ6dXB0Z3NuOW13NUR1T3BOd2VLclBVZ2tGWTdzUVJPdzNxeFdrVVNVNl9WVktlVlJKME44THEzWU9TbzhuajZfelhmUjc3czIzSWNoRENLcmsteEZ1QmJ2ek1rSWF0bmNKU3pOYnVvT0lJdUR1WU5fLThkRllGQk5tLXJTa1hGcXVEcW9SN08xVQ?oc=5"
+   "o": "London South East",
+   "t": "LONDON MARKET EARLY CALL: FTSE 100 seen up ahead of BoE, ECB decisions",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkNJaFRFSFpNTFc4OHhuYnRidGpXSk95LU96d3dFNHNZZlZkSGEtZFJaaGJoU18yM3N5eUpDejB3aWFYemFTNTJTQnZfSTJNb3ZseFdSSjdSQXF4aFJ3RmFNY1UzR3pfYnNyeXIza1hYeE8zREdITktBb0tYVTgzUHpDN3RRSm9xR19iNThpUkYxU3puVVdDMXdWVVF0XzVfcGNQOTdJS3ZmYzdqT3J4c0xVc24tTk0?oc=5"
   },
   {
-   "o": "PennLive.com",
-   "t": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOFZzaEpKc0VvSXVkY1lFSGFfN2lDZHFyNW51dU9scGd4VFhScFZyYkJnalgzdDFfaDZHdklhbW4weU90aWExMVB0c0xpM2twRGZ0LVBfUW5iMXk0dzJjWnF5Y01hVjI4YV9rdjJ2bWtCOWdJSTFTcXBjZDBkNTAzVzkwZjdvV244cmtVMmstaHFqejY3S3NVdFFURjRBTHF3ZGJpZUFmUkJyVjhkNDJQQnJOd3RONVR2VHdV0gHPAUFVX3lxTE1FUUt6X2R5elFpTHI4TGxDYmVIY2g3Z1JaU1d5SGVTS1dPaXVaNV9HVkRQQXBOOERGRnQ3M2JMbmdlazh1VjR2c2gzQVVGcHdiNnlPVXA1ckI2VTh2NzgxSDVxSUliM2o5dExJQkN5d2xqMlVZeFZDcTlJZUE3b2RSb1prLUk1MFhLdW84b1AxYjVzbEQ5YU1vdjhuNXBUaVpqenM2WDFmd0RlV3l5dkM2ZzNLUFpuV0JzUThOZ0ptamViNHpxMXZEaXpFVlE2QQ?oc=5"
+   "o": "marketscreener.com",
+   "t": "FTSE 100 seen up ahead of BoE, ECB decisions",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm1pWFVvNllFZ2tfTjBsWnpDSUFnMkhMX0Znd1d2U0hPUGNzLTdWa045Qllsak42bGhxTXpieDA1a0FpNjRLaFlJYm5WTFNFbWZTTl81QTZqal9QWlVzTGN6WUJmT1hVc2t0a1h0aUNjOVhRc2NMZThBVzFpNTNCVWVzTFJZTGpELUkyZm5yOWpxWk5kd0lPenZkbHo?oc=5"
   }
  ],
  "en_espanol": [
-  "Anthropic negocia la compra de chips de Nvidia por 17.000 millones de dólares",
-  "Anthropic negocia compra de chips Nvidia por $17 mil millones - Investing.com México",
-  "El CEO de Nvidia confesó más affaires extramatrimoniales",
-  "La fortuna de Jensen Huang de Nvidia se desploma: pierde casi 100.000 millones tras los escándalos",
-  "A Nvidia se le esfuman 2,7 billones de euros de capitalización desde el pasado 6 de octubre"
+  "El dólar se mantiene firme cerca de máximos de 21 meses antes de las decisiones del BCE y del Banco de Inglaterra",
+  "Forex Hoy: Los inversores se preparan para las decisiones sobre las tasas de interés del BCE y el BoE"
  ],
- "investing": [
-  {
-   "t": "Anthropic negocia la compra de chips de Nvidia por 17.000 millones de dólares",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbkNOWFRzZVVFbWdtUnBha25xV0hYWVFTN1ZwUXQza2NTUWRqLXg2NWozWG9rRDVmeDFCaXNGRmdBdnduUEt4T3hvRno3Z1ZOT0t4RWJiOUlTaGdqTXZmLXhZV3RsLWFFUDRGbVFycC1xdUVyRF8tVk9NY2RwM25Rb1RXUS1Dem44VjdTZ2xUd3djU290WXRPTmlQdlZPcmd2Rk54T250a3puU1FjRmFjOWV6Wm5oZC1zdjFlMm9zWmt2aW55UDJrcXVHb28?oc=5"
-  }
- ]
+ "investing": []
 }
