@@ -1,80 +1,78 @@
 {
- "ts": "2026-12-17T08:23:55+01:00",
+ "ts": "2026-12-17T08:44:55+01:00",
  "fichas": [
-  "boe",
-  "bce",
-  "dollar"
+  "worth",
+  "nvidia",
+  "now",
+  "high"
  ],
- "medios": 15,
- "normal": 4.3,
- "titular": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
- "medio": "www.marketscreener.com",
- "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHlBb2p4Wld5R09pYzBsRG9uVkotSXd1c0NjQ09raXNSVnRxYWFaenV0djhKdHJ1UWtKeWpJeEIyQUl0RnFGc1FIYVh0WGhobEt0RTg1ckxVR01rYWxhWkJxS1dwNW15THVKcUxPY1JMWnZfWWJYZnpKNTJkTFFRam9oSWpMSUdLWnNGOFNudFJKVko4X0FDZWhQSjNQb1NOMFo5VUdzSHM3Tng5a0pPeEpn?oc=5",
+ "medios": 12,
+ "normal": 4.0,
+ "titular": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
+ "medio": "The Motley Fool",
+ "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaGwxdkxfa0wycy1RVTBUaDR5bFZxRjdRcFNOV1NBU09pczdEQ3dyWUQwcDBqZkFLa2oyNnl3Y01hbFFERGNRYUx6M2RVRENBNWZVQWh2bjk2RV9kSHpFN2VHcVNqUFNMVkJXaFNwa3Q2SFVnVlR5MUdlRWNZX0ROeDhhSS1ra2xlZU1aRnhRWmFWMmQtSC1WazVUT0x2RnVvakdsRDgwU0tFWjRlRXRIMTdVeEZQeEZ5bWxEWDM2eDM5akZPVTVmLTkyUjZmeG04OGNkbUNwaTdmeDRNTFJKYnBIa21kT3V5aU9uMklyeFdFNEo0QUd2UTdzcVRJdW0yMUE?oc=5",
  "titulares": [
   {
-   "o": "investingLive",
-   "t": "The BOE and ECB take centre stage as the central bank bonanza comes back into focus today",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYjJYc0FMajVXaTk4NUZhbE1mYm5UOHdYTFFyRm56QkFOejNqWUhZVGJhMG53ZjFMM3V1ZHR6S1FnWG5RVTJNbFo4Qll5cGtzNktlZDMzYUVhQ2NrQkdGazZmeUx4OGU5dDZJVDJGWFN4RmNhelI2RnhRdjVlN1BYTmdDa1VCdEtUSnNoMC1RcE5pQ3N6R01vc0Q4ekIxbEk4LTdqbXRmUjQ5bk9HZGVZUDVxdDdwRW9IR0VieWh4SE9pWmdqRXM4enBB?oc=5"
+   "o": "NDTV Profit",
+   "t": "Social Worth Technologies Shares List At 2.18% Discount To IPO Price On BSE; Stock Opens At Rs 177.95 On NSE",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWRWNVRkWVBKTlZnTzN2ZWJYR0JrMkpEcEhWbExMY3puSnFoVkh3LXZyeWlXTEpvWVN5TlliY1JaZkZXWkFRaEhsVVdVYVZkd2xqdGluV1VQX1pWb0NzMTVrMkZLSDRhdkdqY3JoVE10N25ycF9pU25kTTdweTlOanNoWUhFbjdCZG9RZjVwcGgyaGNGb2FjOVNKeG9PMDhEampmTmF1SXJ0UzJjRUlhOTdHa05UMGktdUpDU1RhRGYyWGwwNlFNeXNPU2t6eWx0Vkpna1FUclBUY1NIb3dZTFRnT2I?oc=5"
   },
   {
-   "o": "Nasdaq",
-   "t": "European Shares Seen Higher At Open Ahead Of ECB, BoE Meetings",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUhJSUZjYnpRSHRqTmg5eHliYW9GaG1iUlJlcU56b1Q5d2FVaHBFRXhydU5sUUpLMVQyWVptYUdNcjRJYmxwaFRQZXFORkhhYUZrdHdZYXdtTTBzYmJYWUpSYkNlVUtpUF92TEJVSFpsMlNfU1dPbl93cFpuVldvbnhQQWd0ZndwN3NHUU9yZ1A?oc=5"
+   "o": "The Motley Fool",
+   "t": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaGwxdkxfa0wycy1RVTBUaDR5bFZxRjdRcFNOV1NBU09pczdEQ3dyWUQwcDBqZkFLa2oyNnl3Y01hbFFERGNRYUx6M2RVRENBNWZVQWh2bjk2RV9kSHpFN2VHcVNqUFNMVkJXaFNwa3Q2SFVnVlR5MUdlRWNZX0ROeDhhSS1ra2xlZU1aRnhRWmFWMmQtSC1WazVUT0x2RnVvakdsRDgwU0tFWjRlRXRIMTdVeEZQeEZ5bWxEWDM2eDM5akZPVTVmLTkyUjZmeG04OGNkbUNwaTdmeDRNTFJKYnBIa21kT3V5aU9uMklyeFdFNEo0QUd2UTdzcVRJdW0yMUE?oc=5"
   },
   {
    "o": "TradingView",
-   "t": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNDRESnJUTWI0dWNrM3MzM1RQZVU0NXE3aDBYQjZ2M0ozWFNycVVkeE1VT19pLXY0VEtfUU8xcVZNeEdqWHhsbktBd2t6cGdTbUhvX3UxaXFDT3F0UHJ2OUNvNXBvRmNrQ1RqdzdhdjVOQmFLTmFyLS1CenNKYXVBMnR1bHJTQzAweDd4aVYtQ1ZTRTFuNHJsVzVvcmtVVDJlMGxRVGY0UXZvdW5NaGMxRWhEenZxZWdLQmwzTGdjWXBEajJNWTBxVA?oc=5"
+   "t": "Kiwoom Securities To Acquire 22.4 Billion Won Worth Of Own Shares",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWEFNUHFDanRnUzZSX1Vuc2RtUmtETkQydm5WYlNoS2gtOVdVWXlUcHBRSXVPUWc3amV1NnYtY1h1cHJ2NlJtbkJ4a2ZGWXNiR1E4b0RaTUZLLUl1M2ZXY1NpVlZwZWxxdFYtVjh4a0FTVXRaM3ZWSDJKRkVvQ2wweGZWWEJPazkyTkVBVEdGaGJJOG95eTlwSGl5TUVLMFd4RlNUZ280VFFJUVhFTWpGU1pXaHQ2bE0wNUJCcmlaVHhpMTlBR3BUN2trVnNlZlpH?oc=5"
   },
   {
-   "o": "The Lufkin Daily News",
-   "t": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaUlkMklxbF9mbF9aOVdrTC1KSUp0YkNfVE0tc0xYZDdmTDZDM0NKQVhCX2dCM3JPLUp3OFBBcXJfa3ZMemdBdDJ2SEZRNzBCcG83aFFqNXdrYUY5X3BSOFRSc3M5UjRfU2NPTTFTMDFmNVBTUzU1X1laRFdZNUw5S3NiODhYZGlsVS0tRGlpbC02akRkR3VWMXpZYVNRTHcwb1NUSGZHZm5vOExHRnRzZno2NDZSRWpQYl9lekdoaHVZM25ReDVCbnBSQVYxTUpxMXRiejExbmU1amh5V0pfZmhOM2JVbG1SckMyMkZ3MkE?oc=5"
+   "o": "TradingView",
+   "t": "Noritake Co Ltd - To Buy Back Up To 4% Of Shares Worth 5 Billion Yen",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNenpEeDR3WklWRnhJYmxMTnRMQ002cWwwSmdlSlJabHFBRS0tNUZuZXpzOHM4NFBPYXV6cklTS0ZmRGRrd3pacFNQMnBZVTBmdWV2QkY3UVoybmVWbUQwNld6c3lLYkU3RkM5THFublgtQzRxaVZnVXd0RTRacHZLTFZ0TkxXdzByNEFNeXN1c0d3NjNTbDVpalpGQ1BWTzhiclJuSkhLaTVaMHVFNjkzZ1YteXpSNDd4MHBOY2VMR1FRUGRxeXY0YWhXYVRURjlh?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSHlBb2p4Wld5R09pYzBsRG9uVkotSXd1c0NjQ09raXNSVnRxYWFaenV0djhKdHJ1UWtKeWpJeEIyQUl0RnFGc1FIYVh0WGhobEt0RTg1ckxVR01rYWxhWkJxS1dwNW15THVKcUxPY1JMWnZfWWJYZnpKNTJkTFFRam9oSWpMSUdLWnNGOFNudFJKVko4X0FDZWhQSjNQb1NOMFo5VUdzSHM3Tng5a0pPeEpn?oc=5"
+   "o": "TradingView",
+   "t": "Keiwa Incorporated - To Retire Treasury Shares Worth 3.37% Of Outstanding Stock On December 30",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSGZ5anJYUWxqN3NWdXFpT25seW92d3FzeVhER3E3QkRwNG9GMElsS3dhWjJDbTd0Rk5Ra2ozczJJNG9QUm12YmdqeHZJR2JIR3EzY21fZzlLQ0s4LVFUYTQ1Z2R2UjZLMzZUWWJRRlJuTFc3S2RQaU9VTjBKcG1RVGRLa1ZvLXZNWGthMEtwNGNZdGl1bmZCQzFHMkxocnBhcDFpNXJPcWpzRHVPOHB1dUxmWWQwdFlTZjNxMEFXV0JuR1lQanNzTnlmY3NDYkQtT0NFQXltTldVbnQxTW1fSGozNm43SklJZUs4QUJNX3U3OGc?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "El dólar se mantiene firme cerca de máximos de 21 meses antes de las decisiones del BCE y del Banco de Inglaterra",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQmZjWFFNRDBabWlnS3lpaEQ0ZHF0VWVIX2UyODBqVHhJMURCMDhpaGVZUzlBQnhhUXBxbHRBMU5aM1pNRjQzSFlqcUR0ei1jblNlU0h6Q2hxaE5CWnFSSm9fM1d4RENER29YNXlYMVFaYXJDSE5VZHVmeHdiLU42R0V4S1NrUVVHNFYyc3V3emlDdlNWdlI5RGV2ZWRzYmtGenRBSTE3d2sya1Q5QWxzb3Z4R1BSNjZDV3RBb3dRejBqbzJmRlNxb1F2VlVsaVpvTDFIU3MwdVRKbGVKTVNVN1R1VVR4LUpfUTdV?oc=5"
+   "o": "StratNews Global",
+   "t": "Two Indians Arrested in US Over Alleged Theft of Nvidia Chips Worth More Than $200 Million",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWnBwWlJsQXBoNlR1R2NmME5XVl93b3RmOTd4MEs1WC00ekxDc1Q0ckhnbGdHYVc5S3NtQnBBSjdBTVpwYlRxOHF2cWxpSE9WWVdMSHJTQWxJR05XVjFETGg3WFhaWjVNMjdrV1ZWQng0UndRVWZWX25SWkdXbnF1UjBBS2JyOV9pT2FwSjI5RV85MnM?oc=5"
   },
   {
-   "o": "Ticker News",
-   "t": "U.S. dollar holds near 21-month high ahead of ECB, BoE decisions",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRkE0RUtTemdld3NRTko4Y0R5TGFNVjdmRUlPUkJFVkNEaHdXdGNYcXJLNGFJX1NidjBmNlc3Z0FDdVJOZHVnUGFCdDNYQWJtLVFqX1ZCeGdkd3dsSVV1TzdfLTkyd01RbGNwYWMyV2NTMTVua1BLOVRsNzNUQ2Q1SjNfdDN4Mmt6SlE?oc=5"
+   "o": "Nasdaq",
+   "t": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGdTZWFaWE8wWEY3SGRaZ21qbk9HRWc2bGFSbWZka2dxNlRZMm1tLUh6M0o2akxUajNWUXF1MTN0MW5pbzItcVZvSUd2MWdoR0RKbVVTVkptUGRubHpwQXpsQTltRkJSdmNtdTJWRjF2U2otVDAzTl83ZDRLYUFLbmhCQWlSMW9EZlBWWjFnY2sxODcwSVpjYTlzVU1XT1VkYXlGblVJa1RtSWxuSkt2ZlBoNkp5ZnF4bHc?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "What to Expect From Today's Knife-Edge BOE Decision",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-17/what-to-expect-from-today-s-knife-edge-boe-decision-video"
+   "o": "The Globe and Mail",
+   "t": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOWEhDRUJPNmdFMC1Gay1YODc2NDNzSDVGal9hNUxNTnpBX1pSYTdLeThXZXdWeGJ1ak5xd1hqVk90OURyVzVvWGFQVEdiX2EzSEg5T2hPWlBhUENDSDk5NDZ4MEFqZGRYdlNwUHNZZngtYXVPQ2o4eVRvZ3JzTzZrb0lRNTRLS2xYMHhNOTZaWmFKZERTS2FDalYtNUVGR1NZRVlzOVpzZDhkcl8wMzVsaXVJNmNyNVJUQ1IyMWdWWFdmdzdZSUJTb0ZscTluWEhCNzFGWkgtM2VEU1phVGVRWERLTEVVZENMV1preWhXYkVYZndWUlVRS2FYRXBINzZDZ3Q5a1VXaGRYSWdnRVNGLWVDcEdIQXlILVlRalpxUmtfVjBiUVd6YWdVVEo5alVFS2ZRb2xEVQ?oc=5"
   },
   {
-   "o": "WHBL News",
-   "t": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTjdvNWJtUEZSX3l3bDdUU1BuOGlpNnYxZzduYUtrRTgzTnA0ckI2VWlrck44ai1hSHVMeDNTUFJSZ1hoVXg1emtkZUI0UFlvcW9BR0R3UHB3RVZiTWNxcFBvQlFnalRSVDJ4NWk5SHdDSDV1VHBtWUFLTC1YTVBkQTJlQndXd2VsaG9qZjdEa2tOZENJWWNFQ1FHTQ?oc=5"
+   "o": "The Globe and Mail",
+   "t": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNc1l3ZTh2SWhiQmswaDhhTDQtcUF3dmgwMmg4ZW05dDRyc0lBT3NLYlNNTEZPSVlkcEZjV1h2eFNtSzhEcWZOaHFSUXRDWjBoYTdvdnpyYTEwRUppbmdqRDJzRjVwN0UyRUVNZjhLMVRZamVCbVNGUmRUb0xTMkF1a3lYUVZieTdPRGlQYml0ak5ObEJxTjV5WWtqM09NVkFyN244bHVHUk9tYTB1dlVHZFJwazd5SEdwb01OTzEwT3hEZ3pfbG1rMHpOTXlLczh2d0NIMkVRWmpLSU1MSEhFR2FPSGI5cUdWVE1lSktVYnNfaGdad24tVVRjSmhwZ1MxOUM5cVV5UlA1RkdXOEN5X0xOMlBBazQxZ2gxdjNNTU1MRU5mUllDN09LcjdPMEtNVk9JSUNKUm4?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "FTSE 100 Live: Pound Rises Ahead of Bank of England Decision",
-   "link": "https://www.bloomberg.com/news/live-blog/2026-12-17/ftse-100-live-updates-boe-rate-decision-pound-bonds-bailey-burnham-speech-ai-stocks-ecb-what-s-moving-uk-markets-right-now-markets-today"
+   "o": "The Globe and Mail",
+   "t": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027.",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOdjJNU3l4Z1NaZjJKcUdjV20tTXVXeVhmb0x6OXExNkgyZjNSQTU4Y2w4NUVTWC1YY0hJVUlDOXc0bG9HZlNGNW54NF9wTVVnNjJUVklKb1B1WkVPSk92RnVmT1EyT2NGR3BOQXZ6MTBkdnNzY291VTdmWTBSS2xoSWJGeTBGOWtGZWcwZmRZMzgybk1QaFB3cjg0RGhGNG1qUWNlYTZZOXF1WlF0MEF3UDZKQmdQczY3YW4yMXppOG84QlhnYUdhQTNsd0s2WVVtNzBzcG05bTNGLVhYOFlrOWoyb2EzRWpWX3F2T09rbHRjbHZIRzMyVWgwcTRKWFY2dVBlOUx3ZTQtYW56Wk1oQ2FIb0w1dFdaNHVxWUFyUEFzTm1iWENNeEpyOGNRZw?oc=5"
   },
   {
-   "o": "London South East",
-   "t": "LONDON MARKET EARLY CALL: FTSE 100 seen up ahead of BoE, ECB decisions",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONkNJaFRFSFpNTFc4OHhuYnRidGpXSk95LU96d3dFNHNZZlZkSGEtZFJaaGJoU18yM3N5eUpDejB3aWFYemFTNTJTQnZfSTJNb3ZseFdSSjdSQXF4aFJ3RmFNY1UzR3pfYnNyeXIza1hYeE8zREdITktBb0tYVTgzUHpDN3RRSm9xR19iNThpUkYxU3puVVdDMXdWVVF0XzVfcGNQOTdJS3ZmYzdqT3J4c0xVc24tTk0?oc=5"
+   "o": "FourWeekMBA",
+   "t": "Berkshire’s Apple Stake Cost $6.26B; It’s Worth $74.4B Now",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdVZSTnpmWkktdnNEUUdaTjlRT0dndTBaNmF2RXNIaW5ZWXdhNi02Um5MTk11SWw0dVd1OHlVMVFHVkd4aW54ck1tcU9yUmNPZHhORmdxUlZSYXU4WXRrd3V0a25FM1VOOTAwV0w5UkZPeTB2a0pWcWE4Wm02OHpMclJnb3pzQTVv?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "FTSE 100 seen up ahead of BoE, ECB decisions",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVm1pWFVvNllFZ2tfTjBsWnpDSUFnMkhMX0Znd1d2U0hPUGNzLTdWa045Qllsak42bGhxTXpieDA1a0FpNjRLaFlJYm5WTFNFbWZTTl81QTZqal9QWlVzTGN6WUJmT1hVc2t0a1h0aUNjOVhRc2NMZThBVzFpNTNCVWVzTFJZTGpELUkyZm5yOWpxWk5kd0lPenZkbHo?oc=5"
+   "o": "Yahoo Finance",
+   "t": "3 US AI Compliance Stocks Worth Watching After Microsoft and Amazon Back Trump Accord",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOek9PckdDeTRuc3AzbjNMOFgtbzdpWHlrbGpTWU4ybXVNVVNzYURhZ3A4OF82S2JzSmRsM1RKdVFraVd2aV9NZFI1M3J5ci1ZLWFWV1Bwc1FTS1BFNE5wMkYzSlcyd0hSdmhFblNwT0Q4em1RQ2ZyczdHWjE1ZGZUaE16NEp2NVJwcHdCSjl4Z0VCMVU?oc=5"
   }
  ],
- "en_espanol": [
-  "El dólar se mantiene firme cerca de máximos de 21 meses antes de las decisiones del BCE y del Banco de Inglaterra",
-  "Forex Hoy: Los inversores se preparan para las decisiones sobre las tasas de interés del BCE y el BoE"
- ],
+ "en_espanol": [],
  "investing": []
 }
