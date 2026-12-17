@@ -1,85 +1,90 @@
 {
- "ts": "2026-12-17T01:29:43+01:00",
+ "ts": "2026-12-17T02:29:43+01:00",
  "fichas": [
+  "aranceles",
   "fed",
   "inflacion",
   "williams"
  ],
- "medios": 27,
+ "medios": 47,
  "normal": 0,
  "red": "investing",
- "titular": "Williams (Fed) pide más subidas de tipos para controlar la inflación",
+ "titular": "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economy-news/williams-fed-pide-mas-subidas-de-tipos-para-controlar-la-inflacion-3966361",
+ "link": "https://es.investing.com/news/economy-news/williams-fed-dice-que-los-aranceles-impactaron-la-inflacion-en-eeuu-3966384",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Williams (Fed) pide más subidas de tipos para controlar la inflación",
-   "link": "https://es.investing.com/news/economy-news/williams-fed-pide-mas-subidas-de-tipos-para-controlar-la-inflacion-3966361"
+   "t": "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
+   "link": "https://es.investing.com/news/economy-news/williams-fed-dice-que-los-aranceles-impactaron-la-inflacion-en-eeuu-3966384"
   },
   {
-   "o": "CNBC",
-   "t": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NXZfLTlEU3FzVzdkbWlVVmNQUm5EMUV0WW0tY2VCeW9pUTMxZ1RfUkQ3cThhLXBteEpzZ3ZwVkpQZUFValZ0ZWdIVmJZWGhleDRiRzRTUElZYWpDRmpwZHZJNlhXWGxSTmlrR2JBUGdzdVE0UHBuOHNMSS3SAYIBQVVfeXFMTU55VnZRaDUwSzFPWXZRMUY0NVdzRmNjRi1iUEEyNlJJNU96NXNQcG1SZDZNRVV5X01ObTlTWElYcTRaQ3dLVGpSSXgtRXNlQTFfTDFCbTdYUThLU3Rhd2tLUXdRamhoM08xaUp1ZVdsbk9tV2cxNU1BV0I5aElLME94UQ?oc=5"
+   "o": "Quinta Fuerza",
+   "t": "Empresas globales piden a Estados Unidos excluir a México de nuevos aranceles",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQjZKTGxmd2pKSGRnbXBSV0tndndKQkVkQXNlbm0wM1lUUU5xcWx4SDFqREJxaEN4Y0ZmWEN3U0ZCNG9EdXhIWmRBWDZoWFpvVy1DbWRFbE43SlowNkRZVlg4ckI5bm9pRmo5WVg3eGJvRW9iMFAzcUlIWGhjdktVRFJ2NmZnaFhxTWRXajNCaW0xell5bW9qSGI2ZU1NNlA1V3FyMQ?oc=5"
   },
   {
-   "o": "Business Recorder",
-   "t": "Dollar scales new highs on hawkish Fed projections",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTVdOQk1rZ19qaExvMW9SclI5T3BjRUltRFhuNzI1UjYxMjdMU1FoUEZOc3IxbmxmRjFlQTBhQ0dodDNRcTl6bHdTa0NxTW1pa3FkTlBQRWNvdjJCSGRRUTNkOHFJaVNMWjNTUDlrbEl3QXZuRHRmSW5kQXZyMjBuRlhnN21RVnpuaEFBMGtLbVFWdmtK0gFWQVVfeXFMTnRrS2t4S0JVNlU5Mkw3R0dPVzdKUERBQnFsY2hydlh1RVM2cVAycm9wamVlZ2hCTjVMTmptQ1hrVGlUdW84VWdhTDUxVWZ5SVM0RWE1a2c?oc=5"
+   "o": "El País",
+   "t": "Colombia y Estados Unidos acordaron eliminar aranceles para flores, textiles y otros productos; estos son los beneficios",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWWVnSnVtVnZBdEtQRTNfdVBFVXpnS1FJSmstcUxqbHN3TVhYdkxoWHVMS0c5aFNfTE5pVGM5cTQ2VndPdHhlS29JVWhJWWZMMEZuNGd4M0NBQTE5S3owbll0NUN6N0YzbGVHMFpjdXVFVFUydFZHVGJxWkpOWjNwWlZNemtVYjJka0hSYVJMSE1SckhIWXJ5Wmo4M2FDTTBhaU1jdkxVU0ZaY2pDTnpXdkQwUXh5YmZIVkdvb1pMbWZrRWtDUnoyY2hvV1dqUzIyOTlJRTlNVXFGeWptUnFCWGFoMDZqTXFXMUZwUUd4Q1NyakhUTVHSAfsBQVVfeXFMTlZjaGtzQ0RNNHZPWDMyaW9jNVZHYk1tOUpYdGlkYnZSMzFHd0YxQUxwZUU4alFPem9fWFg0Q1hNd2FGR0dzbkV6QzhnZkZkRG1LY3VoeWlKV1FtMFUxOThfaG9EZm1LS1NBUkJSSGhoZVlQaXRZR21oSjRUd1Jlb0I0cXh1Tm16aEtaN2x5OElCM0lIZXRxdnhNcmxiMlU0cHZKaGtlWWRaMGQzNmx6bUQ3NnRtRTgwalNlV2lRU2Q0a0JPcW9qOXJoVF8ybndic1RwdUNJUGppSExJRDViTkMtSzJPUXVkSU1oY2xyeDRVd0hVeGR6WDk4SHc?oc=5"
   },
   {
-   "o": "Business Recorder",
-   "t": "Nikkei dips as hawkish Fed outlook weighs on sentiment",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjhHbFlkS0ZHb2c5M3p4Y0hvZTNUUGp2eVdtWDlLa0duMmRrVk1JY1FhVFVjZFJ4Z0NaTWlKb2tkWUxaQVd0RndwdG9GdDhJM0UyWGxhdEdtRGNvOHF5UkJIZkdyTnEtY2drSjlrLU55b3ZBVFFFMEN0WVZsRlhfM200Y1RsRVFYZmkwR2NnMlJFZS1DLWQtRktR0gFWQVVfeXFMTXRMRGR3d3Z1dDh6LUFmOEU5dlVCSVpXY1BvZU9CM1djUHh6QlhxQlkxLTRMeTJJc3NOZk1UOXRoM1BXTjRrUHpDLVB4TjBNTDNjQkctclE?oc=5"
+   "o": "LatinUS",
+   "t": "México sin acuerdo con EU: Ebrard asegura que el gobierno de Sheibaum negocia la reducción de aranceles",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcEZMNFhOZkdySHhMT0huRndISDhOemFDb1Zxck9LdENDVUZJZVRjNHNENndYWHpYaktJaVBMaHMycGpRb2NPOTQ1ZGhlZVhiUFNOQ0hIQ2dhY2NiRG0yOHZ5dWZ0RTlWV3NPdGJOS1NhMmZxT2QxR1RMc182dGg0Z283SkNJX1FyME1kTEd4N3Q5RnNZcFBpZUdOeWpkalBkSkltdWVuczBtR0hPT2hETGV4a2p2ZUpTSVpmVjhBdXVDSTRBWXZ0MlhEV0p1OHdESGJVV25QNjBjS2EtV29TWU5vWEpmMkdo?oc=5"
   },
   {
-   "o": "Business Recorder",
-   "t": "Gulf equities fall on hawkish Fed signals",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEZZMG1zdkxfRUROMjhaa2MyU3RVV2tEYm1qT2c2YWtqRU1RamgwZWRHOXBQMjMxR09RRVlqWGZtY09oUGowNENvU2szUzREakRiODkxZTRGWDZJT1RZNnJYYXZyRzFnTDBCVktFOWhxWlo5ZWtUbE5ucVc3TFA3SzBYRTNHSWV40gFWQVVfeXFMTU9XU0xUU0I3M016dUlpSzMwN1E5Y2JhcFZBWFBheDZUbjJNUTdyYkpCZUtHMEZhVXc4eWtqbjQ2QmtzcWJvNUZqZU1NTlo1b0hqUlljY0E?oc=5"
+   "o": "Tabasco HOY",
+   "t": "Canadá insiste en negociar con Trump para frenar aranceles",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYndkc21EaFBkcWtrcUxSNGlJMHBjM01DVnl5WWpPcERkYVpRN0w4elJZWWZwZHhReG5TYWFXR1RqQkdNRmdyOFZ3emNyS3kwNzBpOG44UFVudG5Ba3RxNGliNGFwWkcwckY1MDZYamd5NE5tTHl3cUJ1b1RnQlZkdHFxVUdKV3RFUk1oZjBFYw?oc=5"
   },
   {
-   "o": "IDNFinancials",
-   "t": "Goldman Sachs brings forward forecast for final Fed rate hike",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaG9leVJLaTN5dFlaWU1lQVJ3Q1RJY3JROHRGMC1VVE9SallXVU5aSFNBbHVsQ0xOM1pBMGVLV29HUExzXzlTN1NoeS0tbXN6bkZlWHgzTXpPYVVmSXBsNjF6dmpCdl9HUzM0bS1relVDS2I1MlFHSkpfSGt4WHh4dkxDOGwzWl9ETVFLNXpHckZMYVhGMGoyeG9ucnpmNWFMMXlCbQ?oc=5"
+   "o": "Infobae",
+   "t": "EEUU y Colombia finalizan negociación de acuerdo comercial que elimina aranceles agrícolas",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObFF3U2N0WVVQX3N5ZVhrQjI1T3M1NlpfTTFDV0gwa2pfUFpfNVRmTEtSTXl5ZWIzTmphVUJ1SFJ1UEJZbnpUdWFRQ1NBWmw4ZmJhS2F3aDZjQlhpdHM1Z2RUZGpnX1YyN0RDb2hmcGhka3R6N25uM3RJek9MMk5vMUxQa0ZwMUtTQk9hQkRqN2FUMHpiZjRfTW40ZG9rc3ZfaDZfNk5GdVBhUElpVDdpYXluak9oMlVCeDFmNHJyLWN0VlQtSWNIQnNoU2hCbzNtNml0d3RtMGdqWWfSAfYBQVVfeXFMTjFtV2M4aUIxTUI4ZjJOOTdCenBFcWY5eGIyUFZNU01WRndnWDJzTC1QVW9DUjJ1QlV4XzNiTDJPbTZLNFQ4SHBUVjRJa0FQZVZIWkMybkhXZ09QOXprVVJsVC1SV25hM2hJTXZwTjZmaFViTnlMYjdwaWJVRWJXc19ZakZwWFlDa0x4X1ZKeWV4SXp1V3lES05NME9mcDVFRzhtQWpHZEtNVWVWZWVkQWRldklOcWVxLUtTcXluY0JsRlFKOFQ1UVNaS2lxRXBhdEpVTjRaSWhBaVJXTGlWUjA4Y0g3MzhLMndKeVg3alNVUlQ5VlFB?oc=5"
   },
   {
-   "o": "The Spokesman-Review",
-   "t": "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks - The Spokesman-Review",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa1BHZmN2VWhiQzlXeDVDNmJUSUtqQmQ4RFI4Uk5JdmJneGxLeE9zbDk3YTJwM3owaGtqdC10V0Yybkd3UnRDLWNXeGdTWHlLWnhlc2JCRHVfWU1yY3ZpdGM4aDhSUFZUeGtwT0I0dWNIaUJRWHZBbVI5OU1wbEZCM0VhbDBNQ0lFRERlUlhhSjN3bE1ObDdnQVg5UHFGdw?oc=5"
+   "o": "Clarin.com",
+   "t": "EEUU y Colombia finalizan negociación de acuerdo comercial que elimina aranceles agrícolas",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORFFkdXFoR1gtVnhMUlZDcjVyQ3dpNEhEeVczRVlYS3RYS1p4MzhFNzZ1RGFGNXBYS3dqVWdMb19tRW1CNWNDTmVoNkpSZjFGN2VpbUNoRU1IeWdNQldHeGJpZ3lnM2NQVlhwYWdGRVZvblpNSXJ3aXVpSWhUd1g1Wm03THBuaWJpNlJST09kQjFZVzFfODhGS2liVm8xWm5UUTItclJzUTIyTGhCOTZ3VExfOWU1aVNCOWFHeF9hN1MwWU9qVEU1bUtib0NnSHJTMTRnNXlyUTNtR3JrX19F?oc=5"
   },
   {
-   "o": "The Korea Times",
-   "t": "Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXhLVEI3RVBwSmdCcDhRXzRPMmYxajhEOU03UHdfVVJGbXI3RVRwNGp3dGVIeDN6SHY2THU1cWk3TTdRYzlKaEhkYUh3WWFuS3Z4c3R6Vl9fcEFNby1BTTJUZnp1VXVZWVNzaTdNNGVYelJVclh0ZjMwdkJJUGpBSHdoUDB4bS15bFlTM3FyaU9zUkRfWVN1TF9XaW9OMXJNaDAyUVc1MDlKb3EwTDk3MGpyOTd4SUFxMXZScDh6d9IBxAFBVV95cUxOVEx6YVJsekRWa0syRkluVXVDUlFSRko2MkxMZ1dxVlVCeTY1N25wSzBXc1JYZFFiT1llQ05WeUhnU3dBeXFpZzNpR2c3bDExb2pYMjBsVjRLMk9sbEpWUGY4QVZNbENhOWt2MWRnX1ZBTWRvSEk4ako5RVFHQmNlREJSc0dkUkZJa19VYWxtejlZNTZYT3JzRHNEUUZUSFhsdnV2dnQ0X0tWSENKV2ozRTdrZklIdzNOZ1g5QlFGWmQ0aWFF?oc=5"
+   "o": "Tvn Panamá",
+   "t": "Colombia anuncia acuerdo comercial con EEUU que pone fin a algunos aranceles",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc2cydGF3S1RIdVJSREZrNmNjMzFJVWhyN0dxeF8tUmw2N2JYYVN1MTFCUkRZOWZkWGlQUnNYYzdQYjIzOXJqaHI2TldaaDAyd0JqT2dmM05jN1pBTl9wUFk1c1U5ZVA3ZDJfZzdpcFQ0MHNheTM5TkhTZzhWSGtyUzQ3RUxBZmhHMnA2NmdKLUpycG5wRXMyTtIBngFBVV95cUxOU01GZGE2ZmozekJyUXduYXVVOEFMT2VLMjRacFhQUl9OaXF5dGdKT1p4NVk2UFBLeWphblZJLWFHbWx1STc0STdjRVRtQmNaeUszUEcxOTY3ajRBNlJMOE9VNzRKRHFDLXhGYkpwc3Vxem5aMGlGTEYzRkhNeDZDNkRJWlByV25fWjdBMUJENUVlUjR3eEdQUVIyUXZXZw?oc=5"
   },
   {
-   "o": "Rebellion Research",
-   "t": "When the Fed Speaks, Liquidity Vanishes: Inside Polymarket’s Order Book",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUU5DRjRsSWZ3M1BCRUhTVDZYelpQX0MzNUlmLUVsNnNUSzdtUGNxVC1ONjdjY1dNakZOS3pEa0N3Mm44U1VBblRaUGdSeHhfaWdKUzRscUZ4a2R2MkV4UnFTSWFPNWVIQVlOZ3FwbDNkM3owN2gxM044bjFQMUpuaVhYZTE4RVhjd09KZ0RrWGNtcTZTLTZ3di1hOFRVcDZtSHE1bg?oc=5"
+   "o": "360 Radio",
+   "t": "Colombia y los Estados Unidos llegan a acuerdo comercial: se levantan los aranceles a exportaciones colombianas",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xN295SHgyTkoyalRQWVRkMG1sV0xyd1A1dWY3T216TGU3RGwzVTB3LTB0aVZrZ0xnaWJCX0ZjcE5HOWZjY2V6WWNkZXdkY1VRSE4yVTRSa0JiOVZMYm9vb25wSzZheng5dnd3RGRBQ01BdmI1X0duNXFpekFrZw?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5"
+   "o": "France 24",
+   "t": "EE. UU. y Colombia cierran un acuerdo que pone fin a los aranceles de exportaciones claves",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZ3VPRVkwSl9PVkM0VXBmSTIxanN2QnVFTHJSVXJJS0Q2ZHBfN3kzT0VIUDYycUZVanozM09UVVJacmtUQnNhNUlHWVFPMzRPTi1WM1JDWFJRN0dMYkJ1QzhSU0VWeWZrc1QyeE5wd0NHaUtpSmpqek8xbGpNaEFZYUg0R1RuUUdjSUpoU2JSdXluXzkzRGRMMW15cWExMXdnTGFYZlMtSG5tZkFYZkQ5MFVuVkVkZXFXYjNtOE93aDViR1QxWE5EdWNlaTFVTEJoT1ltekVaZHZDek1rQTk2U2RVVDlZSlpLMndJQnZB?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Democratic Party's Midterm Landslide Reshapes Texas Politics; Dallas Fed Energy Survey: Oil and Gas Industry Confidence Plummets",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WQWFhUWZTOUcwVFFMbU5wYmdWcWxaSUtqNmZfdVVTS0lUOFBISF9NLVkzSU84ZW42QU1KN0ZIZC1FMHlCWG9nbE1vV3c0MF9kcmJEUnJnRjhCXzNpUUZ1VndNX3IybmNENlB6Q3BRSmpycWozVmc?oc=5"
+   "o": "China Daily",
+   "t": "EU, UK aim to strike deal on steel tariffs by year-end",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FbDgtWHRQa0FxU2pHU3FEZ0g4TE1kRkNYRkZ5SjhEYWtKaDdkR3NiZURjZ1Nfdk9CMHBXQUVFY3BPT3BMaFI2QTFxcUVxODNzbERTS1lEQW5TMExDQmVUUjljVVZsV2d0YVlJdWNnR25ORHhzNEo5Nm10Z0ljZw?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Yen Weakness Eyes 163 Level as US-Japan Rate Gap Weighs on Dollar; Between Fed Rate-Hike Bets and Priced-In BOJ Additional Hike",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lWUFySVJDUURDcGlQcHpJRUxMcS1lRmYwdnVGSC01M2puaFRmeEdqUnlMX0Z1ZjNXMWlSZzNEeWV4QVp5d1lKb3YtWGtxdG9yTEl2NlduMTN1VG9wY21QdkJBdGFaSjZOaVJKemxwemQySTdBSnc?oc=5"
+   "o": "Yahoo Finanzas",
+   "t": "EE. UU. y Colombia cierran un acuerdo que pone fin a aranceles de exportaciones claves",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSGhUMktWZFdZVVRmWFlkQXM1Nk5rbzA5dmhXZHNqZHhlcTliUUNad2JTUFpiUXdSVE5RZGRNMzZrSnhSbV9zNF9YaWc5ei03c3l5OWhGZ2NySnZZa0VjMFJiWGRZUWRyQjR6bkZPSDRDN05IN09NYWhsWmd6YXZlMmljZzBfQ3J4MFp3a05neTU?oc=5"
   }
  ],
  "en_espanol": [
-  "Williams (Fed) pide más subidas de tipos para controlar la inflación"
+  "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
+  "Empresas globales piden a Estados Unidos excluir a México de nuevos aranceles",
+  "Colombia y Estados Unidos acordaron eliminar aranceles para flores, textiles y otros productos; estos son los beneficios",
+  "México sin acuerdo con EU: Ebrard asegura que el gobierno de Sheibaum negocia la reducción de aranceles",
+  "Canadá insiste en negociar con Trump para frenar aranceles"
  ],
  "investing": [
   {
-   "t": "Williams (Fed) pide más subidas de tipos para controlar la inflación",
-   "link": "https://es.investing.com/news/economy-news/williams-fed-pide-mas-subidas-de-tipos-para-controlar-la-inflacion-3966361"
+   "t": "Williams (Fed) advierte que los aranceles impactaron la inflación en EE.UU.",
+   "link": "https://es.investing.com/news/economy-news/williams-fed-dice-que-los-aranceles-impactaron-la-inflacion-en-eeuu-3966384"
   }
  ]
 }
