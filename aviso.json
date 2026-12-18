@@ -1,87 +1,85 @@
 {
- "ts": "2026-12-18T01:15:52+01:00",
+ "ts": "2026-12-18T03:04:06+01:00",
  "fichas": [
-  "inflacion",
-  "boj",
-  "japon"
+  "alphabet",
+  "reddit"
  ],
- "medios": 12,
+ "medios": 30,
  "normal": 0,
  "red": "investing",
- "titular": "La inflación subyacente de Japón se acelera en noviembre y refuerza el alza de tipos del BOJ",
+ "titular": "Las acciones de Reddit caen mientras el acuerdo con Google entra en su período final de 120 días",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/la-inflacion-subyacente-de-japon-se-acelera-en-noviembre-y-refuerza-el-alza-de-tipos-del-boj-3969566",
+ "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWNpZF9ETjNHb1Fjek9nN2FrZ0lPcWFYZ3dPMVRwYlhfM1dkdzM5QWFkZmFKdXRJb1ZUSG9SZjBkNkJYaGpDRDJ2dDFNMU9rZXdVNVhDNkROWlAzcmRLYmItRTZPTDVVREl0UEhNeUN1aG9fZ2RLRGkyVUxQWHo2MjFyR29BZG12d1JuQUJjeC1NUTNqMlFZM0w2bkZKWkxOei13MWtfSk5vWjJYMGl4TGZLR3NZdGJ0aFlaRkdKLUJSUmpXYThVVm5ESWNxcTFpa0Q5blN5WXNSOVR2UUJ1VHM1bTZ5NXc?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "La inflación subyacente de Japón se acelera en noviembre y refuerza el alza de tipos del BOJ",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-subyacente-de-japon-se-acelera-en-noviembre-y-refuerza-el-alza-de-tipos-del-boj-3969566"
+   "t": "Las acciones de Reddit caen mientras el acuerdo con Google entra en su período final de 120 días",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWNpZF9ETjNHb1Fjek9nN2FrZ0lPcWFYZ3dPMVRwYlhfM1dkdzM5QWFkZmFKdXRJb1ZUSG9SZjBkNkJYaGpDRDJ2dDFNMU9rZXdVNVhDNkROWlAzcmRLYmItRTZPTDVVREl0UEhNeUN1aG9fZ2RLRGkyVUxQWHo2MjFyR29BZG12d1JuQUJjeC1NUTNqMlFZM0w2bkZKWkxOei13MWtfSk5vWjJYMGl4TGZLR3NZdGJ0aFlaRkdKLUJSUmpXYThVVm5ESWNxcTFpa0Q5blN5WXNSOVR2UUJ1VHM1bTZ5NXc?oc=5"
   },
   {
-   "o": "MLQ.ai",
-   "t": "Japan November core CPI climbs to 2.6% as Bank of Japan weighs 1.5% policy rate",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXBYOE5XTGQzUlQxLUVlS2JaSTh4ZFk1YjJvekZLVElkSzdrb1pvczhhaFVMVFBBUUl3UXJmWkM4djlNMTk3R0E2eUdpQWJXVGlGUFduWmFzNl9NOTdib2JUa1pBN3ZoMDU4eXN0TDBwbUhzX0V3Y1NnVW9LUWdsbDdhbnRySFZUVWNyZF9RcTlLcTVVSG5XdEJUc1o?oc=5"
+   "o": "Investing.com",
+   "t": "Reddit shares slip as Google deal enters final 120-day period, renewal unclear",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQm00UTRIUEVtWGVUT0RaSmVYbjBFZXB6WGI5ZWQ2Z1I5T3V0VUFFZnpZblF1cUNBX01jUmJtRkZ2VVQtdEZiY1dZbkpHMXN0dnlqMVNqZEpfbExaN2lFbDNDbkZVUTZCZk9DeUlBTnhwNlg3bWNMejBVRThlQUFiOGJVVi0xelNCdmNpZ1ZaMGpnOUtxNEE5S0ZaRTBXcHI5c2JYNklRLURJTWhDOV9rcjFGTlEtQ0FGUFdSdGRoS3RiTXJxQ1JnYjVEZ1JVQQ?oc=5"
   },
   {
-   "o": "Daily Finland",
-   "t": "ECB hikes key interest rate to 2.75% in response to high inflation",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHBTdmJyNmllc25ubG9SdDlMbm41SkRnbG9fR3liWDRTTmo1X2Q5QURyc2JPdFNTdHduSGpuQTBEcFVMbFN2LXJxUHU5N2p4eUhwQVBQbWZZQzNJQmdDVWl5T1lHZFNwcWdiaENTX1RKRnZ6Nl9xT2J2bGVKVkk3cVlmZldNYk16ZnN3aHFFU2ljci0taGpyc2hGaGlEWFdiS3l2Q1laRzVPUQ?oc=5"
+   "o": "GlobeNewswire",
+   "t": "ROSEN, A LONGSTANDING FIRM, Encourages Alphabet Inc.",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPYlp2TFJCWm1PYVlFekQ2NXp1UmNXYVNHdGl6Y0ZmRGplSkJRX3dTS1Q2NWpvYWVoT0o3amtYSTI0V3ExMUs3ZzVnY1lkQmVvVEpkekd0NTNfQTRRa3pNby0zNk1wT1hNZklEOHpxY2g3U2RER0JOWGtsUlJOcV9GMlR2c1JIUWx6UXJ2Z3JPUjhvWFg5VjhqclJKdmxCVzNCZkRSVkw3UG1Wd3RXdjg0VDRnM1pBYV9WVGw0WW9oeWNHazFSYlVWcWllXzAwWmVCV25wLXNVMDY5NjN5Zk1hdTdQUFdaazBHbXUwQzk2eHQ2eFZlN214ZDlzVGtMRk9BU0xuSEQxZzVDejF2ZWEzSUdGRzVNNkl3S0hTRHhzcUE3a0JGUmt0Rg?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+   "o": "Vietnam.vn",
+   "t": "Google fue multada con la cifra récord de 1.000 millones de dólares por el uso de la inteligencia artificial en las escuelas.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUkxKMWJTMFFoQTI3aUs3SmlnQkJ4b3VpOXRLUU4wNDdIaXM2Rmc2cUxjbExnMEtaMm8ySS0tR3BHSUhnNVllNjRPOFpTazBrbWRjamhNYV9KRkRLMTFCYTdPaDBoU3lqS0lIRk9ZRVVUaWpzVlBpcUtJWTNNSjg1YkUyWWxUdw?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj"
+   "o": "The Fast Mode",
+   "t": "itel Preloads Google Gemini on Affordable Smartphones to Expand Everyday AI Access",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM1pDMTNTbmFvaVZtSjJkTFg1WDhfMmZIellUTGFySmJaSFlPb0NfXzc4YVh3MTExZDJJYlBoT05iYnNZbGpTMlZBcERmcG9LZ0VhOXRHcFVFdzRWUWVkVEpkV2oxTVZrQjZYcjVPRFRvcHJoTWVad0l5RTJJZTdmZC1RT0tmMlFmWHpuNnRWQkhXZnFsTm5UaU1FREt0Ukhjb3kwWklNUnBENjJSdjk1bU1hTy1kYTl4dU03aDJtVEdDc19mTHNVeG5ZYVQ3VDJEU3lJ?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Euro advances as ECB raises inflation forecast by more than interest rates",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeXVhSmVYbWJrSzdxaW4zZ1Z2WFptdjhlMkZtdW00bGJka3dDMFdtV2FWT2NLTkg5V29VVU5ROTJJdHctR3dJNld3QnRxYmotb0loM19vTTdacTkwejl2bV9TTG5XalYyUm1oVlgtZU81emJaN2FhcVc2WjJxV2lScnFEQ1dxY0kyS3BvMktPTk1TdVIwMlAzSVZkeFVZd3RkMC05eGxQTzJZWGVBUlFha280dzI0cDQ1enBzaTNBSGNiVDJkbXVCcGNwS1ZTU3FZ?oc=5"
+   "o": "University Herald",
+   "t": "FTC Reaches $1 Billion Settlement With Google Over AI Features Enabled for Children",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazZyU1JGRjRGdVRGUWZMbjVCaElRZ01vQjZzMkctdkljU3d2dmpieVI3OTJCQzVWQV9zTVp3bF9NaXdjdmY3UDB1eGFQd0I5a2xRVXFTUURCc3hLU05ZRHNrdk01aUR3T3NVYjlwVVlkYmR4b3FOTnFhY2NkekF4dzdfZmpQUWFOaDBNSmtza0FLTzZvQXlTVkJJXzhCT2lrdDVRSFF0QktlSzFrMlkxZnRzUGFvYkJkTXpPWkdiYXhScWkzM1hTWTNMNm1TeDQ?oc=5"
   },
   {
-   "o": "El Independiente",
-   "t": "La revisión al alza de la inflación marcará el aterrizaje de Hernández de Cos en el BCE",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb3JHWkdMa0YzMmliX2VqelhZR2hHRzF6TDBZdUxVY0dVM2NEd25aZUNYVk1LWlR4WWFoSGZqSmk5Nmw2MlBQU1BxY1VWT2JSbVlPRnlLa3ZVdlY3QkpyeDBRMGJDd2NpTXhDRmJ6a21PdngxNTZ2aC10dzJYdjR2VHRsZ19pT0tnZW5HOEJjeHNuSGpWcjJ30gGcAUFVX3lxTE1UczA5bnUtbW5lTUF0cGJ3TnJBM01xQ1FwcXJ4d0Y1YlZlRjlHeDJtUGNzbTVrZlA4QUZGNlhFV21oTGtsVnVKTF90bUR3Y3UzZFdBb29ya3ZCSi11cnFQcFY1dGtjTGhjZG9ySjJ1UFA5ckJCcHBqY3NYbnpGOFdDUmthR21ha3o0UWdsQjV6eVZBQ25ualBaZEJHbA?oc=5"
-  },
-  {
-   "o": "www.tmgm.com",
-   "t": "ECB raises its inflation forecast more than its rates, and Euro gains",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaGdna1pkd2dIZVJ3NnFtNHFuTDNlWkVlWFB0d0pZWlQtbzVaUlMzMFZKVEZILXdCblN5aXpValdweE1WTWJMeVlJWE82VjVvZDM0LXZhVmdwR1djZ2Q1NGdRR3VZNEZ1bExoZHRSbHc4YVFic3RNTlM4aThDX1NZa0QwR2RMb2xNbDVhNTV0RFUzenR5WGFubkdfTjhZTUdNOFdER2hFZmQtZDhTb1pSeXprV3JVdXE3UHFqekw4b2gyNy1YNzRnMUxkRzhWSTg?oc=5"
-  },
-  {
-   "o": "www.tmgm.com",
-   "t": "ECB raises its inflation forecast more than its rates, and Euro gains",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU1FtVC1FN21TbEZpb2R5LVBRdEtrbWlCSkdJNDAwYTdrX3VPdmRxd2NEekQ1Qnl2YmxuZUh5djZkMXRGeHR3aFhDb0V5UHRFRnF4VUMzcTgxZ2RPR1ZIczRodXl0dXpjMFh5dmlCUGpqTF9XdUdOVWhDSmJFZjRPLV9VZXlBdnhFVVlTZzZ4VGpId3lBeXJTeXkxQ1B0RFdNTWczUXA0QTZsbDY2SnZDdUVMMEEtZk9iUnlTZ2FUa0YtN2dGVHZOOEhjaGlkZ0Nsb0NJ?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "El BCE eleva su previsión de inflación más que sus tasas de interés, y el Euro gana",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakFIOWdZNk9KSHdnazJoVnZsbks1NjNZNGVBcS1ZeVFxWmExNE1QOFFoUzVLb2pPRUgydlhaZUwzZjdPa0prdjNfX2MwZjVnczd6UzB0VFJaajBwUkFyMks4M2FnODV2VjFHZzZ2ZFB4N3B3R3ZocllPWFdoY25UZ0xmQXBWVzFFRDgwcG5CRXNmUGxBQ2NwZkEzd3hZSkU2Z3hJT0ZicVBTeEJBRlY1a2t6REUwdmhDVUVtYktGWQ?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "ECB raises its inflation forecast more than its rates, and Euro gains",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmtYa0QtYWFWZ2M0aUxCOVJ5TmNLY2xxR2tNcXlkbUFwLWcwZ2lnV3laOGl1NmtVUFNYM1kzbEZfN1Y2Q09ISEJJT1haQklIS0tKa3VmV2MyXzkyanVSRlM5LS16QnhPT1FMTDliN2hWR0JfYUNCZkdtLVMwVEVvNHI0V0RJbHFoQnFLaVJpbEx4OUZWOGh4RmkwRkdEUHROZFVRNWpLZ1E3SG5IZTVPVA?oc=5"
+   "o": "ABC10",
+   "t": "Federal judge hears arguments in California case against Meta, Google and TikTok",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcENQYjNZSFhMMDBJR01td19sT2FDcFpyZW1EVnNNNGpGYldyV0NIWU85WTlJekthRW1taVczRk80ZlRVT1dTQ2dmakhINzV3bFNjaEhwcmh0aDB5Z2lYWUxrZTZtWkxuQWs5ZEdPRjdTSVJrN0JZbkFlSzVBM0xnX0JJcU45S1NsTnVXdENCTEJ6b01PbGw1NXVscDRneFl3VF9Pem5MVzZaRnFtN2cyVnBuRzVfYlhkQmZSTndDQTZxSGdqem1EOWY2X1pQaE1QSzNzZEVIUVM5NDZVRmQ0N0xQeHFNWlVleUxFTXpSZmdLOTFT?oc=5"
   },
   {
    "o": "BigGo Finance",
-   "t": "US Fed Officials Say AI Data Centers Are Driving Inflation, Fueling Calls for More Tightening Next Year",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zUHFNLWxBdjBhdUI5dHNQcXBSVkd2dTAweldxNzRhWDA5eDJ1UFcwSzVIRVBZbXNUcFV4bXl6Q1F3QWl2NUJrMG1MYkxweE5Lc1FhYUMxUGJRUVdJNXlPS185aV9rRFZzd2NmQ04xTExPbVNCNVE?oc=5"
+   "t": "Morgan Stanley Breaks Down AI Compute: Anthropic Puts 80% Into Training, Yet Rents Compute From Rival Google",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KVWNDYkRfQ0VYTFlZQjlmSmtwTTM0aWxGYlJSNmc3OHlFMEZReWEtMS1aYjdmRXhiZXhNa0NybGxHcXNicURjWFZBOHNhZDZvSnJvRWI4aUE2N1ZsUk5yallTaEQ0WkJmZm1iZTRIM1duS09rRWc?oc=5"
+  },
+  {
+   "o": "KTVN",
+   "t": "Google to let schools turn off search engine AI function",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcEo0WVRaNDZxUElVZTVCN2s2WURHUThSNzQ2ckg2Y3FidjNvdkk3QV8wNVBmUTY5UUctb2tPSHhRTmRvWTBkYXhHczEwY3l4cGVRRC1jRDdNUlhQdFpvd3JuUGJENWtzRjBlV2NWU3VraDhrU1dGRkNXb193WFZHcklxMWFCN3pDZ1dzNVkzdHA1ZERYVTZUaEV4UFlLNnBNY2lSSnY0a3IxcHNsNk9hM3hTUVcyczlnNjRKN2s2ajlDN1ZjNE1IWnVsNGdjbUNvUDJnTGxudw?oc=5"
+  },
+  {
+   "o": "Investing.com Canada",
+   "t": "Form 4 Alphabet Inc Class A: Kavitark Ram Shriram (Director) For: 14 December",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS25pc2FQUDhFejVFa2Vvdzk0Y3o1Y3RMZnlObm1sSmw3N3VoamNwc3ZEazBHeFdDOFdhU1JLN1M3c2Y4MzFLMXpVdmRUS2ZNc1ZEWlZ6anZGbXRxdXhJZk5rTVZ4YWh2bDBzLWRYb2tRTTlFXzJyVlEtckpjM3c2YUdhN1JtbUVHMjVDM1VoMjlDTVVleVpnUXRKRG9jazN6NkhUbkxRb2VtTllaRDBEb3lhS2FJOGtESFVsV0RueW1XemVnOWIxQk5CX2RVNkk?oc=5"
+  },
+  {
+   "o": "BigGo Finance",
+   "t": "Google Reverses Decision to Retire Gmail's \"Send As\" Feature After User Feedback",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUTnBFUlRMeXJKQWtJYTBKWnl4ekJ1NEJEeW9lN2ZwbWJZUmNjRkh0Xzk3c05la2p1WWJzcVNPNFd3VzB6Ul9VSnI4NkROZ3hsVmd1VVRzYnRQLUhldnE2NHpneVA2bHlzQmFCalVlbmE5SXR1SWc?oc=5"
+  },
+  {
+   "o": "PC Guide",
+   "t": "Limited time Google Pixel Buds Pro 2 deal drops price to just $167.99 in unmissable Christmas offer",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORmw0R1p5bEhRSHR2TW11QWpKaFRoT3FMeTVjTG5pVTdSUWFQakMwaEUtTFFRbFlBRmYySWphaWl6X0tqXzcwVzRXQV9iV3R0UjBPM3lqOVpTcmFQYWFQOFpUeFBncWhpajZKV09XWjBpc2oxWGp6RmwwLXpYQmEtcm92ejlwMUNPZUtvWnhTZzJ4UGczUlZTeWstVGJIUlIyR2lxaG80c1gtLVlfS3BkZXdxOUxJOVBwbEhDelp3TVZpX1ZvS0hWSA?oc=5"
   }
  ],
  "en_espanol": [
-  "La inflación subyacente de Japón se acelera en noviembre y refuerza el alza de tipos del BOJ",
-  "La revisión al alza de la inflación marcará el aterrizaje de Hernández de Cos en el BCE",
-  "El BCE eleva su previsión de inflación más que sus tasas de interés, y el Euro gana"
+  "Las acciones de Reddit caen mientras el acuerdo con Google entra en su período final de 120 días",
+  "Google fue multada con la cifra récord de 1.000 millones de dólares por el uso de la inteligencia artificial en las escuelas."
  ],
  "investing": [
   {
-   "t": "La inflación subyacente de Japón se acelera en noviembre y refuerza el alza de tipos del BOJ",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-subyacente-de-japon-se-acelera-en-noviembre-y-refuerza-el-alza-de-tipos-del-boj-3969566"
+   "t": "Las acciones de Reddit caen mientras el acuerdo con Google entra en su período final de 120 días",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWNpZF9ETjNHb1Fjek9nN2FrZ0lPcWFYZ3dPMVRwYlhfM1dkdzM5QWFkZmFKdXRJb1ZUSG9SZjBkNkJYaGpDRDJ2dDFNMU9rZXdVNVhDNkROWlAzcmRLYmItRTZPTDVVREl0UEhNeUN1aG9fZ2RLRGkyVUxQWHo2MjFyR29BZG12d1JuQUJjeC1NUTNqMlFZM0w2bkZKWkxOei13MWtfSk5vWjJYMGl4TGZLR3NZdGJ0aFlaRkdKLUJSUmpXYThVVm5ESWNxcTFpa0Q5blN5WXNSOVR2UUJ1VHM1bTZ5NXc?oc=5"
   }
  ]
 }
