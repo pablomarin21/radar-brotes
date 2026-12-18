@@ -1,85 +1,87 @@
 {
- "ts": "2026-12-18T00:21:52+01:00",
+ "ts": "2026-12-18T01:15:52+01:00",
  "fichas": [
-  "nike"
+  "inflacion",
+  "boj",
+  "japon"
  ],
- "medios": 18,
- "normal": 2.7,
- "titular": "Las acciones de Nike caen tras resultados del Q2 y débil perspectiva para 2027",
+ "medios": 12,
+ "normal": 0,
+ "red": "investing",
+ "titular": "La inflación subyacente de Japón se acelera en noviembre y refuerza el alza de tipos del BOJ",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXdjRkUzSlUtUy01LXlmU3RUd2xkRFpMejZnYWYxNzFwQjMteW9tRHRzOU84WWlxeVktRWZRQU1LWnQ0RG10Q3dJUDc4dTgtZUljcHlNcVZFUE9QQzFhbGtLaE40UVYwXzZMb211by1pT19kZkJud3ZBMWY5b09xZldXc0ZIckx5ckpQZWVocDFQeHhZdFlScUc4R0U3Tk5zNkxKaWVyQi1zYlJYZnZEc3BhcjhNTG1hNGQxLUJ1dGRDdEE?oc=5",
+ "link": "https://es.investing.com/news/economic-indicators/la-inflacion-subyacente-de-japon-se-acelera-en-noviembre-y-refuerza-el-alza-de-tipos-del-boj-3969566",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Las acciones de Nike caen tras resultados del Q2 y débil perspectiva para 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXdjRkUzSlUtUy01LXlmU3RUd2xkRFpMejZnYWYxNzFwQjMteW9tRHRzOU84WWlxeVktRWZRQU1LWnQ0RG10Q3dJUDc4dTgtZUljcHlNcVZFUE9QQzFhbGtLaE40UVYwXzZMb211by1pT19kZkJud3ZBMWY5b09xZldXc0ZIckx5ckpQZWVocDFQeHhZdFlScUc4R0U3Tk5zNkxKaWVyQi1zYlJYZnZEc3BhcjhNTG1hNGQxLUJ1dGRDdEE?oc=5"
+   "t": "La inflación subyacente de Japón se acelera en noviembre y refuerza el alza de tipos del BOJ",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-subyacente-de-japon-se-acelera-en-noviembre-y-refuerza-el-alza-de-tipos-del-boj-3969566"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Nike Fiscal Q2 Earnings, Revenue Fall",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMDFUdEhjWDMwRWhLS0RPQUlhMWxUZkFWUFV2VlVFYjVLLTlQNWtwd09aS2JUTlZWVThyQ28za1k0cWYyc2RVVlhONXlhZ1ltUFk1LThtQ3dpOUZOYldYUFdYTGFNeTN6U2pNMU4wSk54YWpGaFZVbkRqVXIwQkRnRGVMbG1qc2RDdzVEeGpjcUVsOFk?oc=5"
+   "o": "MLQ.ai",
+   "t": "Japan November core CPI climbs to 2.6% as Bank of Japan weighs 1.5% policy rate",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdXBYOE5XTGQzUlQxLUVlS2JaSTh4ZFk1YjJvekZLVElkSzdrb1pvczhhaFVMVFBBUUl3UXJmWkM4djlNMTk3R0E2eUdpQWJXVGlGUFduWmFzNl9NOTdib2JUa1pBN3ZoMDU4eXN0TDBwbUhzX0V3Y1NnVW9LUWdsbDdhbnRySFZUVWNyZF9RcTlLcTVVSG5XdEJUc1o?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones de Nike caen tras resultados del Q2 y débil perspectiva 2027 - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc3V4eGZNRDNBY05zcEdJem1DaEZZMEdEc0pPYVBXNnNuUTdZeTVvS3ZmNkdsb3V3bGtZNGVoYm5nX1U5M3JiNmZEZzJLVnROYWUtSkVMellzX2ZmclJTdFVXcm53UGR5MmtWY2MtSTlzaGpONjdHVzg3TGczbk1vZzZZX3hvNkdjYnd6Qm1ERGxfWE0zMURYSUxuRjhSckdxa1QybldUQ01pQU1ZeElsSjVjVWU3Q2c?oc=5"
+   "o": "Daily Finland",
+   "t": "ECB hikes key interest rate to 2.75% in response to high inflation",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdHBTdmJyNmllc25ubG9SdDlMbm41SkRnbG9fR3liWDRTTmo1X2Q5QURyc2JPdFNTdHduSGpuQTBEcFVMbFN2LXJxUHU5N2p4eUhwQVBQbWZZQzNJQmdDVWl5T1lHZFNwcWdiaENTX1RKRnZ6Nl9xT2J2bGVKVkk3cVlmZldNYk16ZnN3aHFFU2ljci0taGpyc2hGaGlEWFdiS3l2Q1laRzVPUQ?oc=5"
   },
   {
-   "o": "TradingNEWS",
-   "t": "XLY ETF Price Forecast — XLY ($113.33) $117.19 Upside Target on Tesla Bid and Nike Earnings Tonight",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVVMwQnBMUHB6X1hJWGlmMmFUdzlNWTVGbm5hWnVHZlIxOVh2MXJxZ2tuZTJNYVhVdWxIRUh0N2FlTWl3dFc1ZzIyZ1g0YXJnUTlYY3VPR0Z3cWQ0NktqQjVFZGhEWjk0VURNOTBmc2lSM1NNTVRVUzFKcTZDazZNQXI5U2ZjLUVmaUVZZ3hQV2d0SWlma2lVcVpvUkYzOVdsdjkyM0pXbGwwR0RXMS1rcm1xOVd1aTRaNFFwOUYtbw?oc=5"
+   "o": "CNBC",
+   "t": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMkR3VlYwTk1wbkpJR19qWFlNUHE0NkUzVkxYU0NacVlrdWJJV2hIUlNGamNCWmEzZFNKMGd5T3dIcGVXSVJOWlZjeEhLa21LMjZObFB0V3NsZmczQTBJQUJXUkFnT1Ywd1N2YWxIWjZkc3A0Yl9jZXpSOUNKVW9XNXJZcmJCNE53aThXR3F2Tm4zZFo2ZGZ0ZURNcWRxeENEQmRrdThvTko2MFBIWHY3bm81TlR5SGVxZWtXNUQ4eVRaVXN1TWJ6cGJJX0VjOV8zbVFoRUN3NGtxUjNwVWo4VGYzaw?oc=5"
+   "o": "Bloomberg",
+   "t": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj"
   },
   {
-   "o": "KVUE",
-   "t": "Nike: Fiscal Q2 Earnings Snapshot",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSDlUbVdZOFIyNzU3MVFsN3BhN3lGa00yZWZPbXM0dlhId2UzM0x6em9xenVKQjNtaUQ3ejR3MnRPSUQtWFhzR2FoZHRIeWx3aTlnQjBLU0hMbmtvWUZvUFJfcmYweTJ2Q044TFo1MHVyMnRUeW01Ums4OVpfdTNFd1FpQTVQdC1QekFFRENqZHJzb0ttLU0yVzhGdXktVW1LUG5JWWo1eWVvZVpmTmlQQ0ZvQnBoZFVTT0dvWm4wNUpxV0lRWlhTV253?oc=5"
+   "o": "www.tmgm.com",
+   "t": "Euro advances as ECB raises inflation forecast by more than interest rates",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeXVhSmVYbWJrSzdxaW4zZ1Z2WFptdjhlMkZtdW00bGJka3dDMFdtV2FWT2NLTkg5V29VVU5ROTJJdHctR3dJNld3QnRxYmotb0loM19vTTdacTkwejl2bV9TTG5XalYyUm1oVlgtZU81emJaN2FhcVc2WjJxV2lScnFEQ1dxY0kyS3BvMktPTk1TdVIwMlAzSVZkeFVZd3RkMC05eGxQTzJZWGVBUlFha280dzI0cDQ1enBzaTNBSGNiVDJkbXVCcGNwS1ZTU3FZ?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Nike Q2 2027 Earnings Call Is Live",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNllLZDRBLUR6NE03ZVJtbmhsbDJtaHZocUh6M0pLX3FuY1pIUWZQSGU5U3pxUVp0bVphaWdjOVRBdXprYWltRkU0VF9CTEExWGNiREVSRk9ycEplbEpwM095Y190Z3FnZkNwY0YtM0hGTG50dFYyb0QwVDBGRHR5QTBGOUxaZTZ2aGFBWlM2S2hwSEhsTHhHWHVpcEgwWTlBbUFOY2p3?oc=5"
+   "o": "El Independiente",
+   "t": "La revisión al alza de la inflación marcará el aterrizaje de Hernández de Cos en el BCE",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb3JHWkdMa0YzMmliX2VqelhZR2hHRzF6TDBZdUxVY0dVM2NEd25aZUNYVk1LWlR4WWFoSGZqSmk5Nmw2MlBQU1BxY1VWT2JSbVlPRnlLa3ZVdlY3QkpyeDBRMGJDd2NpTXhDRmJ6a21PdngxNTZ2aC10dzJYdjR2VHRsZ19pT0tnZW5HOEJjeHNuSGpWcjJ30gGcAUFVX3lxTE1UczA5bnUtbW5lTUF0cGJ3TnJBM01xQ1FwcXJ4d0Y1YlZlRjlHeDJtUGNzbTVrZlA4QUZGNlhFV21oTGtsVnVKTF90bUR3Y3UzZFdBb29ya3ZCSi11cnFQcFY1dGtjTGhjZG9ySjJ1UFA5ckJCcHBqY3NYbnpGOFdDUmthR21ha3o0UWdsQjV6eVZBQ25ualBaZEJHbA?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "Nike quedó solo 80 millones por debajo: su problema real es mucho mayor",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR21Qbmxody10LTk1QlNWdXBmM0xOV3FPWnZNQnFXM1ZkNGJ2QWwyWDViako2NjVKekNXN184UFJocEowdy03Q3dGTUh6VVl3SGlxbFcySkZhMHF3REt2TEY2cDF5RXc4ZjVEeUkyOEE3cW1VUjB5NHhvTURJUzVwYjkxR2FReExtZ0xuekl1N3JCcU0zakxxeFpTd3pUWGlWakZsaWlyelIzb0hqQ3RVeVRmTQ?oc=5"
+   "o": "www.tmgm.com",
+   "t": "ECB raises its inflation forecast more than its rates, and Euro gains",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaGdna1pkd2dIZVJ3NnFtNHFuTDNlWkVlWFB0d0pZWlQtbzVaUlMzMFZKVEZILXdCblN5aXpValdweE1WTWJMeVlJWE82VjVvZDM0LXZhVmdwR1djZ2Q1NGdRR3VZNEZ1bExoZHRSbHc4YVFic3RNTlM4aThDX1NZa0QwR2RMb2xNbDVhNTV0RFUzenR5WGFubkdfTjhZTUdNOFdER2hFZmQtZDhTb1pSeXprV3JVdXE3UHFqekw4b2gyNy1YNzRnMUxkRzhWSTg?oc=5"
   },
   {
-   "o": "WWD",
-   "t": "Nike Narrowly Misses Q2 Expectations as Multi-year Turnaround Persists",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMXpjNGduM19LTXFMM1MzWWJVOXRVR3FoMFAxZXpWelpMRVVQcWR5R2F6MHJrYXRXNHkycU9vckNGWTUzUEpOVUVlYTZIWmJMZEFrUE9BWnBpZHR3T2tSeXFHTWw4MmhUeDU0bzczbjJfeDNCNGlEelNDM1VVeTJPc19ETmhraDRCQ2YzbWNFX2FjbjJYcE92dDFZalpfTkt2UUxPb1ZB?oc=5"
+   "o": "www.tmgm.com",
+   "t": "ECB raises its inflation forecast more than its rates, and Euro gains",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU1FtVC1FN21TbEZpb2R5LVBRdEtrbWlCSkdJNDAwYTdrX3VPdmRxd2NEekQ1Qnl2YmxuZUh5djZkMXRGeHR3aFhDb0V5UHRFRnF4VUMzcTgxZ2RPR1ZIczRodXl0dXpjMFh5dmlCUGpqTF9XdUdOVWhDSmJFZjRPLV9VZXlBdnhFVVlTZzZ4VGpId3lBeXJTeXkxQ1B0RFdNTWczUXA0QTZsbDY2SnZDdUVMMEEtZk9iUnlTZ2FUa0YtN2dGVHZOOEhjaGlkZ0Nsb0NJ?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "NIKE, Inc. reports results for the quarter ended November 30 - Earnings Summary",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMVhzdTEtOVlFczJGVUM3REdlel84M2p4Q0ZUUXF4bmlCSmhXWVNuSFVjZm50Q2R0UTAtSzY3Wk9lODNELXcxOUZwNDhKekFvZGR2ODdFWE85dlNkaE13Z25Vd0diRExBZ2I5N2xxcDJlM3hSaVQ3dWZQTVhfWk1xMG5SM0s3YXVtRFdXM3pTQUZlVlQ5QUFEYUtmYnBVUlM5NE5mSks4UVNRaV9TNGp4eF9BcW5TbFpsdE5telhMdmljUWpjNklIbUx4T2JrVGRZWjIzOHJCZnpwOFQ1UWc?oc=5"
+   "o": "FXStreet",
+   "t": "El BCE eleva su previsión de inflación más que sus tasas de interés, y el Euro gana",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakFIOWdZNk9KSHdnazJoVnZsbks1NjNZNGVBcS1ZeVFxWmExNE1QOFFoUzVLb2pPRUgydlhaZUwzZjdPa0prdjNfX2MwZjVnczd6UzB0VFJaajBwUkFyMks4M2FnODV2VjFHZzZ2ZFB4N3B3R3ZocllPWFdoY25UZ0xmQXBWVzFFRDgwcG5CRXNmUGxBQ2NwZkEzd3hZSkU2Z3hJT0ZicVBTeEJBRlY1a2t6REUwdmhDVUVtYktGWQ?oc=5"
   },
   {
-   "o": "OregonLive.com",
-   "t": "Nike reports weak quarterly sales as turnaround push drags on",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcDlMR3h6ZmdPOFFCcHBrZktBRXhuY0txR25GRVJNSGdGWEdYM3pGN3kwYzZkTVhTdVBUb1ZHeGtPZzh0UldEYWU1bFlxcTMzbXRoOW0yTzZaV0wzQzNNYWRjZ1M2Nmp0alJrMmVycEw4eVpyaGp0cW41c05hTlZvY0t6UmlRVlZIQmdoOWZZQk1RQ3NnWVoyUXZNMUx6dWVQZVNyREdCVXHSAbwBQVVfeXFMTUpHMDJNZFVrZ3IwUEtLN3NYVVlEOXlLMkpfVzBBcEdwLWYwelpfNkxoQUtEb2VmRTBtZDZxaHJvTVM3Vmx6WVIyTnc5VmJmcmxJc1MwZzBFSXpQTGdEdVhHS2xpWHVsblpGZ0ZHU3MxVkRKbXV0UjBBLVlvYXlaakdqTHR0RkVvSUFFN0pLWXk2cm5BQ0tJcS1OOE0zaW94SGhIdEFYalNkN3lwYWdVNHVNX1Ewd3laMVhVWjI?oc=5"
+   "o": "FXStreet",
+   "t": "ECB raises its inflation forecast more than its rates, and Euro gains",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdmtYa0QtYWFWZ2M0aUxCOVJ5TmNLY2xxR2tNcXlkbUFwLWcwZ2lnV3laOGl1NmtVUFNYM1kzbEZfN1Y2Q09ISEJJT1haQklIS0tKa3VmV2MyXzkyanVSRlM5LS16QnhPT1FMTDliN2hWR0JfYUNCZkdtLVMwVEVvNHI0V0RJbHFoQnFLaVJpbEx4OUZWOGh4RmkwRkdEUHROZFVRNWpLZ1E3SG5IZTVPVA?oc=5"
   },
   {
-   "o": "Pulzo",
-   "t": "Nike ofrece combo de 3 bóxers infantiles con tecnología Dri-FIT por menos de $ 52.000",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQVRJYTcwdEFDUm9FSkhtMkdaTzFpZko1T0hKeUFNMzlJelhldGR3SDUwbDc1TkxnX1FXcy1TMHdwSkZ1LUlBT1N3eW11ZWZHZmFDclQwWkVjNDVzMmlMU1k1enluUHZHVW1aeEg5MkRGQWVJcUFvRk5KdmNNZVhjZHNMMDkyRW0wUUQ2YUp1T01CZnFNNUpxTUdOcEFveVRGdWlzT1laONIBrAFBVV95cUxPbWdkZ0hnWXB4Z3FVMFhQeGgyU1FYTWV5V1k0M2FsTC1YZ1Q4c0I5dW9iTFVfeTMxeXJCVmRVbE10WTJQZmdBLVJQcnV3cnFMUFMzdXZta3N2S0M3cGlDT19BNUpsazlBRVVUYjB1RTBoakxKYjBBbFFpY2tTajBzOFV3YnFjWndSYV9FSUNrNU5iUmJYVDQ2dEQ4c2NzZl9zbnlrSHdFMnZ3bXZL?oc=5"
+   "o": "BigGo Finance",
+   "t": "US Fed Officials Say AI Data Centers Are Driving Inflation, Fueling Calls for More Tightening Next Year",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zUHFNLWxBdjBhdUI5dHNQcXBSVkd2dTAweldxNzRhWDA5eDJ1UFcwSzVIRVBZbXNUcFV4bXl6Q1F3QWl2NUJrMG1MYkxweE5Lc1FhYUMxUGJRUVdJNXlPS185aV9rRFZzd2NmQ04xTExPbVNCNVE?oc=5"
   }
  ],
  "en_espanol": [
-  "Las acciones de Nike caen tras resultados del Q2 y débil perspectiva para 2027",
-  "Acciones de Nike caen tras resultados del Q2 y débil perspectiva 2027 - Investing.com México",
-  "Nike quedó solo 80 millones por debajo: su problema real es mucho mayor",
-  "Nike ofrece combo de 3 bóxers infantiles con tecnología Dri-FIT por menos de $ 52.000"
+  "La inflación subyacente de Japón se acelera en noviembre y refuerza el alza de tipos del BOJ",
+  "La revisión al alza de la inflación marcará el aterrizaje de Hernández de Cos en el BCE",
+  "El BCE eleva su previsión de inflación más que sus tasas de interés, y el Euro gana"
  ],
  "investing": [
   {
-   "t": "Las acciones de Nike caen tras resultados del Q2 y débil perspectiva para 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVXdjRkUzSlUtUy01LXlmU3RUd2xkRFpMejZnYWYxNzFwQjMteW9tRHRzOU84WWlxeVktRWZRQU1LWnQ0RG10Q3dJUDc4dTgtZUljcHlNcVZFUE9QQzFhbGtLaE40UVYwXzZMb211by1pT19kZkJud3ZBMWY5b09xZldXc0ZIckx5ckpQZWVocDFQeHhZdFlScUc4R0U3Tk5zNkxKaWVyQi1zYlJYZnZEc3BhcjhNTG1hNGQxLUJ1dGRDdEE?oc=5"
+   "t": "La inflación subyacente de Japón se acelera en noviembre y refuerza el alza de tipos del BOJ",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-subyacente-de-japon-se-acelera-en-noviembre-y-refuerza-el-alza-de-tipos-del-boj-3969566"
   }
  ]
 }
