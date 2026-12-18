@@ -1,85 +1,75 @@
 {
- "ts": "2026-12-18T03:04:06+01:00",
+ "ts": "2026-12-18T04:10:06+01:00",
  "fichas": [
-  "alphabet",
-  "reddit"
+  "boj",
+  "bank",
+  "japan",
+  "raises"
  ],
- "medios": 30,
- "normal": 0,
- "red": "investing",
- "titular": "Las acciones de Reddit caen mientras el acuerdo con Google entra en su período final de 120 días",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWNpZF9ETjNHb1Fjek9nN2FrZ0lPcWFYZ3dPMVRwYlhfM1dkdzM5QWFkZmFKdXRJb1ZUSG9SZjBkNkJYaGpDRDJ2dDFNMU9rZXdVNVhDNkROWlAzcmRLYmItRTZPTDVVREl0UEhNeUN1aG9fZ2RLRGkyVUxQWHo2MjFyR29BZG12d1JuQUJjeC1NUTNqMlFZM0w2bkZKWkxOei13MWtfSk5vWjJYMGl4TGZLR3NZdGJ0aFlaRkdKLUJSUmpXYThVVm5ESWNxcTFpa0Q5blN5WXNSOVR2UUJ1VHM1bTZ5NXc?oc=5",
+ "medios": 9,
+ "normal": 1.2,
+ "titular": "Bank of Japan Raises Policy Interest Rate to 1.5%",
+ "medio": "The Japan News",
+ "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KdDVITUFpWGxTcFppNm9uRjBKMHJjT180T21EUWZWelNTY1hHR1hQR243SVFVX0NiR3M2aUVCWVZvWGNrLTRXSnBzMVE0SDVkbmtORFFBNlQxRlJMQU40RllZbGUtbHVvcnhieU9OYTBXSlU?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de Reddit caen mientras el acuerdo con Google entra en su período final de 120 días",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWNpZF9ETjNHb1Fjek9nN2FrZ0lPcWFYZ3dPMVRwYlhfM1dkdzM5QWFkZmFKdXRJb1ZUSG9SZjBkNkJYaGpDRDJ2dDFNMU9rZXdVNVhDNkROWlAzcmRLYmItRTZPTDVVREl0UEhNeUN1aG9fZ2RLRGkyVUxQWHo2MjFyR29BZG12d1JuQUJjeC1NUTNqMlFZM0w2bkZKWkxOei13MWtfSk5vWjJYMGl4TGZLR3NZdGJ0aFlaRkdKLUJSUmpXYThVVm5ESWNxcTFpa0Q5blN5WXNSOVR2UUJ1VHM1bTZ5NXc?oc=5"
+   "o": "londoninsider.co.uk",
+   "t": "Bank Of Japan Poised To Lift Rates To 31-Year High As November Price Data Reinforces Case For Action",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUHNld3RNTHphMHVQYjNVVk5FNDBXTnBnSTk4MHpaTGNzTFBKS0x5WXNyNHhCTFMzU1dIbXRtU3A4UnNpaVZBTTA5RzRPMnBDNTZkOFB1T1NJQlZxZ1ZMcWktdU1wNHpIbmw2RlhVd0VpZkR6WTVvLWMzcjNaR19QcFlCaDRFeDhCT2JxUE1xa0sybzY0ZVYwZ2x3NTdEeWV1M2g5dmNxRTlrT1J1bEtuRUZXVGRpdWtMYU9qS3BrV2podVZaNGNybw?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Reddit shares slip as Google deal enters final 120-day period, renewal unclear",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQm00UTRIUEVtWGVUT0RaSmVYbjBFZXB6WGI5ZWQ2Z1I5T3V0VUFFZnpZblF1cUNBX01jUmJtRkZ2VVQtdEZiY1dZbkpHMXN0dnlqMVNqZEpfbExaN2lFbDNDbkZVUTZCZk9DeUlBTnhwNlg3bWNMejBVRThlQUFiOGJVVi0xelNCdmNpZ1ZaMGpnOUtxNEE5S0ZaRTBXcHI5c2JYNklRLURJTWhDOV9rcjFGTlEtQ0FGUFdSdGRoS3RiTXJxQ1JnYjVEZ1JVQQ?oc=5"
+   "o": "Nikkei Asia",
+   "t": "BOJ raises rates to 1.5%, most hikes in a single year since 1989",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM0kzQWRReVExNEtmV1BMWEVuOWMwX0YtblZoUlUwcG5SRXRuMUY3OUhGY2V6cTVXVS0zdml1WFVLcUFReTdiOG92QTRoQ09KUWJhRVlrSDZOSjhBY3hpZ29MZkRlNG51cWtwQ2ZXcWNwSjhYOGw3U2M0YUdYRWtzNWg4dEZBRGRJMlV3T1BwYlNHb0w0ZHprbXFvOXJZeHo4ZjZqcU9Ca05sVVVE?oc=5"
   },
   {
-   "o": "GlobeNewswire",
-   "t": "ROSEN, A LONGSTANDING FIRM, Encourages Alphabet Inc.",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPYlp2TFJCWm1PYVlFekQ2NXp1UmNXYVNHdGl6Y0ZmRGplSkJRX3dTS1Q2NWpvYWVoT0o3amtYSTI0V3ExMUs3ZzVnY1lkQmVvVEpkekd0NTNfQTRRa3pNby0zNk1wT1hNZklEOHpxY2g3U2RER0JOWGtsUlJOcV9GMlR2c1JIUWx6UXJ2Z3JPUjhvWFg5VjhqclJKdmxCVzNCZkRSVkw3UG1Wd3RXdjg0VDRnM1pBYV9WVGw0WW9oeWNHazFSYlVWcWllXzAwWmVCV25wLXNVMDY5NjN5Zk1hdTdQUFdaazBHbXUwQzk2eHQ2eFZlN214ZDlzVGtMRk9BU0xuSEQxZzVDejF2ZWEzSUdGRzVNNkl3S0hTRHhzcUE3a0JGUmt0Rg?oc=5"
+   "o": "Breakingthenews.net",
+   "t": "Bank of Japan hikes interest rate by 25 basis points",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHVfRDlTb0N4bGxpXy1lcjUxWGpKQU5ZaUF0QjVlWFdqUjdjcmlvMlYwVDBOSEhMbG1YUmMzMWFiOW1YTEQ5cF9PSjA2dGNZOVM0VTZQX3N3dmNFLVBMajNmd19PdWhKNlBSaUlGMFRRalR1ZEZUaGNWT3c3a3pWVTBnYWZwdnRid0tqaV9Rc0paTE8zYTNIOTB4elU0dw?oc=5"
   },
   {
-   "o": "Vietnam.vn",
-   "t": "Google fue multada con la cifra récord de 1.000 millones de dólares por el uso de la inteligencia artificial en las escuelas.",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUkxKMWJTMFFoQTI3aUs3SmlnQkJ4b3VpOXRLUU4wNDdIaXM2Rmc2cUxjbExnMEtaMm8ySS0tR3BHSUhnNVllNjRPOFpTazBrbWRjamhNYV9KRkRLMTFCYTdPaDBoU3lqS0lIRk9ZRVVUaWpzVlBpcUtJWTNNSjg1YkUyWWxUdw?oc=5"
+   "o": "Bloomberg",
+   "t": "Yen Pares Gains After BOJ Raises Rates With Two Dissents",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVExPdTlEU0FvUC1Iby1MMF9zVkk5NjhWMzZXOGdvTVhCV0NRa2tqSXI2R2p6ZS02WkUzVlczUGNlNEVGUlVKWnlqX1B5akt0Qy1lM0syeUwxRG1oNFJoQ1hFRmt5SWQ3VW1zY1dDZGlMaF9ZUnZrSTJUSFJaX0huWUJ5WVpyZWk2Sy10cjJyQ3ZkVkNXWnVQdWVNM0JaREFGQ21JYnBvUzlqSmM?oc=5"
   },
   {
-   "o": "The Fast Mode",
-   "t": "itel Preloads Google Gemini on Affordable Smartphones to Expand Everyday AI Access",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM1pDMTNTbmFvaVZtSjJkTFg1WDhfMmZIellUTGFySmJaSFlPb0NfXzc4YVh3MTExZDJJYlBoT05iYnNZbGpTMlZBcERmcG9LZ0VhOXRHcFVFdzRWUWVkVEpkV2oxTVZrQjZYcjVPRFRvcHJoTWVad0l5RTJJZTdmZC1RT0tmMlFmWHpuNnRWQkhXZnFsTm5UaU1FREt0Ukhjb3kwWklNUnBENjJSdjk1bU1hTy1kYTl4dU03aDJtVEdDc19mTHNVeG5ZYVQ3VDJEU3lJ?oc=5"
+   "o": "Bloomberg",
+   "t": "Yen Pares Gains After BOJ Raises Rates With Two Dissents",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents"
   },
   {
-   "o": "University Herald",
-   "t": "FTC Reaches $1 Billion Settlement With Google Over AI Features Enabled for Children",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNazZyU1JGRjRGdVRGUWZMbjVCaElRZ01vQjZzMkctdkljU3d2dmpieVI3OTJCQzVWQV9zTVp3bF9NaXdjdmY3UDB1eGFQd0I5a2xRVXFTUURCc3hLU05ZRHNrdk01aUR3T3NVYjlwVVlkYmR4b3FOTnFhY2NkekF4dzdfZmpQUWFOaDBNSmtza0FLTzZvQXlTVkJJXzhCT2lrdDVRSFF0QktlSzFrMlkxZnRzUGFvYkJkTXpPWkdiYXhScWkzM1hTWTNMNm1TeDQ?oc=5"
+   "o": "Bloomberg",
+   "t": "BOJ Raises Rates, Capping 2026 With Most Hikes Since 1989",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDd1MEducnAwdXZYVHRYQ2JQUkkwRE1ES1FOQjlMX0l5SlNwRTk1RThuM0NlQVdtSjJQdU5fR3k1YkdhSzNGNlV0OWpSNnBsQ0MwN1dJMmxvU3VxMFdUcjVVTFpSVklJdlRldERkTXoxUHRYRjB3R05QWWxUOW1kbU8zQ00yN3JJa3JFUGgzNXhPcm15MEhPdGJSdmFHZEl1RTF4RFUwNFJFQ0E?oc=5"
   },
   {
-   "o": "ABC10",
-   "t": "Federal judge hears arguments in California case against Meta, Google and TikTok",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcENQYjNZSFhMMDBJR01td19sT2FDcFpyZW1EVnNNNGpGYldyV0NIWU85WTlJekthRW1taVczRk80ZlRVT1dTQ2dmakhINzV3bFNjaEhwcmh0aDB5Z2lYWUxrZTZtWkxuQWs5ZEdPRjdTSVJrN0JZbkFlSzVBM0xnX0JJcU45S1NsTnVXdENCTEJ6b01PbGw1NXVscDRneFl3VF9Pem5MVzZaRnFtN2cyVnBuRzVfYlhkQmZSTndDQTZxSGdqem1EOWY2X1pQaE1QSzNzZEVIUVM5NDZVRmQ0N0xQeHFNWlVleUxFTXpSZmdLOTFT?oc=5"
+   "o": "Financial Times",
+   "t": "Bank of Japan raises rates to 31-year high",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWJnNno3RS1BcDFyT1BGRnByclMtYkpidVF0ODIyU2VtSjBmSV82Y2pORkIzakhJbzRrZWNWRzZDTXBMS095c2xNZ0l3OWs0VTk3YjU1RG1fUUlGYUFsTi02N083R29qX2dJU085azlxUkhhYUE2ckVlSWxvbGZjQ2hVMkU?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Morgan Stanley Breaks Down AI Compute: Anthropic Puts 80% Into Training, Yet Rents Compute From Rival Google",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KVWNDYkRfQ0VYTFlZQjlmSmtwTTM0aWxGYlJSNmc3OHlFMEZReWEtMS1aYjdmRXhiZXhNa0NybGxHcXNicURjWFZBOHNhZDZvSnJvRWI4aUE2N1ZsUk5yallTaEQ0WkJmZm1iZTRIM1duS09rRWc?oc=5"
+   "o": "The Japan News",
+   "t": "Bank of Japan Raises Policy Interest Rate to 1.5%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KdDVITUFpWGxTcFppNm9uRjBKMHJjT180T21EUWZWelNTY1hHR1hQR243SVFVX0NiR3M2aUVCWVZvWGNrLTRXSnBzMVE0SDVkbmtORFFBNlQxRlJMQU40RllZbGUtbHVvcnhieU9OYTBXSlU?oc=5"
   },
   {
-   "o": "KTVN",
-   "t": "Google to let schools turn off search engine AI function",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcEo0WVRaNDZxUElVZTVCN2s2WURHUThSNzQ2ckg2Y3FidjNvdkk3QV8wNVBmUTY5UUctb2tPSHhRTmRvWTBkYXhHczEwY3l4cGVRRC1jRDdNUlhQdFpvd3JuUGJENWtzRjBlV2NWU3VraDhrU1dGRkNXb193WFZHcklxMWFCN3pDZ1dzNVkzdHA1ZERYVTZUaEV4UFlLNnBNY2lSSnY0a3IxcHNsNk9hM3hTUVcyczlnNjRKN2s2ajlDN1ZjNE1IWnVsNGdjbUNvUDJnTGxudw?oc=5"
+   "o": "news.sbs.co.kr",
+   "t": "Bank of Japan Raises Benchmark Interest Rate to 1.5% — Highest in 31 Years",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiZWJFcjRqVFFyenc1YXYwS3pTekk1aXVtUVNzRjA5aHNWZmVDaUVYRXlUcnhzREJrVUQ2VWdIdV9Rb0lSdzRjQWhDZTZZd3F1Y3NoYzBPWkFpbUZoZXAyY3dqb0lMRTVQcGphc2pn?oc=5"
   },
   {
-   "o": "Investing.com Canada",
-   "t": "Form 4 Alphabet Inc Class A: Kavitark Ram Shriram (Director) For: 14 December",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS25pc2FQUDhFejVFa2Vvdzk0Y3o1Y3RMZnlObm1sSmw3N3VoamNwc3ZEazBHeFdDOFdhU1JLN1M3c2Y4MzFLMXpVdmRUS2ZNc1ZEWlZ6anZGbXRxdXhJZk5rTVZ4YWh2bDBzLWRYb2tRTTlFXzJyVlEtckpjM3c2YUdhN1JtbUVHMjVDM1VoMjlDTVVleVpnUXRKRG9jazN6NkhUbkxRb2VtTllaRDBEb3lhS2FJOGtESFVsV0RueW1XemVnOWIxQk5CX2RVNkk?oc=5"
+   "o": "FXStreet",
+   "t": "El Euro mantiene las pérdidas mientras el Yen japonés sigue fortalecido por la subida de tasas del BoJ",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRDU1ekxQU29sRGVhSlFyaHJaU203QW1OTGlqQzkyQ19FM0ZYMGU3OC0zYVhCV3g5Qi1jSHNudzJVd3VvdjJzdURuTDBpTEpwdzZGUGUxZGtYZmN1V3NwZl9GWTE1MFd2cGF0cTB1Vzhab3k2SWtXamlfd2xYYVBVajA4cmlRQ1RWdlYySjRmaXhtVmNnX3RHSUhCX2c0UFhIazRCaGhpRkVEZHpkcUxFZlpDLWFjQVVhVnRLVkxqX2I3TmxvLVpDUGlSNnN3ZmphYURPQjFSY1N2dzRuSTVobkZ1OA?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Google Reverses Decision to Retire Gmail's \"Send As\" Feature After User Feedback",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUTnBFUlRMeXJKQWtJYTBKWnl4ekJ1NEJEeW9lN2ZwbWJZUmNjRkh0Xzk3c05la2p1WWJzcVNPNFd3VzB6Ul9VSnI4NkROZ3hsVmd1VVRzYnRQLUhldnE2NHpneVA2bHlzQmFCalVlbmE5SXR1SWc?oc=5"
-  },
-  {
-   "o": "PC Guide",
-   "t": "Limited time Google Pixel Buds Pro 2 deal drops price to just $167.99 in unmissable Christmas offer",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORmw0R1p5bEhRSHR2TW11QWpKaFRoT3FMeTVjTG5pVTdSUWFQakMwaEUtTFFRbFlBRmYySWphaWl6X0tqXzcwVzRXQV9iV3R0UjBPM3lqOVpTcmFQYWFQOFpUeFBncWhpajZKV09XWjBpc2oxWGp6RmwwLXpYQmEtcm92ejlwMUNPZUtvWnhTZzJ4UGczUlZTeWstVGJIUlIyR2lxaG80c1gtLVlfS3BkZXdxOUxJOVBwbEhDelp3TVZpX1ZvS0hWSA?oc=5"
+   "o": "Securities.io",
+   "t": "Bank of Japan Raises Policy Rate to Around 1.5% and Signals More Hikes",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOGZScUYwR3RfakFXaXAxcHZmVkdnZC1LRzRoUlJvT1ZId2RoaDJKdFdVUXI4WXhGUktNR2dzUkZXaURXR01FeTF3OXVPWDh2VkxEeUQtSzRDQ1BVTlRoZmMxTkctRmxCcEdyQnNCaW1UOXpTOTFvWmszZkFBc1A1bWwxSkpGd1BJOHlsMThreVE1RGhwUmZMVzJ2ajY?oc=5"
   }
  ],
  "en_espanol": [
-  "Las acciones de Reddit caen mientras el acuerdo con Google entra en su período final de 120 días",
-  "Google fue multada con la cifra récord de 1.000 millones de dólares por el uso de la inteligencia artificial en las escuelas."
+  "El Euro mantiene las pérdidas mientras el Yen japonés sigue fortalecido por la subida de tasas del BoJ"
  ],
- "investing": [
-  {
-   "t": "Las acciones de Reddit caen mientras el acuerdo con Google entra en su período final de 120 días",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZWNpZF9ETjNHb1Fjek9nN2FrZ0lPcWFYZ3dPMVRwYlhfM1dkdzM5QWFkZmFKdXRJb1ZUSG9SZjBkNkJYaGpDRDJ2dDFNMU9rZXdVNVhDNkROWlAzcmRLYmItRTZPTDVVREl0UEhNeUN1aG9fZ2RLRGkyVUxQWHo2MjFyR29BZG12d1JuQUJjeC1NUTNqMlFZM0w2bkZKWkxOei13MWtfSk5vWjJYMGl4TGZLR3NZdGJ0aFlaRkdKLUJSUmpXYThVVm5ESWNxcTFpa0Q5blN5WXNSOVR2UUJ1VHM1bTZ5NXc?oc=5"
-  }
- ]
+ "investing": []
 }
