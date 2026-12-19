@@ -1,58 +1,55 @@
 {
- "ts": "2026-12-19T08:59:52+01:00",
+ "ts": "2026-12-19T17:15:27+01:00",
  "fichas": [
-  "oro"
+  "bitcoin"
  ],
  "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "El oro cae cerca de un 2% semanal por el repunte del dólar",
+ "titular": "Bitcoin sube más del 4% y va camino de su mejor día en más de una semana",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/commodities-news/el-oro-mantiene-ganancias-mientras-el-dolar-frena-su-rally-y-las-tecnologicas-reavivan-el-interes-por-el-riesgo-3969591",
+ "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-plano-por-debajo-de-los-45000-dolares-antes-de-reuniones-de-bancos-centrales-3968285",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "El oro cae cerca de un 2% semanal por el repunte del dólar",
-   "link": "https://es.investing.com/news/commodities-news/el-oro-mantiene-ganancias-mientras-el-dolar-frena-su-rally-y-las-tecnologicas-reavivan-el-interes-por-el-riesgo-3969591"
+   "t": "Bitcoin sube más del 4% y va camino de su mejor día en más de una semana",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-plano-por-debajo-de-los-45000-dolares-antes-de-reuniones-de-bancos-centrales-3968285"
   },
   {
-   "o": "Livemint",
-   "t": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish?",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNR1VfczNXWHFtVllSRnlaR3Z6RF81Rk53XzdWdVE0MVd2M3ZndUhiTk5MRWlMdWNNanlkTmRRclNqT3pQb05fcGhCTzhaT0lsZEdLenNZLVloeHg4SWEtVjQ1YzFlY1FGaGx0WnNtdUphdmIyOTU5T2tJQlRqcVBnZ01QRkZGZmZucEV1dUFoVXNuSE96S2s1RDVIX2pfVEZlaGNwcGJ6em5ueGdDWWFPVXVhYU0xRmFlcXJqMF9OeE1FQ2stU2t6OFFWRWxpSzFRWVVUdmNUV2NodlZFNGRmZGFUV1d3TmhfTmlmTVlEZktKN3N2T3pWdjh1NGxaTDFhek84WE5tMzNoUGhWQU9iZU5R0gGXAkFVX3lxTE9KNURzYks5Y1VFRE0ydEtYb3RjTi1Pcm1CWFRDUXloSUc2NzBqTm5PeUI1NjRvTVNIdGNzS1dxWHNFaWdWRzVOR0RiSHpCM2pmQnVqSmhaamJKOFpxNm9PcUtfSU9KOHNYaVN3OGZKbzNBYW5RNmduYnJOQUZ6TVJPVGx3Z1ZjNUd0S3oxeFZvS21iNEhodmNQSWM5SVlub0FIbGlBU2xSZlV6WXNOZkNoVGxfbVFwVzhfdDEwNmpndDRsbmNpTnlVdXhUQTlhdVdKd2JKRjA2MUFuOXpRd2I4MFZ5SThDZE9veFV6X2dONmxpSmJsQlVvTWlERV9ZX0hoZkhLWFI5a2UzSkxmTmVkZ2Vac2R4dw?oc=5"
+   "o": "DiarioBitcoin",
+   "t": "Las posiciones cortas en el ETF de Bitcoin de BlackRock alcanzan un récord de 51 millones de acciones",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRzdTYV9vN1c1VGktYmk0OHZSOEZnbTUxeUg2OVFSY1prV2hxN3VsR0ZHVlp1NFJRbzUyYTJjaDFTcUdlRHQzbTRRV29ZVEZDVWFXbzRSQWJUdnljSFYzR0Z0R2xuTk55Y2g0WG9Md2M2RXNUeFB0SjFMcjJucUdGQk0wWl9HRm40UVZxRzBTQS1mdk1VNWFXaFdLR1k2UlJmT1VfT1Rma0NoM29tTDZ3RTM1ZjFVM2dzRk9Rak5Nb0ZUWXZ4N05FYW5zdHNwUHdoVXBqTDhydV8?oc=5"
   },
   {
-   "o": "Kotak Neo",
-   "t": "Gold Rate Today in Delhi, 19 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tdVRSUW1ETVdwUmFXdEtjN29rY2JDUG53RmRWbGhJY2swLXpUYUVnZlpINFFKMWhjMlE2cWtxcm9KMDVGRGxtVDF4NFNuQUlUNDBrZWdXZ09NUEp4SGNUZDB6QTdCTnFVU3lLaTN3?oc=5"
+   "o": "FourWeekMBA",
+   "t": "OpenAI’s GPT-6.3 Astra Now Answers 8 of 52 Crypto Questions",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMHZUSjNOeDc4UHRrb3pfMkZmU2pWYUhkSXNvOXNyZ2RJdW93WXQyUW5zckwwb0p3Rll2VXVrUFhla09tbWNseEhfMWNoWFN2bzVocWxjb0lIYnUtN1pjbHpwaG1uZ3lQZFBBTk1LMjNYTEVJOGJGR3hxZXFDeDhaV3V1cHpjZ25QMGFMR2lVQQ?oc=5"
   },
   {
-   "o": "Forex.com",
-   "t": "Gold outlook: resilient dollar caps XAU/USD upside as Fed hikes loom",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2xzMlBLSXEzNTMzZ3JtcjhPcWlnMmhsLU9kSDhvdUdENFllSS16dmxSN1I0ZGRhQXpjYXhjdXlSUlNGOWFWVGN3bVZJUDdQSDVDcGtMbTJJdzRpQWZwRTk2WUpKMmxZeUg3UVltQnZkRVN1emlBUnNfY0ZHbmZMUHQ4WGlJWlJaNnJnRXZrTUJ0WExNc3lvd05Scy1wb095d1laZzN3M2FLZUYtUFhFQVhRa1M?oc=5"
+   "o": "Bloomberg",
+   "t": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics"
   },
   {
-   "o": "Forex.com",
-   "t": "Gold forecast ahead of FOMC as year-end seasonality kicks in",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLS1odWxYUEZKRjQ4R1ByUUhiaV84a21sb1RuY3FLWF9xaW5JYnZPeFZFN1kySHNmNlR5M3VpY0F2Rk5WZGFhVlh0M29vMWRUTTgwMC03cjNSbW1Mc2ZId2pMSHAxR2p0X3BEWkp1bUhXcnkwY1BRbzhmNUdkR2RLZndxejZQX0lZSGJNWk9oeDRzNHYxM3o0QTQwaFBOQW9xS2ZoZUFhOA?oc=5"
+   "o": "Expansión",
+   "t": "El precio del Bitcoin hoy, 18 de diciembre: el Bitcoin no logra mantener los 45.000 dólares",
+   "link": "https://www.expansion.com/mercados/bitcoin/2026/12/18/precio-bitcoin-hoy-18-diciembre-bitcoin-logra-mantener-45-000-dolares.html"
   },
   {
-   "o": "inkl",
-   "t": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1V3czRHQWRzLVRuZGlxLVhfMlU3YjlBM1YybHZHaHNXUWV0Zl9HWXA1NnFXWFlwVkZORjN3RGtqdFhUeTVER1hmUUQ4ZjNuLWw3XzljTGlnUE15dThmNlpyc0hsNTQxR1I3dzNVa2g3UEJLQjI4cXA2dG92QVphZGNubzM5VnZTRXBfQUpzNGQzc0lyWU80UmZFSUVkZ1B6S1llYQ?oc=5"
-  },
-  {
-   "o": "MarketBeat",
-   "t": "Alamos Gold (NYSE:AGI) Raised to Hold at Wall Street Zen",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTE8tSFdtZzJRN1h0cHRCQ180SHp1UjBod2ExNmNVZmc1Zk5qS3FpdGEzQzV6bnNDX3Q2aUM5UEh3Zm8zQ3E3ZXZLcHM3MERjOVFnM25XdXFSWmtJd3I0R1dvWGhLRDBzOFJ6OElSMzh6cVV0MTAwRGdJQ0s3U05XR1ZkWnRKUXBYNGZLM19UWVk0TFV5RWVNbkMtSGlhUkVFNXVDTnV3SUR0R1FrWkZ5MXliUkxJdHM?oc=5"
+   "o": "24/7 Wall St.",
+   "t": "Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling?",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMEh2M3FHUlJqWUtseTllY09SVkxlSDNKa0RQY2xCalZoV2U2NkpNaEhPendQbmdtaEljQnlGYXNrcFdtWkxqdTZYVm1CdElnd0FtbVRoUDRrdDJCdzlIOHpUckx5U0tBNzV1Vzk2MHNQMU9JY1plMFlVYzJEcnZad2M5bThZd01iODJiemMwMXRSdFdoVFowSUZDUmh4Q1NCUlQwVnJJSXB1MmpUd3g1ZS0zTFZaZUNvUXpZWThha0EzLVdfbW5ZWTAzRG1Kb1BZSE1Cekd1RW9DRWhiQllQVGpmbw?oc=5"
   }
  ],
  "en_espanol": [
-  "El oro cae cerca de un 2% semanal por el repunte del dólar"
+  "Bitcoin sube más del 4% y va camino de su mejor día en más de una semana",
+  "Las posiciones cortas en el ETF de Bitcoin de BlackRock alcanzan un récord de 51 millones de acciones",
+  "El precio del Bitcoin hoy, 18 de diciembre: el Bitcoin no logra mantener los 45.000 dólares"
  ],
  "investing": [
   {
-   "t": "El oro cae cerca de un 2% semanal por el repunte del dólar",
-   "link": "https://es.investing.com/news/commodities-news/el-oro-mantiene-ganancias-mientras-el-dolar-frena-su-rally-y-las-tecnologicas-reavivan-el-interes-por-el-riesgo-3969591"
+   "t": "Bitcoin sube más del 4% y va camino de su mejor día en más de una semana",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-plano-por-debajo-de-los-45000-dolares-antes-de-reuniones-de-bancos-centrales-3968285"
   }
  ]
 }
