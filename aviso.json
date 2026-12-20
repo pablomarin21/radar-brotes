@@ -1,55 +1,87 @@
 {
- "ts": "2026-12-19T17:15:27+01:00",
+ "ts": "2026-12-20T10:07:13+01:00",
  "fichas": [
-  "bitcoin"
+  "anthropic",
+  "microsoft",
+  "ia"
  ],
- "medios": 6,
+ "medios": 19,
  "normal": 0,
  "red": "investing",
- "titular": "Bitcoin sube más del 4% y va camino de su mejor día en más de una semana",
+ "titular": "5 grandes movimientos de analistas en IA: Anthropic como favorita, Microsoft como oportunidad de compra",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-plano-por-debajo-de-los-45000-dolares-antes-de-reuniones-de-bancos-centrales-3968285",
+ "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd3E3TnNMZ1VBTHdxWGdHN1NjeUdMSmJhaXc0dDJ6TjVDZC1kTUpMcFFXaVhEWFNqdkEzUE0zQmpQSnhqZEQzZS1TOHV1OVVaTVVQNHE0a29WOHlmeXlnMlZEWlVzbHNpbk4yTEUyMjZzdUhwX1VnLVNWWmhxQU96ODJaMUNOUVFkQ1ZFbG9YUkNFdlViMlJFeGlHbThHMXR3VDlXOVowdlVUZFZUOGlNUFlBUTltTE1HTmV4UmVPV2t1MndqSGtZQVdkRmJTbjRyTUZoaTdfN1IxdXVBZG05aDFYVU5ia2dTZl81eEZR?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Bitcoin sube más del 4% y va camino de su mejor día en más de una semana",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-plano-por-debajo-de-los-45000-dolares-antes-de-reuniones-de-bancos-centrales-3968285"
+   "t": "5 grandes movimientos de analistas en IA: Anthropic como favorita, Microsoft como oportunidad de compra",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd3E3TnNMZ1VBTHdxWGdHN1NjeUdMSmJhaXc0dDJ6TjVDZC1kTUpMcFFXaVhEWFNqdkEzUE0zQmpQSnhqZEQzZS1TOHV1OVVaTVVQNHE0a29WOHlmeXlnMlZEWlVzbHNpbk4yTEUyMjZzdUhwX1VnLVNWWmhxQU96ODJaMUNOUVFkQ1ZFbG9YUkNFdlViMlJFeGlHbThHMXR3VDlXOVowdlVUZFZUOGlNUFlBUTltTE1HTmV4UmVPV2t1MndqSGtZQVdkRmJTbjRyTUZoaTdfN1IxdXVBZG05aDFYVU5ia2dTZl81eEZR?oc=5"
   },
   {
-   "o": "DiarioBitcoin",
-   "t": "Las posiciones cortas en el ETF de Bitcoin de BlackRock alcanzan un récord de 51 millones de acciones",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRzdTYV9vN1c1VGktYmk0OHZSOEZnbTUxeUg2OVFSY1prV2hxN3VsR0ZHVlp1NFJRbzUyYTJjaDFTcUdlRHQzbTRRV29ZVEZDVWFXbzRSQWJUdnljSFYzR0Z0R2xuTk55Y2g0WG9Md2M2RXNUeFB0SjFMcjJucUdGQk0wWl9HRm40UVZxRzBTQS1mdk1VNWFXaFdLR1k2UlJmT1VfT1Rma0NoM29tTDZ3RTM1ZjFVM2dzRk9Rak5Nb0ZUWXZ4N05FYW5zdHNwUHdoVXBqTDhydV8?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "5 grandes movimientos de analistas en IA: Anthropic es top pick - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUktYcmozclVvWFpwNk5UcG95QXVqeHNPNG5wQzZ2ZHFVVWtiVUFxeWZOOXotSUJ3VEV0TzJMN2lDOGtQYUN3OERXYkdhc2RNT0VmS2VBQmE2REM5QjJXSUZqZTVNWVNSZUVDQjhKLUtzZWRZSExHaVBOeWFZMk91MTBybUJ2VHhrUXl4QWJENEd5MEJjUUJMNjV5S0RXb0JpZFd3RUYtT3REekFZaThvWklSZVppT0JsX0E?oc=5"
   },
   {
-   "o": "FourWeekMBA",
-   "t": "OpenAI’s GPT-6.3 Astra Now Answers 8 of 52 Crypto Questions",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMHZUSjNOeDc4UHRrb3pfMkZmU2pWYUhkSXNvOXNyZ2RJdW93WXQyUW5zckwwb0p3Rll2VXVrUFhla09tbWNseEhfMWNoWFN2bzVocWxjb0lIYnUtN1pjbHpwaG1uZ3lQZFBBTk1LMjNYTEVJOGJGR3hxZXFDeDhaV3V1cHpjZ25QMGFMR2lVQQ?oc=5"
+   "o": "Pasquale Pillitteri",
+   "t": "Anthropic's Agents Forum arrives in New York on February 9",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1d1MXBSYm1sZWZQS09qenRqNWtTNGlTX29lYktmNzIxaW1Xa0tNYURfUVgxS01MUHJUcG8zdkNyajB4UlljY0otVENVUkthbjFIT3RlNU9WTGFMMV9EOW15ZFI3N1A1NFRHYkN4a1YwazBxMlI2aUVrWTVfY1hPY0E1eDNUMVI3QlNjTW5JajFzOXpRd3B2OEJ1Qm9BanZtNk9jNQ?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics"
+   "o": "www.tokenpost.com",
+   "t": "U.S. PCE Report and Anthropic’s Nasdaq 100 Entry Lead Holiday Week",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91NXMySDNuRTZ6SWc3akk4UzBzVmljSU9kaVVpOGYzWmRSdmVpUHVRQWRpeTl3aU1YUFhNSkRnaEQ3ZDlVSzI1cDlsbXdWbmpCRUpqZ25EMlFtQQ?oc=5"
   },
   {
-   "o": "Expansión",
-   "t": "El precio del Bitcoin hoy, 18 de diciembre: el Bitcoin no logra mantener los 45.000 dólares",
-   "link": "https://www.expansion.com/mercados/bitcoin/2026/12/18/precio-bitcoin-hoy-18-diciembre-bitcoin-logra-mantener-45-000-dolares.html"
+   "o": "Investing.com UK",
+   "t": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR29Kc0ZDOG02RFFPSGUySjNPcFp3aFN4b0JSTThlbkJUcm12Wl9Ibng4bVNZeWEzaWdYNEJRdmZuMEVSeGEySzQ2WklsWlRiQjlObnFPa3VxOTd2c3NCODlPbWpXZlNBUmhnQXhmUWVvbE1CajBhUlI0LVZhTG5lZE42X1pGNE1LV3YxWkpkMTNJWEJSUENTYzhVbDBaU3FtQVpwYlY5bklPSHkzRG1IZXNFdWdmOXo1X1RnVUtWeHBmTzFUMl9sLW5Saw?oc=5"
   },
   {
-   "o": "24/7 Wall St.",
-   "t": "Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling?",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMEh2M3FHUlJqWUtseTllY09SVkxlSDNKa0RQY2xCalZoV2U2NkpNaEhPendQbmdtaEljQnlGYXNrcFdtWkxqdTZYVm1CdElnd0FtbVRoUDRrdDJCdzlIOHpUckx5U0tBNzV1Vzk2MHNQMU9JY1plMFlVYzJEcnZad2M5bThZd01iODJiemMwMXRSdFdoVFowSUZDUmh4Q1NCUlQwVnJJSXB1MmpUd3g1ZS0zTFZaZUNvUXpZWThha0EzLVdfbW5ZWTAzRG1Kb1BZSE1Cekd1RW9DRWhiQllQVGpmbw?oc=5"
+   "o": "NewsBytes",
+   "t": "Anthropic's Claude Opus limits spark backlash from AI critics",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0VyYVQxR1k1bHc4MVJaUVpLUTJOc0NkLXVjX05XTGU0VEZvdl9TRmZKSFFXU2otcE90OTZyNG9XWkIyOFR6U09YLUxDeHUzTVdvTC05QzA4V0N1NmpBMURtX2NFV3hCbDNiNDFIYzhCU1NiTzNvR3JjQVFPZF9PbUpSclkySWgzWS04NGNEOGNiejJhcmYtbFZmV19fTnRDWEZVeGdqTy1oM1E?oc=5"
+  },
+  {
+   "o": "India Today",
+   "t": "Critics compare Anthropic AI curbs to India's caste system, AI godfather says time to declaude",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWG04VDl2eGtiUGF2Yzl4eUwzczNnRVFVdkk4UzBILVY1RFBWLWV5U0JXWUZnM2o0Q3o1X2k1ZDdBaWFvSkNUVnRWRmNsNEVHNU5iTHhpRWN3NFItdl9rVEhpYVZ6eVNaaGVFdGZBQkpKY3ZrcFdUWXd2Z195NjNxb0x1T25hTmppQmRCekV4TTlxV1h0Njhvb1NzeHdFRWZQY0V3RkF1b0tJcDJBWXpzVTc5U3FROG5MNkJiS1VjOWYzNFFIU1doQ1BpLVNnNXlSSndFLWlnbWxUNW92RFdwZ2xLTjdockR0c2xFeUE0T3pKTE95cEHSAfYBQVVfeXFMUFhtOFQ5dnhrYlBhdmM5eHlMM3MzZ0VRVXZJOFMwSC1WNURQVi1leVNCV1lGZzNqNEN6NV9pNWQ3QWlhb0pDVFZ0VkZjbDRFRzVOYkx4aUVjdzRSLXZfa1RIaWFWenlTWmhlRXRmQUJKSmN2a3BXVFl3dmdfeTYzcW9MdU9uYU5qaUJkQnpFeE05cVdYdDY4b29Tc3h3RUVmUGNFd0ZBdW9LSXAyQVl6c1U3OVNxUThuTDZCYktVYzlmMzRRSFNXaENQaS1TZzV5Ukp3RS1pZ21sVDVvdkRXcGdsS043aHJEdHNsRXlBNE96SkxPeXBB?oc=5"
+  },
+  {
+   "o": "India Today",
+   "t": "Critics compare Anthropic AI curbs to India's caste system, AI godfather says time to declaude",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQT1M4Mjk1RzJvaEVxZzJYV0dYTWJZWUgtZUJveFlkS2xoNUdPbThTa0NqUlZOdTVaS3FOaWs0YWdTWEJLbDdQUVB2WWNLb0swbzhtQ2tsc0d4bVRidUNSVUpIWWNSbVoyMi1OVEV6dVNxLXRFY0pTaTgxSTdPbFRIV1JhNlJtVW1PYnRQWldfRmJDQlF5SFd5clhsd0NHczRKMjR0eTN6eWR1UnFVbUxqM0Y4U3VLXy02b3B1X1NJX3hxVmxZbmhTUHIxbXQ0VWduTnhaQV9faHR5ekNzVVhBNXc2NVRPZUZnQ1Rva0R1cEvSAfYBQVVfeXFMUFhtOFQ5dnhrYlBhdmM5eHlMM3MzZ0VRVXZJOFMwSC1WNURQVi1leVNCV1lGZzNqNEN6NV9pNWQ3QWlhb0pDVFZ0VkZjbDRFRzVOYkx4aUVjdzRSLXZfa1RIaWFWenlTWmhlRXRmQUJKSmN2a3BXVFl3dmdfeTYzcW9MdU9uYU5qaUJkQnpFeE05cVdYdDY4b29Tc3h3RUVmUGNFd0ZBdW9LSXAyQVl6c1U3OVNxUThuTDZCYktVYzlmMzRRSFNXaENQaS1TZzV5Ukp3RS1pZ21sVDVvdkRXcGdsS043aHJEdHNsRXlBNE96SkxPeXBB?oc=5"
+  },
+  {
+   "o": "The Indian Express",
+   "t": "What is Rattle, Anthropic’s new programming language to verify AI-written code?",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1ptZzBKb2VWNGFaTjhfSlViek5FTkdVZTdTZVM1ZTV3alkxWllkNkRjTVJDZnNIa0QweTZZVEpBM2dhRkZhS0V3ZEJmek5MTHRjMHRUMEY4TDlCSEoydEExajl5cDd2WmJXUHdOdTk0TUVEVVp5ekpPN2dpM3dlYkl1T21KOGFzVHpRbHBHWHFiNlprUXZWekR2eVVLY2N5OExDSzdSck41VHhaQmV2ZUdQTU5WZVBFNGp2b1NCQjFfVGM30gHLAUFVX3lxTE9Mb01rRURrWHI5bWtsZjItcEVwWmR6MDQyR29IcHN0NnFwV0gtaTFiNVU1V0xhNnVjMVBjdXI1ZGt2WTZVTzNuUEpHVHpjMnJRdUhObTEzNUliZ1JGekJCcy1GNndEU21OT0dlR0pXRHlPSGFRTElwTGpVQngtcF9BejI0STVlWUYtNHJhRXc5WkFWbUZvUTRsOG1vSTRwZUIzOUJDaVdBcTcyQmxLWmdxd0xOUVhIUW5BcGNYZDFOWlVaWG5GTFoxc2RF?oc=5"
+  },
+  {
+   "o": "Incrypted",
+   "t": "Anthropic limitará las capacidades de desarrollo de IA de Claude debido al riesgo de perder el control humano",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM0steGZXV1p2NlRXM05IZlhhMEJJa2g1NjhJNVNuak1xVzlVREJkWVZoaU5yR0NKcXJ5Qkk2dFhWc3JwaDlMemwzMzh6YmJ0ckh0VmJ4UVFvbEdQcGoxYmJmd294MmkwMHZFNlhFbGdrQk92UVpoMTd2TERRd1NnU3pxNi16R3ZyNzQ2N01kWlhMZDFHaTh2X1NsWG8wYzBFNHo5ZUZITjZkbkpJYWV4cUI2aHNkeUVMS1Y3X1UxVjgwQmV6bVhULWtuV2E4TDhK?oc=5"
+  },
+  {
+   "o": "Buttondown",
+   "t": "Anthropic will not help anyone train a frontier model",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ3J2MlIxeUo2MjBLX3pIbmE3aHh6SkZUVDRoSnBGaV83bGZrclhfeGx1TE1DLXdURFdOblZlbjdXOUp2aWlBRjhJa0pXc1h2N2ZRbTkyRVo1QXR5VldrLVpzTHN0RlZ1OE1QeW5GdGwtemxDQTQwd05ZeW9wM0g2N3doYXJmcHlvNWh1VUVLTWIzeXVWZXVtanNJaw?oc=5"
+  },
+  {
+   "o": "OfficeChai",
+   "t": "Anthropic Has Spent A Billion Dollars Planting People In Congress And Senate To Push Their Agenda: Vinod Khosla",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWlBQVlZFNTljRWpPQjRqLUJvYm41X1BDOEx4Rk5IcTY2Z2FHNXZJUENvaTExMFdZRlFEbjNrMmg1UzRqVGZtZURBQ1J1amV6ZDd0TVRHSGNXSEFtX2N3QjVCcm5nSjBPN19SZlZyODhQTTNTYkV4eGlxdWxSSW5RdnEwM2lUQVZoNjZqc2JjbHo4dnlFemU5TW9wVUhRODczTFIzbGJhSGFudTRTSU1GdmlGS1hBQkc5SUNBRC1TZ3g0cFNwTjNTc3ZadnJWWUx4djZJ?oc=5"
   }
  ],
  "en_espanol": [
-  "Bitcoin sube más del 4% y va camino de su mejor día en más de una semana",
-  "Las posiciones cortas en el ETF de Bitcoin de BlackRock alcanzan un récord de 51 millones de acciones",
-  "El precio del Bitcoin hoy, 18 de diciembre: el Bitcoin no logra mantener los 45.000 dólares"
+  "5 grandes movimientos de analistas en IA: Anthropic como favorita, Microsoft como oportunidad de compra",
+  "5 grandes movimientos de analistas en IA: Anthropic es top pick - Investing.com México",
+  "Anthropic limitará las capacidades de desarrollo de IA de Claude debido al riesgo de perder el control humano"
  ],
  "investing": [
   {
-   "t": "Bitcoin sube más del 4% y va camino de su mejor día en más de una semana",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-plano-por-debajo-de-los-45000-dolares-antes-de-reuniones-de-bancos-centrales-3968285"
+   "t": "5 grandes movimientos de analistas en IA: Anthropic como favorita, Microsoft como oportunidad de compra",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd3E3TnNMZ1VBTHdxWGdHN1NjeUdMSmJhaXc0dDJ6TjVDZC1kTUpMcFFXaVhEWFNqdkEzUE0zQmpQSnhqZEQzZS1TOHV1OVVaTVVQNHE0a29WOHlmeXlnMlZEWlVzbHNpbk4yTEUyMjZzdUhwX1VnLVNWWmhxQU96ODJaMUNOUVFkQ1ZFbG9YUkNFdlViMlJFeGlHbThHMXR3VDlXOVowdlVUZFZUOGlNUFlBUTltTE1HTmV4UmVPV2t1MndqSGtZQVdkRmJTbjRyTUZoaTdfN1IxdXVBZG05aDFYVU5ia2dTZl81eEZR?oc=5"
   }
  ]
 }
