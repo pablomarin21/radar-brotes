@@ -1,86 +1,86 @@
 {
- "ts": "2026-12-20T16:39:10+01:00",
+ "ts": "2026-12-20T23:41:56+01:00",
  "fichas": [
-  "nvidia",
-  "gpu",
-  "blackwell"
+  "inflacion",
+  "mann",
+  "boe"
  ],
- "medios": 35,
+ "medios": 11,
  "normal": 0,
  "red": "investing",
- "titular": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+ "titular": "Mann (BoE) defiende subidas de tipos tempranas para combatir la inflación",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRU9VeklRcEtSWEVRWGozaFJmTHBZa2htUWg4dzh0UnNnRkgyRmRYNWhFTGdiNGJ1QnNNOTcwWTRSbC0xeXJaS1c3RVd3RjNHUTdjY2QwSTNueVFlN3E2VmJjaXNlVFVGcm93UHp2eEdEVXhGWFRTY0h0QmZPOXV0ZWVnWG5Jdk5ZTjdrSG5fNFlRYi1ZemhjZ3RpUjhWQ0VRSjlyRVNrWV84d3RoUTlYOXZBWFpuNjRvWlNZLTl4anBKSk1MakE0?oc=5",
+ "link": "https://es.investing.com/news/economic-indicators/mann-boe-defiende-subidas-de-tipos-tempranas-para-combatir-la-inflacion-93CH-3969862",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRU9VeklRcEtSWEVRWGozaFJmTHBZa2htUWg4dzh0UnNnRkgyRmRYNWhFTGdiNGJ1QnNNOTcwWTRSbC0xeXJaS1c3RVd3RjNHUTdjY2QwSTNueVFlN3E2VmJjaXNlVFVGcm93UHp2eEdEVXhGWFRTY0h0QmZPOXV0ZWVnWG5Jdk5ZTjdrSG5fNFlRYi1ZemhjZ3RpUjhWQ0VRSjlyRVNrWV84d3RoUTlYOXZBWFpuNjRvWlNZLTl4anBKSk1MakE0?oc=5"
+   "t": "Mann (BoE) defiende subidas de tipos tempranas para combatir la inflación",
+   "link": "https://es.investing.com/news/economic-indicators/mann-boe-defiende-subidas-de-tipos-tempranas-para-combatir-la-inflacion-93CH-3969862"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Tasas de GPU Blackwell de Nvidia podrían caer 48% y seguir rentables - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSGFiR1pWNnl2V0ZlajJ5MDRhMkJwOVN4S0ZkU1FNNVpQM2tyYnpUMFVoeVU3WE5XY0l4aXlzeEtKeWZmTm5UblBRWkhMejVmOWxWN1VhWXJjYjQ0Tlc1VjBQNEVvSGxYcmVscTBPT0ZSLW9wSFpUdUpQcHdmMFphNWk2aUtGcXNJVVNFcm1DeFFvNkFYa2RkSUlXTDAxSWlpYm9XbTNBRWRzdXlFNDdESm9TX21ZT09JdGZaeVBn?oc=5"
+   "o": "KuCoin",
+   "t": "Singapore Inflation Outlook and Bank Shares Under Pressure",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMDhiUDM4Mm1UMmdMN2lTZ252NUZka0NaU3h0c1BwVElKdFJfUkRHSlc2OWpjLVdPdU5DeEVQRDZqalJxNjBlTlRxWUhrTEE2SVY1WEgzaWNyeXBJYlFFWEdneHpiWUxwaEE4VlRjcHB0LWZNNzJQS3pacWJMYzRkcEh2bDRsQThfRGhBOWh5RFVVckNyTE9v?oc=5"
   },
   {
-   "o": "VideoCardz.com",
-   "t": "Someone figured out how to run DLSS 5 in a web browser, earns endorsement from NVIDIA’s DLSS research director",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX21nNHV1eFVhLVp4bURWc0RPNVI1NGN2NHZWc0dLV1NPVmdHSlBuTkN0eGcya0tBZmJDWWRNVm5ocTVtdmZlOHdQcjMzczhheU9uV1RZLUR1Tmk0dmViNGE3cUVzQ09UaDNlVjBRMHJRSXA4T2NqaHZnTmxVTjdxMHhnZU0zR0JzcVB4UW5vdkhxbVhvTVBTWWxBNVVkV1h6MFZDRVJDdVp5M3lmRTN5ZlVrZG5kYlk4bmYwN0lremV2dUk2ZnpuLUt4R1R3d1Vkc3c?oc=5"
+   "o": "MarketWatch",
+   "t": "The economy is beset by high inflation and an AI backlash. Will 2027 be better?",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4773e98e-1ec6-4a28-a948-25dda568cfa9&mod=mw_rss_bulletins"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Nvidia Blackwell GPU rates could fall another 48%, still stay profitable: analyst",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNXzZSUHVOOGJkNEU2RUtPRm1SZjJmMzFFVHJ2U01QRXpIQ29ocHBfeUg4endJOWUzY3poUTlKTGNBMXo2bWxlaC1VUld0bkZUUXNQakFqYURmX013SE43NWsxYXJEWC1sYVJQVkZ4eHVIYXJWaEhTakJSZlNnZVFNcDBSbzlvTTR3Rnk1bmtSMFhIVnVqcmxZZXg1Q0I3Ykw4YVR0M3p3RU1qTzd0WXcxVDJsbUJOU1VYZkJCQU92UVNJWE9OMElwU0V6TGU?oc=5"
+   "o": "Business Recorder",
+   "t": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVVlSUTNrWW03M05pWTRHMUhhV3hkN3VlNnlkdm5MVzVTMG82NTNSY28wdXIyR3kzSmZsS1VKQXFwbUdsLVkwdVI5VFY1NF94UlpoQjdJdThjZTliS19QTlN6eUpLU3NCQmRqUWNpX2l3VGZwb2FLU3JFV2wxWnBDNlF5ZktnODdpWVJzemlTRTZtaGJqUUxaODFRQnZrOXctVkFRejFHVnphT3pveFVBOXFLcW5JdWVPeENDTUN3ME5tWGtjZWZGTXdjaXN4VFJaUHVKQjVZakhyVHFN0gFWQVVfeXFMTXl1VFVDaTBpMVNiZFN1MERRaUU0TDJBejJxQjliajBWblp1b3RuQlNERHBUVDF1V0lPRTBveElBc1hsVXJGcFZXeU5YdTh5ZW02X0xZMFE?oc=5"
   },
   {
-   "o": "The Independent",
-   "t": "Pete Davidson takes aim at Trump and Nvidia CEO Jensen Huang on SNL return",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODlTREltWm85MHFnYmxtbHR4WHc3a1JIelIwc1FxVXpnRWhKM1BHcjdMTzRPNWJjX2Vsb2tzR2tleEg0RlpjZl9UVlNtYmppSGRONzJBQnFwOXlYUzBNS0JqM1lXYmVJTVNmVEJaNFk5X05UV0hOUkV3YzVxbTVkUFRQbEFKbUo4TUNRSkl4R3daX0hHYzZVaEFpY0ctWERXR21Cb2FrZWk?oc=5"
+   "o": "investingLive",
+   "t": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ1hIWnpvcUl1dDZzTEI1SThKc0owWF80aWtDcXBhcUJ4TmVfdlBSaWx2QUZoQkF0TTVnd2wxRUs1WWp4bXJ2OWtvQUs1N3FaLUFNbUVaWjNHQ1ktZWFvMzJoTGRrTk1aaWhfWGVnZXMyZ0JyeWxpMktPQnc3RVBsWUtqOFhTNEI2NUIzcC1WcXRGWHZfX2h6dzZPWnNjcEhIcDBMQ2xWbkFQNXdZUllUcTdKWmxxZDRXX1E?oc=5"
   },
   {
-   "o": "NBC TV",
-   "t": "Pete Davidson Played a Clueless Howard Lutnick in SNL's December 19 NVIDIA Cold Open",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSk1ZaEZ6U0hYTFFzZWl2M2dFcjlMbnNfblAyN1V0OGJITmg2M3BlOFNTQU1mdG8xbDlwYnJzNDBsOXRrSFZWQlQ0NWd6a242TUxXcHNuTkR4c0JmUjRfU04xdFZVVG9Nbmx3eHpQNmtxZm9Lb3o3cEdLajVsUnJhNGJkTVpidnN4RDdGSWhLaEVoamI3YUJqXw?oc=5"
+   "o": "investingLive",
+   "t": "Previsión del PCE de EE.UU.: ¿inflación subyacente cerca de un pico o aún en ascenso, mientras se pone a prueba la senda de subidas de la Fed?",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUnNUc3AtbEhhVC05aGg4ZW5jS1dQVE5wT2xtUE1IWFMxNGhIb3FENnpFVkp5ZlRSUWY1dDZaZXNFQnctNVVCNFhEdkdYMkxySmxySW15Mk45QUlyUFdBTmtFRkQ4aC1EOHdDaFNuU3ZPMHlzalRtU25BaU5KOVJYWXVKWUFIWjNqQ3BqVW1MSkt2N3NTbHFMZEV5bFRIZ214SHFXV0dybjMtdkRHX1Y1Y1NHM190VERDT0dmdUpaSlJ6dUtJN3VHalVQQllkYW0wc0VKeGNMaTlMU0tOUlFXMHBUNEZmWHJqS01rWEg0NU1zOUVSclBKQjY1QUlGWGNGNmVLUUlB?oc=5"
   },
   {
-   "o": "Forbes",
-   "t": "Nvidia Opens The Door For Democrats On Foreign Policy",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEJPN2lBZ045WkxGVnRtTEpnS0E5MU9YMXRGNkE0bnNkWEd4WkFsMGxDalJNNGNNOFFGZE5jTTZqdjNOc0d4YjNCLVdLazBWQzRxS3dTc1JYbUo1Z2M3T2JKR0Zjc1RrcFJRR2Zic19nZlQxeVN0ZHlaMEZvb2VGZDBIV2xJaUtzXzc1TmZrd3pyLV9wX3dQcGtvN3JfQWxic2ROREtKRW0?oc=5"
+   "o": "Ticker News",
+   "t": "Wall Street watches for U.S. inflation data",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QbWphUUhzYngydzlBUFc0VVRZcUNiVnlFMkFoWlUzMkoydEJLWWZuSl9HczgtUXdZd2tLcDJkel9OQUpwLTZhX1hyYXVXRVY3TS12WDBHT1VFYVpGUi1RQnRRUUVhaVZWYWhsYU96NU8tZVlKR1FR?oc=5"
   },
   {
-   "o": "Fox News",
-   "t": "Kennedy blasts Lutnick over Nvidia chip access in China: 'Stupid on stilts'",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hcExWU3BWUktSaGtqeEVENTBxdVY3cDFMbUJTTkpOM0lrQmlVZHZLaUJ4ajkzYXQ3MFZ6dTYyajhPRlZXcmxGM3RMVVpPeFJSZTJCNG1B?oc=5"
+   "o": "The Straits Times",
+   "t": "Singapore inflation outlook in focus, banks under pressure",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTUVyWDJuMElWbmEzX1pUQ0poRFh5bmxSZ1p1eWJQSXlVX1hOSGZqbzNSaWFnb3g3RkgwaXMxWTc5UnV1T05UdTNjaVhMT2p6LWpuZXZOaEtJYnNYSHZpd242Q0F0aGFDRjl4dmdGakVBaDFBZWpFNUZWWFZ3RlRuTkljVlVrR1VHbEZoQmdsZTJVeWo5ZTlOWHlwODR6ZDZqbUloSG9wQUU0Sm9kQ19ad1FYU3JHYkVLV3hibF9tMkJqUQ?oc=5"
   },
   {
-   "o": "Globes - Israel Business News",
-   "t": "Nvidia teams with Sheba on Sderot AI health project - Globes",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWpSLUdwUEoxOHBhZ3liRjczSE9ZeDNHdGNPS2hVeW1TUURFV1h0RHN5eTJyanVOeDAwaDMydF9iTWpxdEJUVUVWNE9MZU9sOFFBWUhLOXBYNXdXbnFRVl9KMGUyc19NajRmaGk2R1pFWWppMmJPSWJtMTlzX0JHZk5lNE5DOVdoR1FHeURRYm5BejVjTndsOW1hYl9sQQ?oc=5"
+   "o": "The Straits Times",
+   "t": "Singapore inflation outlook in focus, banks under pressure",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTWtlU1cyRUYwdzJWeFpQR25oYVo4ejV6SVBEeVctb3ZmcHZyM3RHUG1FUUtNS3hlbXp0SXZDTG9nVGRLUHRGbGpwcnJVSWhKUUFaNmwyNkpPLW10WnpHbWJsNzJOclhUOXlDR1BYOUJEak1ucXozdTE3QVlQWFNlS0lfUENESTRXUUVJUk9fMENaVUdwMGRuYlNnX1VxM2R2SF9ILXo0U3V6OTNQcnpnUU5lNA?oc=5"
   },
   {
-   "o": "TV Insider",
-   "t": "'SNL' Cold Open: Pete Davidson Returns as Clueless Trump Cabinet Member at Nvidia Hearing",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjdCSzVxZ1hjYVItZlRjcWVySnRKMm8zUml3OUpJU2loa1VCT0hKa0RvbnRsYWhUQ2FxSlVnSGNubXdiNDNvTjd6VmdkZU83MG5JQkU2cmhnVWZEaWFOR1hRVk13cE9aVFVYNmpQZ2pPbkZIV1R3Sk1MOHdPNkVGd2pCbkhBRzBGVm9ySlpoaGxPWVVXT190NEJ5S01Mb256UmhqQk1DVG84VDNaYW9VTXM0VVFNa043YlcxQ1ZHUjcyNVI3dXA5d2Nn?oc=5"
+   "o": "Europa Press",
+   "t": "Subida de sueldo en Mercadona en 2027: un 6,5% adicional al IPC y una paga extra",
+   "link": "https://www.europapress.es/economia/noticia-mercadona-destinara-1300-millones-elevar-poder-adquisitivo-plantilla-2027-20261218103143.html"
   },
   {
-   "o": "TIKR.com",
-   "t": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia?",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVVpadGJobTI5U1NKb01XTkFBUFhaVHpqVk9wUDlwTXZqUXpMZENUR1otSy05Z190MXlrTGdMRTN3YVFpemVweXp4d3VwcE9mTFpjR3Atb0tpb29WbERMVHJhQWxMRDlZSUd3SGpOcEdfU0pkX004VTg5OTY1WXBLb2FzSElsSjFLX1JqMmo5bk5GYWFlVEJXa1pxS0g1cWh1Yi11U1NIVVUyMTVYNE1KNGFOemczNEZSMGM4SDZMZVNjQW1RTkluNHcxRFVvNE9xQ1h2bXNTVzNnLVVPS3dNWVB5YkdHaDdBbnZzVmFhUlFWQXo5ZjhIVjZQUTlPU09fS084cQ?oc=5"
+   "o": "FXLeaders",
+   "t": "South African Rand: USD/ZAR Tests R18 Resistance Ahead of Key US GDP and PCE Inflation Data",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT19sMWdsMzQwODRkLTN4NTBiQXVtOTZGSVl2MG1ZTHljajdETUFBaS03RVhTQzZRUzNOUFJ5ZkNfQy1BV1dHcTV6WG9aLVEyWXpZS3RmZkwyRkx0YWl2b1NRNXY3Smt2YmVSNUU1dF9hQjJ5ZUl0T1I0NmFPa1dqTDg4Uk1GR0VETkZsTk13Um1BckM0UVNfOFU0bmdxbmlPNzRZU3FObWRLUFNWNEV5MjJJMXZYTFhreDRvQzBUQldySlZCWDFCVlRqTWk2UQ?oc=5"
   },
   {
-   "o": "Facebook",
-   "t": "Saturday Night Live returned to a Senate Banking Committee hearing for its cold open, this time featuring Pete Davidson as  Secretary of Commerce Howard Lutnick as he tried to shift blame for the Nvidia scandal. \n\nRead more below.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWl9UUUl1RGdnS3U0OUhZQk9rdkhZSElJTk5PdW0yN2djalljaGJPSDdBV3k3aGZJZ2tQTHk4YXlkZGV5WDJKRUN6SW1TXzJpNUFJVzJPTVNCb2dmeS13cnQtT3FQQ3pYMXJ1aXFXTU9ueDUweDlYeXNhTjlXQmVka3dIbE91V21ua0VwajFDUmNRSmR6UWg3SzdHdy1hblNnMS0ySkhGUG13Q2VnS2dwN1dob2xfSWhEdVQ2S1kxSFhMNlY4cGFrN1BUXzdfZlIzUmpycmt3?oc=5"
+   "o": "Daily Kos",
+   "t": "The Climate Crisis Causes Inflation",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0NzNU1FNm5Xd2w3SGgwZjktVW92Mmhva2R5TVdWd1A4ZG1SNzVlT1JJS2x3YmdKVlFQQjFadnptTDhSa01iNUZTSkg3WXlBTXVaZVhpT3hSR2tnQlU4MWdZVS1wYXQ0RDAzN05zNE0telo3M3lQMEViR2s0RWFwaHZPN2YzSHVYeDhRX1pHMGJ5XzZjTlVDakFpeGFnQkh5Y1E?oc=5"
   }
  ],
  "en_espanol": [
-  "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
-  "Tasas de GPU Blackwell de Nvidia podrían caer 48% y seguir rentables - Investing.com México"
+  "Mann (BoE) defiende subidas de tipos tempranas para combatir la inflación",
+  "Previsión del PCE de EE.UU.: ¿inflación subyacente cerca de un pico o aún en ascenso, mientras se pone a prueba la senda de subidas de la Fed?"
  ],
  "investing": [
   {
-   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRU9VeklRcEtSWEVRWGozaFJmTHBZa2htUWg4dzh0UnNnRkgyRmRYNWhFTGdiNGJ1QnNNOTcwWTRSbC0xeXJaS1c3RVd3RjNHUTdjY2QwSTNueVFlN3E2VmJjaXNlVFVGcm93UHp2eEdEVXhGWFRTY0h0QmZPOXV0ZWVnWG5Jdk5ZTjdrSG5fNFlRYi1ZemhjZ3RpUjhWQ0VRSjlyRVNrWV84d3RoUTlYOXZBWFpuNjRvWlNZLTl4anBKSk1MakE0?oc=5"
+   "t": "Mann (BoE) defiende subidas de tipos tempranas para combatir la inflación",
+   "link": "https://es.investing.com/news/economic-indicators/mann-boe-defiende-subidas-de-tipos-tempranas-para-combatir-la-inflacion-93CH-3969862"
   }
  ]
 }
