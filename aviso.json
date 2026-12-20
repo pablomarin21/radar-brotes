@@ -1,78 +1,86 @@
 {
- "ts": "2026-12-20T11:46:13+01:00",
+ "ts": "2026-12-20T16:39:10+01:00",
  "fichas": [
-  "fed",
-  "rates",
-  "trump",
-  "kevin"
+  "nvidia",
+  "gpu",
+  "blackwell"
  ],
- "medios": 12,
- "normal": 3.3,
- "titular": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
- "medio": "The Motley Fool",
- "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObmMwUUpkblBDdGl4UUFPV2dTNzdqeWppYjVSdEp1VXNIZ2xEMXZ6WGVPYVVzalN2N2NLMDZZaDBQeExpN2hoczdrSkxaRi1mLTV2Z3BtM1JRN195ZURCX2I1OS1yT1ppWGFFcElrTVVqb1dTWmRPNk04X0NMWlBYUHAwc1JWd1VZSFdMRWstLUVrTnVCY3ZDVDdodHI4S28xUWpkSkNVOTYzVk5zaFltUU9TckJENjJxYzJvanp1OEUzWE1Ud3pScVdpaVQxVEVZZno1ejR0ZlVHckw2TDlUVVFGVmROaDdUeFpaMU51bmVOQ2dabTUybFNn?oc=5",
+ "medios": 35,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRU9VeklRcEtSWEVRWGozaFJmTHBZa2htUWg4dzh0UnNnRkgyRmRYNWhFTGdiNGJ1QnNNOTcwWTRSbC0xeXJaS1c3RVd3RjNHUTdjY2QwSTNueVFlN3E2VmJjaXNlVFVGcm93UHp2eEdEVXhGWFRTY0h0QmZPOXV0ZWVnWG5Jdk5ZTjdrSG5fNFlRYi1ZemhjZ3RpUjhWQ0VRSjlyRVNrWV84d3RoUTlYOXZBWFpuNjRvWlNZLTl4anBKSk1MakE0?oc=5",
  "titulares": [
   {
-   "o": "Tenby Observer",
-   "t": "Pembrokeshire kids thrive with Fit and Fed programme",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMFFuSUtkLWJ1eHpSaUlVMWFzZ1JfRkVFUFVXOEozTkNXcU9fdzJPRGhMczBXRmFKQWJZaS1pNHNHbWRQR0ZPb1o1eFkzRm83VWVMcmJ0cnpNMXZKRllmeGFlTGltUmRSYktGREFKQVBJMGpQU2x0NnlzMUpZUGs1eFdCdGdNcmdqNkt5MUY0cjV2WmJtU3FzSFVpbw?oc=5"
+   "o": "Investing.com España",
+   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRU9VeklRcEtSWEVRWGozaFJmTHBZa2htUWg4dzh0UnNnRkgyRmRYNWhFTGdiNGJ1QnNNOTcwWTRSbC0xeXJaS1c3RVd3RjNHUTdjY2QwSTNueVFlN3E2VmJjaXNlVFVGcm93UHp2eEdEVXhGWFRTY0h0QmZPOXV0ZWVnWG5Jdk5ZTjdrSG5fNFlRYi1ZemhjZ3RpUjhWQ0VRSjlyRVNrWV84d3RoUTlYOXZBWFpuNjRvWlNZLTl4anBKSk1MakE0?oc=5"
   },
   {
-   "o": "Aktualita.co",
-   "t": "30-Year Fixed Mortgage Rates Fall to 7.15% Despite Fed Rate Hike",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwdzdvdlZ4cmJKU0JvQlZZXzVGXzgwbHAwSmtqZFhPRXA2MXdPODdkQ3dfTUpLV21RUzNCeEpNVTBOZHJFNmNWMmFiSHlTUXA5RHFFRkpvRGNaMmNyX0JiWTVEQXdyanpEallvVTVJV3lHa1BIREIzdTZfaw?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Tasas de GPU Blackwell de Nvidia podrían caer 48% y seguir rentables - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSGFiR1pWNnl2V0ZlajJ5MDRhMkJwOVN4S0ZkU1FNNVpQM2tyYnpUMFVoeVU3WE5XY0l4aXlzeEtKeWZmTm5UblBRWkhMejVmOWxWN1VhWXJjYjQ0Tlc1VjBQNEVvSGxYcmVscTBPT0ZSLW9wSFpUdUpQcHdmMFphNWk2aUtGcXNJVVNFcm1DeFFvNkFYa2RkSUlXTDAxSWlpYm9XbTNBRWRzdXlFNDdESm9TX21ZT09JdGZaeVBn?oc=5"
   },
   {
-   "o": "The Business Standard",
-   "t": "How US Fed rate hike may narrow Bangladesh's economic policy room",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0RRdVVJaDR1WGxXNGowMnRhM0tkaTVIV1JFVFNTeDVtdmswdkVMeFZQdXNvUjNwVnhYR3pHTUFibWZxTnVzRGRlMERYUm1ZZ0gyR28wVnF0bEtYa1loRy1lejByVTE5MmhYcHRhanVMZGZIS19neVNReWxabEU3eUkwWXVsSG9DTTZpWGdXa09BQm1LR0l5MWVHc2REdDBraG1tSmVR?oc=5"
+   "o": "VideoCardz.com",
+   "t": "Someone figured out how to run DLSS 5 in a web browser, earns endorsement from NVIDIA’s DLSS research director",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQX21nNHV1eFVhLVp4bURWc0RPNVI1NGN2NHZWc0dLV1NPVmdHSlBuTkN0eGcya0tBZmJDWWRNVm5ocTVtdmZlOHdQcjMzczhheU9uV1RZLUR1Tmk0dmViNGE3cUVzQ09UaDNlVjBRMHJRSXA4T2NqaHZnTmxVTjdxMHhnZU0zR0JzcVB4UW5vdkhxbVhvTVBTWWxBNVVkV1h6MFZDRVJDdVp5M3lmRTN5ZlVrZG5kYlk4bmYwN0lremV2dUk2ZnpuLUt4R1R3d1Vkc3c?oc=5"
   },
   {
-   "o": "Digg",
-   "t": "Social posts tout a packed week of Fed liquidity, BOJ, US inflation, and jobless claims data",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZNVNtYzM2N1puV2Z3TzFLbFdGNlpTVVREMXBTVzJSTmRHY2VGRTdRZjhfTmc5bGFySVJubmlkTFpyVkQ2SkIwMlVPWTBrMmJUTEE?oc=5"
+   "o": "Investing.com UK",
+   "t": "Nvidia Blackwell GPU rates could fall another 48%, still stay profitable: analyst",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNXzZSUHVOOGJkNEU2RUtPRm1SZjJmMzFFVHJ2U01QRXpIQ29ocHBfeUg4endJOWUzY3poUTlKTGNBMXo2bWxlaC1VUld0bkZUUXNQakFqYURmX013SE43NWsxYXJEWC1sYVJQVkZ4eHVIYXJWaEhTakJSZlNnZVFNcDBSbzlvTTR3Rnk1bmtSMFhIVnVqcmxZZXg1Q0I3Ykw4YVR0M3p3RU1qTzd0WXcxVDJsbUJOU1VYZkJCQU92UVNJWE9OMElwU0V6TGU?oc=5"
   },
   {
-   "o": "The Motley Fool",
-   "t": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObmMwUUpkblBDdGl4UUFPV2dTNzdqeWppYjVSdEp1VXNIZ2xEMXZ6WGVPYVVzalN2N2NLMDZZaDBQeExpN2hoczdrSkxaRi1mLTV2Z3BtM1JRN195ZURCX2I1OS1yT1ppWGFFcElrTVVqb1dTWmRPNk04X0NMWlBYUHAwc1JWd1VZSFdMRWstLUVrTnVCY3ZDVDdodHI4S28xUWpkSkNVOTYzVk5zaFltUU9TckJENjJxYzJvanp1OEUzWE1Ud3pScVdpaVQxVEVZZno1ejR0ZlVHckw2TDlUVVFGVmROaDdUeFpaMU51bmVOQ2dabTUybFNn?oc=5"
+   "o": "The Independent",
+   "t": "Pete Davidson takes aim at Trump and Nvidia CEO Jensen Huang on SNL return",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODlTREltWm85MHFnYmxtbHR4WHc3a1JIelIwc1FxVXpnRWhKM1BHcjdMTzRPNWJjX2Vsb2tzR2tleEg0RlpjZl9UVlNtYmppSGRONzJBQnFwOXlYUzBNS0JqM1lXYmVJTVNmVEJaNFk5X05UV0hOUkV3YzVxbTVkUFRQbEFKbUo4TUNRSkl4R3daX0hHYzZVaEFpY0ctWERXR21Cb2FrZWk?oc=5"
   },
   {
-   "o": "BeritaJejaring.co.id",
-   "t": "Warsh Raises Fed Rates Despite Trump's Push for Cuts",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OWFlwQlRBdVAxWkp5T2Y0ODB1YW1wRzE4UlBTWFdBcVBpVHVrdThKOXFIVW84OVd1R29ub2JGVTlQbTM1aUlGNzhjSGRDVFdGRTJ1bTB1aXc2TDJRbnlDLWhRMUc0RU9OS2c?oc=5"
+   "o": "NBC TV",
+   "t": "Pete Davidson Played a Clueless Howard Lutnick in SNL's December 19 NVIDIA Cold Open",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSk1ZaEZ6U0hYTFFzZWl2M2dFcjlMbnNfblAyN1V0OGJITmg2M3BlOFNTQU1mdG8xbDlwYnJzNDBsOXRrSFZWQlQ0NWd6a242TUxXcHNuTkR4c0JmUjRfU04xdFZVVG9Nbmx3eHpQNmtxZm9Lb3o3cEdLajVsUnJhNGJkTVpidnN4RDdGSWhLaEVoamI3YUJqXw?oc=5"
   },
   {
-   "o": "Financial Times",
-   "t": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZktWbTdQM1ZJaWlwOHZpU3dXWjlnOGMtc1VHRWtzbG5lXzRXUU1NcVhURzlxeEowRTFIWm1tY1d0SGdKSm9JVDIxWHZBdC1XbU1HRmNpb2x3Ungwb3B6MHdFUWc4ejFRdXVYaHZrRTliTTQ2ODFTQjdHY1M2cFNDd3U2N2E?oc=5"
+   "o": "Forbes",
+   "t": "Nvidia Opens The Door For Democrats On Foreign Policy",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEJPN2lBZ045WkxGVnRtTEpnS0E5MU9YMXRGNkE0bnNkWEd4WkFsMGxDalJNNGNNOFFGZE5jTTZqdjNOc0d4YjNCLVdLazBWQzRxS3dTc1JYbUo1Z2M3T2JKR0Zjc1RrcFJRR2Zic19nZlQxeVN0ZHlaMEZvb2VGZDBIV2xJaUtzXzc1TmZrd3pyLV9wX3dQcGtvN3JfQWxic2ROREtKRW0?oc=5"
   },
   {
-   "o": "Demokratis.co.id",
-   "t": "Warsh Prioritizes Price Stability Over Wall Street Interests",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvV1lqNU95azhYOFl1LXlMNURoTUc3QmQwUVhqTVZySlIwN2NkZkd5aUFDbVp4OTRia25sYjBqeFU1N2VfNXJkZ3Q4dUNIMEF3QVpjZExsSnlQMkhHRGlURmV1OGllNVlreEZkaHBR?oc=5"
+   "o": "Fox News",
+   "t": "Kennedy blasts Lutnick over Nvidia chip access in China: 'Stupid on stilts'",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hcExWU3BWUktSaGtqeEVENTBxdVY3cDFMbUJTTkpOM0lrQmlVZHZLaUJ4ajkzYXQ3MFZ6dTYyajhPRlZXcmxGM3RMVVpPeFJSZTJCNG1B?oc=5"
   },
   {
-   "o": "AOL.com",
-   "t": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc3RFTmhvaVNNVmdSRk9xTXVFVzBXN3lkQVZXY2k1a0VIYngyaThxRzNRdHlqb3lYNF9SX3BZZGkxd3ZqT0o1UXNZdmlQcGktZDR4YXJGSG9mMGFQc3BuVGJYR1Ffek9kQ3hDMENNdk5WUUt0cUFaZktrUHhZTVB4VDVpTVk?oc=5"
+   "o": "Globes - Israel Business News",
+   "t": "Nvidia teams with Sheba on Sderot AI health project - Globes",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWpSLUdwUEoxOHBhZ3liRjczSE9ZeDNHdGNPS2hVeW1TUURFV1h0RHN5eTJyanVOeDAwaDMydF9iTWpxdEJUVUVWNE9MZU9sOFFBWUhLOXBYNXdXbnFRVl9KMGUyc19NajRmaGk2R1pFWWppMmJPSWJtMTlzX0JHZk5lNE5DOVdoR1FHeURRYm5BejVjTndsOW1hYl9sQQ?oc=5"
   },
   {
-   "o": "The Globe and Mail",
-   "t": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNT0dlUmJaWGN3NDVxVGxoOWR2VFFNZnB5LVBiT2RmSXR3OXlDb0lRVHlJVTdFMFVWclh6elZUZUVRc3BRQjJWSUJIYUxIcTJ5a1ZtQjNReWs3Q0l6TENmRHBMS1NLOFFmeVZZVmpfNm5DVUVBUk4zOWlaZ2pkUXdQdVljR0xySDRod2hwRTFVV3RfU2EtRDdkQTdqcDZxejdEVlgyQ1lVYnVGQlU4bVhWaDlHMTdDOGRJaEwxUXZBM2EyU3hqMEQ4UmNieVUtN1IxZ2FyZTRvVzNGTFBONFV4TXgzZ1NaTGRDeEhjZTZRZEpsVFhOWU10ek5zallzUlNFRlZkYXJFTG85TnBBa2pucVNmdWdqVGhvbXBZRUZOWkQxVXNDR0s4UDRma0dKR2dYdGFDVQ?oc=5"
+   "o": "TV Insider",
+   "t": "'SNL' Cold Open: Pete Davidson Returns as Clueless Trump Cabinet Member at Nvidia Hearing",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjdCSzVxZ1hjYVItZlRjcWVySnRKMm8zUml3OUpJU2loa1VCT0hKa0RvbnRsYWhUQ2FxSlVnSGNubXdiNDNvTjd6VmdkZU83MG5JQkU2cmhnVWZEaWFOR1hRVk13cE9aVFVYNmpQZ2pPbkZIV1R3Sk1MOHdPNkVGd2pCbkhBRzBGVm9ySlpoaGxPWVVXT190NEJ5S01Mb256UmhqQk1DVG84VDNaYW9VTXM0VVFNa043YlcxQ1ZHUjcyNVI3dXA5d2Nn?oc=5"
   },
   {
-   "o": "bsinews.id",
-   "t": "Warsh Raises Fed Rates Despite Trumps Demand for Cuts",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jaUt1ZzltSklyMTMtRjFPNnRSLWxuUTUtMGV0VWJvdzVHUFREYXgtSGZsN2hKbklST2RXekdjWDNYUy00MTBVOUw4Zy1QODZmX0dBUUxTYnZfall2LUp6ZUt3?oc=5"
+   "o": "TIKR.com",
+   "t": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia?",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVVpadGJobTI5U1NKb01XTkFBUFhaVHpqVk9wUDlwTXZqUXpMZENUR1otSy05Z190MXlrTGdMRTN3YVFpemVweXp4d3VwcE9mTFpjR3Atb0tpb29WbERMVHJhQWxMRDlZSUd3SGpOcEdfU0pkX004VTg5OTY1WXBLb2FzSElsSjFLX1JqMmo5bk5GYWFlVEJXa1pxS0g1cWh1Yi11U1NIVVUyMTVYNE1KNGFOemczNEZSMGM4SDZMZVNjQW1RTkluNHcxRFVvNE9xQ1h2bXNTVzNnLVVPS3dNWVB5YkdHaDdBbnZzVmFhUlFWQXo5ZjhIVjZQUTlPU09fS084cQ?oc=5"
   },
   {
-   "o": "Washington Examiner",
-   "t": "Trump-Warsh relationship faces 2027 tests",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmRmMGkwRGlDQlNqY2w1SjVqS29JbThiYk40RE1RakFHRS0wZjNxTWJvcTd2eXJNSEEtdWdQbE5nR3J0ckRWNldIcWQ2b05MZ242RDNNZ1VieXdQN2FzUUtvNnd4Nmp1Vm4wV1h0bU1PMDZUR0hyV0kzbkVPN3hvUmo1RUhMSXV0M0NWdGFFdDY?oc=5"
+   "o": "Facebook",
+   "t": "Saturday Night Live returned to a Senate Banking Committee hearing for its cold open, this time featuring Pete Davidson as  Secretary of Commerce Howard Lutnick as he tried to shift blame for the Nvidia scandal. \n\nRead more below.",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWl9UUUl1RGdnS3U0OUhZQk9rdkhZSElJTk5PdW0yN2djalljaGJPSDdBV3k3aGZJZ2tQTHk4YXlkZGV5WDJKRUN6SW1TXzJpNUFJVzJPTVNCb2dmeS13cnQtT3FQQ3pYMXJ1aXFXTU9ueDUweDlYeXNhTjlXQmVka3dIbE91V21ua0VwajFDUmNRSmR6UWg3SzdHdy1hblNnMS0ySkhGUG13Q2VnS2dwN1dob2xfSWhEdVQ2S1kxSFhMNlY4cGFrN1BUXzdfZlIzUmpycmt3?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+  "Tasas de GPU Blackwell de Nvidia podrían caer 48% y seguir rentables - Investing.com México"
+ ],
+ "investing": [
+  {
+   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRU9VeklRcEtSWEVRWGozaFJmTHBZa2htUWg4dzh0UnNnRkgyRmRYNWhFTGdiNGJ1QnNNOTcwWTRSbC0xeXJaS1c3RVd3RjNHUTdjY2QwSTNueVFlN3E2VmJjaXNlVFVGcm93UHp2eEdEVXhGWFRTY0h0QmZPOXV0ZWVnWG5Jdk5ZTjdrSG5fNFlRYi1ZemhjZ3RpUjhWQ0VRSjlyRVNrWV84d3RoUTlYOXZBWFpuNjRvWlNZLTl4anBKSk1MakE0?oc=5"
+  }
+ ]
 }
