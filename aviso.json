@@ -1,83 +1,87 @@
 {
- "ts": "2026-12-21T08:20:23+01:00",
+ "ts": "2026-12-21T10:26:23+01:00",
  "fichas": [
-  "cetelem",
-  "caixabank",
-  "portugal",
-  "paribas"
+  "inflacion",
+  "sri",
+  "lanka"
  ],
  "medios": 12,
- "normal": 0.5,
- "titular": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
- "medio": "Cinco Días",
- "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1J6TzE2OFpYWkNNcWhzUVVaazl2d0tMVXpXTW9TQTBrQnVaY0RLczc3eXJGTHJ4d0hJN0Z5SnBIX1U2YmtqYWNZbG14elhzdXdsOTRCR3NkSi1oNjR5UUEyVHdZVWk2ckFZUDlRaXVtRHRxMEh1Vlp6NzRielB5NVFrb19yTVBlSUpjWFdveFRWcERsRU5mVzduMWQ5X1podlQ1ZTh6OTIzd0ZPVThmal9UNDRxSmR6eXdrUlc2NFVnQkxTSFNV0gHbAUFVX3lxTE5SaFllbFA5RENPRGVjZWItUERnTUJKMzUxV21iVU40UURpQ3pCVXRCeEhXSm9KRHRqNXFnUGJnVUlzaXNORTNTRVJYQy10Y2dIVGJyOUNzWXVtZnFXbnNNdG5aZ3k1M2txd0VvZC0ySFdWa1U5Wi1aMjU1U1Vfd2xUMUhxc05EeDdCOWVaWF9lbUNUWklkSDVGWHRFRGtPc282NTlkY0pHZi1IcGU0cm1MVmZoQ3VKUkwtYjBSRlhycWlaMmg4VWw3bzVtbldVZUFfTjNxaGNQbVJBUQ?oc=5",
+ "normal": 0,
+ "red": "investing",
+ "titular": "La inflación en Sri Lanka sube al 9,8% en noviembre",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-sri-lanka-sube-al-98-en-noviembre-93CH-3971170",
  "titulares": [
   {
-   "o": "Business People España",
-   "t": "CaixaBank compra Cetelem Portugal por 620 millones",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aM08xLTBackE1dWJ4YmhaVW54eFVvYk1pQTdhWHFwYnltNnlwQzVwaURHSjNhWmIzT1haWmZzd3ZET2FpeEFUaUtORjNUZm1xQzdSYmR1NHd5azZIaDZSMk5zUzMwcEVwXzdaNWdCZ1V3V0FHdEtIRXFBazE?oc=5"
+   "o": "Investing.com España",
+   "t": "La inflación en Sri Lanka sube al 9,8% en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-sri-lanka-sube-al-98-en-noviembre-93CH-3971170"
   },
   {
-   "o": "Servimedia",
-   "t": "CaixaBank compra Cetelem Portugal por 620 millones",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPelppeDNDYVFLbjJlMldMNGFReHB3Rkg5S2dPOW5lWGZWSlVKalpOVENGcEpBYXJPUjlyblhxSkFleXcwZ1M1ZV9vYmVZckdVcEh3OElJbVZIY3B5N3MtSndaazhtYnp1MXYzeGFobU9CY1JFRkRPUUpMRUc4YmZGOTE5QXJ5UldtMlpSQWp1SDRiSUxxUVY0?oc=5"
+   "o": "ASHARQ AL-AWSAT English",
+   "t": "Gold Holds Steady as Markets Await Inflation Data for Fed Rate Clues - ASHARQ AL-AWSAT English",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2RYQUduTlhmbG4tQU41SW5fa2drNGdDYkpjdFBPakZqd2o1azM5U1NBOERxeWU2TGpGcGxvX0FWVE45NFNVOHd0VTRqeDVLd1dzb1pYYnBQT0FTLVBZSFRFWVNBckVUc2tqUWwzZDV4VW5YV3VBLWo4UXg1VlJWeFdTNHFtaF9zQkdHTWlvM2owSGNRbFVWT1lQR0RBWEJpR0xLVmUzamc?oc=5"
   },
   {
-   "o": "El Economista",
-   "t": "CaixaBank compra Cetelem en Portugal por 620 millones y se convierte en el líder del mercado",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT0NaQlZwdnFNN2VjRTRiR3E3c2VpaFlSTGgzM09vRFZ0VkdWTHBrYXFGR0toZkptREtKOVZVdVYyYnZMcHpEbExCU19KRml3QWpjSnBUTVBOeFpXTHlzOEtFNEU1T1FpczJwX0dDUi04SzZFempmSUlIclYwTHNQWHpWQTJNUG45WUZjR09MMVlCVG9RaURyb2RVdTZ3cFczOXRfU0thTGhMaVhiSkdmS1F0Wl9BRzdndzlrRHFlWUNrd1BXNkh1THpQeGNqSml5ODBzU3ZhVHllbGhaN0NJTjRfaWQtTXc3cDh2RHE5T1NHSnB2dEhv0gHiAUFVX3lxTFBFSGhyMnd3Z0tiakRaWVBEWEVmLWRiQzBkYkcyVUh0NVNZbmJRVEoyNXdZbC00RlYyWk5QWEI3NlNBRU1nN2FMZXR1RnBuMTZ6MGhLM20wTmRxYUtoZ2VaODQxUVFSeGZyUTBlWS0tT0gyWGtPcmVBMlJScG41RHhIOWRTeVlabEEzNXpSQm5BMk9pNHZoaldYa25VRXBuaG1Oc1h4MS03b2kwUEdpdldkbnlSQ0JzNFBEODFfalAwZUJFRWo4MW9hTjI3THFGSVNlSGhlUTlxRHJ1T1N3V2JIYlE?oc=5"
+   "o": "www.tmgm.com",
+   "t": "Week Ahead: PCE inflation data could fuel a Santa Rally",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ29XMUJYZ2V0eEk5WVZvbV8tR25lcG9YYTZBQzBKcWNocmQwMExQTFFjVnVQOE42c0xlbEN0X0RYOW1uTVgxWEtzQ3hBZFJtdXFHQ2RDV1FfWmV6OGxvWnk2VHlQRmc0aUROQnMyR2Q1Q2dFNmUzSVRJS2otY2JFZm9PRjllcXZITkhkbEJBN0YtYktHQXlEaVVYSnZ0M3Yx?oc=5"
   },
   {
-   "o": "El Español",
-   "t": "CaixaBank compra Cetelem Portugal por 620 millones y será líder del crédito al consumo en el país",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRzBEdjV5d2ZvdlAxeGZXamQwTEVJUmhheTlWWFd2U3hKU0NUMlFhSTRTeVdRTEJhekdnYjNSWlF1ZXY4Z2JESU9EV3doM19mdFRJV3QyeXc5bXltcVdPNnpYWDE0cnI4MFNVaDM2VFVIbklXWVNyWWJZV2Y2RVNPX3NvSHRsMFJIVUhWZGtzUmFDQ3FFQUpmbWJ2NTRiQ3JTampFSUowUS1RSzQtRU5vQ0ppcktKaU1CbDJaZXVHLUpCQzJfVkpZQjNXSm51QWdaQ3BLclJxM1YxSmV2TldPdFlva9IB6AFBVV95cUxQNVgzeUFfVDdOSk5SY2xzRDM2UFpwV1hpZUpVbFIxT3A4MzY5SnlzRE9iOGtBNzRiMFQ2R2E4MDBQX0ZwNV9sZHRvN3FzUHFpVU1QcUZWSUpuMU9lNlN0V3ZOX0JhZ3V6aldaRTU0NUFlSWJwaXcwOU5zTmMxUnZGN1FRYUxHRThpMXhHUkxHYl9KRVpBcFl6ZjVOSVdqRzB5dUhLNkREb1FmYXJ6aThtazVoR1FhcVlPU0w1eGlGbHVKMHFweTJMQXR6V1loTXFSZVJtb3VxY1RFSDB2YmxnQTBNY0xCZkU5?oc=5"
+   "o": "Cryptonews.net",
+   "t": "La Fed apunta a más subidas de tipos en 2027 contra la inflación",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JZ2FNV3ItemJsZkZKUmh6YXVSZG9LOEQ5SW8tYUpZbXFYc2M4Qm1nd3FLeUZwbHgtVzhNQUh5YmZzdDdsRlVQSXBLOEZoNFdKOGxTYUJlRHFCSTgw?oc=5"
   },
   {
-   "o": "El Nacional.cat",
-   "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeWRUS2lnTFd1MGFJeGF2LTVRNnZIbUZDZHhieFdZNEZ4RWJRZGJpZ2ZWR3NJbld6UWkyR3UtU2YtUDc1OG1HOFZIM3V1Um42bHFLNWdsSlprZzVIR0xjNHVGNjh6TjdCaHpjWHNSZktUbkRVekMyQmp4dFFiZkZ6Qkk4V09uNGVOV1VGX3VUWExLNkk3TmlEWHcxVGNQdURYQ21aeGd3ejBoR1VKRlBLR19YeG5kY0JEWUp1My0wWmxGTFk?oc=5"
+   "o": "Laodong.vn",
+   "t": "Gold prices weaken, markets hold their breath waiting for US inflation data",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDZfclZiWDJQRXp3MHpSLWhhOTVfLUY4eDFET1JVcXIzSkh4akc3R3hfY29JQVpSNUJyZVVrQ3NMSzhmYjZsWkctdENhQzVSSU5yTmtlMHp5VUh2XzNEb1lqVm5rLUVETkV4clVrSURXbko4dWx1cjQxbnk4c1M0WVhodEhWcVdfdVc1R0VBSlBGWlVNQWZWeTNCQm9fS0JWS3I1OG1xUkd4Zmh4Z1gw?oc=5"
   },
   {
-   "o": "La Razón",
-   "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRUMzSEJ4ektEVmJBT3BHSHNxYXJCSDVNUGJ0YWppT19RMFRTZ0QtNEF4R2FRalhvbFVoVF9FYU1GYVhWcENpUnpVSm95dnhRNF9HRjFMVnUydDFtODBUTHEwbXVaUm5peFotczZJaVEyWFd2MU1UMnpkUDFoQ1BadEVseHVVN3lHejVHWlpDOTBVdlNqbHVwRDVva2NJYzU2dFVlT1VjYmQyeEJyNGhyZXVIdWJnX0I5aWJQMl9haW80ZnV0R3U3WTVYLTFla1VsMW0zYkVLN3hWeDjSAe8BQVVfeXFMTzBJOC1zLTY3bUE2b2NWTkFyUjc2eW90eDdLRXBIUndENzFVZElEWjl4c3JMOE1vRGZveEd0WV94QmhRNlcxYUVWTTRUcTBEaVNwQlNPNkp0RDFHaWh2T2VTQldzSmp5dHlONnVBTjc4bGtOdElaQWtjbndIeWNUVllVUmpkYVA2Rk1YOXFZazNwTFd5cTBkNTFwRmU0Nmp1cV94cFl3Zld4M1gtdjJLRVJyQm9UN2FjQ1FncmF6NlVyV1MwU0JmMEZqNmZxS09OUFA2SkxaLXhQZDdQeTdTTlRLOFBETEx2OURCM0duMXc?oc=5"
+   "o": "www.tmgm.com",
+   "t": "Week Ahead: Can PCE inflation data spur a Santa Rally?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWRVb19XNjFSNmw1RkQyR0U5RVlSUjVISG5zQlgtSXJ3cXJrdnlKNFBjTHNIUDBnRE1NNnlpVy1IbGNRbWdJNjZsdDNITGo3RVJMYl9naGtGRy1FZnZoY2U3NklyeDRqSUNESDB4SHJvNE5xc3hZWkR4LXVyUkJHRDZvN3V0V3J4NThpMHpUQmdzbm1RUzRKLS1LaGw?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1J6TzE2OFpYWkNNcWhzUVVaazl2d0tMVXpXTW9TQTBrQnVaY0RLczc3eXJGTHJ4d0hJN0Z5SnBIX1U2YmtqYWNZbG14elhzdXdsOTRCR3NkSi1oNjR5UUEyVHdZVWk2ckFZUDlRaXVtRHRxMEh1Vlp6NzRielB5NVFrb19yTVBlSUpjWFdveFRWcERsRU5mVzduMWQ5X1podlQ1ZTh6OTIzd0ZPVThmal9UNDRxSmR6eXdrUlc2NFVnQkxTSFNV0gHbAUFVX3lxTE5SaFllbFA5RENPRGVjZWItUERnTUJKMzUxV21iVU40UURpQ3pCVXRCeEhXSm9KRHRqNXFnUGJnVUlzaXNORTNTRVJYQy10Y2dIVGJyOUNzWXVtZnFXbnNNdG5aZ3k1M2txd0VvZC0ySFdWa1U5Wi1aMjU1U1Vfd2xUMUhxc05EeDdCOWVaWF9lbUNUWklkSDVGWHRFRGtPc282NTlkY0pHZi1IcGU0cm1MVmZoQ3VKUkwtYjBSRlhycWlaMmg4VWw3bzVtbldVZUFfTjNxaGNQbVJBUQ?oc=5"
+   "o": "Bloomberg",
+   "t": "UBS' Donovan Sees 'Moderate' Impact of AI Capex on Inflation",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/ubs-donovan-moderate-impact-of-ai-capex-on-inflation-video"
   },
   {
-   "o": "La Vanguardia",
-   "t": "CaixaBank crece con la compra de Cetelem Portugal por 620 millones",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeFE0c0VXenlOX2RWUWtReVFHbExYbjJOMzBIZTZ1Wkk0NHRxWE5vMjRwZV9DZDVWdjB1RDlxMUkyUXd4Y1JXRm5TTzFGUEhNUkdrb1RQZWRjUnNrRXlKOG5vRFFubi1ienduZklnY2hBT3FWdnB3cTM1MjFsRE1taG9TdzZ1cFZKdC0xMllwWGdOdFU0SjRXN0JteDdnbk51V0dKSEFJNy1RWjRFMHRQWGY4QQ?oc=5"
+   "o": "Moneycontrol.com",
+   "t": "Gold outlook this week: Bullion braces for US PCE inflation amid thin Christmas-week trading",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOc3plbnRSSjlwbFJvajVMSU9USGp0UDVXWkQ1bUN3MVd4RjJaQnEydTUxN05pWjBZZkZqWWRKel9pekdUaFpTYzYxM1c1Y3ZKRHh0OUdtYlVwUVB6bDVkSzBqVGttY19Hdk1RNVJWZ0RrMjUwbWNJcnZobDAxOGwwRGR0VS1ZMXFMNFh1Nzg4dHZFVTBnelZLd2RvTVhYOXlxdlZWRDVVWVpYNy1FTmo5VU55T2prRVpXMVd4MEZFUExicTNKNmFlMTZDTnBGRFlHWnhWM3BxbFRUWFRndWZHRUpFd0h2WHJlNEd2eXRqYm40eWR5TUdxS9IB_gFBVV95cUxONVZ3c0VhcjRFek01TzlLLU1jY084VG5zbWxoUmRpeVBiOWNjTjkxUHROSlBrNW9sQjdhMVBIalk0MVdKRlcwbFJab2xiLTBwbWxXUlk1WlZTTFJkbVk5bFlpb1pIV2xXTzUyZl9tWTJPamVBQl9CSV96UDBzOVkySHpMSWZVTWtkdXVGY3Q5N20wWTl3QW9ZdndDYVFXeDdncGh5N0M2RmE4SW5YazBLdmJ6UzZsblFtTnJwbzBMV1U4dEtoMnA5dFdXNUdMTE81U1E4NnIyUUlXSG5QckFFTV83Nkl0WVNQbkxlc2JnWUFBaUxNZ0FkOVN3UTJGZw?oc=5"
   },
   {
-   "o": "El Periódico",
-   "t": "CaixaBank compra Cetelem Portugal al grupo francés BNP Paribas por 620 millones",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXgtSmFwNUdqNDhYSTZpQTVuRk4xQ2trNE50WU9ZejVmWDgtN1ljeDAzei1WYlliOHp6WEMtaDB5b3lEZ1VrNjRxaENPZ1A5dE9sOWxCbVR4NUdiQlNWLWdWTzZMT0I0MzJjUl94RHNRaEEyNVNDQTVNTXdaYWZKYnJUTUJLekZraURKaDc1Yy1mYkhHRDBNeFcxbzBleWVUYi1mTTJWc9IBpwFBVV95cUxONGxxSmJEU1NPVWJjUDM1X09fd2ljejc0S3BQWnF5RVdrekxUMTNiMlQ0UjBaY2tWRU1uQUtpU1dYLXZhX2lEWXV5R1piSUNEVFVVdjktYVZ5UDVzNXNabzlPNEY2bExHWEx5aFFMNERUWU5adU9mdTJ2Wk9XREtOaFJGNGk4NTNLYjNLZFpTWEhFZWpacWZHRE1obDQtRDgzN19nVWhiNA?oc=5"
+   "o": "매일경제",
+   "t": "[Correspondent's Column] U.S. Fed's 2% Inflation-Targeting Regime Comes Under Scrutiny",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YSHpNXzJ0djF6YzFRZ0xfZkZaczNKOHpnMF9fSjI4dGxCTkVTaWZrRWFTWVNTd2owbTlQWUZKLVhyVTBiWHR5LXFlYkhZcVVJdTFuQkV3?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
-   "link": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html"
+   "o": "Mena FN",
+   "t": "Rate Hikes Carry Hawkish Sentiment Into Year-End, US Inflation Next Up Lunaro Weekly Report",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkttZEZZV0d6SmNEX2NXT2VQRTFaZjNpa1Y2V3RqcE9adDF5dllLTWlXNnVBZEhMeHh6R0w4cE9HTTFwUUxYYnVzMVpjZTFsckVlMU1DLVNfcS1BOHJBUC1HZU9mM3QtMjlCdDhJWlB4cEpTNzhOTlQxVktzbndPYkpKYzQ1Mnd6ZHBVUkNiQ3RPRXJJMlpuYzd3SS1FanhEQXc4UDBzRHhlMW1ucVVHTFgxaUFESVo1djE4bw?oc=5"
   },
   {
-   "o": "Crónica Global",
-   "t": "CaixaBank compra Cetelem Portugal por 620 millones de euros",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVFPdnoxLWFTVGFtT2N6MXRHWkRjUUtvQlVOQmFGRTZSc0hwWVpPMExZLURXSnQySWJoWVRoSE51REo1WE9lTGNlSk5DN3B1VzlkdFhDSlhxY3RLMGEybHNjYjNTbjhhY3BrUk9wOFJJMXBqNGxOT2ZwQkJJWHVnV1FaekpBeEstdjU4a3YybnBGV3M2V2JLWUpPSk5tWG1ob0QxQ0FpNUhaUDUxTjhKam1sMUVEZ0tGZ0xIWjZ0ZkLSAcYBQVVfeXFMTkcwdUNObndCbVhlRzYtVW9lUnpMS3ROUldBM3pZX093Ui1pVDY1TWpBcXF6ODh4NXJLYV8yZ1JkRU5HZE4wNm51OURtb2hsaVVScjhYSFdoelE1Q0o4TDdpdV9tUzlWTEhGeGJhVFNLVEI2MXpFMU82dk40U25yd01EWDBtVE9aTDlyeDlJT2Z4ZlB1a1BQazBhR19la0xJREFuRzhVcldCLWkySWh4LVc1d2RQUHVQN243OUxFeHhFaXI1SzFR?oc=5"
+   "o": "Finanzas.com",
+   "t": "El IBEX 35 arranca la semana de Navidad sin fuelle y pendiente de la inflación",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWN2a2NaN25qMXlMSEh0bnllMElGQVZNQjI5TVpJV3BOb0hGdkE4dXQ4WU83VGE3eDUybHEzdmN4TU5EN212dlVLT0NWb2NrNjdDaWt6WnJDTGx2c09EQkM4cF9RTWpKTlJyMDNuWmJ0MWZ1LXdWeS1wbGYzQzg2YmxNQkdSamZMeVdfbXFLcXE3U0s3d2cyMFZpd9IBoAFBVV95cUxOY2FpQVFELTE0cVE5MlVtNUgwajdqOXJPcEsxUHQ1OGFReURXNjBkOU15ZGVLQk1ZcS1naVV0X3pLSTdvNTNRcHN1cjIyVVNYNC13UXd0cWRod2xQc0dqYUs2MnAtU3VRMGVyLW9pWXQwWUNkM3k2SkhyVnVHTkxseHZldHQtRjBSWGgwSTBiMjdteFptOTN0MjhhZWVsTElO?oc=5"
   },
   {
-   "o": "ABC",
-   "t": "CaixaBank compra Cetelem Portugal por 620 millones",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXhoMk9ibUc5ZThzaGJWUl8xNHFLOExQQThIMjJZWlNkT1dIR2RNc2UzVER1X2QtSk1EVzlSSVdhRExIYTdxREd0UGx3Ykt6TXo5c2hJcG5tSlpDZkcyYVpSWGNzSTNuSF9vZTdsTzNldmtxTllhVUpqZXMwM2NfZjRFVTRacEZmZkU2eDBoaHlobU5XWE1NZGZ3XzgwZ9IBowFBVV95cUxOTjJHUjE2OWFrNHFRcGNUbldSTmJJTV8tUGktdUtSN0JkbFlwdkJhejVLeDFSNENBd3BOcjQ4UENFRDE5SENWUjc3SElud1NfTS1DS2ZtMm10cUpLdFFDaVZKVnNuMTI1RTVBOHo1eFJ1elZiTWxVVzM0dFNtb1RFTl80WHVpSExWTnlNSW5HejVKLTZQX3ZTbWtLRVlCTXZqVlFn?oc=5"
+   "o": "صحيفة مال",
+   "t": "Gold holds steady as markets await inflation data for Fed rate clues",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX044T0h3eGx1eUNuTXB6a0R5dDZpUDZIa2xtM2JsdjRLdWU3X2o3UnNRVGRxYVJ6RUlsUHRoZW85QV9PQ25SUHZKQ2Z2TFVjNGJ6MHpsaGZrZXdsdEV0R3V6RVE2TGszZkJ3MXZtUFhMOGk0UGplaC1ReDBJaHFlNm5oMHBLR1RNV0xid1MzYThuczlJZGRv?oc=5"
   }
  ],
  "en_espanol": [
-  "CaixaBank compra Cetelem Portugal por 620 millones y será líder del crédito al consumo en el país",
-  "CaixaBank compra Cetelem en Portugal por 620 millones y se convierte en el líder del mercado",
-  "CaixaBank crece con la compra de Cetelem Portugal por 620 millones",
-  "CaixaBank compra Cetelem Portugal al grupo francés BNP Paribas por 620 millones"
+  "La inflación en Sri Lanka sube al 9,8% en noviembre",
+  "La Fed apunta a más subidas de tipos en 2027 contra la inflación",
+  "El IBEX 35 arranca la semana de Navidad sin fuelle y pendiente de la inflación"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "La inflación en Sri Lanka sube al 9,8% en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-sri-lanka-sube-al-98-en-noviembre-93CH-3971170"
+  }
+ ]
 }
