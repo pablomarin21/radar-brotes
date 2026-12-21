@@ -1,87 +1,88 @@
 {
- "ts": "2026-12-21T10:26:23+01:00",
+ "ts": "2026-12-21T12:05:23+01:00",
  "fichas": [
-  "inflacion",
-  "sri",
-  "lanka"
+  "amazon",
+  "x-energy",
+  "vistra"
  ],
- "medios": 12,
+ "medios": 37,
  "normal": 0,
  "red": "investing",
- "titular": "La inflación en Sri Lanka sube al 9,8% en noviembre",
+ "titular": "Las acciones de Vistra y X-Energy suben tras acuerdo nuclear de Amazon",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-sri-lanka-sube-al-98-en-noviembre-93CH-3971170",
+ "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vistra-y-xenergy-suben-tras-acuerdo-nuclear-de-amazon-93CH-3971253",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "La inflación en Sri Lanka sube al 9,8% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-sri-lanka-sube-al-98-en-noviembre-93CH-3971170"
+   "t": "Las acciones de Vistra y X-Energy suben tras acuerdo nuclear de Amazon",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vistra-y-xenergy-suben-tras-acuerdo-nuclear-de-amazon-93CH-3971253"
   },
   {
-   "o": "ASHARQ AL-AWSAT English",
-   "t": "Gold Holds Steady as Markets Await Inflation Data for Fed Rate Clues - ASHARQ AL-AWSAT English",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2RYQUduTlhmbG4tQU41SW5fa2drNGdDYkpjdFBPakZqd2o1azM5U1NBOERxeWU2TGpGcGxvX0FWVE45NFNVOHd0VTRqeDVLd1dzb1pYYnBQT0FTLVBZSFRFWVNBckVUc2tqUWwzZDV4VW5YV3VBLWo4UXg1VlJWeFdTNHFtaF9zQkdHTWlvM2owSGNRbFVWT1lQR0RBWEJpR0xLVmUzamc?oc=5"
+   "o": "StreetInsider",
+   "t": "NYC Council passes Delivery Protection Act, limiting Amazon's control, BofA comments",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWE52T1NyM0dGV2x3ZTBVMzk0eGhKWkUtclNzYWRTaHRZWGxrazJ4YVVyQkxMdXlyVEwtb2VNeHdKOEV1RzNUZFlvbW05R05QYjd5V3R2MDFmUVFvREthZzJYNDlzcnU2YWdKRlhKZXhtZ19Lcjc2dDhQY1hEbXVubEFGWlBjbGlla0VGWlg5RS1nRnpPbVZvOU41SC1VTUhyTFJWdzJya2w1NDFfQjJqcm1FUDBRNzdPc1lTMGRxalhMc3JhdWhkLWdZVzE2Yi12NjVBNFAtc0RNU200?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Week Ahead: PCE inflation data could fuel a Santa Rally",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ29XMUJYZ2V0eEk5WVZvbV8tR25lcG9YYTZBQzBKcWNocmQwMExQTFFjVnVQOE42c0xlbEN0X0RYOW1uTVgxWEtzQ3hBZFJtdXFHQ2RDV1FfWmV6OGxvWnk2VHlQRmc0aUROQnMyR2Q1Q2dFNmUzSVRJS2otY2JFZm9PRjllcXZITkhkbEJBN0YtYktHQXlEaVVYSnZ0M3Yx?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Acciones de Vistra y X-Energy suben por acuerdo nuclear de Amazon - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzBuWUlURnRxd3owTVQzTXFnNGh5Rk5Nbk5xYW1iUjN2NDhsX2V4MHZpOVZJOXprWXprajRsb0ZYM1VnOHRsZy1NczVQQlpFQWgyZHFlQ0tqWDZnY01LOWxncjBqRlk5ZXlPR09NS0F1YlE3c051MVRCejk1M3dkMDgxNUlHM1F2WXhpUnQtRWotM2k3T0p3UHFtZmVoaUQ2UjVjWWJON0dOMnFERXItWUZtUUl5Qzh2SWZmTVo4X2FNS00?oc=5"
+  },
+  {
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Concejo de NYC limita control de Amazon en entregas; BofA comenta - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcW1tZmdLb3F3LWpEVUplQzBuVGVPM05XbjdZWVNOTktSdl9Bbk5tZlVuU2dvQklDSUo3YTRCLUo4TjFuWDVpLU40NFJrU3hxQmlEYVNHZnZRZFRtd1ZRSVFNd2s4Vk5KOHZaV1NxbThzYllCbld6V3FQS1IzT2N5X0hWOU9LN0lEdFBXSFNBZGxnX2ZJbmJzeXFEaWFUQnBYX2NTOWlhQWZXbDdjS3VmS1g3WUsxODlweFA3LTBLZ19CMDQ?oc=5"
+  },
+  {
+   "o": "1470 & 100.3 WMBD",
+   "t": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHk0SnlKMDVuRk9rTVhrYThWS0ZrMUdvVVAwSjdEMDhLRy15VUdJU1BHMzRzVFdYYzBTcEZIeGlQdmhrTU9ocE01N2ktSHlhNGtSamdSQVVFVDhQVkRralVyb0xkTjVnUlF1cm1MZm41eWlSRmQ2dmIyeDVjQ3NQNF81TDEtUkVFNWVPbmRBZVJYVFRvQ1NEa0l1UDUwcGh0VmNxdHV1bkxGeVU?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "El Ayuntamiento de Nueva York limita el control de Amazon en los repartos",
+   "link": "https://es.investing.com/news/stock-market-news/el-ayuntamiento-de-nueva-york-limita-el-control-de-amazon-en-los-repartos-93CH-3971250"
+  },
+  {
+   "o": "Gothamist",
+   "t": "We placed a tracker in a stolen Amazon package. 18 months later, it moved to Jersey.",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODduc0dHeUhqa0IzRU1BWEROdWt6ODlHbXVBWlh2eVByN2NtNEhiWVlsRWdWVnpOcGd0MURFZUlseXc5akxzVXplZ1EyZEpWZm1CcUJ3My1DWWJVYTRoc3hLdGVCeFdnb1ZONG5vbWFUalhBNzluSDZPb3JUZGVnREYxRmdfYkNidVdJUHBSMjZKRlI3bmM5VkpYTHozd0dyVFVZRkhBNDNRUlEy?oc=5"
+  },
+  {
+   "o": "Reuters",
+   "t": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2lWVldzcHo0bHIxSThFX0NnTnFGdVE0R2FQYlRuaU1LQzYtdUdsejQzYllQR0tyNlAwTmxWS3ZuNlFkQVZidUFIUkxFckJ5X01ITFRMTnFnN0ZzMC1aTEtuV3J4RUZHbnAxWEFtWTc3dEpmOHRpOWIzVjJFblV4b3BtM2N0R2h5SDlITk1RQ3pEeHV3LWFTRkxhNjBwdTM5VnNENGs3TGZpU3RIa2JaWVllRXJHVjRhUE9aRDR2VGpHOGs?oc=5"
   },
   {
    "o": "Cryptonews.net",
-   "t": "La Fed apunta a más subidas de tipos en 2027 contra la inflación",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JZ2FNV3ItemJsZkZKUmh6YXVSZG9LOEQ5SW8tYUpZbXFYc2M4Qm1nd3FLeUZwbHgtVzhNQUh5YmZzdDdsRlVQSXBLOEZoNFdKOGxTYUJlRHFCSTgw?oc=5"
+   "t": "Former Biden official says Microsoft, Amazon, Google and Oracle still give Chinese firms US computing power",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZYWpGUjBJMGtnVzJnY0NOYzJwLVZvb2ZhZ1pXbUFqbEZuTHN3ZmhqUVlxdU5OeXVncjJFTm5WWG1ObDFaVHpxbXEwZGhUd2FXWF9UZFdn?oc=5"
   },
   {
-   "o": "Laodong.vn",
-   "t": "Gold prices weaken, markets hold their breath waiting for US inflation data",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUDZfclZiWDJQRXp3MHpSLWhhOTVfLUY4eDFET1JVcXIzSkh4akc3R3hfY29JQVpSNUJyZVVrQ3NMSzhmYjZsWkctdENhQzVSSU5yTmtlMHp5VUh2XzNEb1lqVm5rLUVETkV4clVrSURXbko4dWx1cjQxbnk4c1M0WVhodEhWcVdfdVc1R0VBSlBGWlVNQWZWeTNCQm9fS0JWS3I1OG1xUkd4Zmh4Z1gw?oc=5"
+   "o": "FourWeekMBA",
+   "t": "Amazon Signs 20-Year Beaver Valley Nuclear Deal With Vistra",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDFvUzZINlZDdVc5ZEpXZ2lHZ1d0aXZyQm9PZ0RTUjQyTFNwN1NlbXFUZjdBMmlBVG5FRTlsRmMyeU4tRktoM3pTdjNnZkw3R0EzdHdZT3RZSEowSkZDZndNQkIzT0V2VUk3X1p2TVJMM3oteDVqUFdtWTV4X0s2azk5bGRMMDRjdDJkY2owV2o?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Week Ahead: Can PCE inflation data spur a Santa Rally?",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWRVb19XNjFSNmw1RkQyR0U5RVlSUjVISG5zQlgtSXJ3cXJrdnlKNFBjTHNIUDBnRE1NNnlpVy1IbGNRbWdJNjZsdDNITGo3RVJMYl9naGtGRy1FZnZoY2U3NklyeDRqSUNESDB4SHJvNE5xc3hZWkR4LXVyUkJHRDZvN3V0V3J4NThpMHpUQmdzbm1RUzRKLS1LaGw?oc=5"
+   "o": "Yahoo",
+   "t": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWtINlpBa0Z2VDZqQjJUWWNpd1hmLUdJNlBRaVN2czhhbzExRWc2bTQxU3hLYmhKaWhhOEhrcDFWeXl2ZEV2THE0bU95TDk4dXJEeWo0cnpqNzBubjlqaUFCSFNlcWV2bUU1T1BET3FoSlJGM2NCb3d5dGVhR1RXT0l3?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "UBS' Donovan Sees 'Moderate' Impact of AI Capex on Inflation",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-21/ubs-donovan-moderate-impact-of-ai-capex-on-inflation-video"
-  },
-  {
-   "o": "Moneycontrol.com",
-   "t": "Gold outlook this week: Bullion braces for US PCE inflation amid thin Christmas-week trading",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOc3plbnRSSjlwbFJvajVMSU9USGp0UDVXWkQ1bUN3MVd4RjJaQnEydTUxN05pWjBZZkZqWWRKel9pekdUaFpTYzYxM1c1Y3ZKRHh0OUdtYlVwUVB6bDVkSzBqVGttY19Hdk1RNVJWZ0RrMjUwbWNJcnZobDAxOGwwRGR0VS1ZMXFMNFh1Nzg4dHZFVTBnelZLd2RvTVhYOXlxdlZWRDVVWVpYNy1FTmo5VU55T2prRVpXMVd4MEZFUExicTNKNmFlMTZDTnBGRFlHWnhWM3BxbFRUWFRndWZHRUpFd0h2WHJlNEd2eXRqYm40eWR5TUdxS9IB_gFBVV95cUxONVZ3c0VhcjRFek01TzlLLU1jY084VG5zbWxoUmRpeVBiOWNjTjkxUHROSlBrNW9sQjdhMVBIalk0MVdKRlcwbFJab2xiLTBwbWxXUlk1WlZTTFJkbVk5bFlpb1pIV2xXTzUyZl9tWTJPamVBQl9CSV96UDBzOVkySHpMSWZVTWtkdXVGY3Q5N20wWTl3QW9ZdndDYVFXeDdncGh5N0M2RmE4SW5YazBLdmJ6UzZsblFtTnJwbzBMV1U4dEtoMnA5dFdXNUdMTE81U1E4NnIyUUlXSG5QckFFTV83Nkl0WVNQbkxlc2JnWUFBaUxNZ0FkOVN3UTJGZw?oc=5"
-  },
-  {
-   "o": "매일경제",
-   "t": "[Correspondent's Column] U.S. Fed's 2% Inflation-Targeting Regime Comes Under Scrutiny",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YSHpNXzJ0djF6YzFRZ0xfZkZaczNKOHpnMF9fSjI4dGxCTkVTaWZrRWFTWVNTd2owbTlQWUZKLVhyVTBiWHR5LXFlYkhZcVVJdTFuQkV3?oc=5"
-  },
-  {
-   "o": "Mena FN",
-   "t": "Rate Hikes Carry Hawkish Sentiment Into Year-End, US Inflation Next Up Lunaro Weekly Report",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkttZEZZV0d6SmNEX2NXT2VQRTFaZjNpa1Y2V3RqcE9adDF5dllLTWlXNnVBZEhMeHh6R0w4cE9HTTFwUUxYYnVzMVpjZTFsckVlMU1DLVNfcS1BOHJBUC1HZU9mM3QtMjlCdDhJWlB4cEpTNzhOTlQxVktzbndPYkpKYzQ1Mnd6ZHBVUkNiQ3RPRXJJMlpuYzd3SS1FanhEQXc4UDBzRHhlMW1ucVVHTFgxaUFESVo1djE4bw?oc=5"
-  },
-  {
-   "o": "Finanzas.com",
-   "t": "El IBEX 35 arranca la semana de Navidad sin fuelle y pendiente de la inflación",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLWN2a2NaN25qMXlMSEh0bnllMElGQVZNQjI5TVpJV3BOb0hGdkE4dXQ4WU83VGE3eDUybHEzdmN4TU5EN212dlVLT0NWb2NrNjdDaWt6WnJDTGx2c09EQkM4cF9RTWpKTlJyMDNuWmJ0MWZ1LXdWeS1wbGYzQzg2YmxNQkdSamZMeVdfbXFLcXE3U0s3d2cyMFZpd9IBoAFBVV95cUxOY2FpQVFELTE0cVE5MlVtNUgwajdqOXJPcEsxUHQ1OGFReURXNjBkOU15ZGVLQk1ZcS1naVV0X3pLSTdvNTNRcHN1cjIyVVNYNC13UXd0cWRod2xQc0dqYUs2MnAtU3VRMGVyLW9pWXQwWUNkM3k2SkhyVnVHTkxseHZldHQtRjBSWGgwSTBiMjdteFptOTN0MjhhZWVsTElO?oc=5"
-  },
-  {
-   "o": "صحيفة مال",
-   "t": "Gold holds steady as markets await inflation data for Fed rate clues",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX044T0h3eGx1eUNuTXB6a0R5dDZpUDZIa2xtM2JsdjRLdWU3X2o3UnNRVGRxYVJ6RUlsUHRoZW85QV9PQ25SUHZKQ2Z2TFVjNGJ6MHpsaGZrZXdsdEV0R3V6RVE2TGszZkJ3MXZtUFhMOGk0UGplaC1ReDBJaHFlNm5oMHBLR1RNV0xid1MzYThuczlJZGRv?oc=5"
+   "o": "marketscreener.com",
+   "t": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDhPdXBhTDlLU2lNSzJfR001LVJnODI1VE5CTXBYVVFOZnlqb0ktM3ZrWGVmblkzdUdSTjc3ZGRGRkJVRVpobUtwU05xNmNrTVhrTENVWGdkd3V5UzZPMHNXTk1QTmhrVlg2YmxYYlU1djA0dnVwbllrSm1Eb1p6cWpzREducDhFdTFyQW9zbk5HMXBKTFk0T2k5RmdRRlZURy1oOHUteThGajhudTZQN0pqb1lZY3NVSEI0SWxqYUVOdHE3VGhV?oc=5"
   }
  ],
  "en_espanol": [
-  "La inflación en Sri Lanka sube al 9,8% en noviembre",
-  "La Fed apunta a más subidas de tipos en 2027 contra la inflación",
-  "El IBEX 35 arranca la semana de Navidad sin fuelle y pendiente de la inflación"
+  "Las acciones de Vistra y X-Energy suben tras acuerdo nuclear de Amazon",
+  "Acciones de Vistra y X-Energy suben por acuerdo nuclear de Amazon - Investing.com México",
+  "Concejo de NYC limita control de Amazon en entregas; BofA comenta - Investing.com México",
+  "El Ayuntamiento de Nueva York limita el control de Amazon en los repartos"
  ],
  "investing": [
   {
-   "t": "La inflación en Sri Lanka sube al 9,8% en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-en-sri-lanka-sube-al-98-en-noviembre-93CH-3971170"
+   "t": "Las acciones de Vistra y X-Energy suben tras acuerdo nuclear de Amazon",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vistra-y-xenergy-suben-tras-acuerdo-nuclear-de-amazon-93CH-3971253"
   }
  ]
 }
