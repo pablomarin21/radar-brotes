@@ -1,91 +1,80 @@
 {
- "ts": "2026-12-21T02:17:08+01:00",
+ "ts": "2026-12-21T06:50:23+01:00",
  "fichas": [
-  "fed",
-  "ia"
+  "bce",
+  "bitcoin",
+  "euro",
+  "petroleo"
  ],
- "medios": 25,
- "normal": 7.7,
- "titular": "Los futuros de Wall St se estabilizan ante la IA y la Fed",
+ "medios": 8,
+ "normal": 0,
+ "red": "investing",
+ "titular": "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-wall-st-se-estabilizan-ante-la-ia-y-la-fed-3970954",
+ "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXN6RjRPdDEtS09mQS1uLUVNWE5Mc1UwX0RfUThWVkxBc0U1d1JUeTluOF9qbmVPaDU5czVVaGxteFFMMmNzYW5xMDZ6b0lYQUFaVlVUczc5VnFJc2p3cHNkXzJibmh6cmFkTlVQT2ptcF9zYkpWZXNjaVlrd053NVdQZC1MUzFrckVESnlCYUxXNW44WHZoVl91MWFaY05sZ3ZEQnVySzVHYzBIakJ5Y19KSlpSRXdxX0E?oc=5",
  "titulares": [
   {
-   "o": "FXStreet",
-   "t": "Australian Dollar edges higher above 0.6450 despite Fed hawkish rhetoric, RBA minutes looms",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0pWS3B0LXNNa0lxZTdzLUpicmNYNHV6VWkwZXlpNFkzR3Y2SWcwRGhWcm1jZkZWN2RRRElmYmxobnVqSjlnY1J6bnMxc1FiX3pzdVRBNjJ3NzNWN0pxTnZPUk15NHRHaDdrbUMxcS1BMkVTLWFiSnEwazI1UGlxRHdIcUFCa3VvMmlJWEplU3BCMEdnS2FqR0hIdEc1a0d4OW1ET1hhNkVCWTVKd2xST1UyaFZoSVJFUXZPTU5scjgzU3YwRDh1RjdEbEI?oc=5"
+   "o": "Investing.com España",
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXN6RjRPdDEtS09mQS1uLUVNWE5Mc1UwX0RfUThWVkxBc0U1d1JUeTluOF9qbmVPaDU5czVVaGxteFFMMmNzYW5xMDZ6b0lYQUFaVlVUczc5VnFJc2p3cHNkXzJibmh6cmFkTlVQT2ptcF9zYkpWZXNjaVlrd053NVdQZC1MUzFrckVESnlCYUxXNW44WHZoVl91MWFaY05sZ3ZEQnVySzVHYzBIakJ5Y19KSlpSRXdxX0E?oc=5"
   },
   {
-   "o": "FXStreet",
-   "t": "El Dólar australiano avanza ligeramente por encima de 0.6450 a pesar de la retórica de línea dura de la Fed, se avecinan las actas del RBA",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYUNYUk5qU0NDYzhCX2pTak5YZjBTMkFxX3R4UlRma2c0STIxMWdOcThnSGQ2eHBNaHpqWnR4TV9Lc2RuWUdOT25BcEVKVW05VTE3Ymg1allGU1U3U0Y0WVFPejIzUlhscE91NUhSU3NpR2p5M0wzbW5RbGR6bzR0V2RFbk5URVktQUU0a2w3QUhzUjdSU05YalctSjZ5V3cxTUMwX3hnUXJpNTJ1eWcyRjFBVUhsa2pibk53eTAtRmtlOE1rd1lBZ0FKYWtzSTdXSmhuaWZ5dXRJQVkyd21Vd0c5Zjk4ZkFHVzR5T1Y4d0JFMlQ4WnBfMGJUQS1JcnJKb292OFlqQ2tWdw?oc=5"
+   "o": "Cyprus Mail",
+   "t": "Euro area consumers see AI benefits but worry about jobs and prices, ECB finds",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGtYUmprWGVZdW52Qy1ON3I3eDVHcnFVZGkycHdmUVlvQzJkbmtoWVdmZ2dFU2ZDVG1EOUJfNkQyaVRXUm81Nk5oXzZ0NFk5WXVnN2FQWjBwNndxajItVWw4ajJzZjd0NkNMRUs3LXhGLU8zcFFWaGI5Ym0tOWoyTzhxNmJTTVVSVGRPaU91aTI2QzJSaENNSkhMNmkybGc0WkZ0X2dQY3FtSXFnOHdFcVhR?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Australian Dollar edges higher above 0.6450 despite Fed hawkish rhetoric, RBA minutes looms",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNS0UzVDQ3UHFtS1lPbkQ1MDZJTUktYW1YbEx4UkFhMV9aQmp6ajFQWVN2STNLSEZWYXRtbUVTMEtYUzdpajAwRmxYLV92X0N0bk10X3NaOFVNZVUyeVpXbnA2REk1MThIZUprVFpRTEpBcHVveVlZaDNsbEw0dmYzUXhxTHlVd0JEWDVTRWlGTFVmY1dqTVpJYkxNWjE1aU5aOHVIY0tXU1FtdmFlMjhJUnJGaERadHJSdExJYkZBZkY4VHhUTzhUWU9BQUUyOGE0NXYxbmZsazk5Ym9vcktxb0J2UjZTUmJGeVBB?oc=5"
+   "o": "Territorio Fintech",
+   "t": "Wall Street se juega el año: el Nasdaq activa el cruce de la muerte y la tensión se extiende al BCE",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVlh0cEs3aDFTeWU0OHJZb0JZVVpSRWliTHNnUzVTdmdFdzFhSnJvRmF0Mkg0aW4tN2kxSWs4dUJtSVZjb2FScGsyWVI0QmwzQy1pcUJPZHhfTUM0ZWlGcVBLUmdtbXdnMGJPb0hhb0d6VU84N0lPT25aWkplQjlMM2ZBUHpxRWNPM280U1hkUGVfUkFNWk1qQ3dDMEZveHVRbkNUdHBraw?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "US Core PCE and Tokyo CPI: The Year's Final FX Catalysts That Could Shape Fed and BOJ Policy Paths",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkWnB1Y3JmUG03OHRDSVQ2OHZVeGZGMV9hNUNpaWtSOWFZM0FnMlQzZUZPQ2d5d3FIOFNJUmtkQWdpTWxZbXE4QjA0akV3M0NmQnNfa1A1cVl5RHdiSDFZTFBLQ0lNclVtVzhqZlRKRF9XeHNjSGc?oc=5"
+   "o": "TradingView",
+   "t": "El Ibex sostiene los 19.000 puntos en una jornada de indecisión a la espera del BCE",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtalFuMTROXzN2ZUxiQnVqNUVidFo0TFZQZ3N1WXZPcDFZd2IyMGJyYlVhSnBqVkswY3RUNWtQX1BEY2V1cGVjVlV5Z0I3VVhaSURYRVRNdXF3dUZkV3dvNDdQNVc5UQ?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Australian Dollar edges higher above 0.6450 despite Fed hawkish rhetoric, RBA minutes looms",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSXoyZk9kb3YyNENRUVEyMTNRLVdOakFNblVVM0hPWTJpRk0ydjZnTnFnNDZrbkpGU2UzMWpseTdibzY3WGc1NW5rb1FBR0k1QnBqNEg3MFZYbFBoeWNRZGRCc09hRllVREphNWlBaFJSWUFoa3dLS1QxakxEOVViRTN5NmVOYTVub05fWFlsZFQtT1p3b1lVdmFvTTJOTHN0LTc2Q0N0VWI2UFk5d1IzcHkyYjBqWVJmVUFPUlRhUmxBZ2tXTm1hQXRpc2FqdnRpMkNfN1B6Wkc2ZzM4di1yN29PSFVaaEhBcFFFSUpTTQ?oc=5"
+   "o": "Cinco Días",
+   "t": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
+   "link": "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html"
   },
   {
-   "o": "tmgm.com",
-   "t": "Australian Dollar edges higher above 0.6450 despite Fed hawkish rhetoric, RBA minutes looms",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR2UyZjlKZXhSTkJjc2VDbHUxc2VEQ1c0T3VzOUJ6X2lMeDY5dm5sZVR3ekppWWFnbXNxRFNtSmF5UEFPZmFTeHZ4RDFjbjNHeGYzcmJ6UTNsWUkyMkdpSDBfbWpBbVhEY1ZVRlltWVhCOXRBS1BhUTV2MU9OcjBGNFFYcmNuSlVxTXNVbDFDTEpmUlVuT1JiSkJhWHFpVnptaThnNF96RFoxamFUUjRYYnlTai12b2dNVTdsU0VmWFZTZ0ZBNjBjTUV2SEVsQmpTQ3RIYVRJcjBtZER6VHJRR0RxclZYcWIyeEVj?oc=5"
+   "o": "Cinco Días",
+   "t": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTkxXUkxTemhRU2Z3cnR2bDkxZnZOOXNZWTNTVkk4SlhXbzlMNFNMS2JnTnhNWGZtNVZyM1BXLWtQVkRWRVk2LXlfSDNjZ29XbWJ0b0ZUeVBMS2ZGRDRXakM1aFZXSDluVW00VlNxcGZEaFBrbU9jbl9TUTgxLWVaM3pxQ2o3Si1hUllPN1VWRWQ2bm1KVWxPRXl5MlFkc3BGQkg4SlNTcEZIWjNjU3pNci1pelpuakpUQXV5X0FvczN4WmM2eGw2TzhtdFdRWTRVVGNvdG56RWhUdmx2U3lGUzcxbEtla1h1cXgxRk02eHFTZE44bmZ6aXFLczVnajBxN2hHcGJ0bzgxM2UwYmfSAaICQVVfeXFMTml6N093UXpzempncEFIZmoxQWJwR1JkSzF4bTlsTXFsLVlRRFp1ZnpkcnI1ZzFUaVZTSHZKX21PaW5KSHJRWnRFc051VWhNYWVnaXh6a1h6cllpUktaUThIVEoyMUl4TVJpTk95RXdfd29ibEh0VEQ3WHg3ZWpJWFR4anJRYWswLVJHYWdWU3hKTG9pMlB0cDIwdmNtcUpWYVRGQ1pmRnY0VGRtbFdmcWhmTFQ0aDFyT2VzNTJtRnJDQXc3RHAxdW9zdU0yeGNuTGZZTFVUdmRWYzNUMGRzSmxKQWRVWDJad2hTMm5CMnRMeVhqaTBNb0FHWTZuZl8zMVF6UDhBRzQ4NmJqQXl3TzRPdlVhWkRjS25BQUFzMTNPTFE?oc=5"
   },
   {
-   "o": "UBS",
-   "t": "How will Fed rate hikes impact markets?",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbldCSkRrVzJpN1MwNjdMNmpvTDJHOGFXVTU5Q21UNVBYZFJMbDJYMTFFbmNkLXE2ZHNkVXBtYkFsdlM1WW1vbGJLMmZrUjZSeDFFakxlWWNaRzZfakl2SjVYd2hqNG1ocjFsdm4yWktyZmE3NWtvRUdZTTFCMkxkd3JrSVNGM0xlM3BGSUxn?oc=5"
+   "o": "Cinco Días",
+   "t": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTkxXUkxTemhRU2Z3cnR2bDkxZnZOOXNZWTNTVkk4SlhXbzlMNFNMS2JnTnhNWGZtNVZyM1BXLWtQVkRWRVk2LXlfSDNjZ29XbWJ0b0ZUeVBMS2ZGRDRXakM1aFZXSDluVW00VlNxcGZEaFBrbU9jbl9TUTgxLWVaM3pxQ2o3Si1hUllPN1VWRWQ2bm1KVWxPRXl5MlFkc3BGQkg4SlNTcEZIWjNjU3pNci1pelpuakpUQXV5X0FvczN4WmM2eGw2TzhtdFdRWTRVVGNvdG56RWhUdmx2U3lGUzcxbEtla1h1cXgxRk02eHFTZE44bmZ6aXFLczVnajBxN2hHcGJ0bzgxM2UwYmc?oc=5"
   },
   {
-   "o": "CNBC TV18",
-   "t": "Wall Street in wait-and-watch mode ahead of the Fed's most important trigger; Details here",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORlBLX1JSVFo3d0lScFV6eVNUeEM0R3RreGtLRXdJRExSckoyTHVhQUJJTUR6NkZTMWdqdjFMaW5YMHNGSUc2M0Y0Y3VOenZRcDZvdDBTTVhGcC0zVVpOY1dscWNacmU1aktyb3g4VVpOVWJaRHM1TmhVWTBHS2JHcS1aYWhoSnlSM2d5eUVyWWh3VHdxMWFsM3pJR09qRkc5eHZvR0cxRkVkMEdIV0tja0dnS2IwQ24zZzhxR2Y0VlgtWmtWUG9yUUo0TExyT05HcjB6UjZoRWY0NlFiNGQ2YUcwZ9IB6AFBVV95cUxPY2ZqZm5ZMGpoejF1TXJyb2x6aFlNOUpRUjBNTERfejRScmI1dE8tUGlMVXZxeHAxUno3UG5xd3otdklMUkpNVTI2bVZLRWVsODVpc1NQMHptRlR4bDdmcDIyS0lYOG9ZclFCaXYzNDlnVC1NcWFmdVByeW5rcmpNaVhycU9fZjhSTlprem9MN0JSbTRZeE93dldSWWpuN2NjNGxDeGpFUnhCb0pPdWgtWG81eXpDU0hVaUVBOUxET2xLa2xZS2E2b1ZVZzRyOW5RcVpmWi1pS0E2SmhuVVI2UURfelN2ZzJt?oc=5"
+   "o": "El Economista",
+   "t": "Podría ser necesario un mayor ajuste de la tasa en el BCE",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUU14WDZtZ0xWaVBxQXNKWVF0WXVoZDZIaW5sRS1nNG00SElaWTZXVlpaaW9KWlFPYklQNFFEQUgwcU41MUJySFZJbUtJT3VRbkt4czdRQjVhcktObUhwU29hc1NCQlpETkdBUkFtV0hULUpoOFNpZHQ1a0JHZ1A5a0R0Yi1ZbFY5djd3OWFMU09YOEVKM0tmZVhnZGdUdVFKUi1B0gGoAUFVX3lxTE9ubHhuWDd0WWVXLWFHOEhYbTlnUHdZci1sUS1RZzk3MF85OGRkU2pqNVEtZ2xFWE03eXlJQmlnUWh6M1hEczZTWWZsOTRYQjRFNUVLWjdlS1RHWTl3NW9rVTBqbTViZlBIUkxXR1hOUG1QMVhNY3BrZU5Kcjk4dVRYX3hRSEI4YklYZzBNUnNRN0ZfWS01NTloNUtJUUY1UUtDNlBzS2k0Ng?oc=5"
   },
   {
-   "o": "Forex Factory",
-   "t": "Australian Dollar edges higher above 0.6450 despite Fed hawkish rhetoric, RBA minutes looms",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkF3Z2JWdlRmcW9XZExnR2FMR00yV0VBYWVySzRlRkEyYW1Rd29sNWFjSG55a3U0WjgtNnpfSXE2ZEpRNGVQV2k2bFJlNmtETENsOERPTWVVQmVPSjZCdE90RWxXdEJEOXUxWXZucm1YWUVlNE0zc1FoY0p5TlBZTUhNZHVZcGtoZVg1SEx6UHR2anlRWUNTZTROZWF3ZDEydFHSAaIBQVVfeXFMUGJBd2diVnZUZnFvV2RMZ0dhTEdNMldFQWFlcks0ZUZBMmFtUXdvbDVhY0hueWt1NFo4LTZ6X0lxNmRKUTRlUFdpNmxSZTZrRExDbDhET01lVUJlT0o2QnRPdEVsV3RCRDl1MVl2bnJtWFlFZTRNM3NRaGNKeU5QWU1ITWR1WXBraGVYNUhMelB0dmp5UVlDU2U0TmVhd2QxMnRR?oc=5"
+   "o": "Yahoo",
+   "t": "Podría ser necesario un mayor ajuste de la tasa en el BCE",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT1VoVGFqM2F1N1BVSnc2QkxpTl9SdFJNU0x5ZVNldWtHZGo0bDJlQlNpRk14R1doTGhpdG55ZmNuWkxlVGFkVzlsbmM3cWZYQURrTXJfZG5IUGR2di04VXUwYWFpdW5LSUNfcU5oUlNPYk5fYXNHYWJ4VFJLN3pMVHliWQ?oc=5"
   },
   {
-   "o": "Forex Factory",
-   "t": "Australian Dollar edges higher above 0.6450 despite Fed hawkish rhetoric, RBA minutes looms",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWJiUTAwWEptMlVxUXJHbV9XRnp1SVhLeTR5VGJDSmtZR1prSC1NaHlFeWZKUlFjWkdoYXNOLTdIZEE3SXc0UkNEaVN5Znoxd0U4cDl1Wk83ZEZ5Z2pqUVJEVXowLWxhYXhSdmJObUlYb2xaTEVnVlZsTkllMG03ZFo3ek9zTlR5T2cyZXdRV2tfOHFfMU44R2VmLW9LZ9IBogFBVV95cUxQYkF3Z2JWdlRmcW9XZExnR2FMR00yV0VBYWVySzRlRkEyYW1Rd29sNWFjSG55a3U0WjgtNnpfSXE2ZEpRNGVQV2k2bFJlNmtETENsOERPTWVVQmVPSjZCdE90RWxXdEJEOXUxWXZucm1YWUVlNE0zc1FoY0p5TlBZTUhNZHVZcGtoZVg1SEx6UHR2anlRWUNTZTROZWF3ZDEydFE?oc=5"
-  },
-  {
-   "o": "KLSE Screener",
-   "t": "Kaplan says Fed must face price pressures before AI can pay off",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUVZ3S3hsQ2dmd3dRdndsNUV5WjFZdmRnRERNaVdmY19xTFc3UndEUHZRUjVJT0Joem9iM3l0ZUFnS3ZLWk9QSmFZeldxX0xLUm5vaTk1LXZNZ0NYT1RGSEtaM3laWlJCa2tlQnBSTm1UMEZTb2JwZGhJX2xpWWk4SXFfYXE1QkpPcEkwOExYdU5XX3JxdTU4azBOTDBHb2JnRnZzMVRlX2Z4U0plVjc5eWVOTQ?oc=5"
-  },
-  {
-   "o": "KLSE Screener",
-   "t": "Kaplan says Fed must face price pressures before AI can pay off",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQblBvZnd1Ml9icXE1SHBJZWRzOTVibjRGd0twQk1vWUNpZjRzNUU0R1JVZFpJMDd1UVBxSDU3VTVqYnl6SkZ3d2trbkdxMkM0RFdtaGpKVFNZYl9RNXYzQUJxdURXZUdvWE1ndGM5QVljbkw4WDNYdWw0R1JrMFhnRGgzTnJYbWNWbHR4SDRINHVFSjBwVU1TSXJ4YlAtVi1tMkI2YXhxLU8xR0JCYVVremxTbw?oc=5"
+   "o": "El Español",
+   "t": "Bancos y 'fintechs' estiran el pago de sus depósitos en busca del último cliente por si el BCE baja los tipos en 2027",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMUtIY3B0TGRZSFZkamVTV1lKSmdzWi1Rc2tjWnhpNVpHNlpMTndPd0xTSHpia3p6TFlkcXZGMllMTFRJQ052X0JmT3lYZTl2NDZsbmhVVUNnbHREaDV5VHhsbUtjV3lTSFpWcUF0Nk5icTVpYUxicTkwcEkxVmZRMy1FWjdqQjNaTk15bmh6ZXdQTEc3dWpKeVJWRnI5TEF4T21JX2RBaHF4OW5oMkFXNEFaa3Uya0cyb1pHTUdVT2JpTjNVbDh4RnpYNzVUYTNrRDJhRVBFSGhMVlF2bUNXSmh4MEFDWDl3RFHSAe8BQVVfeXFMTjEyTjFOYUlCY2hrSC13UTRaZzJ5eW8ySzJTTTQyckVEclZvd1VrYkF5RVU3RW5YaWFLNGdhdldtNWttWEdzSWhwNk92U0UzWHlHSmJtYkdaaTB3VHJGN0NZZmtHQkZ6YmFBVTRrWGlvU1AzVGN4ai16aTAwYlF0TmtnOEpZZFNSY1VORFU2MHZLTzRZMkpETzNaUzg3MURQeGcxSzBwS1ItYXU3VWJ0U3poUV9oc2ttWURJOE83TU8yZmhwMmstWnlsVTBVUUt1Qi1MMmVydjJZdTdIbVlYT3l5V0R0OHlfa0FlS00zLXc?oc=5"
   }
  ],
  "en_espanol": [
-  "El Dólar australiano avanza ligeramente por encima de 0.6450 a pesar de la retórica de línea dura de la Fed, se avecinan las actas del RBA",
-  "Futuros de Wall St estables ante IA y perspectivas de la Fed - Investing.com México",
-  "El Euro gana mientras el Dólar lucha a pesar de las perspectivas de línea dura de la Fed",
-  "Los futuros de Wall St se estabilizan ante la IA y la Fed",
-  "Los futuros de Wall St se estabilizan ante la IA y la Fed"
+  "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
+  "Wall Street se juega el año: el Nasdaq activa el cruce de la muerte y la tensión se extiende al BCE",
+  "El Ibex sostiene los 19.000 puntos en una jornada de indecisión a la espera del BCE",
+  "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
+  "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025"
  ],
  "investing": [
   {
-   "t": "Los futuros de Wall St se estabilizan ante la IA y la Fed",
-   "link": "https://es.investing.com/news/stock-market-news/los-futuros-de-wall-st-se-estabilizan-ante-la-ia-y-la-fed-3970954"
-  },
-  {
-   "t": "Los futuros de Wall St se estabilizan ante la IA y la Fed",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaENGT3Uwamx1UVVsbHhMbVBYZDI4T0ZFZktlaU5DYXdBdl9KNWpwOFN4SjBRbHlkLTI1SFJmbVB0X0ZwV3doYlc5ZEVZTjhKVWJwckNIN28xMjVQMEZjRVJwSm5HNDFac0RKOVk5UEg4eHBELVFTQlFUYjJnMFptR1VkYWFjQ2JHQkxrYTZqNi1kZVdfSklzWXd1bkJpRkxhbmNYSlJPcVJmaFRYSHN5RjJBVQ?oc=5"
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXN6RjRPdDEtS09mQS1uLUVNWE5Mc1UwX0RfUThWVkxBc0U1d1JUeTluOF9qbmVPaDU5czVVaGxteFFMMmNzYW5xMDZ6b0lYQUFaVlVUczc5VnFJc2p3cHNkXzJibmh6cmFkTlVQT2ptcF9zYkpWZXNjaVlrd053NVdQZC1MUzFrckVESnlCYUxXNW44WHZoVl91MWFaY05sZ3ZEQnVySzVHYzBIakJ5Y19KSlpSRXdxX0E?oc=5"
   }
  ]
 }
