@@ -1,90 +1,80 @@
 {
- "ts": "2026-12-21T12:26:41+01:00",
+ "ts": "2026-12-22T00:22:16+01:00",
  "fichas": [
-  "nasdaq-100",
-  "wallstreet",
-  "anthropic"
+  "warren",
+  "face",
+  "hugging",
+  "nvidia"
  ],
  "medios": 12,
- "normal": 4.0,
- "titular": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFZHZTc1ektyN1NYQVhlbTk2Uk1CN3ZfcVhQX19icVA0WXJGbVU1bWNLV2I0d3h6RjNiUlVrRlltazZSYVg3c2lnZWxpdWprOTM0Q19xeVc3N0h0X2lRREN5dmdSVDNUR1Nsdmhiako1bkVQYXpnN3pKcnRuQUxTNFFwUnBOcVNocy1NNXNMbFVqYU5DdjU1VVQwUnU5ZkNNS2gtVWNZQXQwUktMRUFFa0NiTUlOUDdqN2c?oc=5",
+ "normal": 3.0,
+ "titular": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+ "medio": "Reuters",
+ "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5",
  "titulares": [
   {
-   "o": "Yahoo Finance",
-   "t": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWljTWs3cG01Y3VlRmxsUmRMV2RRd3VaY0VTRndIRmJEUzdlVDFfdXFFZXRoYWx3MFI5dGhLLXdqSWpjSkRZY1ZPYmFOeFNEb0pFby00LXFXSmtjX0NoQzQ1V3VpUDZWdXFsNjk2Wlh2N3FPQVkwWUVKUFFET3RTd3ljTWozeE1mRmdIMjA4STNnbDN3MGJ1WVVDRTJSMVBTdXpZaDNqWmkwSld6WEdrNURvWHY0MDlCWWVYdEJoeHBDZ1p2Tk9v?oc=5"
-  },
-  {
-   "o": "Yahoo! Finance Canada",
-   "t": "Anthropic Entering the Nasdaq-100 Proves Profits Can Wait in the AI Era",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbnhFWDdZTDltd3d0TXJLZ0JvMGRLcGN1c1oxbTh6ekFxbnU1SGFEQ2ZYT3h5YndwakpaZU1UTzg0LVl3NmZyc3pDaUVkNEwxVWJEb2hIb1NsaHAxMUJybk90bENzZ2hXaDhzRG5UYWduYkFVR0dxTWllRzBLZTJNQ2h3YTRISkNUOG1rb1d3dGtpQmVka2Q2NmV0Q05TTlh0WnhGVTMzQ2xyTjFjTWFuLVY0QVBqN1JGN0Viaw?oc=5"
-  },
-  {
-   "o": "finance.biggo.com",
-   "t": "Warsh Won't Rescue the Market! Fed to Keep Raising Rates Next Year, Nasdaq-100 Still Down More Than 11% From Its High",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nelgyNUJhV0dHQVJIbzJTbnpSS2hJQmxRcjlUS3NJclNpWlhvcy0zWW82WUVsVGxpMjk2SUU1c2V0QXdFelFaUkVfRGtpbEM4cHpWVUVVVlFHZnRLUlBUdWQ0TndybnlZcFZvaS1XWVl3Ynd3M2c?oc=5"
-  },
-  {
-   "o": "24/7 Wall St.",
-   "t": "'Bull Markets Die From Too Much Supply,' Jim Cramer Warned. Anthropic Joins the Nasdaq-100 Today With About 1 Billion More Shares Free to Sell by Feb. 2",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaTl2UEJaYjlwSU4yeTZhUGhhdG5WVUFZYnd3UXNnTmMybmpZWFZGdU9lQUg1cVdSTUx6Sjlaekx3aVFXWUZWMUxUbWFfV195TTlrNXFrRkl3OE9wb1VLTUZuYnZ6VTNZQ050WWNIVlpJdmdENHZhWkVCOVBlWHpfbDktZ20wMnVpRUVqeU9yVnpJd240OHZMdDQ2TGpSNS1ySzJ2Zk02eG8tTE40S29rQUdUbkNRREtUMExnSkVoeWpjbjN3NDBfR1EzMVh5aDRPTk5WbmVRdmNSS1BDVXVjVk82b2VKeGw5VFNENHI2bm1DNmlSUzFJa3V4UlNHdFNwRUp6V3ZqN0N0aVEyTWgteWxEdHhxendoM2w0?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "Anthropic enters into Nasdaq-100 while OpenAI loses control of an experiment",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSDJ3TFBWbUp6YWhQRDJSaFRBa0QzdUJhaDB6YUdObHZVQ016RnZJY1dEWFBqMVJuMmVGNEVJVGcxaGdzRzBVOFp0Rk1fQ0RVSDB1VFZ2c3hCMHNUY1ltX0Zvd2JZTUtPVDZOLU5wNGdyaEFQNXdUZ3ZjSGpBbW11akF1WlhuV3FCNDJ1LWdER2s4ZVNRMlZKRXJ0V2JPZnhmcGVKSG9wN0thMlF1SDZuaTEtbTZ5ZFNXY2lQb0FCRUg?oc=5"
-  },
-  {
-   "o": "Money Morning",
-   "t": "Anthropic Joins the Nasdaq-100 After a $2 Trillion Close",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HdUsya3hwRm1MVmZfZkplLTNyNjFHb1oySVVVWU9kYTVweG5iMVZOeDYya1ZfbUlaRzhJTmtVeEZXUjhIdVh4SnVpc0U3LUQzaW01eDBYV3ItbVoxdjRqZGhjUzBGUUFKd0FGdWlNVWVlUFVSc0VPTGdFWHE?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFZHZTc1ektyN1NYQVhlbTk2Uk1CN3ZfcVhQX19icVA0WXJGbVU1bWNLV2I0d3h6RjNiUlVrRlltazZSYVg3c2lnZWxpdWprOTM0Q19xeVc3N0h0X2lRREN5dmdSVDNUR1Nsdmhiako1bkVQYXpnN3pKcnRuQUxTNFFwUnBOcVNocy1NNXNMbFVqYU5DdjU1VVQwUnU5ZkNNS2gtVWNZQXQwUktMRUFFa0NiTUlOUDdqN2c?oc=5"
-  },
-  {
-   "o": "Seeking Alpha",
-   "t": "Anthropic shares fall as stock joins Nasdaq-100 index (ANT)",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVV1TUFTR1h6Q25KZGNQU3FJTGJTVjBZbk1zdy1lQnZQc1gyU0RveXBVTzYtZ2MtZWhRTjVodjZEUUxTSTYyaTEwMHhwOFpHUTdmWGRmSU5renVySkFTQmd0c2Z1MFNEaHU1Q1RxMHJKeVZIT2VLSWQtakc3RllpTXRSazZscGJOWm1yTDJXTDJrSkYyMEE?oc=5"
+   "o": "Benzinga",
+   "t": "Warren Buffett’s Former Right-Hand Man Shares 1-10 Scale for Evaluating Deals: ‘It Was All About the Moat",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQnRKR0VrY3pDeUNUZ3ZaMjQwb1FSdjNsTi1sWkJFaWFac3RMSXJpNWJKOVlTamtKekxYdERuckdIVVV0RjJyeHEzQmhnb3BlTVNRSklnRmNZcV9JckRNY3Fud3U5MUhia3RCYmlUeHFVZUdnZWRsVm9jVG5SRFFNUXZpWWtZRk1nbS1MaVhWSUF2dmtKZll2eUpsX01ZVEtfV3ozR1BHLXh0VHVpYTgyd2RRVkp4RmxLQ0lPczdyRG1EZkswRjBOZ1ZoSTdHUkJrUlpBLUtzTHUxZUhlakV4dGJweTlfV3hhMkdVZzh3U2VGdw?oc=5"
   },
   {
    "o": "TradingView",
-   "t": "Anthropic shares fall as stock joins Nasdaq-100 index",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXhub1VwVDkyNjhCWGpJV2l2ZWNmWnJ6Yy03RzIzbnI4XzlFWGJlN0I3WGhNbXpYeXkweHpSQVBzSVhBemJIM3V4VDdoQThxT0hKT3djQXFGNUd4UWNhR1hUckJab09Tb19hZnFTSDNRRXVFelgyUks3OHBxN29OeW84MllTVTRpa2U1UjZFYkJxR09LMEpxaFJxZ2l2WFZCUU5mR1RqeC0tNEhpNnZ5dnhSQ0xWMlE?oc=5"
+   "t": "La senadora estadounidense Warren insta al Departamento de Justicia a examinar la adquisición de Hugging Face por parte de Nvidia, por valor de 13.000 millones de dólares",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBPcHJrQ3Y1ZmhLRjZQZzNtMUs5U2NfMGhWQktEQmc4UVhkbXR3Rm5QLWFfSF9BZHYyaVF2YmlTb2lIRHprUHA5NlhKRUMxRVhtbm9UdE95UjdzQ1VCR0hOQlZESFNQQXNDZEVjR2VkWmVOWlg4OXBJ?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-tras-unirse-al-indice-nasdaq100-3971260"
+   "o": "Reuters",
+   "t": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUGRBVUdVUWdDcm9yTEt1R0xNMVc3Y1B4TjJLcmlGLUpwSHEtWmxNOExqd1hZZGU4X3NGZ1ZZQlhiNzd2R2JRUzNDZTloZjZfRjRleXFJS2JzNnJWb2Q3ci05T1EwQk1SYVd4c0hCLXhMNmxsLWlyWWpvTm11UjY4dVRDUWhDY25pdTF5bmhfeUl6dXJKTHRQRHI1OXctOWpLWXpheUZadHZBVnR6a3I1aVhRal9hdmVjbHFwQ3J1VllDRWxMQWRYTko5cFNyUQ?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Anthropic shares slip after joining the Nasdaq-100 index",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVmtlRkl2OWNRaWs1RlJTZHhPSnR3SlA1SkxuZzVfQ1hJNWozb1VnUlAxWFM0Z2hhdUozMUxGZ1p0QTFTWHRFdWpuVkFSMndZRDRiRVBNM21KNmVVN2ItUkRmY1U0aDlMODVjVVdCU3BOUlUyUWdjSXRXWnZOdmtjYXMzMVhqZHJHb2dYX3VoT1lHNDkzNk1GVnh5TThCOC1BWjNHQnFaeXVPZlRnMlJfanFB?oc=5"
+   "o": "The Motley Fool",
+   "t": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLVByMGlUV3ZEQTBKWEdwbGE4V3locVQtTlBua1Q2cnFrVHlqbXVtbG5yZzFKbHBOV1BYVE5fekFzX25iMWpra0xtUzl6QzZtRUhELWxuekNJbXZIM0h1REpUTkZBcTJOUlJHR1hpeFZFMnV0dVpMejlzYXRGdV9YakNKbFYxT0ZYY05vTUtNYzBFRVhIeEpZZTBSOVJnaWlUb1FORlZhWHR1c0NjMERaZlN3M255SjBfX2xnZkFwT0NvY3hidGVfcVdkVjJPVk5UT3lkOFlmVQ?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones de Anthropic caen tras unirse al índice Nasdaq-100 - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZEpTX1RFeVJfNi1SaHZHTkJ2M1NmaW1xTUprY3FvdnZoV295TS14eW5DbkFpTTlGeDQ4QjYtTW41eUlWeGdMZHZnd3ptcmdPTUNxaEtQNl9zcmlMTjE5UWZQZFdsVFBKMlJiQ0pIck9MNy1FRTJNNkxPdVpVXzNHdlFMTHJyRXJHNlhZbVpBZVRORFZFcWZtZ1AxaS0yZ2pEdUJTQi1tOWhrX0xPendiNzNfUG4?oc=5"
+   "o": "The Mighty 790 KFGO",
+   "t": "US Senator Warren urges DOJ scrutiny of Nvidia’s $13 billion Hugging Face acquisition",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTlDc3c5QzByUENrVVZlSHZhRXR5TmlfRWtMVWwzSHA0YWVRTndWUmNwMmZYS05waEtPUEZyek5wdXZ5VXBDZVE1N2ZSSEpuRm5JM1NBVTAtUURGTVlXSWVHRXotSlBuWTQ0cm5qZTZud3UyZ01LVlJlYmJKV0hBblh0a0RrRDF4RElmZ0t5Y0pkTVVCazVKVFJaV21hMW9DVmV1VmZXLXNPTFozb040WU5n?oc=5"
+  },
+  {
+   "o": "Nasdaq",
+   "t": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSldHOFJ2N05CWHhDYk53cHh1dmdaRUMwZ2RVUGp5Z3VZVUlCY1RCckxpMXh3RW1aTzRLWk1YbGU5UTlSTklLSzkyM204RnQ1M1dkZ2FGTGpaTm9lUXFOR3k5cWhmZkVENnU3dWlHWjZMQlRYTEIwdTVGdkJqelpGcVdId0M1OTc0UlRmaWVKSzhCZGZDYTdQcE5HNmFrV1E2c24zU2dYWUFKbGZDVW1JNVR3?oc=5"
+  },
+  {
+   "o": "Centre Daily Times",
+   "t": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50OEROZUNaWm5fbzY2eDEwUGxfTW0yZDZ2YzhHUTdydWQwODVYVnVwVmtuSVJPcDZ6QlZmUUNXWTNWeXZrS2xGQnc2a1RiOFVvVzFwYWp4ZzB5QkhsM2F2MXpWalM4SU1yTDMxb3pSZno?oc=5"
+  },
+  {
+   "o": "San Luis Obispo Tribune",
+   "t": "US Senator Warren urges DOJ scrutiny of Nvidia's $13 billion Hugging Face acquisition",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hbGgzOTd1LWU5b3lnXzM5RlkxN0N0ekJCUFFMNlNEc3JhazR0TDRQQlRpaHFyZTlBVEFKWUxGQWthYXhEUTFZWV96STZKUmQxREVzam1zQjllRmVYeTJZLVlkdWNtcWkwTTVBSmxqMmJELU0?oc=5"
+  },
+  {
+   "o": "BigGo Finance",
+   "t": "Warren, Schumer and Senate Democrats Press DOJ to Scrutinize Nvidia's $13 Billion Hugging Face Deal",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85M0c4eWFkcjZLWDdHZkdXeUhLTU4yazlHa2JFYzJwZXUxeTdBZG1hRWdRUmRsVENNRHg4bjlhaVBNNDRnR29YR2hfN0wzSkxOREdwZzQ3OG1ob2dLakVCVldvd3lEdkZzSlNMYlRNZndUWGFVSXc?oc=5"
+  },
+  {
+   "o": "101 WIXX",
+   "t": "US Senator Warren urges DOJ scrutiny of Nvidia’s $13 billion Hugging Face acquisition",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeTZpR1FyYjN6Z3Iya1lESnlSbHFFTHBGeG1QeER2VXVJRGxWRlZVSkh2Wk1PcmEtMXJGekN3TXBLSmZ1NTVQaWdJVUR4NFRoMUJYYlZRaURyUmljdmF2Zk1IU1hXY2xIZFhjbEdJemVGd3ltUFp4aWJwY3doRUNTOG9IWmgwOENDeU5DeWpzbFAyMXUzZklCVTRoblZVa3llSnZtMkZITW9JNmZVTXBOcDNR?oc=5"
+  },
+  {
+   "o": "SRN News",
+   "t": "US Senator Warren urges DOJ scrutiny of Nvidia’s $13 billion Hugging Face acquisition",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVTBHLXRMS2xCWk10NUZ0V1pPaUNsOFRreTJ4dG1ySGNxSnE3eTVPR09yM3BjN0gyRTFwNG95Tk5nRGdEZmg1V29XX0k4M21jc1FqSUFBb0NVbFJYWTlPbmw5QmJld3o1NW9leDlLdmpPWmhnY19iYzRWWU5mMHpab21SV2FtZHlTampieW1IWGY0aEJJNHpVeHRWVFdYdFhpWE8zQk1lRQ?oc=5"
+  },
+  {
+   "o": "Forth.News",
+   "t": "Leader Schumer And Senators Warren, Cantwell And Schiff Call On DOJ To Scrutinize NVIDIA’s Acquisition Of Hugging Face And Block Transaction If It Finds Violations Of Antitrust Law",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DYm1fWTR1blZlV2ZXZGdvLUhCc2Y5em1CVkxfN2t2aFZKN1ExMktyd2FJcW1SeEJudHVjd0Y1WFlLZUh2aU1nb09wY3cyM0trcFA1MXhIS0FkTU5HOE1oTnJPTm8weFdnV1RjQV9ocW5sUQ?oc=5"
   }
  ],
  "en_espanol": [
-  "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
-  "Acciones de Anthropic caen tras unirse al índice Nasdaq-100 - Investing.com México",
-  "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100"
+  "La senadora estadounidense Warren insta al Departamento de Justicia a examinar la adquisición de Hugging Face por parte de Nvidia, por valor de 13.000 millones de dólares"
  ],
- "investing": [
-  {
-   "t": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFZHZTc1ektyN1NYQVhlbTk2Uk1CN3ZfcVhQX19icVA0WXJGbVU1bWNLV2I0d3h6RjNiUlVrRlltazZSYVg3c2lnZWxpdWprOTM0Q19xeVc3N0h0X2lRREN5dmdSVDNUR1Nsdmhiako1bkVQYXpnN3pKcnRuQUxTNFFwUnBOcVNocy1NNXNMbFVqYU5DdjU1VVQwUnU5ZkNNS2gtVWNZQXQwUktMRUFFa0NiTUlOUDdqN2c?oc=5"
-  },
-  {
-   "t": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-tras-unirse-al-indice-nasdaq100-3971260"
-  }
- ]
+ "investing": []
 }
