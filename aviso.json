@@ -1,88 +1,90 @@
 {
- "ts": "2026-12-21T12:05:23+01:00",
+ "ts": "2026-12-21T12:26:41+01:00",
  "fichas": [
-  "amazon",
-  "x-energy",
-  "vistra"
+  "nasdaq-100",
+  "wallstreet",
+  "anthropic"
  ],
- "medios": 37,
- "normal": 0,
- "red": "investing",
- "titular": "Las acciones de Vistra y X-Energy suben tras acuerdo nuclear de Amazon",
+ "medios": 12,
+ "normal": 4.0,
+ "titular": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vistra-y-xenergy-suben-tras-acuerdo-nuclear-de-amazon-93CH-3971253",
+ "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFZHZTc1ektyN1NYQVhlbTk2Uk1CN3ZfcVhQX19icVA0WXJGbVU1bWNLV2I0d3h6RjNiUlVrRlltazZSYVg3c2lnZWxpdWprOTM0Q19xeVc3N0h0X2lRREN5dmdSVDNUR1Nsdmhiako1bkVQYXpnN3pKcnRuQUxTNFFwUnBOcVNocy1NNXNMbFVqYU5DdjU1VVQwUnU5ZkNNS2gtVWNZQXQwUktMRUFFa0NiTUlOUDdqN2c?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de Vistra y X-Energy suben tras acuerdo nuclear de Amazon",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vistra-y-xenergy-suben-tras-acuerdo-nuclear-de-amazon-93CH-3971253"
+   "o": "Yahoo Finance",
+   "t": "Anthropic entering the Nasdaq-100 proves profits can wait in the AI era",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWljTWs3cG01Y3VlRmxsUmRMV2RRd3VaY0VTRndIRmJEUzdlVDFfdXFFZXRoYWx3MFI5dGhLLXdqSWpjSkRZY1ZPYmFOeFNEb0pFby00LXFXSmtjX0NoQzQ1V3VpUDZWdXFsNjk2Wlh2N3FPQVkwWUVKUFFET3RTd3ljTWozeE1mRmdIMjA4STNnbDN3MGJ1WVVDRTJSMVBTdXpZaDNqWmkwSld6WEdrNURvWHY0MDlCWWVYdEJoeHBDZ1p2Tk9v?oc=5"
   },
   {
-   "o": "StreetInsider",
-   "t": "NYC Council passes Delivery Protection Act, limiting Amazon's control, BofA comments",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWE52T1NyM0dGV2x3ZTBVMzk0eGhKWkUtclNzYWRTaHRZWGxrazJ4YVVyQkxMdXlyVEwtb2VNeHdKOEV1RzNUZFlvbW05R05QYjd5V3R2MDFmUVFvREthZzJYNDlzcnU2YWdKRlhKZXhtZ19Lcjc2dDhQY1hEbXVubEFGWlBjbGlla0VGWlg5RS1nRnpPbVZvOU41SC1VTUhyTFJWdzJya2w1NDFfQjJqcm1FUDBRNzdPc1lTMGRxalhMc3JhdWhkLWdZVzE2Yi12NjVBNFAtc0RNU200?oc=5"
+   "o": "Yahoo! Finance Canada",
+   "t": "Anthropic Entering the Nasdaq-100 Proves Profits Can Wait in the AI Era",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbnhFWDdZTDltd3d0TXJLZ0JvMGRLcGN1c1oxbTh6ekFxbnU1SGFEQ2ZYT3h5YndwakpaZU1UTzg0LVl3NmZyc3pDaUVkNEwxVWJEb2hIb1NsaHAxMUJybk90bENzZ2hXaDhzRG5UYWduYkFVR0dxTWllRzBLZTJNQ2h3YTRISkNUOG1rb1d3dGtpQmVka2Q2NmV0Q05TTlh0WnhGVTMzQ2xyTjFjTWFuLVY0QVBqN1JGN0Viaw?oc=5"
+  },
+  {
+   "o": "finance.biggo.com",
+   "t": "Warsh Won't Rescue the Market! Fed to Keep Raising Rates Next Year, Nasdaq-100 Still Down More Than 11% From Its High",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nelgyNUJhV0dHQVJIbzJTbnpSS2hJQmxRcjlUS3NJclNpWlhvcy0zWW82WUVsVGxpMjk2SUU1c2V0QXdFelFaUkVfRGtpbEM4cHpWVUVVVlFHZnRLUlBUdWQ0TndybnlZcFZvaS1XWVl3Ynd3M2c?oc=5"
+  },
+  {
+   "o": "24/7 Wall St.",
+   "t": "'Bull Markets Die From Too Much Supply,' Jim Cramer Warned. Anthropic Joins the Nasdaq-100 Today With About 1 Billion More Shares Free to Sell by Feb. 2",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaTl2UEJaYjlwSU4yeTZhUGhhdG5WVUFZYnd3UXNnTmMybmpZWFZGdU9lQUg1cVdSTUx6Sjlaekx3aVFXWUZWMUxUbWFfV195TTlrNXFrRkl3OE9wb1VLTUZuYnZ6VTNZQ050WWNIVlpJdmdENHZhWkVCOVBlWHpfbDktZ20wMnVpRUVqeU9yVnpJd240OHZMdDQ2TGpSNS1ySzJ2Zk02eG8tTE40S29rQUdUbkNRREtUMExnSkVoeWpjbjN3NDBfR1EzMVh5aDRPTk5WbmVRdmNSS1BDVXVjVk82b2VKeGw5VFNENHI2bm1DNmlSUzFJa3V4UlNHdFNwRUp6V3ZqN0N0aVEyTWgteWxEdHhxendoM2w0?oc=5"
+  },
+  {
+   "o": "FXStreet",
+   "t": "Anthropic enters into Nasdaq-100 while OpenAI loses control of an experiment",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSDJ3TFBWbUp6YWhQRDJSaFRBa0QzdUJhaDB6YUdObHZVQ016RnZJY1dEWFBqMVJuMmVGNEVJVGcxaGdzRzBVOFp0Rk1fQ0RVSDB1VFZ2c3hCMHNUY1ltX0Zvd2JZTUtPVDZOLU5wNGdyaEFQNXdUZ3ZjSGpBbW11akF1WlhuV3FCNDJ1LWdER2s4ZVNRMlZKRXJ0V2JPZnhmcGVKSG9wN0thMlF1SDZuaTEtbTZ5ZFNXY2lQb0FCRUg?oc=5"
+  },
+  {
+   "o": "Money Morning",
+   "t": "Anthropic Joins the Nasdaq-100 After a $2 Trillion Close",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1HdUsya3hwRm1MVmZfZkplLTNyNjFHb1oySVVVWU9kYTVweG5iMVZOeDYya1ZfbUlaRzhJTmtVeEZXUjhIdVh4SnVpc0U3LUQzaW01eDBYV3ItbVoxdjRqZGhjUzBGUUFKd0FGdWlNVWVlUFVSc0VPTGdFWHE?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFZHZTc1ektyN1NYQVhlbTk2Uk1CN3ZfcVhQX19icVA0WXJGbVU1bWNLV2I0d3h6RjNiUlVrRlltazZSYVg3c2lnZWxpdWprOTM0Q19xeVc3N0h0X2lRREN5dmdSVDNUR1Nsdmhiako1bkVQYXpnN3pKcnRuQUxTNFFwUnBOcVNocy1NNXNMbFVqYU5DdjU1VVQwUnU5ZkNNS2gtVWNZQXQwUktMRUFFa0NiTUlOUDdqN2c?oc=5"
+  },
+  {
+   "o": "Seeking Alpha",
+   "t": "Anthropic shares fall as stock joins Nasdaq-100 index (ANT)",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVV1TUFTR1h6Q25KZGNQU3FJTGJTVjBZbk1zdy1lQnZQc1gyU0RveXBVTzYtZ2MtZWhRTjVodjZEUUxTSTYyaTEwMHhwOFpHUTdmWGRmSU5renVySkFTQmd0c2Z1MFNEaHU1Q1RxMHJKeVZIT2VLSWQtakc3RllpTXRSazZscGJOWm1yTDJXTDJrSkYyMEE?oc=5"
+  },
+  {
+   "o": "TradingView",
+   "t": "Anthropic shares fall as stock joins Nasdaq-100 index",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXhub1VwVDkyNjhCWGpJV2l2ZWNmWnJ6Yy03RzIzbnI4XzlFWGJlN0I3WGhNbXpYeXkweHpSQVBzSVhBemJIM3V4VDdoQThxT0hKT3djQXFGNUd4UWNhR1hUckJab09Tb19hZnFTSDNRRXVFelgyUks3OHBxN29OeW84MllTVTRpa2U1UjZFYkJxR09LMEpxaFJxZ2l2WFZCUU5mR1RqeC0tNEhpNnZ5dnhSQ0xWMlE?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-tras-unirse-al-indice-nasdaq100-3971260"
+  },
+  {
+   "o": "Investing.com",
+   "t": "Anthropic shares slip after joining the Nasdaq-100 index",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVmtlRkl2OWNRaWs1RlJTZHhPSnR3SlA1SkxuZzVfQ1hJNWozb1VnUlAxWFM0Z2hhdUozMUxGZ1p0QTFTWHRFdWpuVkFSMndZRDRiRVBNM21KNmVVN2ItUkRmY1U0aDlMODVjVVdCU3BOUlUyUWdjSXRXWnZOdmtjYXMzMVhqZHJHb2dYX3VoT1lHNDkzNk1GVnh5TThCOC1BWjNHQnFaeXVPZlRnMlJfanFB?oc=5"
   },
   {
    "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones de Vistra y X-Energy suben por acuerdo nuclear de Amazon - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzBuWUlURnRxd3owTVQzTXFnNGh5Rk5Nbk5xYW1iUjN2NDhsX2V4MHZpOVZJOXprWXprajRsb0ZYM1VnOHRsZy1NczVQQlpFQWgyZHFlQ0tqWDZnY01LOWxncjBqRlk5ZXlPR09NS0F1YlE3c051MVRCejk1M3dkMDgxNUlHM1F2WXhpUnQtRWotM2k3T0p3UHFtZmVoaUQ2UjVjWWJON0dOMnFERXItWUZtUUl5Qzh2SWZmTVo4X2FNS00?oc=5"
-  },
-  {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Concejo de NYC limita control de Amazon en entregas; BofA comenta - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcW1tZmdLb3F3LWpEVUplQzBuVGVPM05XbjdZWVNOTktSdl9Bbk5tZlVuU2dvQklDSUo3YTRCLUo4TjFuWDVpLU40NFJrU3hxQmlEYVNHZnZRZFRtd1ZRSVFNd2s4Vk5KOHZaV1NxbThzYllCbld6V3FQS1IzT2N5X0hWOU9LN0lEdFBXSFNBZGxnX2ZJbmJzeXFEaWFUQnBYX2NTOWlhQWZXbDdjS3VmS1g3WUsxODlweFA3LTBLZ19CMDQ?oc=5"
-  },
-  {
-   "o": "1470 & 100.3 WMBD",
-   "t": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHk0SnlKMDVuRk9rTVhrYThWS0ZrMUdvVVAwSjdEMDhLRy15VUdJU1BHMzRzVFdYYzBTcEZIeGlQdmhrTU9ocE01N2ktSHlhNGtSamdSQVVFVDhQVkRralVyb0xkTjVnUlF1cm1MZm41eWlSRmQ2dmIyeDVjQ3NQNF81TDEtUkVFNWVPbmRBZVJYVFRvQ1NEa0l1UDUwcGh0VmNxdHV1bkxGeVU?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "El Ayuntamiento de Nueva York limita el control de Amazon en los repartos",
-   "link": "https://es.investing.com/news/stock-market-news/el-ayuntamiento-de-nueva-york-limita-el-control-de-amazon-en-los-repartos-93CH-3971250"
-  },
-  {
-   "o": "Gothamist",
-   "t": "We placed a tracker in a stolen Amazon package. 18 months later, it moved to Jersey.",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQODduc0dHeUhqa0IzRU1BWEROdWt6ODlHbXVBWlh2eVByN2NtNEhiWVlsRWdWVnpOcGd0MURFZUlseXc5akxzVXplZ1EyZEpWZm1CcUJ3My1DWWJVYTRoc3hLdGVCeFdnb1ZONG5vbWFUalhBNzluSDZPb3JUZGVnREYxRmdfYkNidVdJUHBSMjZKRlI3bmM5VkpYTHozd0dyVFVZRkhBNDNRUlEy?oc=5"
-  },
-  {
-   "o": "Reuters",
-   "t": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2lWVldzcHo0bHIxSThFX0NnTnFGdVE0R2FQYlRuaU1LQzYtdUdsejQzYllQR0tyNlAwTmxWS3ZuNlFkQVZidUFIUkxFckJ5X01ITFRMTnFnN0ZzMC1aTEtuV3J4RUZHbnAxWEFtWTc3dEpmOHRpOWIzVjJFblV4b3BtM2N0R2h5SDlITk1RQ3pEeHV3LWFTRkxhNjBwdTM5VnNENGs3TGZpU3RIa2JaWVllRXJHVjRhUE9aRDR2VGpHOGs?oc=5"
-  },
-  {
-   "o": "Cryptonews.net",
-   "t": "Former Biden official says Microsoft, Amazon, Google and Oracle still give Chinese firms US computing power",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZYWpGUjBJMGtnVzJnY0NOYzJwLVZvb2ZhZ1pXbUFqbEZuTHN3ZmhqUVlxdU5OeXVncjJFTm5WWG1ObDFaVHpxbXEwZGhUd2FXWF9UZFdn?oc=5"
-  },
-  {
-   "o": "FourWeekMBA",
-   "t": "Amazon Signs 20-Year Beaver Valley Nuclear Deal With Vistra",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDFvUzZINlZDdVc5ZEpXZ2lHZ1d0aXZyQm9PZ0RTUjQyTFNwN1NlbXFUZjdBMmlBVG5FRTlsRmMyeU4tRktoM3pTdjNnZkw3R0EzdHdZT3RZSEowSkZDZndNQkIzT0V2VUk3X1p2TVJMM3oteDVqUFdtWTV4X0s2azk5bGRMMDRjdDJkY2owV2o?oc=5"
-  },
-  {
-   "o": "Yahoo",
-   "t": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbWtINlpBa0Z2VDZqQjJUWWNpd1hmLUdJNlBRaVN2czhhbzExRWc2bTQxU3hLYmhKaWhhOEhrcDFWeXl2ZEV2THE0bU95TDk4dXJEeWo0cnpqNzBubjlqaUFCSFNlcWV2bUU1T1BET3FoSlJGM2NCb3d5dGVhR1RXT0l3?oc=5"
-  },
-  {
-   "o": "marketscreener.com",
-   "t": "Vistra, Amazon-backed X-energy sign agreement on proposed US nuclear project",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDhPdXBhTDlLU2lNSzJfR001LVJnODI1VE5CTXBYVVFOZnlqb0ktM3ZrWGVmblkzdUdSTjc3ZGRGRkJVRVpobUtwU05xNmNrTVhrTENVWGdkd3V5UzZPMHNXTk1QTmhrVlg2YmxYYlU1djA0dnVwbllrSm1Eb1p6cWpzREducDhFdTFyQW9zbk5HMXBKTFk0T2k5RmdRRlZURy1oOHUteThGajhudTZQN0pqb1lZY3NVSEI0SWxqYUVOdHE3VGhV?oc=5"
+   "t": "Acciones de Anthropic caen tras unirse al índice Nasdaq-100 - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZEpTX1RFeVJfNi1SaHZHTkJ2M1NmaW1xTUprY3FvdnZoV295TS14eW5DbkFpTTlGeDQ4QjYtTW41eUlWeGdMZHZnd3ptcmdPTUNxaEtQNl9zcmlMTjE5UWZQZFdsVFBKMlJiQ0pIck9MNy1FRTJNNkxPdVpVXzNHdlFMTHJyRXJHNlhZbVpBZVRORFZFcWZtZ1AxaS0yZ2pEdUJTQi1tOWhrX0xPendiNzNfUG4?oc=5"
   }
  ],
  "en_espanol": [
-  "Las acciones de Vistra y X-Energy suben tras acuerdo nuclear de Amazon",
-  "Acciones de Vistra y X-Energy suben por acuerdo nuclear de Amazon - Investing.com México",
-  "Concejo de NYC limita control de Amazon en entregas; BofA comenta - Investing.com México",
-  "El Ayuntamiento de Nueva York limita el control de Amazon en los repartos"
+  "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
+  "Acciones de Anthropic caen tras unirse al índice Nasdaq-100 - Investing.com México",
+  "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100"
  ],
  "investing": [
   {
-   "t": "Las acciones de Vistra y X-Energy suben tras acuerdo nuclear de Amazon",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-vistra-y-xenergy-suben-tras-acuerdo-nuclear-de-amazon-93CH-3971253"
+   "t": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZFZHZTc1ektyN1NYQVhlbTk2Uk1CN3ZfcVhQX19icVA0WXJGbVU1bWNLV2I0d3h6RjNiUlVrRlltazZSYVg3c2lnZWxpdWprOTM0Q19xeVc3N0h0X2lRREN5dmdSVDNUR1Nsdmhiako1bkVQYXpnN3pKcnRuQUxTNFFwUnBOcVNocy1NNXNMbFVqYU5DdjU1VVQwUnU5ZkNNS2gtVWNZQXQwUktMRUFFa0NiTUlOUDdqN2c?oc=5"
+  },
+  {
+   "t": "Las acciones de Anthropic caen tras unirse al índice Nasdaq-100",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-anthropic-caen-tras-unirse-al-indice-nasdaq100-3971260"
   }
  ]
 }
