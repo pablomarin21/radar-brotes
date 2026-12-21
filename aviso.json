@@ -1,80 +1,86 @@
 {
- "ts": "2026-12-21T06:50:23+01:00",
+ "ts": "2026-12-21T07:35:23+01:00",
  "fichas": [
-  "bce",
-  "bitcoin",
-  "euro",
-  "petroleo"
+  "anthropic",
+  "nscale"
  ],
- "medios": 8,
+ "medios": 46,
  "normal": 0,
  "red": "investing",
- "titular": "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
+ "titular": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXN6RjRPdDEtS09mQS1uLUVNWE5Mc1UwX0RfUThWVkxBc0U1d1JUeTluOF9qbmVPaDU5czVVaGxteFFMMmNzYW5xMDZ6b0lYQUFaVlVUczc5VnFJc2p3cHNkXzJibmh6cmFkTlVQT2ptcF9zYkpWZXNjaVlrd053NVdQZC1MUzFrckVESnlCYUxXNW44WHZoVl91MWFaY05sZ3ZEQnVySzVHYzBIakJ5Y19KSlpSRXdxX0E?oc=5",
+ "link": "https://es.investing.com/news/stock-market-news/el-centro-de-datos-de-nscale-sufre-un-derrumbe-en-el-proyecto-de-anthropic-93CH-3971015",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXN6RjRPdDEtS09mQS1uLUVNWE5Mc1UwX0RfUThWVkxBc0U1d1JUeTluOF9qbmVPaDU5czVVaGxteFFMMmNzYW5xMDZ6b0lYQUFaVlVUczc5VnFJc2p3cHNkXzJibmh6cmFkTlVQT2ptcF9zYkpWZXNjaVlrd053NVdQZC1MUzFrckVESnlCYUxXNW44WHZoVl91MWFaY05sZ3ZEQnVySzVHYzBIakJ5Y19KSlpSRXdxX0E?oc=5"
+   "t": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
+   "link": "https://es.investing.com/news/stock-market-news/el-centro-de-datos-de-nscale-sufre-un-derrumbe-en-el-proyecto-de-anthropic-93CH-3971015"
   },
   {
-   "o": "Cyprus Mail",
-   "t": "Euro area consumers see AI benefits but worry about jobs and prices, ECB finds",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdGtYUmprWGVZdW52Qy1ON3I3eDVHcnFVZGkycHdmUVlvQzJkbmtoWVdmZ2dFU2ZDVG1EOUJfNkQyaVRXUm81Nk5oXzZ0NFk5WXVnN2FQWjBwNndxajItVWw4ajJzZjd0NkNMRUs3LXhGLU8zcFFWaGI5Ym0tOWoyTzhxNmJTTVVSVGRPaU91aTI2QzJSaENNSkhMNmkybGc0WkZ0X2dQY3FtSXFnOHdFcVhR?oc=5"
+   "o": "marketscreener.com",
+   "t": "Nscale hit by building collapse at data center project for Anthropic - FT",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVJTRE1QR2VTeGpfOEx4WkFCUU1ZYlBUeVZKc19WekRWbFMyNWJSZFZFdVVvYVhXNEIyUVRCbE0yZHEzaTl4U0V0OUNIMDZfZVZVZWhVeV9TUGN5Yk1aWGlxM2hpTE4yRUFGVW5tdU4tVENkQ2dMS1BOODRWUDE1TzRaQ1c2YVI0VjVyVEo5VjF1R3E3d2xxdFVQQW00SGMyN3hMbkFNMWEwVllLVnduZ242LUJ5SHp1RFpQVF9BQTdyUQ?oc=5"
   },
   {
-   "o": "Territorio Fintech",
-   "t": "Wall Street se juega el año: el Nasdaq activa el cruce de la muerte y la tensión se extiende al BCE",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVlh0cEs3aDFTeWU0OHJZb0JZVVpSRWliTHNnUzVTdmdFdzFhSnJvRmF0Mkg0aW4tN2kxSWs4dUJtSVZjb2FScGsyWVI0QmwzQy1pcUJPZHhfTUM0ZWlGcVBLUmdtbXdnMGJPb0hhb0d6VU84N0lPT25aWkplQjlMM2ZBUHpxRWNPM280U1hkUGVfUkFNWk1qQ3dDMEZveHVRbkNUdHBraw?oc=5"
+   "o": "DevOps.com",
+   "t": "Anthropic Releases Rattle, a Rust-Like Language That Proves Code Correct Down to the Machine",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3FHNm5raW5OM1JCRUd0VUhYOFlKUnRRcXhEMVE2SGU0aFFLVkxLZkpLWG0waTFmZGUwMW8tREE4TENDSkZDSnU0c3hNVzZ4bEhUNmIxUzFtek05akxlYU1KZ0txbm50MXhPQUllN2hKbVFDY0w3UnpwVUFPeE5NQTVJUWJsOVdVdHRpTjVxVXpoU2Z0Q3FtaWZjVU9xNTlDT3dSVkZWTzZlRjBGVGcw?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "El Ibex sostiene los 19.000 puntos en una jornada de indecisión a la espera del BCE",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtalFuMTROXzN2ZUxiQnVqNUVidFo0TFZQZ3N1WXZPcDFZd2IyMGJyYlVhSnBqVkswY3RUNWtQX1BEY2V1cGVjVlV5Z0I3VVhaSURYRVRNdXF3dUZkV3dvNDdQNVc5UQ?oc=5"
+   "o": "The Financial Express",
+   "t": "What is Anthropic Rattle? Here’s why the AI coding community is excited over it",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRF9mTktBS1J3OGNuQWZNTDdFcFVlUkY5b21tWVZiN0xBWExHY3JJaERwSlRReFoyd3lOTUhMLXl0eF9qQWVlUzQwR195elR4SmJFY3pfWGxjdFhHbUJXc1FFQWx1RDlScjFBVWpKc0J0UkJZM3RyM2JrY05DWFJ3R1dLZm10Z1RCZUE0R3kzYk52Vm9QZC1NNmxoWkRaQ3U0cFVjQ1lfenNreTgzaUdMQkhCSk53WWdkOTk1SHRJVzdxVDNyYVZBYmk3NXo0d1850gHXAUFVX3lxTFA3X2k5UzNiWXE2NkpDbmg5QTlRVk5md2xzSEJsQk43Mkx5QXB1VG9HQUtVTHJ4MVpaMm5ZNmVxSnpDWTNKT3pPWjdPME1QNWppX1FXa0xORHFMYzE2R1NvT3oxaTF2LThzTm1qdl9ncklFS1FUTjQ5V2lTdHY5Q0lHZlBmTmlhMFJvOTA1RnVEY3FFR1gzVGdTZHBCeFFnMXpjN040UXFsRE05aDJRdzliMDA1RnVna1V0Vnd2NzNRWEJ1VGFzcXZOalRLZzdIYWloM01fNzE0?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
-   "link": "https://cincodias.elpais.com/companias/2026-12-21/un-informe-calcula-en-20644-millones-el-dinero-cobrado-por-los-bancos-espanoles-por-la-facilidad-de-deposito-entre-2023-y-2025.html"
+   "o": "shattered.io",
+   "t": "Nscale Anthropic Data Centre: Partial Collapse, $45B",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMll1R2dpR3ZQenhoelBWTlVSeTNnNWdxUW04MWl3VDRwTlp0SHVaWUluUzl5TmNaR3dXb0psUVg5ekFrVElqUFpQX0JmSnIzNU1JMkRMU0E2VEdyV213ZU41eVk4bm16Vlh1Q3p3elBXX0tfRXZfSzBaUUh5cVc1T2V5Mms1eDA3dWhxbnZyYUZaUQ?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTkxXUkxTemhRU2Z3cnR2bDkxZnZOOXNZWTNTVkk4SlhXbzlMNFNMS2JnTnhNWGZtNVZyM1BXLWtQVkRWRVk2LXlfSDNjZ29XbWJ0b0ZUeVBMS2ZGRDRXakM1aFZXSDluVW00VlNxcGZEaFBrbU9jbl9TUTgxLWVaM3pxQ2o3Si1hUllPN1VWRWQ2bm1KVWxPRXl5MlFkc3BGQkg4SlNTcEZIWjNjU3pNci1pelpuakpUQXV5X0FvczN4WmM2eGw2TzhtdFdRWTRVVGNvdG56RWhUdmx2U3lGUzcxbEtla1h1cXgxRk02eHFTZE44bmZ6aXFLczVnajBxN2hHcGJ0bzgxM2UwYmfSAaICQVVfeXFMTml6N093UXpzempncEFIZmoxQWJwR1JkSzF4bTlsTXFsLVlRRFp1ZnpkcnI1ZzFUaVZTSHZKX21PaW5KSHJRWnRFc051VWhNYWVnaXh6a1h6cllpUktaUThIVEoyMUl4TVJpTk95RXdfd29ibEh0VEQ3WHg3ZWpJWFR4anJRYWswLVJHYWdWU3hKTG9pMlB0cDIwdmNtcUpWYVRGQ1pmRnY0VGRtbFdmcWhmTFQ0aDFyT2VzNTJtRnJDQXc3RHAxdW9zdU0yeGNuTGZZTFVUdmRWYzNUMGRzSmxKQWRVWDJad2hTMm5CMnRMeVhqaTBNb0FHWTZuZl8zMVF6UDhBRzQ4NmJqQXl3TzRPdlVhWkRjS25BQUFzMTNPTFE?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Derrumbe en obra de Nscale para Anthropic en Virginia Occidental - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYWtwUGJ3X05Yci1LYUZQUUJxMkJxT3dDSVBFWVM3akM0M25ueTFhSjUzNUxRa0hSVzVKdHhIUVY0THQxdk1MVlA2b284OTlsM1JXUzd1dkgyNnk4QnM0RGFDVkp3THRmQ2FEYXBfRkhiblNkZzVZTGtYMzNzOFJaRGFjdXZpLVctNy1ZamJjNFhWZ1lucnBaRkFzNVk5ZUlyZjE4T1hCaHpUVDBYRGM0d1h6dWt4RlpiN2ZGcnU5R0FjTmM?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
-   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPTkxXUkxTemhRU2Z3cnR2bDkxZnZOOXNZWTNTVkk4SlhXbzlMNFNMS2JnTnhNWGZtNVZyM1BXLWtQVkRWRVk2LXlfSDNjZ29XbWJ0b0ZUeVBMS2ZGRDRXakM1aFZXSDluVW00VlNxcGZEaFBrbU9jbl9TUTgxLWVaM3pxQ2o3Si1hUllPN1VWRWQ2bm1KVWxPRXl5MlFkc3BGQkg4SlNTcEZIWjNjU3pNci1pelpuakpUQXV5X0FvczN4WmM2eGw2TzhtdFdRWTRVVGNvdG56RWhUdmx2U3lGUzcxbEtla1h1cXgxRk02eHFTZE44bmZ6aXFLczVnajBxN2hHcGJ0bzgxM2UwYmc?oc=5"
+   "o": "Investing.com Nigeria",
+   "t": "Nscale data center suffers collapse at Anthropic project site - report By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQczNLT3dxUHp0Z2hOZ3VFSnNxa0k5dE1zYjhoVlg4OHhGck5hYVVpZUZ3cjhSejdyak9EMTF3ckxlS3d3d1NSZGxNc1gxWkxEOWIxeTEwVThjaFFiM0ZwZk5OU3dBelJQNHRQQktQd05aR29aMWhVRHViYmhaWUhaa29adVN5bTNoTlFqNXl5RE5jLWZReUpZLWFUV0lNOWtEM25wV3ktY29IMG05eGUwSHY0eWp2SU5WUlB1WXlsSUxCN20xS2dsbGJ3?oc=5"
   },
   {
-   "o": "El Economista",
-   "t": "Podría ser necesario un mayor ajuste de la tasa en el BCE",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUU14WDZtZ0xWaVBxQXNKWVF0WXVoZDZIaW5sRS1nNG00SElaWTZXVlpaaW9KWlFPYklQNFFEQUgwcU41MUJySFZJbUtJT3VRbkt4czdRQjVhcktObUhwU29hc1NCQlpETkdBUkFtV0hULUpoOFNpZHQ1a0JHZ1A5a0R0Yi1ZbFY5djd3OWFMU09YOEVKM0tmZVhnZGdUdVFKUi1B0gGoAUFVX3lxTE9ubHhuWDd0WWVXLWFHOEhYbTlnUHdZci1sUS1RZzk3MF85OGRkU2pqNVEtZ2xFWE03eXlJQmlnUWh6M1hEczZTWWZsOTRYQjRFNUVLWjdlS1RHWTl3NW9rVTBqbTViZlBIUkxXR1hOUG1QMVhNY3BrZU5Kcjk4dVRYX3hRSEI4YklYZzBNUnNRN0ZfWS01NTloNUtJUUY1UUtDNlBzS2k0Ng?oc=5"
+   "o": "The Mighty 790 KFGO",
+   "t": "Nscale’s data centre for Anthropic suffered partial collapse days before work halt, FT reports",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHRTYjIyVGF0NTBSVF9yRVhFUy1xNkdYT2FRWjFmZUh0dkg4bUp5c3N4cnl1ejJnTjAyOG5ma1phanRaeV9YdS1Xc1E1ZHFOSVV6NVM0UXZ1dFF5VE5yZTBqQzNXSU1aQV81RHVSV002Qk9LUGxGLS1QcC1PajRIY0tKaFAtOGZBV1E0dFpFd0dnb09WRzJXc0NsUzd4TzI2MUVyUld1UlIzR0FFcnNMYVlmRzYwTXBvNEVtWWpn?oc=5"
   },
   {
-   "o": "Yahoo",
-   "t": "Podría ser necesario un mayor ajuste de la tasa en el BCE",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT1VoVGFqM2F1N1BVSnc2QkxpTl9SdFJNU0x5ZVNldWtHZGo0bDJlQlNpRk14R1doTGhpdG55ZmNuWkxlVGFkVzlsbmM3cWZYQURrTXJfZG5IUGR2di04VXUwYWFpdW5LSUNfcU5oUlNPYk5fYXNHYWJ4VFJLN3pMVHliWQ?oc=5"
+   "o": "Investing.com",
+   "t": "Nscale data center suffers collapse at Anthropic project site - report",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcThTbnBJRWloT2ZCbnZPR3Q1Wms1V1EyMzI3RDhyZkdFVjBjVWphTTRBeEpYV3MtSTU5N011X29DQndQaFdMbExzRDFFNzAxajBIZEZwVk1vaHFLZWVzTzAzemhhSWFEQzNfNkljMHNZQnoxalcyek1WUlBfTVVUSVFId2JwMkJqdjZqaDFMcldCMGVOODQ4Ni1wazBVUUFRYjZTTXRyZmN5MlRNTl9ZR2xSdUZGVVNCSWdZZmRyaEo5OXZ1d04ybkxuMA?oc=5"
   },
   {
-   "o": "El Español",
-   "t": "Bancos y 'fintechs' estiran el pago de sus depósitos en busca del último cliente por si el BCE baja los tipos en 2027",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMUtIY3B0TGRZSFZkamVTV1lKSmdzWi1Rc2tjWnhpNVpHNlpMTndPd0xTSHpia3p6TFlkcXZGMllMTFRJQ052X0JmT3lYZTl2NDZsbmhVVUNnbHREaDV5VHhsbUtjV3lTSFpWcUF0Nk5icTVpYUxicTkwcEkxVmZRMy1FWjdqQjNaTk15bmh6ZXdQTEc3dWpKeVJWRnI5TEF4T21JX2RBaHF4OW5oMkFXNEFaa3Uya0cyb1pHTUdVT2JpTjNVbDh4RnpYNzVUYTNrRDJhRVBFSGhMVlF2bUNXSmh4MEFDWDl3RFHSAe8BQVVfeXFMTjEyTjFOYUlCY2hrSC13UTRaZzJ5eW8ySzJTTTQyckVEclZvd1VrYkF5RVU3RW5YaWFLNGdhdldtNWttWEdzSWhwNk92U0UzWHlHSmJtYkdaaTB3VHJGN0NZZmtHQkZ6YmFBVTRrWGlvU1AzVGN4ai16aTAwYlF0TmtnOEpZZFNSY1VORFU2MHZLTzRZMkpETzNaUzg3MURQeGcxSzBwS1ItYXU3VWJ0U3poUV9oc2ttWURJOE83TU8yZmhwMmstWnlsVTBVUUt1Qi1MMmVydjJZdTdIbVlYT3l5V0R0OHlfa0FlS00zLXc?oc=5"
+   "o": "Investing.com UK",
+   "t": "Nscale data center suffers collapse at Anthropic project site - report By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0pEV1NrNUxoVXlwbURZUkRpd3gyZHI2UnFkT3EtcEwxbWhod24zalR0TzBfOHdBMVBJZC1OYkdOSy1nUm5FMVZmUnFHQkNvQS1EenB0c3JaN3pzSFhueXM3bHVmcVI4X3RZUDhjRU8yaXBGZ2VRZmxpYTBnc2RKeXNCRThabU1LUGFQem1IRnFzMTQwMDA5dlNCWU56bzdRVF9sX0owSXBPamlyNmhraWIySGRiMG8zdzYwVUJJZXFac3Rfb2E0bDlB?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3p4dGlXelZROU8xMFBidkhDcUlYQmN5b3VTWlpwSFkyQnZpeG5ScDBWNnI1d2d6dWU0LUc3SGVKcGxENTZSeUdYN3hUNEpNQVZkTEdSdnB0T1FyNkllT2s5QlRURjBiS25fMkk5WnBWMnVKUEpQNFlWbUEyU3ZtckhNajExNWJrdEdKRVMzaDhHSXYyRzJ0SWJ1RFVZb0h0Z2FGZGdUZlNPdVBYSHdYRVN5ODBLRkwxYUZzTHlUSUZObGo5ZzQzd1lHakJhRGNw?oc=5"
+  },
+  {
+   "o": "Chosunbiz",
+   "t": "OpenAI faces tighter financing as Anthropic raises funds more easily",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TcmtWaDdrSTJlWTFtVkRrd25EY1ZvTzV6OVI0a2R4LVVaS25RLW1CZV91WU9kSE40SzVwTC1jbkZhUDJORHpuSVJlOFpFSzN1RWd5UjFTekNqbGJXNjJSd3hSWFBmaGF6VWVxZm9CZDVMa3FiQ2s1Zm9n0gGOAUFVX3lxTFBzWlE0Z2dBVGU5d2dObVQyNmFSVmpaTmFhaUdJZVhRMzlMNjl1QllySzBLZUMtamxkdVowWWdNYmxxNmJtUVFjT09DR0lOeFJaSjBsMmNVQ1NWVHNWMm1sTm91RmlBN09fUzgwOFo5RHh1WEZCNFVGbkJ0SGI2NUEzTThHZHUtQlcyUV91a2c?oc=5"
   }
  ],
  "en_espanol": [
-  "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
-  "Wall Street se juega el año: el Nasdaq activa el cruce de la muerte y la tensión se extiende al BCE",
-  "El Ibex sostiene los 19.000 puntos en una jornada de indecisión a la espera del BCE",
-  "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025",
-  "Un informe calcula en 20.644 millones la ganancia que obtuvieron los bancos españoles por tener el dinero aparcado en el BCE entre 2023 y 2025"
+  "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
+  "Derrumbe en obra de Nscale para Anthropic en Virginia Occidental - Investing.com México",
+  "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic"
  ],
  "investing": [
   {
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, BCE y tipos, Bitcoin y petróleo",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXN6RjRPdDEtS09mQS1uLUVNWE5Mc1UwX0RfUThWVkxBc0U1d1JUeTluOF9qbmVPaDU5czVVaGxteFFMMmNzYW5xMDZ6b0lYQUFaVlVUczc5VnFJc2p3cHNkXzJibmh6cmFkTlVQT2ptcF9zYkpWZXNjaVlrd053NVdQZC1MUzFrckVESnlCYUxXNW44WHZoVl91MWFaY05sZ3ZEQnVySzVHYzBIakJ5Y19KSlpSRXdxX0E?oc=5"
+   "t": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
+   "link": "https://es.investing.com/news/stock-market-news/el-centro-de-datos-de-nscale-sufre-un-derrumbe-en-el-proyecto-de-anthropic-93CH-3971015"
   }
  ]
 }
