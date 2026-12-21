@@ -1,21 +1,36 @@
 {
- "ts": "2026-12-21T07:56:23+01:00",
+ "ts": "2026-12-21T08:20:23+01:00",
  "fichas": [
+  "cetelem",
   "caixabank",
-  "bnp",
   "portugal",
   "paribas"
  ],
- "medios": 9,
+ "medios": 12,
  "normal": 0.5,
- "titular": "CaixaBank compra el negocio de financiación al consumo de BNP Paribas en Portugal por 620 millones",
- "medio": "Europa Press",
- "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWRQbUV1bmRmN3owR3NFYkNVN0NpSGlfdGZFZzVpQzJwMHVTdDZsV3JjaktIWFFVVW5IT0FpakJWZ2Q4b09OTHZNc0JQTm16YUMteEJFYVRnNkxWN3RHdTlkNWFuc3FIUkJkTjlGYmM0R3RQZWQzQmVTWm1NTWs1QUVHNFhwYm1kN25rOTlMTzM1QmZ4ZWFKc0ozU0x4NUdxZm5ubEVXUEZxUm4wX0RFRGRNQmFfUDMyYmRjZHRLdFRjX01BVFBUV3pDdkp6Vm50Q1NKRVBfb3phd0NBWlRGOFQ2YTJZRlgzdU8tQ2ZJcw?oc=5",
+ "titular": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
+ "medio": "Cinco Días",
+ "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1J6TzE2OFpYWkNNcWhzUVVaazl2d0tMVXpXTW9TQTBrQnVaY0RLczc3eXJGTHJ4d0hJN0Z5SnBIX1U2YmtqYWNZbG14elhzdXdsOTRCR3NkSi1oNjR5UUEyVHdZVWk2ckFZUDlRaXVtRHRxMEh1Vlp6NzRielB5NVFrb19yTVBlSUpjWFdveFRWcERsRU5mVzduMWQ5X1podlQ1ZTh6OTIzd0ZPVThmal9UNDRxSmR6eXdrUlc2NFVnQkxTSFNV0gHbAUFVX3lxTE5SaFllbFA5RENPRGVjZWItUERnTUJKMzUxV21iVU40UURpQ3pCVXRCeEhXSm9KRHRqNXFnUGJnVUlzaXNORTNTRVJYQy10Y2dIVGJyOUNzWXVtZnFXbnNNdG5aZ3k1M2txd0VvZC0ySFdWa1U5Wi1aMjU1U1Vfd2xUMUhxc05EeDdCOWVaWF9lbUNUWklkSDVGWHRFRGtPc282NTlkY0pHZi1IcGU0cm1MVmZoQ3VKUkwtYjBSRlhycWlaMmg4VWw3bzVtbldVZUFfTjNxaGNQbVJBUQ?oc=5",
  "titulares": [
   {
-   "o": "MarketScreener España",
-   "t": "CaixaBank comprará el negocio de financiación al consumo de BNP Paribas en Portugal",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMVpQdzBhZFM2QU42OTloaUFWcFA0RXFsWU84QWo0Unl5bDdMZmo1MW9YNUpzZGJIWnc1bkhkWVBneFA3OHRHVlpBSGhQVk9LM18wYld2TW43QUVpSFBvZjVmRDZzbTFIcTJUV2hfQ0xOOFQ1TGZkdmZMUFpLZ3BtWGdXenBibE8ycVZHY0wtZm85a1FSZjBISEhXLU1QMUJCRnd5Nmd3U0RyQnE1MGRwWVNhUlFKRzZial9TaElvOE4yc3hFSWsyelBtWTlaNXZYeTV3Tw?oc=5"
+   "o": "Business People España",
+   "t": "CaixaBank compra Cetelem Portugal por 620 millones",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aM08xLTBackE1dWJ4YmhaVW54eFVvYk1pQTdhWHFwYnltNnlwQzVwaURHSjNhWmIzT1haWmZzd3ZET2FpeEFUaUtORjNUZm1xQzdSYmR1NHd5azZIaDZSMk5zUzMwcEVwXzdaNWdCZ1V3V0FHdEtIRXFBazE?oc=5"
+  },
+  {
+   "o": "Servimedia",
+   "t": "CaixaBank compra Cetelem Portugal por 620 millones",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPelppeDNDYVFLbjJlMldMNGFReHB3Rkg5S2dPOW5lWGZWSlVKalpOVENGcEpBYXJPUjlyblhxSkFleXcwZ1M1ZV9vYmVZckdVcEh3OElJbVZIY3B5N3MtSndaazhtYnp1MXYzeGFobU9CY1JFRkRPUUpMRUc4YmZGOTE5QXJ5UldtMlpSQWp1SDRiSUxxUVY0?oc=5"
+  },
+  {
+   "o": "El Economista",
+   "t": "CaixaBank compra Cetelem en Portugal por 620 millones y se convierte en el líder del mercado",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNT0NaQlZwdnFNN2VjRTRiR3E3c2VpaFlSTGgzM09vRFZ0VkdWTHBrYXFGR0toZkptREtKOVZVdVYyYnZMcHpEbExCU19KRml3QWpjSnBUTVBOeFpXTHlzOEtFNEU1T1FpczJwX0dDUi04SzZFempmSUlIclYwTHNQWHpWQTJNUG45WUZjR09MMVlCVG9RaURyb2RVdTZ3cFczOXRfU0thTGhMaVhiSkdmS1F0Wl9BRzdndzlrRHFlWUNrd1BXNkh1THpQeGNqSml5ODBzU3ZhVHllbGhaN0NJTjRfaWQtTXc3cDh2RHE5T1NHSnB2dEhv0gHiAUFVX3lxTFBFSGhyMnd3Z0tiakRaWVBEWEVmLWRiQzBkYkcyVUh0NVNZbmJRVEoyNXdZbC00RlYyWk5QWEI3NlNBRU1nN2FMZXR1RnBuMTZ6MGhLM20wTmRxYUtoZ2VaODQxUVFSeGZyUTBlWS0tT0gyWGtPcmVBMlJScG41RHhIOWRTeVlabEEzNXpSQm5BMk9pNHZoaldYa25VRXBuaG1Oc1h4MS03b2kwUEdpdldkbnlSQ0JzNFBEODFfalAwZUJFRWo4MW9hTjI3THFGSVNlSGhlUTlxRHJ1T1N3V2JIYlE?oc=5"
+  },
+  {
+   "o": "El Español",
+   "t": "CaixaBank compra Cetelem Portugal por 620 millones y será líder del crédito al consumo en el país",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRzBEdjV5d2ZvdlAxeGZXamQwTEVJUmhheTlWWFd2U3hKU0NUMlFhSTRTeVdRTEJhekdnYjNSWlF1ZXY4Z2JESU9EV3doM19mdFRJV3QyeXc5bXltcVdPNnpYWDE0cnI4MFNVaDM2VFVIbklXWVNyWWJZV2Y2RVNPX3NvSHRsMFJIVUhWZGtzUmFDQ3FFQUpmbWJ2NTRiQ3JTampFSUowUS1RSzQtRU5vQ0ppcktKaU1CbDJaZXVHLUpCQzJfVkpZQjNXSm51QWdaQ3BLclJxM1YxSmV2TldPdFlva9IB6AFBVV95cUxQNVgzeUFfVDdOSk5SY2xzRDM2UFpwV1hpZUpVbFIxT3A4MzY5SnlzRE9iOGtBNzRiMFQ2R2E4MDBQX0ZwNV9sZHRvN3FzUHFpVU1QcUZWSUpuMU9lNlN0V3ZOX0JhZ3V6aldaRTU0NUFlSWJwaXcwOU5zTmMxUnZGN1FRYUxHRThpMXhHUkxHYl9KRVpBcFl6ZjVOSVdqRzB5dUhLNkREb1FmYXJ6aThtazVoR1FhcVlPU0w1eGlGbHVKMHFweTJMQXR6V1loTXFSZVJtb3VxY1RFSDB2YmxnQTBNY0xCZkU5?oc=5"
   },
   {
    "o": "El Nacional.cat",
@@ -28,42 +43,41 @@
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRUMzSEJ4ektEVmJBT3BHSHNxYXJCSDVNUGJ0YWppT19RMFRTZ0QtNEF4R2FRalhvbFVoVF9FYU1GYVhWcENpUnpVSm95dnhRNF9HRjFMVnUydDFtODBUTHEwbXVaUm5peFotczZJaVEyWFd2MU1UMnpkUDFoQ1BadEVseHVVN3lHejVHWlpDOTBVdlNqbHVwRDVva2NJYzU2dFVlT1VjYmQyeEJyNGhyZXVIdWJnX0I5aWJQMl9haW80ZnV0R3U3WTVYLTFla1VsMW0zYkVLN3hWeDjSAe8BQVVfeXFMTzBJOC1zLTY3bUE2b2NWTkFyUjc2eW90eDdLRXBIUndENzFVZElEWjl4c3JMOE1vRGZveEd0WV94QmhRNlcxYUVWTTRUcTBEaVNwQlNPNkp0RDFHaWh2T2VTQldzSmp5dHlONnVBTjc4bGtOdElaQWtjbndIeWNUVllVUmpkYVA2Rk1YOXFZazNwTFd5cTBkNTFwRmU0Nmp1cV94cFl3Zld4M1gtdjJLRVJyQm9UN2FjQ1FncmF6NlVyV1MwU0JmMEZqNmZxS09OUFA2SkxaLXhQZDdQeTdTTlRLOFBETEx2OURCM0duMXc?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "CaixaBank compra el negocio de financiación al consumo de BNP Paribas en Portugal por 620 millones",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWRQbUV1bmRmN3owR3NFYkNVN0NpSGlfdGZFZzVpQzJwMHVTdDZsV3JjaktIWFFVVW5IT0FpakJWZ2Q4b09OTHZNc0JQTm16YUMteEJFYVRnNkxWN3RHdTlkNWFuc3FIUkJkTjlGYmM0R3RQZWQzQmVTWm1NTWs1QUVHNFhwYm1kN25rOTlMTzM1QmZ4ZWFKc0ozU0x4NUdxZm5ubEVXUEZxUm4wX0RFRGRNQmFfUDMyYmRjZHRLdFRjX01BVFBUV3pDdkp6Vm50Q1NKRVBfb3phd0NBWlRGOFQ2YTJZRlgzdU8tQ2ZJcw?oc=5"
-  },
-  {
-   "o": "Expansión",
-   "t": "CaixaBank compra el negocio de Consumo de BNP en Portugal por 620 millones",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzFLVTJqYllRTjF4eDRvMDAwQ3ZBMXhvdGdQQUFvNWZib3VpU1dvMDI5dXp0T3pWT1IwMzZuWTFUVUdST2pRaWNldzlkMlBoZWNnbzZka0Jpd2tIbTUzbWtZTkJINXNOOEtTbl9MLWgwazByV09xWG1BZkJBMGRHdUxuUVhydjQ3R1pKM1dGYUItUWVVbWdxRDU4NkROYUREYjNURncxekdBYzBRcjhpMjBjeFYtZ9IBtgFBVV95cUxOM0djc2JmQlQ4Z2JaUlBJTzY2RWRtSkVtbm5hZkY4ZE5LbndtbXk5TlhGT3BZR3FUNzJ4ejM2U2dReDhBaS1XcG5sSmliOURFTGZ4T1dBVTdOczdNX2pnQTVDSlF2RFkzX3g4RlZCR0dPMVhsWUJaZWE0dERiMXpoZWpZMERRSUlmNHIxaU5BdVhnR3UzUk9UcURhRmxkRmZlX25xUVV2cWN6SjFwUWtCaVpmZUU1QQ?oc=5"
-  },
-  {
    "o": "Cinco Días",
    "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1J6TzE2OFpYWkNNcWhzUVVaazl2d0tMVXpXTW9TQTBrQnVaY0RLczc3eXJGTHJ4d0hJN0Z5SnBIX1U2YmtqYWNZbG14elhzdXdsOTRCR3NkSi1oNjR5UUEyVHdZVWk2ckFZUDlRaXVtRHRxMEh1Vlp6NzRielB5NVFrb19yTVBlSUpjWFdveFRWcERsRU5mVzduMWQ5X1podlQ1ZTh6OTIzd0ZPVThmal9UNDRxSmR6eXdrUlc2NFVnQkxTSFNV0gHbAUFVX3lxTE5SaFllbFA5RENPRGVjZWItUERnTUJKMzUxV21iVU40UURpQ3pCVXRCeEhXSm9KRHRqNXFnUGJnVUlzaXNORTNTRVJYQy10Y2dIVGJyOUNzWXVtZnFXbnNNdG5aZ3k1M2txd0VvZC0ySFdWa1U5Wi1aMjU1U1Vfd2xUMUhxc05EeDdCOWVaWF9lbUNUWklkSDVGWHRFRGtPc282NTlkY0pHZi1IcGU0cm1MVmZoQ3VKUkwtYjBSRlhycWlaMmg4VWw3bzVtbldVZUFfTjNxaGNQbVJBUQ?oc=5"
   },
   {
-   "o": "Demócrata",
-   "t": "CaixaBank adquiere por 620 millones el negocio de crédito al consumo de BNP Paribas en Portugal",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVG93TzBqWmNkVGItbUcyd3ZiYXlTQzhBdHVBUmx5Yi1SYS05NmNFSFhWd3BISWRlZUxnenV6NTFTSkZ6WjFXV0dJMHZUSTItLXVydXRTZ2Z6RjYyX2VCUUE2VGtzM3UzcW9kTnBoYkpWSVRDcHVMRV9YOGg2R0tMNEdqN2ZvQXYweDRxMTI3U21BS0JzOWQ0cW1IVXJ0S2tEeFExR01raWVQeHdVWEw1S3BKUWhFN0ZnSk5yU1pJUVRTQ2JLX3lHb0JR0gHPAUFVX3lxTE5uQ01Uamdma0NTOVJlSTBPT08yQ1dvTVRib1VpSUxiVVlucFZEa0VPbkRqd2hHOVM0TU1wZHBfei1vSFRzRURWRFRLZjdwZi0wd1o4ZDZOdmRIamhvVG1BSmJKcFRDNWFIdXlKYnFibWt0Z0pLUGV4MVFrS0V0OXdzNVdGNG5XM05qd2V4cDhORnhhTXNleEVQamVZbkFtUkwyUWhQSktOV2JXSnVCMDBkNHhNQjZLNEdmM2t3Nko4YTBKTDlpa3UxZlk1Y21KQQ?oc=5"
+   "o": "La Vanguardia",
+   "t": "CaixaBank crece con la compra de Cetelem Portugal por 620 millones",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeFE0c0VXenlOX2RWUWtReVFHbExYbjJOMzBIZTZ1Wkk0NHRxWE5vMjRwZV9DZDVWdjB1RDlxMUkyUXd4Y1JXRm5TTzFGUEhNUkdrb1RQZWRjUnNrRXlKOG5vRFFubi1ienduZklnY2hBT3FWdnB3cTM1MjFsRE1taG9TdzZ1cFZKdC0xMllwWGdOdFU0SjRXN0JteDdnbk51V0dKSEFJNy1RWjRFMHRQWGY4QQ?oc=5"
   },
   {
-   "o": "El Confidencial",
-   "t": "Cuándo se cobran las pensiones en diciembre de 2026: fecha en Caixabank, Santander, ING, BBVA y resto de bancos",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdXlWTGxlRDdPMC1NU2tNMDhneHkxYXY1aTRTSjEwWUFJNXpvbDdnOUZzZjEyRHVic0tnZjQyLXZwMENzREw2SXlNdzZBWjJfeDBob0xWWHNub04zandqQkg5d0NPME9DX2ZReHRITG1kRngzekM4QTFya2Q3SEl1TjdDbDZzRHlzb1J3c2x0Q0dlT3dGdlRxRzhLSWV6dHhCeHhQQkxhaWMyUk9EbC1CR1htZUQyLUJfWDN3cTFNOEJDSkZmT3pBT1FZc28?oc=5"
+   "o": "El Periódico",
+   "t": "CaixaBank compra Cetelem Portugal al grupo francés BNP Paribas por 620 millones",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXgtSmFwNUdqNDhYSTZpQTVuRk4xQ2trNE50WU9ZejVmWDgtN1ljeDAzei1WYlliOHp6WEMtaDB5b3lEZ1VrNjRxaENPZ1A5dE9sOWxCbVR4NUdiQlNWLWdWTzZMT0I0MzJjUl94RHNRaEEyNVNDQTVNTXdaYWZKYnJUTUJLekZraURKaDc1Yy1mYkhHRDBNeFcxbzBleWVUYi1mTTJWc9IBpwFBVV95cUxONGxxSmJEU1NPVWJjUDM1X09fd2ljejc0S3BQWnF5RVdrekxUMTNiMlQ0UjBaY2tWRU1uQUtpU1dYLXZhX2lEWXV5R1piSUNEVFVVdjktYVZ5UDVzNXNabzlPNEY2bExHWEx5aFFMNERUWU5adU9mdTJ2Wk9XREtOaFJGNGk4NTNLYjNLZFpTWEhFZWpacWZHRE1obDQtRDgzN19nVWhiNA?oc=5"
   },
   {
-   "o": "Diario de Mallorca",
-   "t": "CaixaBank compra el negocio de financiación al consumo de BNP Paribas en Portugal por 620 millones",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3ZLN1lXR1I2aWJHbVcyYjkyazdWUVloMVp2NnJRMHpDX19NbHJfRzQ3Z2ZFMzZqZml5a0pSWDJtbXotOVJhQWtpN3AtM19ma0dqSXp2TXItSlBuTVVWQkdxSVppbnp1M0tHS0J4T3VQSEdUZEZLOFZoTTFQcDcxTHlNaW1hTmpYdk94VDBLcmZwcDN1QUoyU1cyeXoyQnRqUGo0aHN6cVZjQUZSLWw1OEtB0gG3AUFVX3lxTFBDNURlR21BT1FzdEJ5S0lwZC1LbGMtS3dVTHZUQ2xCa2hxNTlxNjd2YzBzZTFwWVpmbUJmVzJUX0RyMkFLX1FDY0R0Ymt5OW1CdnczX2l2V3NFbG1telR0OWpNVERxRENlTGN3aGcyTU1YNUpwVnlLRkc0NlU0d0tmSlVrV0M2eF9TeGpCeTV6SzNLd3pKMHBjYUlBdXp2a2ppZmRaeFJibWdNXzJNc2htLU1PdHBNbw?oc=5"
+   "o": "Cinco Días",
+   "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
+   "link": "https://cincodias.elpais.com/companias/2026-12-21/caixabank-compra-cetelem-portugal-a-bnp-paribas-por-620-millones-de-euros.html"
+  },
+  {
+   "o": "Crónica Global",
+   "t": "CaixaBank compra Cetelem Portugal por 620 millones de euros",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeVFPdnoxLWFTVGFtT2N6MXRHWkRjUUtvQlVOQmFGRTZSc0hwWVpPMExZLURXSnQySWJoWVRoSE51REo1WE9lTGNlSk5DN3B1VzlkdFhDSlhxY3RLMGEybHNjYjNTbjhhY3BrUk9wOFJJMXBqNGxOT2ZwQkJJWHVnV1FaekpBeEstdjU4a3YybnBGV3M2V2JLWUpPSk5tWG1ob0QxQ0FpNUhaUDUxTjhKam1sMUVEZ0tGZ0xIWjZ0ZkLSAcYBQVVfeXFMTkcwdUNObndCbVhlRzYtVW9lUnpMS3ROUldBM3pZX093Ui1pVDY1TWpBcXF6ODh4NXJLYV8yZ1JkRU5HZE4wNm51OURtb2hsaVVScjhYSFdoelE1Q0o4TDdpdV9tUzlWTEhGeGJhVFNLVEI2MXpFMU82dk40U25yd01EWDBtVE9aTDlyeDlJT2Z4ZlB1a1BQazBhR19la0xJREFuRzhVcldCLWkySWh4LVc1d2RQUHVQN243OUxFeHhFaXI1SzFR?oc=5"
+  },
+  {
+   "o": "ABC",
+   "t": "CaixaBank compra Cetelem Portugal por 620 millones",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXhoMk9ibUc5ZThzaGJWUl8xNHFLOExQQThIMjJZWlNkT1dIR2RNc2UzVER1X2QtSk1EVzlSSVdhRExIYTdxREd0UGx3Ykt6TXo5c2hJcG5tSlpDZkcyYVpSWGNzSTNuSF9vZTdsTzNldmtxTllhVUpqZXMwM2NfZjRFVTRacEZmZkU2eDBoaHlobU5XWE1NZGZ3XzgwZ9IBowFBVV95cUxOTjJHUjE2OWFrNHFRcGNUbldSTmJJTV8tUGktdUtSN0JkbFlwdkJhejVLeDFSNENBd3BOcjQ4UENFRDE5SENWUjc3SElud1NfTS1DS2ZtMm10cUpLdFFDaVZKVnNuMTI1RTVBOHo1eFJ1elZiTWxVVzM0dFNtb1RFTl80WHVpSExWTnlNSW5HejVKLTZQX3ZTbWtLRVlCTXZqVlFn?oc=5"
   }
  ],
  "en_espanol": [
-  "CaixaBank comprará el negocio de financiación al consumo de BNP Paribas en Portugal",
-  "CaixaBank compra el negocio de financiación al consumo de BNP Paribas en Portugal por 620 millones",
-  "CaixaBank compra el negocio de Consumo de BNP en Portugal por 620 millones",
-  "Cuándo se cobran las pensiones en diciembre de 2026: fecha en Caixabank, Santander, ING, BBVA y resto de bancos",
-  "CaixaBank compra el negocio de financiación al consumo de BNP Paribas en Portugal por 620 millones"
+  "CaixaBank compra Cetelem Portugal por 620 millones y será líder del crédito al consumo en el país",
+  "CaixaBank compra Cetelem en Portugal por 620 millones y se convierte en el líder del mercado",
+  "CaixaBank crece con la compra de Cetelem Portugal por 620 millones",
+  "CaixaBank compra Cetelem Portugal al grupo francés BNP Paribas por 620 millones"
  ],
  "investing": []
 }
