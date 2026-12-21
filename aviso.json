@@ -1,86 +1,69 @@
 {
- "ts": "2026-12-21T07:35:23+01:00",
+ "ts": "2026-12-21T07:56:23+01:00",
  "fichas": [
-  "anthropic",
-  "nscale"
+  "caixabank",
+  "bnp",
+  "portugal",
+  "paribas"
  ],
- "medios": 46,
- "normal": 0,
- "red": "investing",
- "titular": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/el-centro-de-datos-de-nscale-sufre-un-derrumbe-en-el-proyecto-de-anthropic-93CH-3971015",
+ "medios": 9,
+ "normal": 0.5,
+ "titular": "CaixaBank compra el negocio de financiación al consumo de BNP Paribas en Portugal por 620 millones",
+ "medio": "Europa Press",
+ "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWRQbUV1bmRmN3owR3NFYkNVN0NpSGlfdGZFZzVpQzJwMHVTdDZsV3JjaktIWFFVVW5IT0FpakJWZ2Q4b09OTHZNc0JQTm16YUMteEJFYVRnNkxWN3RHdTlkNWFuc3FIUkJkTjlGYmM0R3RQZWQzQmVTWm1NTWs1QUVHNFhwYm1kN25rOTlMTzM1QmZ4ZWFKc0ozU0x4NUdxZm5ubEVXUEZxUm4wX0RFRGRNQmFfUDMyYmRjZHRLdFRjX01BVFBUV3pDdkp6Vm50Q1NKRVBfb3phd0NBWlRGOFQ2YTJZRlgzdU8tQ2ZJcw?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
-   "link": "https://es.investing.com/news/stock-market-news/el-centro-de-datos-de-nscale-sufre-un-derrumbe-en-el-proyecto-de-anthropic-93CH-3971015"
+   "o": "MarketScreener España",
+   "t": "CaixaBank comprará el negocio de financiación al consumo de BNP Paribas en Portugal",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMVpQdzBhZFM2QU42OTloaUFWcFA0RXFsWU84QWo0Unl5bDdMZmo1MW9YNUpzZGJIWnc1bkhkWVBneFA3OHRHVlpBSGhQVk9LM18wYld2TW43QUVpSFBvZjVmRDZzbTFIcTJUV2hfQ0xOOFQ1TGZkdmZMUFpLZ3BtWGdXenBibE8ycVZHY0wtZm85a1FSZjBISEhXLU1QMUJCRnd5Nmd3U0RyQnE1MGRwWVNhUlFKRzZial9TaElvOE4yc3hFSWsyelBtWTlaNXZYeTV3Tw?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Nscale hit by building collapse at data center project for Anthropic - FT",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWVJTRE1QR2VTeGpfOEx4WkFCUU1ZYlBUeVZKc19WekRWbFMyNWJSZFZFdVVvYVhXNEIyUVRCbE0yZHEzaTl4U0V0OUNIMDZfZVZVZWhVeV9TUGN5Yk1aWGlxM2hpTE4yRUFGVW5tdU4tVENkQ2dMS1BOODRWUDE1TzRaQ1c2YVI0VjVyVEo5VjF1R3E3d2xxdFVQQW00SGMyN3hMbkFNMWEwVllLVnduZ242LUJ5SHp1RFpQVF9BQTdyUQ?oc=5"
+   "o": "El Nacional.cat",
+   "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeWRUS2lnTFd1MGFJeGF2LTVRNnZIbUZDZHhieFdZNEZ4RWJRZGJpZ2ZWR3NJbld6UWkyR3UtU2YtUDc1OG1HOFZIM3V1Um42bHFLNWdsSlprZzVIR0xjNHVGNjh6TjdCaHpjWHNSZktUbkRVekMyQmp4dFFiZkZ6Qkk4V09uNGVOV1VGX3VUWExLNkk3TmlEWHcxVGNQdURYQ21aeGd3ejBoR1VKRlBLR19YeG5kY0JEWUp1My0wWmxGTFk?oc=5"
   },
   {
-   "o": "DevOps.com",
-   "t": "Anthropic Releases Rattle, a Rust-Like Language That Proves Code Correct Down to the Machine",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3FHNm5raW5OM1JCRUd0VUhYOFlKUnRRcXhEMVE2SGU0aFFLVkxLZkpLWG0waTFmZGUwMW8tREE4TENDSkZDSnU0c3hNVzZ4bEhUNmIxUzFtek05akxlYU1KZ0txbm50MXhPQUllN2hKbVFDY0w3UnpwVUFPeE5NQTVJUWJsOVdVdHRpTjVxVXpoU2Z0Q3FtaWZjVU9xNTlDT3dSVkZWTzZlRjBGVGcw?oc=5"
+   "o": "La Razón",
+   "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRUMzSEJ4ektEVmJBT3BHSHNxYXJCSDVNUGJ0YWppT19RMFRTZ0QtNEF4R2FRalhvbFVoVF9FYU1GYVhWcENpUnpVSm95dnhRNF9HRjFMVnUydDFtODBUTHEwbXVaUm5peFotczZJaVEyWFd2MU1UMnpkUDFoQ1BadEVseHVVN3lHejVHWlpDOTBVdlNqbHVwRDVva2NJYzU2dFVlT1VjYmQyeEJyNGhyZXVIdWJnX0I5aWJQMl9haW80ZnV0R3U3WTVYLTFla1VsMW0zYkVLN3hWeDjSAe8BQVVfeXFMTzBJOC1zLTY3bUE2b2NWTkFyUjc2eW90eDdLRXBIUndENzFVZElEWjl4c3JMOE1vRGZveEd0WV94QmhRNlcxYUVWTTRUcTBEaVNwQlNPNkp0RDFHaWh2T2VTQldzSmp5dHlONnVBTjc4bGtOdElaQWtjbndIeWNUVllVUmpkYVA2Rk1YOXFZazNwTFd5cTBkNTFwRmU0Nmp1cV94cFl3Zld4M1gtdjJLRVJyQm9UN2FjQ1FncmF6NlVyV1MwU0JmMEZqNmZxS09OUFA2SkxaLXhQZDdQeTdTTlRLOFBETEx2OURCM0duMXc?oc=5"
   },
   {
-   "o": "The Financial Express",
-   "t": "What is Anthropic Rattle? Here’s why the AI coding community is excited over it",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRF9mTktBS1J3OGNuQWZNTDdFcFVlUkY5b21tWVZiN0xBWExHY3JJaERwSlRReFoyd3lOTUhMLXl0eF9qQWVlUzQwR195elR4SmJFY3pfWGxjdFhHbUJXc1FFQWx1RDlScjFBVWpKc0J0UkJZM3RyM2JrY05DWFJ3R1dLZm10Z1RCZUE0R3kzYk52Vm9QZC1NNmxoWkRaQ3U0cFVjQ1lfenNreTgzaUdMQkhCSk53WWdkOTk1SHRJVzdxVDNyYVZBYmk3NXo0d1850gHXAUFVX3lxTFA3X2k5UzNiWXE2NkpDbmg5QTlRVk5md2xzSEJsQk43Mkx5QXB1VG9HQUtVTHJ4MVpaMm5ZNmVxSnpDWTNKT3pPWjdPME1QNWppX1FXa0xORHFMYzE2R1NvT3oxaTF2LThzTm1qdl9ncklFS1FUTjQ5V2lTdHY5Q0lHZlBmTmlhMFJvOTA1RnVEY3FFR1gzVGdTZHBCeFFnMXpjN040UXFsRE05aDJRdzliMDA1RnVna1V0Vnd2NzNRWEJ1VGFzcXZOalRLZzdIYWloM01fNzE0?oc=5"
+   "o": "Europa Press",
+   "t": "CaixaBank compra el negocio de financiación al consumo de BNP Paribas en Portugal por 620 millones",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWRQbUV1bmRmN3owR3NFYkNVN0NpSGlfdGZFZzVpQzJwMHVTdDZsV3JjaktIWFFVVW5IT0FpakJWZ2Q4b09OTHZNc0JQTm16YUMteEJFYVRnNkxWN3RHdTlkNWFuc3FIUkJkTjlGYmM0R3RQZWQzQmVTWm1NTWs1QUVHNFhwYm1kN25rOTlMTzM1QmZ4ZWFKc0ozU0x4NUdxZm5ubEVXUEZxUm4wX0RFRGRNQmFfUDMyYmRjZHRLdFRjX01BVFBUV3pDdkp6Vm50Q1NKRVBfb3phd0NBWlRGOFQ2YTJZRlgzdU8tQ2ZJcw?oc=5"
   },
   {
-   "o": "shattered.io",
-   "t": "Nscale Anthropic Data Centre: Partial Collapse, $45B",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMll1R2dpR3ZQenhoelBWTlVSeTNnNWdxUW04MWl3VDRwTlp0SHVaWUluUzl5TmNaR3dXb0psUVg5ekFrVElqUFpQX0JmSnIzNU1JMkRMU0E2VEdyV213ZU41eVk4bm16Vlh1Q3p3elBXX0tfRXZfSzBaUUh5cVc1T2V5Mms1eDA3dWhxbnZyYUZaUQ?oc=5"
+   "o": "Expansión",
+   "t": "CaixaBank compra el negocio de Consumo de BNP en Portugal por 620 millones",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzFLVTJqYllRTjF4eDRvMDAwQ3ZBMXhvdGdQQUFvNWZib3VpU1dvMDI5dXp0T3pWT1IwMzZuWTFUVUdST2pRaWNldzlkMlBoZWNnbzZka0Jpd2tIbTUzbWtZTkJINXNOOEtTbl9MLWgwazByV09xWG1BZkJBMGRHdUxuUVhydjQ3R1pKM1dGYUItUWVVbWdxRDU4NkROYUREYjNURncxekdBYzBRcjhpMjBjeFYtZ9IBtgFBVV95cUxOM0djc2JmQlQ4Z2JaUlBJTzY2RWRtSkVtbm5hZkY4ZE5LbndtbXk5TlhGT3BZR3FUNzJ4ejM2U2dReDhBaS1XcG5sSmliOURFTGZ4T1dBVTdOczdNX2pnQTVDSlF2RFkzX3g4RlZCR0dPMVhsWUJaZWE0dERiMXpoZWpZMERRSUlmNHIxaU5BdVhnR3UzUk9UcURhRmxkRmZlX25xUVV2cWN6SjFwUWtCaVpmZUU1QQ?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Derrumbe en obra de Nscale para Anthropic en Virginia Occidental - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYWtwUGJ3X05Yci1LYUZQUUJxMkJxT3dDSVBFWVM3akM0M25ueTFhSjUzNUxRa0hSVzVKdHhIUVY0THQxdk1MVlA2b284OTlsM1JXUzd1dkgyNnk4QnM0RGFDVkp3THRmQ2FEYXBfRkhiblNkZzVZTGtYMzNzOFJaRGFjdXZpLVctNy1ZamJjNFhWZ1lucnBaRkFzNVk5ZUlyZjE4T1hCaHpUVDBYRGM0d1h6dWt4RlpiN2ZGcnU5R0FjTmM?oc=5"
+   "o": "Cinco Días",
+   "t": "CaixaBank compra Cetelem Portugal a BNP Paribas por 620 millones de euros",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc1J6TzE2OFpYWkNNcWhzUVVaazl2d0tMVXpXTW9TQTBrQnVaY0RLczc3eXJGTHJ4d0hJN0Z5SnBIX1U2YmtqYWNZbG14elhzdXdsOTRCR3NkSi1oNjR5UUEyVHdZVWk2ckFZUDlRaXVtRHRxMEh1Vlp6NzRielB5NVFrb19yTVBlSUpjWFdveFRWcERsRU5mVzduMWQ5X1podlQ1ZTh6OTIzd0ZPVThmal9UNDRxSmR6eXdrUlc2NFVnQkxTSFNV0gHbAUFVX3lxTE5SaFllbFA5RENPRGVjZWItUERnTUJKMzUxV21iVU40UURpQ3pCVXRCeEhXSm9KRHRqNXFnUGJnVUlzaXNORTNTRVJYQy10Y2dIVGJyOUNzWXVtZnFXbnNNdG5aZ3k1M2txd0VvZC0ySFdWa1U5Wi1aMjU1U1Vfd2xUMUhxc05EeDdCOWVaWF9lbUNUWklkSDVGWHRFRGtPc282NTlkY0pHZi1IcGU0cm1MVmZoQ3VKUkwtYjBSRlhycWlaMmg4VWw3bzVtbldVZUFfTjNxaGNQbVJBUQ?oc=5"
   },
   {
-   "o": "Investing.com Nigeria",
-   "t": "Nscale data center suffers collapse at Anthropic project site - report By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQczNLT3dxUHp0Z2hOZ3VFSnNxa0k5dE1zYjhoVlg4OHhGck5hYVVpZUZ3cjhSejdyak9EMTF3ckxlS3d3d1NSZGxNc1gxWkxEOWIxeTEwVThjaFFiM0ZwZk5OU3dBelJQNHRQQktQd05aR29aMWhVRHViYmhaWUhaa29adVN5bTNoTlFqNXl5RE5jLWZReUpZLWFUV0lNOWtEM25wV3ktY29IMG05eGUwSHY0eWp2SU5WUlB1WXlsSUxCN20xS2dsbGJ3?oc=5"
+   "o": "Demócrata",
+   "t": "CaixaBank adquiere por 620 millones el negocio de crédito al consumo de BNP Paribas en Portugal",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVG93TzBqWmNkVGItbUcyd3ZiYXlTQzhBdHVBUmx5Yi1SYS05NmNFSFhWd3BISWRlZUxnenV6NTFTSkZ6WjFXV0dJMHZUSTItLXVydXRTZ2Z6RjYyX2VCUUE2VGtzM3UzcW9kTnBoYkpWSVRDcHVMRV9YOGg2R0tMNEdqN2ZvQXYweDRxMTI3U21BS0JzOWQ0cW1IVXJ0S2tEeFExR01raWVQeHdVWEw1S3BKUWhFN0ZnSk5yU1pJUVRTQ2JLX3lHb0JR0gHPAUFVX3lxTE5uQ01Uamdma0NTOVJlSTBPT08yQ1dvTVRib1VpSUxiVVlucFZEa0VPbkRqd2hHOVM0TU1wZHBfei1vSFRzRURWRFRLZjdwZi0wd1o4ZDZOdmRIamhvVG1BSmJKcFRDNWFIdXlKYnFibWt0Z0pLUGV4MVFrS0V0OXdzNVdGNG5XM05qd2V4cDhORnhhTXNleEVQamVZbkFtUkwyUWhQSktOV2JXSnVCMDBkNHhNQjZLNEdmM2t3Nko4YTBKTDlpa3UxZlk1Y21KQQ?oc=5"
   },
   {
-   "o": "The Mighty 790 KFGO",
-   "t": "Nscale’s data centre for Anthropic suffered partial collapse days before work halt, FT reports",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHRTYjIyVGF0NTBSVF9yRVhFUy1xNkdYT2FRWjFmZUh0dkg4bUp5c3N4cnl1ejJnTjAyOG5ma1phanRaeV9YdS1Xc1E1ZHFOSVV6NVM0UXZ1dFF5VE5yZTBqQzNXSU1aQV81RHVSV002Qk9LUGxGLS1QcC1PajRIY0tKaFAtOGZBV1E0dFpFd0dnb09WRzJXc0NsUzd4TzI2MUVyUld1UlIzR0FFcnNMYVlmRzYwTXBvNEVtWWpn?oc=5"
+   "o": "El Confidencial",
+   "t": "Cuándo se cobran las pensiones en diciembre de 2026: fecha en Caixabank, Santander, ING, BBVA y resto de bancos",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdXlWTGxlRDdPMC1NU2tNMDhneHkxYXY1aTRTSjEwWUFJNXpvbDdnOUZzZjEyRHVic0tnZjQyLXZwMENzREw2SXlNdzZBWjJfeDBob0xWWHNub04zandqQkg5d0NPME9DX2ZReHRITG1kRngzekM4QTFya2Q3SEl1TjdDbDZzRHlzb1J3c2x0Q0dlT3dGdlRxRzhLSWV6dHhCeHhQQkxhaWMyUk9EbC1CR1htZUQyLUJfWDN3cTFNOEJDSkZmT3pBT1FZc28?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Nscale data center suffers collapse at Anthropic project site - report",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcThTbnBJRWloT2ZCbnZPR3Q1Wms1V1EyMzI3RDhyZkdFVjBjVWphTTRBeEpYV3MtSTU5N011X29DQndQaFdMbExzRDFFNzAxajBIZEZwVk1vaHFLZWVzTzAzemhhSWFEQzNfNkljMHNZQnoxalcyek1WUlBfTVVUSVFId2JwMkJqdjZqaDFMcldCMGVOODQ4Ni1wazBVUUFRYjZTTXRyZmN5MlRNTl9ZR2xSdUZGVVNCSWdZZmRyaEo5OXZ1d04ybkxuMA?oc=5"
-  },
-  {
-   "o": "Investing.com UK",
-   "t": "Nscale data center suffers collapse at Anthropic project site - report By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0pEV1NrNUxoVXlwbURZUkRpd3gyZHI2UnFkT3EtcEwxbWhod24zalR0TzBfOHdBMVBJZC1OYkdOSy1nUm5FMVZmUnFHQkNvQS1EenB0c3JaN3pzSFhueXM3bHVmcVI4X3RZUDhjRU8yaXBGZ2VRZmxpYTBnc2RKeXNCRThabU1LUGFQem1IRnFzMTQwMDA5dlNCWU56bzdRVF9sX0owSXBPamlyNmhraWIySGRiMG8zdzYwVUJJZXFac3Rfb2E0bDlB?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3p4dGlXelZROU8xMFBidkhDcUlYQmN5b3VTWlpwSFkyQnZpeG5ScDBWNnI1d2d6dWU0LUc3SGVKcGxENTZSeUdYN3hUNEpNQVZkTEdSdnB0T1FyNkllT2s5QlRURjBiS25fMkk5WnBWMnVKUEpQNFlWbUEyU3ZtckhNajExNWJrdEdKRVMzaDhHSXYyRzJ0SWJ1RFVZb0h0Z2FGZGdUZlNPdVBYSHdYRVN5ODBLRkwxYUZzTHlUSUZObGo5ZzQzd1lHakJhRGNw?oc=5"
-  },
-  {
-   "o": "Chosunbiz",
-   "t": "OpenAI faces tighter financing as Anthropic raises funds more easily",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TcmtWaDdrSTJlWTFtVkRrd25EY1ZvTzV6OVI0a2R4LVVaS25RLW1CZV91WU9kSE40SzVwTC1jbkZhUDJORHpuSVJlOFpFSzN1RWd5UjFTekNqbGJXNjJSd3hSWFBmaGF6VWVxZm9CZDVMa3FiQ2s1Zm9n0gGOAUFVX3lxTFBzWlE0Z2dBVGU5d2dObVQyNmFSVmpaTmFhaUdJZVhRMzlMNjl1QllySzBLZUMtamxkdVowWWdNYmxxNmJtUVFjT09DR0lOeFJaSjBsMmNVQ1NWVHNWMm1sTm91RmlBN09fUzgwOFo5RHh1WEZCNFVGbkJ0SGI2NUEzTThHZHUtQlcyUV91a2c?oc=5"
+   "o": "Diario de Mallorca",
+   "t": "CaixaBank compra el negocio de financiación al consumo de BNP Paribas en Portugal por 620 millones",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3ZLN1lXR1I2aWJHbVcyYjkyazdWUVloMVp2NnJRMHpDX19NbHJfRzQ3Z2ZFMzZqZml5a0pSWDJtbXotOVJhQWtpN3AtM19ma0dqSXp2TXItSlBuTVVWQkdxSVppbnp1M0tHS0J4T3VQSEdUZEZLOFZoTTFQcDcxTHlNaW1hTmpYdk94VDBLcmZwcDN1QUoyU1cyeXoyQnRqUGo0aHN6cVZjQUZSLWw1OEtB0gG3AUFVX3lxTFBDNURlR21BT1FzdEJ5S0lwZC1LbGMtS3dVTHZUQ2xCa2hxNTlxNjd2YzBzZTFwWVpmbUJmVzJUX0RyMkFLX1FDY0R0Ymt5OW1CdnczX2l2V3NFbG1telR0OWpNVERxRENlTGN3aGcyTU1YNUpwVnlLRkc0NlU0d0tmSlVrV0M2eF9TeGpCeTV6SzNLd3pKMHBjYUlBdXp2a2ppZmRaeFJibWdNXzJNc2htLU1PdHBNbw?oc=5"
   }
  ],
  "en_espanol": [
-  "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
-  "Derrumbe en obra de Nscale para Anthropic en Virginia Occidental - Investing.com México",
-  "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic"
+  "CaixaBank comprará el negocio de financiación al consumo de BNP Paribas en Portugal",
+  "CaixaBank compra el negocio de financiación al consumo de BNP Paribas en Portugal por 620 millones",
+  "CaixaBank compra el negocio de Consumo de BNP en Portugal por 620 millones",
+  "Cuándo se cobran las pensiones en diciembre de 2026: fecha en Caixabank, Santander, ING, BBVA y resto de bancos",
+  "CaixaBank compra el negocio de financiación al consumo de BNP Paribas en Portugal por 620 millones"
  ],
- "investing": [
-  {
-   "t": "El centro de datos de Nscale sufre un derrumbe en el proyecto de Anthropic",
-   "link": "https://es.investing.com/news/stock-market-news/el-centro-de-datos-de-nscale-sufre-un-derrumbe-en-el-proyecto-de-anthropic-93CH-3971015"
-  }
- ]
+ "investing": []
 }
