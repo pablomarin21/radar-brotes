@@ -1,81 +1,82 @@
 {
- "ts": "2026-12-22T11:30:49+01:00",
+ "ts": "2026-12-22T11:51:26+01:00",
  "fichas": [
-  "santander"
+  "asml"
  ],
- "medios": 20,
- "normal": 6.3,
- "titular": "El segundo premio del sorteo de la Lotería de Navidad deja en Santander y Muriedas 2,5 millones de euros",
- "medio": "Europa Press",
- "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeHZMX0g1ZUhPb1dZbjJDMGpDLWdoTDN0ekQ1NHQ5Q29PNkRpYm5tR2UtU3pzMnBvUlhWczZnenpQbHotM2NVTXNjYnZtWDNpdEhPV0hET1RZa01lWnNSU0JFOFlIdEZ0a3JUNjBkNm43Z3QtZU5iTFF6WnJ6alN1MUxqazVpTzdyQTBvNEJLRzA2eENxVVhZR01LTlI4UUdCSVlhRW9LckVuQmxUR2o3bUtqYkNnd3lNLW1VTEc4ZTl1akYzcU1OUEVkaU93U3lFZGJYUi1TVFBFNm9B?oc=5",
+ "medios": 9,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-con-ganancias-generalizadas-pese-a-la-caida-de-asml-3972359",
  "titulares": [
   {
-   "o": "Ifomo Noticias 24h",
-   "t": "Herido un motorista de 55 años tras una caída en Santander",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdFlIZjFMMFlkLXBHdVp3MGpqUWw4YW1vVEFnNDFwb1FfQzlxYW5ydGt0aV9vWVZOTEJMMVZubmNPSmVQVng2MXF6RUw4bllSc2JHby1tbGp3NmxRN3BkS1hwTENDN1VBbkQwRGs1X1lfZXg2V09CUUt4SXVGUXllajl0M3BRb1dDaWI1N18wQlRHVUdRNnYxUmpiUHRxWjY1OEVaeVljTC1TaklHU3RmdDRYV1NrZHRjUThlZ0lJcnZYeVNiM0k3N3U1OXBQWkXSAdQBQVVfeXFMTnBsRVllTTkyRTBSSWtWRTVRcGRRMzRzY3lZZE1jeXpVT1BwTUl1NThseEk1UUpLUll0QTI1LUVIR3JIdS1YcjV1SGlLOXZmTm13dnpoNkU0X2R4aDVJYVBkVW4tMXlPdnUzSHZTc1gtX2ZjZGJkZEhnaGVCQ2Zwb3JQUVdwd1VQU081QUJ0QTllNkNhbi1VYlNWVTBqRHEwbUNBRWRtY1BJd0wxMVZhQ0VSaXNBWXRUTnZqZTFmT0NIaWMxcWVCVk9QR0FJMDB3X1JVYVo?oc=5"
+   "o": "Investing.com España",
+   "t": "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
+   "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-con-ganancias-generalizadas-pese-a-la-caida-de-asml-3972359"
   },
   {
-   "o": "Ifomo Noticias 24h",
-   "t": "Herida una menor de 15 años en un atropello en Santander",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcG1nWW5xcWloM2dnMDZmbFhPcnZKR3E3M0s4ako3cjY3bkhCa3FZdnJpX084dXdoYkpDUWxjZkY4NWhSeFhXSjQ0Y3JFSlFDdlE3VXY2b2JnUGFOaXhpMTktbTNmNVk2YkpqbkNGSGxkOHd3UG83eGNmQ0h4d0xTcnJPenI5SkNfN0lES0Y5Q0Nac3ZxcDVRX0tjNWRQNERjU3ppWFFwRWVuNTFuZkJDclVZUnpVamM5ZGFsT1ZUZTAwNmhKcHfSAcsBQVVfeXFMTmpfWXN5UXpDT0sxVTFlWGVVZDE3YnRTSzc5X3FNeHEzSlFIVk1GQV9vUk9Qc2dPRFQ0Z2thM3dEMkRDY0twQldyRW5vRUdHOElpRWxUNTI4LUtkTkR4SEFaN295azZZMHRzMm9Xejc1TUVzaG5MUGZmMkwxLWRkUWk0aE4zMVNHQmJfUWVhdkFOeHY0YWV5NkplcnlfYnRFZnI5LUU0YTJhdVlMeERVRWRKckNNNjMtOUFTWnlBVExrWjdfWmNGdnlvWk0?oc=5"
+   "o": "XTB.com",
+   "t": "Las acciones de ASML caen con fuerza. ¿Qué está ocurriendo exactamente?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcVhrOTcxS0ZnMm1lUDZWQ05PYktDeDZHWHJ4eUZtU09aaUwtWEp2LVUweDVhWE1udDE4QXA4UXI4UFQzSXhaQXk4eG0xc3gtUmZGb0pkUlVnU1c5UzV5VE11eEFQeEpqUThLX19HeWY4QnNLQm1sNU9FM0hrQ3d2Y25KcjNMeTRyQVptTndjUmVDdjJxSm5CaDBYdnU0SmNDZlRzb01LeGxIQmVXc3d5Xw?oc=5"
   },
   {
-   "o": "Burladero TV",
-   "t": "Santander licita la Feria de Santiago hasta 2031 tras la salida de Lances de Futuro",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTi1hSzlzNTRjVVhiY2JfZG1NN1ItNEttZmk3alJWdEZkeE5kQUsxU09FOFQ5TGZlNU83cFFKclpEWklremt2SHlVOWNlRHdMQVVjSlRzMUs0YjJfbXBMWTd6VzRvOUdxMEJuNkdBV2pPYWR6dFotdjhRNFd2bndpTkd1RGFfUDlWNjJydFhIRW9TaTRnRW1meWo3OXl3LTl5a2FnVGNQR2hLVTlfdl9Bbko5Z2p1eHUxTVVwYVE5VS1GXzVJRnVCU0hpRUF2QzY5Q2tCT1d1SEs?oc=5"
+   "o": "Benzinga",
+   "t": "Why Is ASML Stock Falling Tuesday? - ASML Holding (NASDAQ:ASML)",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSk9Gd1BjZjZxRnFvVWlhQjRWay1JdFpvakVXUkQ0djJ5dXZnNzNYelcwUVpXZGNOdmNJWWtZVWwyeEh4Y2pYdFlOcHowWGpOWDJpQVhBMmpuQVZFQzJULTNmREF2a1RmX3lid3pzbkI0R0JZV204cHRtd19QOWtSM3AtTkRlTm9XWVk5OG1mSk9VWHNwak9jX2N1anpQSlhuNWpMZmJSdU91eWZPWUNvcXFtS3VOTG1rQjB1UEpYUzNhNkliaml4eXZvTUNEcUJTQlA0cA?oc=5"
   },
   {
-   "o": "El Español",
-   "t": "Banco Santander: el fuerte rebote desde los 10 euros eleva la probabilidad de alcanzar nuevos objetivos",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbDNzN2p1a1NxRGI2TElkWU9SZkNpdnQ2Yjh0dndTU0Y2c1J1cWNwYTdJc1NhWG9ZTHZ1ME1va0FYeUhQbWc4M3BXOWcxMmRITGJjbFp0ZHJBWjMwdE1UVGFQRUVPYnRmbjRpLVBpLXJkNkdGaWk2cWtLOXBxMmw4QTFfWkNHX3puWnV0aHp0M3ZtTGQ0bmt5eEd1dlVmdmJSOE4xUVZMTnN3R2ZNUXc5YjFKb1VEa2plQkVhRnppcFBFOGdqTGxMN2h2dGluLXBRMEtuUkFwWG9nLUlIWGZlZWFGa1k5ZWpRQlHSAe8BQVVfeXFMT1c2R1AwQmJRTjVkMlB3c3RqNUxDczdZN09INFFtVng5UEMzU29BUVFqbjVSdHNNZEU0QXlmTDRzOUNyZEtseUs5SlAwZENpSHFybS1yc3pQWWkxNkhBNmZ4MVMtQm5XOHFtSDYweFgxWFdfaXRpQmF0VXNvSDNISm4tdHFHaDNmWUFRMVJ2R1FzeHRUWU9XVTFrdTNxNExkNGowQWNVNGdhN3BRMWdGczQyWG5HTlI4b3EwazEwbWZ3cnZCRXRRWjhVWFVMaHBBa1lmdlRtY2p0SkxJOTlYSFRjcTdXN3BURFJjUERoc2c?oc=5"
+   "o": "Oninvest",
+   "t": "ASML Shares Fall 3%: U.S. Congress Approves Tighter Export Controls on AI Chips",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSWFZcVg2NUJTbGpQVXotaHFPcEhZcGFtVXVzOXZOUlVqQWxMRHNrZzZqUzFHWDY0QW91QzBSSm5FWmpYcm8tLTA3TmdfUTFZMUtuV1gwNU5CbEhVUmlGNUl5eDlVeVlraWhOSk1XcVpQaC1HVWRsMXlTWU9xQnFvR3ZYMHp2blBkTkxxUXZ5a3ZFSmNwcDZjNURiUm9vYUNQdy1YZUhKTXM3M2pn?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Santander reduce a 1.730 los despidos propuestos en su filial tecnológica, según UGT",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53UEdydzBpajd2X241dVpsUXBpUmlUSmFnaVduM0lnTWNEOVJOZmdveUR5bFhjSFJFVU9jcUhxTFNJMmRwTWcyQmY5UTI3SFotTVA4UG5NS1J0TE1RUmZCb2xxOE1IcHMtUjRVU3V5WWFISkJ5dXZj?oc=5"
+   "o": "AI Weekly",
+   "t": "ASML Warns MATCH Act Will Weaken China Servicing; Shares Fall ~3%",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzlKTTBVd3hSN2hVT2FtZ3JiUWgtMTdOSm9jMVFfZDVLRVB4THVENkdRTjZEYmxsN3RkeThVWDRsUl9KcW1qSzVWWDlSMFAyNkZudDdQN1VQM25WV0NNeWFBZHJnUWlNcjNhYzVHazJjN2xGcHZUY1VMM3JMeTJzdTdSQTY5WnlGbWpzZ0w5QUhzeUk?oc=5"
   },
   {
-   "o": "Finect",
-   "t": "Ana Botín compra 200.000 acciones de Santander por 2 millones",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRFNhUmRBdTh2bktVZEYzaXN5SFVQaW1UbXlTSEpIRzVTT3c4Tzh2S1RnMWNJQ0Jwd2VqX1ZfSjM1N3ExZ2liR3FfRW13b094S0Q3dkVrTjYtZWxNNmw3YTNKd05uaXZpRHNueEhCdWZIUm1TUnBkSE10M2RoS1ZRNFhCRzhpU19zWWwxU0RIaEloc3c0cnd2WWd3dkljVGNlcU8wUHF6azA5dW5sa0ttOVN2MVNrQQ?oc=5"
+   "o": "Investing.com",
+   "t": "Why is ASML stock sliding today?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPODM5X2JpLUlwWTd0Q01IczBfYUhHTjUtWDFKb3FNUGliZ1ltcHVKWGZ3Z3J0WjR3SDQ0Mlg4MVFPek45NWpMWTFONVRkdjN6ZWc1YUh3ekRSbXNLY2gtMkJiM3ZyNUZXUjdiTlNjZlB3VlpJVk0tWncxeTJpbE4xQVdXMDdhTW9wdHNhbG5WelJmU0ZYVlI0MQ?oc=5"
   },
   {
-   "o": "Ifomo Noticias 24h",
-   "t": "Avanza la renovación del depósito de El Avellano en Santander",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcC1JY3RmOTVmMFkyeHU4dDNOTkVPeko2VGNrdDdfV2ZYc3BoNmlZWEFLaEJmU1Nia01FR1hTTzdtQVBMNFA2VW5vczVQWGljemNvcHB6R01UcmlqYjZPRTFST1ctRUtadlhmLUFQVE5QWFVUeENndFdYSXo5STB5c3lIZFlUdVBDemtxMzQzcVU3UVAybnpMOHlGWVN0NzFvUkttS3g3S2RvOGZ2eC02cVkxX3EtMWU5RVliMGJzNElNbXF6TFBickZQUzVxUdIB0wFBVV95cUxQWVBmaVo0SVJra0tyR3pkTnlRc0lqQUdfV3NGclVDVmtaWFZNNXJLT1I0ajdSSHU5YlczazNpdjNSdlBkU3hYYkFyYjBSRnRDVDc1Z3lQbWdFQ1hUalRFZERmMVdKYm9DUlVWVXVRN3dMNXl3NDU1T0ZiLW1LcWxNd01NM0o2aXlMLW5qMkF2ajV1cndWQzRXdGczRDk3bGdGcmFHcEUtSV8yVnhraU5KeWhWVlVkajhZQk8zeDFzeU9udnRNVFpiWi1oLWZBSGF2bUZZ?oc=5"
+   "o": "Investing.com España",
+   "t": "¿Por qué cae hoy la acción de ASML?",
+   "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-asml-93CH-3972310"
   },
   {
-   "o": "Yahoo",
-   "t": "El sindicato UGT afirma que Banco Santander planea reducir los despidos en su unidad tecnológica a 1.730.",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT1E0VUJodzFVMFRkcWk5QkpyOVRQNFlYNXJLMWZ0bXhFa2RrMjZmMTFhd0IwTWxacmF6c3NaQUFXc2x2aWZrdjhZZlVRVUcwVmFDVzltNE1DY3VsSmxKeGdBWllCbGFpZ1pLTXgxWU9RWWlNVmxNYmg2TG9xZnRreE1JaWVKa00zRUNxdDcwZGgyZzQ?oc=5"
+   "o": "Invezz",
+   "t": "ASML stock falls nearly 3% as US chip export curbs threaten China sales",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYmkzQkJhdGJVWFdPd2lNUnRibldWMDBkQzhLd1hKdWZnRUVnQUdSTG9sVGJfUUxfdmt4QnQxSW15eVEyeEIwSFdoQnItNG1zN1F5cUlGQl9BVGotT3B6M29JLS1aVVN5bjNfNm5kR0QtVF92Xy1QRU13N3lrNGpILUFkRWQ1Ujh6d2MtT3NyaUNRSEx6ZFFLYzZ6SFRWMUF6VkdGN29GQ1BFRUR1dUwtdmtfVkhvQ1E?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Santander reduce a 1.730 los despidos propuestos en su filial tecnológica, según UGT",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQby1Kb1htYWFrNDh5blp3MGhrMlQ1clNucEFjMmdOMXlDZDFLcW9rcE9TTm1WalVRUHJPcHlQTGtyMnNFY1o4UGVmVzZiRklsV2x4NEotVnNnMkJVb1dQVlEtYkhLN040V2NWWXNPUDZqbjZSbmxxQ29mUnlZeVJxLU9IZDRhSUY2X1Awa1o4a011U2hFVl85SV8tYi1VcnB5VnpRWVd5VEo2VTNMWlBQa0lHd0FYdVJvcWs1bE1kdThIUF84V2w2LThCY3Q3bVpDcm1PT01R?oc=5"
+   "o": "Invezz",
+   "t": "Las acciones de ASML caen casi un 3% por límites de EEUU a chips en China",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMzltMHpWVGN5RlAxVTBpR2pKU1RYa204d3RuNExwcjB1b0lJaExpNzhpMndlbUFNenRlYlVPRGkwa1o2Ynd4LUlsRkVzT25pN2Fad1RuWmdST3hzam03R25UcjRTdDdTYnRRSVEza1Jnc1ZIc3JfNnhPNnNpel9RZVluRVFVcXNpQXN0MmF5dmRET2p5a0tQX2NQVVZIWHFablhiZ0NjWFJFZ3g2b2NRUGlDeF9MbWtIZjZydzZsdw?oc=5"
   },
   {
-   "o": "Expansión",
-   "t": "Santander acelera el relevo de los jefes de banca comercial en los países",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVB5UUJtWmdyODRnUzNNaFB6WTgyV0dxdFNjMTJIcVFFbUd1c0k4V3VCd3pLWG9ZZjh2MGE5clFzdlRNVzg4cWtJb1k1YzMza25XYkVHSUs4RnFCb2U0XzVGYnk3NW1BUW5VSW5SUWpMaXkxOUxLbkFUYzZoWXZiYkpTemV4d2VaTXU0TG5TWEFobG1NTE9wbXl4Y3NUZ1BYeUM0NVozLUxFQjY4aFdR0gGvAUFVX3lxTE5GbHVILURJajlZckJodVVaRXNEdElEdHRiS1BEQ3EzaGR1ZjFpazJIcTVBRF9Ydk5kdVBna09CNXZCSTdsR0F4WGNuQThuT212c2g1N3YzeVlSODJJMEd4b1hiV2E1WXNyRWQzNGJCVFdEVWhkdDVkbEZvVlotdGlFT3V5cnhNTS1DS2o4d0NNb1d1SDVXMXVzY3I2N25uQUsxNFg0RHVDdEQ4ak5GNDQ?oc=5"
+   "o": "Europa Press",
+   "t": "ASML mantiene sus planes de inversión, pero advierte de posibles perturbaciones por la MATCH Act de EEUU",
+   "link": "https://www.europapress.es/economia/noticia-asml-mantiene-planes-inversion-advierte-posibles-perturbaciones-match-act-eeuu-20261222100223.html"
   },
   {
-   "o": "El Debate",
-   "t": "El muerto tras volcar una narcolancha frente a Burela es un joven de 27 años vecino de Santander",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVlidTNPeUNIbjRnSUN2N1h6dGxwbUJwc0QxeUFkRy11aURqQXF3TmNYNWVONnMxb2ZPTjExU3RJRmVKVjFvRk0zT3Q0YUpjM3JuOGZwa1lkU0lmeVVkQ3B1TTFLVndBV1FZS0lLVjg5VEtiYmIyb1ozLXBLbzhFYnhaVzRSaGFaZ29LWEpTcTZLVjU0V21HS3RzUVBVRWN6V2xJSDhibUdFM0xOcWQ3WHpFZnVYa0ZUNXc2eV9sbnc3VnBMQkJaUXZDVdIB0AFBVV95cUxNdjBwVzhzMmx1MWJNNC1jaDVDTlZISWRhajlUOHRVLVA2VUlIRjAzRzhQYV9SYUZsX1JtSkl4TVp1Y0ZwMGxFb1lPYktLRUFLQk5wYkVDVTdZSGd0R2RVUFlpck5nOEx6SXRFYUNNYk5Na0NTN3RVUDVmSnY4azM4c1p1RFV3ck41OTZQanR2MUpvdlBQOVljel9MT3ZPVTJMMjJiQTdmYWZScUJlVlIyTzJHejNfbXkzYlkzQWdfRjRuMWJjVmR5OVFJM1N4QkFk?oc=5"
-  },
-  {
-   "o": "El Debate",
-   "t": "El muerto tras volcar una narcolancha frente a Burela es un joven de 27 años vecino de Santander",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVlidTNPeUNIbjRnSUN2N1h6dGxwbUJwc0QxeUFkRy11aURqQXF3TmNYNWVONnMxb2ZPTjExU3RJRmVKVjFvRk0zT3Q0YUpjM3JuOGZwa1lkU0lmeVVkQ3B1TTFLVndBV1FZS0lLVjg5VEtiYmIyb1ozLXBLbzhFYnhaVzRSaGFaZ29LWEpTcTZLVjU0V21HS3RzUVBVRWN6V2xJSDhibUdFM0xOcWQ3WHpFZnVYa0ZUNXc2eV9sbnc3VnBMQkJaUXZDVQ?oc=5"
+   "o": "PrimeXBT",
+   "t": "ASML shares fall 2.96% after House passes MATCH Act on chip export controls",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXcyckFneXd4dTRUV3RtaVQ4MHdycHdQOXVsamxiaURaeFpNZ2ZTRkw0Znp0bUpjUU9xLVRmZWZBR0ZINmlBaGJOa0hyQm9RN0ktTUVfTU4xQkZIR0pMNlI0WDk5N25qQ0ktU3lZSXVIMS1BMVZCVFNFZmU0QUtURzRSZGh3b25ZT2FjYmYwYzUwVEtvTVZSME9BTmxpc2w1bEw4?oc=5"
   }
  ],
  "en_espanol": [
-  "Santander licita la Feria de Santiago hasta 2031 tras la salida de Lances de Futuro",
-  "Banco Santander: el fuerte rebote desde los 10 euros eleva la probabilidad de alcanzar nuevos objetivos",
-  "Ana Botín compra 200.000 acciones de Santander por 2 millones",
-  "Santander reduce a 1.730 los despidos propuestos en su filial tecnológica, según UGT",
-  "Santander aprueba una nueva licitación para la gestión de la Feria de Santiago durante los próximos cinco años"
+  "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
+  "Las acciones de ASML caen con fuerza. ¿Qué está ocurriendo exactamente?",
+  "¿Por qué cae hoy la acción de ASML?",
+  "Las acciones de ASML caen casi un 3% por límites de EEUU a chips en China",
+  "ASML mantiene sus planes de inversión, pero advierte de posibles perturbaciones por la MATCH Act de EEUU"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
+   "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-con-ganancias-generalizadas-pese-a-la-caida-de-asml-3972359"
+  }
+ ]
 }
