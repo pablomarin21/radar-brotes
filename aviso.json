@@ -1,54 +1,87 @@
 {
- "ts": "2026-12-22T09:41:16+01:00",
+ "ts": "2026-12-22T10:01:48+01:00",
  "fichas": [
-  "inflacion",
-  "oro"
+  "bank",
+  "bce"
  ],
- "medios": 6,
- "normal": 0,
- "red": "investing",
- "titular": "El oro cae al inicio de la semana ante la espera de datos de inflación",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/commodities-news/el-oro-sube-mientras-los-traders-esperan-datos-de-inflacion-en-eeuu-3970959",
+ "medios": 13,
+ "normal": 0.5,
+ "titular": "Azimut Says Bank Of Italy And ECB Initiate Authorization For FSI To Buy Banca Di Sconto And Form TNB",
+ "medio": "TradingView",
+ "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ0dHeW41RjdpQV9UeWhjVmFMQ3lQMkduVU9MZ0JFN2pVWExQVU9rMWZVSGYxYnZoR0ZtckQ0NEx2b1o1dWh5WFJXczZpNk9fOEZLdVA4aE9OMXVfV01YZkZZdU93ekI3TkMxUV9CT0Vqa0NrVDFDd2hac2ZFSDc3Ri1DQWhYeEJEalFlLXVtVVhPVEpsWjd3cjl0T04zOGd2dlYzNnBxLXFacFdUcGVLMjdEd0RuTFI4TDRvbk1TQmstcTlIRldDbTQ4b2lxREVHWUxUZGczbHBQTGxhVUlXTjlhNXkwdlhTSWxKbkFOcWlYU0pmMEdZNnhJcG5KSms?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "El oro cae al inicio de la semana ante la espera de datos de inflación",
-   "link": "https://es.investing.com/news/commodities-news/el-oro-sube-mientras-los-traders-esperan-datos-de-inflacion-en-eeuu-3970959"
-  },
-  {
-   "o": "Nation Thailand",
-   "t": "Central banks face inflation and AI investment risks in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lTEhlWmRsMWIyYjFwRnFzOThJa1hPOHpNZmJqWjE4Y3drclU1WGNaSXdKZXF6WU0zYmNkWFlEQS1XbHRLOHBRT0t1ZmVwMldHNFYyaFlqOHVDclZEWnYxVEItWlBrRmc?oc=5"
-  },
-  {
-   "o": "Reuters",
-   "t": "Inflation, AI and debt will test central bankers' mettle in 2027",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5"
-  },
-  {
-   "o": "FinanceFeeds",
-   "t": "Global FX Market Summary - Hawkish Fed Bets, Sticky Core Inflation & Hormuz/AI Shocks Test Markets - 21 December 2026",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU0RXczFsZUJZRUMwOHcwQTJ5M0hTejVTZU1OMi1DazNTMjhtbzZQLVJ5dExxamlPMTcwZmxBQkl2N2dkT3gwVFlCMU9WRVBzY09IM0h2cEtId2lEdWx3Z1VUTDJ4MXRCRHVMNDZ2RHJsYjJpR1paZHJjTnpoZUMwekh1ODZyeG1hSmtKeEdYbzFVNncxNGkzcU5CcEJyb1g5ci1hcUlTUWRKVXdRM0JvdTBJVWV0a004THlXSktMbHd1R0xQXzFCNjJrOEhHMmJSS0E?oc=5"
-  },
-  {
-   "o": "Vietnam.vn",
-   "t": "USD recovers slightly after profit-taking, awaiting US inflation reports.",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXhtYUxMRmxPWThaalRkeXIweWppbnMtdElmbC1HM051Yzk1SVROWnFuNlBGNnFiZm56b1YyVUJKMENXTWVxVzNnaFg4NGhwN0ctc3N3Zm93VjV1cnlFRWhvSVd4OFVrX1Fsc2NWeFZPWnktUW1ZZmJtcWFYVVhyLXZEaFpmd2FBWi1yeGVLNDA?oc=5"
-  },
-  {
    "o": "Ammon News",
-   "t": "Dollar steadies ahead of key US inflation reading",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92VjZXRXhWakJsWmc5c3JGX0Etbk1NLWNpR3h6SDIxTEJsNnp2T3ZMaHZYbV8wUmFaWnF6UEhHY2twalhxejNnUVN3RTV6QQ?oc=5"
+   "t": "European Central Bank warns people to keep emergency cash at home as cyberattacks surge",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3RFNDeUY1WG5HTGExV3NUMWVPaHhSZTc5X3FUQU9OVHdLY3dBNXlqZEVraThmZ3dKN2JVeW10ZVhIeU1yeEJoalR5RlJYUQ?oc=5"
+  },
+  {
+   "o": "Valencia Plaza",
+   "t": "Bank of America confía en Bankinter: sube su peso en el banco doméstico hasta rozar el 3,94%",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTkd2ZFdYWG9zYlRjRFdoU042YWtiWDBKY205UmZaMzU3d1lfRkJIZ21McmJYdE5HNGJGUzh6OWU3OE4zRk05ZlEzWGI5a2NRRTB0WExfSFVodWRzS2pMSjg3cjYxSS1RNEoyR3ZheXRrNTZXRncxY2E0MlNjdERENVZPM0g0ZWh6T0pCdDBrWHN6WEVjT1ViaEY3U3pYV0J1RUp4cThtZHZycnpac3l3ZC1JX0J6aGJ2Rm0wT3ZUSHFZTGd1emN4aWRJaVh6eHZoOEE?oc=5"
+  },
+  {
+   "o": "TradingView",
+   "t": "Azimut Says Bank Of Italy And ECB Initiate Authorization For FSI To Buy Banca Di Sconto And Form TNB",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ0dHeW41RjdpQV9UeWhjVmFMQ3lQMkduVU9MZ0JFN2pVWExQVU9rMWZVSGYxYnZoR0ZtckQ0NEx2b1o1dWh5WFJXczZpNk9fOEZLdVA4aE9OMXVfV01YZkZZdU93ekI3TkMxUV9CT0Vqa0NrVDFDd2hac2ZFSDc3Ri1DQWhYeEJEalFlLXVtVVhPVEpsWjd3cjl0T04zOGd2dlYzNnBxLXFacFdUcGVLMjdEd0RuTFI4TDRvbk1TQmstcTlIRldDbTQ4b2lxREVHWUxUZGczbHBQTGxhVUlXTjlhNXkwdlhTSWxKbkFOcWlYU0pmMEdZNnhJcG5KSms?oc=5"
+  },
+  {
+   "o": "marketscreener.com",
+   "t": "Azimut says the Bank of Italy and the ECB have started the authorization process for FSI to buy Banca di Sconto and form TNB",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ25jZUZMQ29SS3VucHo3TzRnNHpURnYyenhtN1NoV0tBeFZocUF3NnJ1bGY5UFBmR2E1NVhkdlJRTEgzNW45NS1YUGdEMEpKdGNGUklzNHN0eWd1bDNQQURFc3RWQnZNUkhfM2lKSFVIUFN5eTZFZ1MxNUU2ZDlQc3dTSGp6NEpDOW5FNGFHVllHalEyUU5mRUoxUFh1Qmd2S1M4QXFSQWZNY2tzMDNWZ1ZWLUNTRTRqdjFHRjJHV0Rnb1ZhOV9yUzN1UHEwQUlKb2I4MVREdzJ4MkdBZVlvd2NMU3BTelVP?oc=5"
+  },
+  {
+   "o": "FXStreet",
+   "t": "Acciones: el repunte del S&P 500 se extiende pese a la debilidad de los chips - Deutsche Bank",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdUJ2ZzdaMXBlQlpIUlNqd1c4X0VkTUNGbWNXNjdZcVhrS3NjWG5nS1hwaWlBTEs1dkdTSmFSQUxiV0JCMWVFYVhUTE9aYjJpalNSeVhuMzNpR29ES3pub0liR3VxZ2FILVJvMFZHSmtLbmpMa1BoMTdhT0MweGlTbUt1QklLMFdRczhNZFVkaGlkWXF0MV91MkF4LXBEcThQbTlWWExlMHRJaEpFcG92TmpTTDFNeEJFLS04OU03MGFSQ3BWTmZCMlF5WQ?oc=5"
+  },
+  {
+   "o": "TradingView",
+   "t": "Crediabank Receives Approvals For €200 Million Acquisition Of 70.03% In HSBC Bank Malta",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ09MSGVBdUJQd3NhSGNEZEZLU0pkdFl2VFMzSmZHMnczQzJSWVQ5R3NSTHhlV3BxQnJ1dG9jcUY3SkVnZjFJc0t6RDFsWUVoWmJUNHNmbXFGN3JWTWNpMlVFV2pyWEhKd1pfa1E4OWFmQUpsMlpEMWRZVWtESWFkZ1MxNE01aXg5d1NCOWpycWV0WFlpLWNmV1VBU3loUU9Ra2NuMW42OXc3M1RSdXJXYU5FcjlfN2pNbFpzM3N3ck91UEY4Zjk1ZUU3SFBfSFA2cThBRzZpd1lQVkF0dmt2WjhSS0ZhR1VVV05n?oc=5"
+  },
+  {
+   "o": "FourWeekMBA",
+   "t": "ECB: Bank Cyber Incidents Double to 90; Keep Some Cash",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU25ZcUU5Wml5dUozSEtVem1TRXdfLTFBdHBkTjBIdTZBbFFaREx2UkxOamtKTXlsX2lyczB6RXk4YXpkemFCaHBzWnZWUXU1NVVGbHZyVGVFczFFRU80bVZVUHpzMHdfdWRSSnY1dmFrQ2dabGVIS0hBWm0tR2oyWTJLUQ?oc=5"
+  },
+  {
+   "o": "marketscreener.com",
+   "t": "CrediaBank receives ECB and Bank of Greece approvals for its 200 million euro acquisition of 70.03% of HSBC Bank Malta",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTktjWWpQUUZXY3VaMWxKOVdxRWlwcXhBR0RseDZ2UTlqTm9iQmtQOFM2Q2FNNkRzeWZfeEsxUGVwYUR4aVNsckNseXcwalktQnVoQTBQNHdNYlB5ZmpXQ1VSUmFTZ29wY0tPd3dvd3RqMEh4enpEWUpyVVZZWmpCSUYzSkNhN1NtZWVaY0lUMjFtZ1Z2c1dVUzdpMVV2TDNuajlaLWhkVjVLdXFKUFlYZlo0b1RyT3JWRlo4czlqZWY1OW9hc29SZlN4YjRtb2w3bmloTi1ZNzIyTEVUNFZGQ2VJQnpSUQ?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "SSE vende el 50% del parque eólico Berwick Bank B a CIP",
+   "link": "https://es.investing.com/news/stock-market-news/sse-vende-el-50-del-parque-eolico-berwick-bank-b-a-cip-93CH-3972212"
+  },
+  {
+   "o": "Invezz",
+   "t": "4 acciones del DAX a seguir en 2027: SAP, Deutsche Bank, Siemens Energy, Rheinmetall",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTTJuVjF2NkR4dXVqbkNvYmlWTnhwOWdKS1JLZkdsazFiSlZtSHMyQXc3bFdmTkRpdTdsOUp6ZFVxM0w0MHR4aGFJUHVZQnBMemlfNTBSNGR1bEctYzVyeWxSTkhrYlpXbUttbkN0Qm9RUG8tMDJSd2pzUDJJcHFDTi1uV256VkZwdkhDTjJ3eENsd0t3enduRkNsVkNOZFk3Z0JES1J0THRvRnM1OUY3ekY2MGxzTjBqVFNsanNLR28?oc=5"
+  },
+  {
+   "o": "Zamin.uz",
+   "t": "European Central Bank recommends that people keep cash at home",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkRKUndLYllzLTY0LVNOQUZ5ZThpUkJRNWdvM0xSaDJMbVRPc3FjT0Rqb3NHN2ZhNmE5eWg4cG9SMlo1Z0FfaTRyazNhZ3BFMWY2bFlqSGd1TENaSEp0OWRaODE1MkVBS0llM0FKRlBQd0tsVkdOeHhBalVGSEhJSUhkSGMxMnVwUlBCMHczT1NCWkJDOXZQVU5QSlVTVkdzYkE?oc=5"
+  },
+  {
+   "o": "Estrategias de Inversión",
+   "t": "Bank of America eleva su participación en Bankinter al 3,94%",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaU5fcldCZEJaY09hNUs0VXhSNlZ1bDlYMVBWZ1dkdkFoNzBDdGs5TllMX0E4cUczQ1FYd2RjRHN0V19jYU9MQUstV1RMSXlyejZCblc3clJIcG9XV2FOdzdocDJFZVMydkpfbGZPY2d0Z2FYSTFkZzJDYUY3R1pMUHZZZHVHOENZRXRON3EyeFR6V3VZWHJRc0JJakpsSXNHV2xTNzQ3YzRmTTBLQ3hUVEpVc1dodktUSC1QWHZsMGx1YS1WVGlPRkRndjjSAaYBQVVfeXFMTi1Jdld3cGxvd2o1bms5MTl4Nkp5NVZ2bVBoNk9sdUhhM2NJWkJrMmhFVlpUN0syaWxrNUxRd1JCMGZOS1VwMHkyV1llU0pESkFoZkk4YU9ZVF94WHlDRF83d2hNaTlkMmF3d0h5LUhTOTg4YTRQUmJkajk4RXVoM0V3Y3JCY3QyN1BBLVFoS0pndllnMzM0a0lCUEJoUWM5dER2cDNadw?oc=5"
   }
  ],
  "en_espanol": [
-  "El oro cae al inicio de la semana ante la espera de datos de inflación"
+  "Acciones: el repunte del S&P 500 se extiende pese a la debilidad de los chips - Deutsche Bank",
+  "4 acciones del DAX a seguir en 2027: SAP, Deutsche Bank, Siemens Energy, Rheinmetall",
+  "Bank of America confía en Bankinter: sube su peso en el banco doméstico hasta rozar el 3,94%",
+  "SSE vende el 50% del parque eólico Berwick Bank B a CIP",
+  "Bank of America eleva su participación en Bankinter al 3,94%"
  ],
  "investing": [
   {
-   "t": "El oro cae al inicio de la semana ante la espera de datos de inflación",
-   "link": "https://es.investing.com/news/commodities-news/el-oro-sube-mientras-los-traders-esperan-datos-de-inflacion-en-eeuu-3970959"
+   "t": "SSE vende el 50% del parque eólico Berwick Bank B a CIP",
+   "link": "https://es.investing.com/news/stock-market-news/sse-vende-el-50-del-parque-eolico-berwick-bank-b-a-cip-93CH-3972212"
   }
  ]
 }
