@@ -1,87 +1,79 @@
 {
- "ts": "2026-12-22T05:45:33+01:00",
+ "ts": "2026-12-22T07:54:33+01:00",
  "fichas": [
-  "nvidia",
-  "tansun",
-  "china"
+  "aranceles",
+  "reino",
+  "unido"
  ],
- "medios": 42,
+ "medios": 10,
  "normal": 0,
  "red": "investing",
- "titular": "China multa a la fintech Tansun por revelar mal la compra de chips Nvidia",
+ "titular": "UE y Reino Unido suspenden aranceles a los vehículos eléctricos durante dos años",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/china-multa-a-la-fintech-tansun-por-revelar-mal-la-compra-de-chips-nvidia-3972122",
+ "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0hGV09HM001cjU2LVNpeUVTaGg5QkZlVFhRTC1ncGdYU1FST25Jb0U1ZGJ1dkJFRm52TFJReHRVU0wtTlM0MG1sWUY5SHBreUhweUVKbVB2WWEtWmpKSmRNMXNPMEx0UmlHN2RERHpzNkFKSngwTzh2cEVIQ0xMN0F0Q29WZkFvVGk1M21Pa1lBYUJMVnJtYzJsT0pqVmJXajh2RENtQm1sbFNFZ1QyOHVIeXp6bW9GSXVQVjNRY1lPMDE0OHBmVlNLMA?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "China multa a la fintech Tansun por revelar mal la compra de chips Nvidia",
-   "link": "https://es.investing.com/news/stock-market-news/china-multa-a-la-fintech-tansun-por-revelar-mal-la-compra-de-chips-nvidia-3972122"
+   "t": "UE y Reino Unido suspenden aranceles a los vehículos eléctricos durante dos años",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0hGV09HM001cjU2LVNpeUVTaGg5QkZlVFhRTC1ncGdYU1FST25Jb0U1ZGJ1dkJFRm52TFJReHRVU0wtTlM0MG1sWUY5SHBreUhweUVKbVB2WWEtWmpKSmRNMXNPMEx0UmlHN2RERHpzNkFKSngwTzh2cEVIQ0xMN0F0Q29WZkFvVGk1M21Pa1lBYUJMVnJtYzJsT0pqVmJXajh2RENtQm1sbFNFZ1QyOHVIeXp6bW9GSXVQVjNRY1lPMDE0OHBmVlNLMA?oc=5"
   },
   {
    "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "China multa a Tansun por divulgación de compra de chips Nvidia - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTi1DeFkzSkl6blg2ZkNwZzZLRnl2dHBSYXFzZzdKeDBkNk9fXy1SQXA0ZGVwR3ZvUzJHZ1A0NVg3Qkc4d29FUThIQUczTlpZVFN1b1RJQkRvMFpQMDJxcmtaYWM4UndZQ1h1blVBUkliWXoxMm41N1JvaFVjWld0QW1xVkZFeXZBMHRXTnlUOTNVanYxYmduaWRfZGhJXzJwTmZ6UHFqdElEZy1jalJ3amNkbXRHaTFtS1E?oc=5"
+   "t": "UE y Reino Unido suspenden aranceles a VE por dos años - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT201eXlmNDIxT1k0WWpJLXYxVElUd1p2YzdhT3gwTjZrVC1YakU5dHEzc3VBeGdsNkJUTkotUzZneWN4VDI0UWJ4MVRzX2JaNVdESzNqeFJPYkZTY3FUQzZ5SUduWXBCRHM4cUxpdzFJTzI0OTJwMVRpZnJEcFhyMXpEaW5uRDZ4ZGFLaHRyaWpRWGdfMG0telNLcHc0amZfZE80QzFxMEg?oc=5"
   },
   {
    "o": "Investing.com",
-   "t": "China fines fintech firm Tansun over Nvidia chip purchase disclosure",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNWpUWkJZU0hzWjlocUZQOS1HUWJzUUpEc19acVZkOTRJc3hkT3RSRkRmTjgxYW9YalBZcmt3U2NXdVFnTWdMMG1XcmE4ZVVHc09ZbWx4ajFVSUg3ME1KUWM1X2hwRDduSHcwdVBBOU5BY3ltaXlrOXpzS2NTN0FITUNfRy0zVGRocXEyVXNBdTc1UjhlZDlKWkhyZFZFWG9tejN4Tkl2bTRGMzNRTEc5YWx2bHRHUEt4ckQyOENyTDExSWs?oc=5"
+   "t": "EU and UK suspend EV tariffs for two years to aid carmakers",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzJYci1oVFg3MzdfTHk2NVo5TW9zR0tnTmFfUmNPaXlfcWs4eWlpM1JLRUllemMtUkJEMDBtVi05U1MzdS0xOHNHWVhPbWpVMElPZUdyZy1PUnhKQnQ1WkxDRFdKVS1tMVBOWVhOdU5TVTFrVkZFSDg2QUZWeWhEYUpNb0hMVFRMWlYzOVZfZEFjN0NiNVZLdlgxMllpanpIM0Vva25ZWk12WkFpVV9IYw?oc=5"
   },
   {
-   "o": "Business Standard",
-   "t": "US Congress passes Bill to tighten chip exports in wake of Nvidia scandal",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRWQxQ3FTUWMycDZmelQtdWprSzlvVDdNakpEZWdwYVFJWkRPOHdXUmNfUGNNbTBRd0VicV8xM3VaYnlHenBISjBXcGxtZDg0cmJhbTdwQlZhQkhhaFR3RnUyLTRJUjAzSTlNODRxSE10SHNjQXV1ZHROcUd2b3czcDdUMUllc2NnclNRUGxOYUFxeTFuaXpTZ3BsZFZLZUZyakFQRWNSZS10ZElkWDExclNJZ0ZGOVFUN00xSTJaaVpPSDEtbnlRMVFwaEh0Wm93UU5ha9IB2gFBVV95cUxPTXVoZ0taUDNfMF9MbTh4MjF5c1NIMFJRRllvZzFsZTRCX0JJeURjTG1zNnY5Q3Z6QjlmZHZldVo1MGZpcG9vcXVBQ2d3cWNXdW4ycE9RbEQyQkVuc1hzOFBvUTBZNkwwQ21PNFNWWENIZnVOUnFUQ2syX0lfVTZGUUIySURMYzRPR3ZqYmxQdXdKYVlNV1NOcHN0QTItc01xSmxHalUtWkx1OS00QU9EcmtmdUx2ZWdfd2V5Vy1NbGhZQ2dSaUI5Y2M0MnUtZ0x2YVE4Z21JaWhhQQ?oc=5"
+   "o": "CounterPunch.org",
+   "t": "Surprise! Exporters Are Still Not Eating Trump’s Tariffs",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2RwUC15VWxMY0ZNaHZWNlZFQ0RPZlRTam5KY25KZnNxaDg5VnJibEZCSHFUWDY1RG8zcGoya0k5TUJ4SkRBSGZYQkR1VUxLYkgteGFPdS1HcUJ2Yml4SDFQZGFPYjBaX2xmZWNUSG9wQ1p5NGt6WFNhN19QXzAza2w0OWxteERCYkc4MEtCUWJJNW5MRXJQVGVtTQ?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "Daniel Newman Pushes Back on Senators' Nvidia Hugging Face Probe - NVIDIA (NASDAQ:NVDA)",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSXk3aXU0dVJCQXJaZmlGdWlESDRIdDhZZ3hoZWlMZ1V3OGxuOGNjVFRIYUdBZmhlMm5fVGRFQ1ctOFROcXU1TzFJRkRNNmd0cTRGR1VYUVA3RXNQOTZjSnJSdjFpbmVHTlF1TktFYWltS2NILUh6OEw3UE9mRkd3S2FheTZkXzNXQ1U1REZpcU9yVy1BeGRyNGUyT1hCTzNSN2pyWnVJZkRrTF9zeUFZMWExdjVMajlQU0Q4bA?oc=5"
+   "o": "UkrMedia News",
+   "t": "Ukraine raises electricity distribution tariffs for 2027",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVTRkTkhWUGZ4VGN1MXZjaWs0bXIwVHRaNjlxOWZqWE1rWW9PSm5DWUw1bmU5QmQ1RDlHYjZNbU1WVlRYVUlIMzE4N1dIc0lIbk8wZ1JYeUktRm5YaFlBaWJ5al9wNUhWX05oQkpzR19WWXU0QnJLeG82c1RLSmowMjh3b3BPLVA1TkZTTjVXVmlvZFVXMFE?oc=5"
   },
   {
-   "o": "Yahoo Finance Singapore",
-   "t": "Howard Lutnick gives Nvidia stock investors a reason to cheer",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUDByWTlSdm9RZFFWSWY2VVdfbFo3NEhKaEEtLUN4dm1RclRwWWRYU3YxVzZwZWI0ZVluTlptQ0U3VGpSMFI2NHJfY1ZoQ09XeWNRYUVzUlJfbjJvZGFqRHgwd1hDZG5hNHZwbkUxYW5VZlRQTHN3TnEyRTlka3ByYTlQQzYyVFNvc0E?oc=5"
+   "o": "Container News",
+   "t": "US and Colombia reach reciprocal trade framework to ease tariffs and facilitate cargo flows",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1MzQ2hBVlYzel9mcGo5RDYzcG1Nc1JndU00T1ktbzhScnU3Z3pONHpZRmdzZl9qS2p0ajBYOVNBOWgwenBmeDhXTjFnODZhTUhuUTYtQVBsWGpvaXZseXliWThma0tvdkFqdll5QVZlMHJ0Y0g0Vlk5eS1KcTlaaU9GcmR5bV9QQWFLc3ltVjdieXVvSVR0WHVfTE1VOGU2YlRpTlIwdl9CcXF1dTFPU3VoQk5JdjkwOTUw?oc=5"
   },
   {
-   "o": "Superpower Daily",
-   "t": "Senators warn Nvidia’s Hugging Face purchase could steer developers toward its chips",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX1BRMDdSUVFDelJJbWF0TVNsUTBCbWlZMzJsenNESXIyRjNJRkJjTUdOc3pZTldhaHBKM01weGZrR2lVU0VMTU5IUnBDa3FydHlJV2tfMFVTbGt2MFk0SkxFeVYtWXAxR0dnb3pOUkRCZTdNRnVENVB3ZGdlUHpDS3VYcVZ4N25PeVhvcnptOVB3M3MtdlUwNkFtaFFsUFV4VzlFdFNEUzV5TFJUR1lLQWc1LWxsbnpxTGc?oc=5"
+   "o": "Informat.ro",
+   "t": "La UE tiene la intención de reducir los aranceles aduaneros para las exportaciones no petroleras de Venezuela",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcW05dTUzTXBicGhWdFljVU1DWXVsWnd5UnFxNTZxWDc3THpzUEd5UUs4QTBKUDFXMVBNUUl1UFFYaE5YNjVqNFhBclB3ckNLalVvdUx5MktQYzY2T0pmQll3RnAtVVRYWlpfMTdmVnBQNGVqVnVZRlVaSTkwZlZ1TEZUdVNGeUFoYXhlVkdzU04xT3ZMcnpkaHM0MmZSdjE2OFROb2tCMTVHUGRxMWc0?oc=5"
   },
   {
-   "o": "The Motley Fool",
-   "t": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDB4eVh2UzhZRW1fUGRrWmNNeFRvanZkWGJFVjdNcFdmYlFFNDhJemNsMlhMazhCUVNCakNzYy0tbkJabi13UGh0STVOcTJuREVha0EwdDl4RVVER3A2SjBOeDdIbnJndFlsQlo0RURlLW5NNV9OVmF4UXlBWVJWOVFBUDZZRGVvVmVKQlBqaVE3a1Via2dQb2dtellPUGxMcG1oa1hob2lNOXVZNWVn?oc=5"
+   "o": "Merca2.es",
+   "t": "H&M afronta un 2027 más caro: los aranceles de EE.UU y el dólar encarecen las prendas que llegarán a sus tiendas",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuQ055dTBPVUw3Ql9feUpIQktMMDRVcDdQNkhwUnNhNzRvaHR1MlN6UUhQOHd0RG5FSXpjZFpGdWFoNWpqV0hfSjlvNWtaWko2STg3MHNweDFwN3MteTNza2piZ0NQY200c0lxMmVyOG10UQ?oc=5"
   },
   {
-   "o": "The Lufkin Daily News",
-   "t": "Nvidia GTC software developer conference in San Jose",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbmljdEpYS1JORDlqSEZQclZwMWgtNjIzY0JPTHhsRmFXaVBvSE41YkFyOGFRclk0c245MHp6bl9VLXBENlA4ajF5N0NIS21fM196QjJMMXRhVlFSZ09WQUVmUkRPb1NIZFFvNDdQR1NCWEFXcXlNWW92VWxzSVVtWUdibUhadVIwam11WjFPTFZMRUJIaGJFZDVPWlhlS3htcU9sMTloQWZ3YU8zMTJkZm9KU0xHaG5rMndyTzhpMUhSc014aFdHZ3M0Q0U3bV9PeVppRE1RR2VxV2lJeFp6S1JJSHY?oc=5"
+   "o": "La Nación Costa Rica",
+   "t": "Colombia y El Salvador reducen aranceles tras firmar ampliación de TLC",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRDJ3LVFyZWdkWF9uSXZxVm9NRDhxbmJiQlhNRHZiRmJjYzk0LVVaU0JnRVB3YjIyWDJmQ3lIYzdFUFdySkg2VURZamxIUXFfZEFYb0xpR29vekxKdUYtWXVENmoxSnJ3ZHZrSDc4U2d3b3NmZjY0dHRIOVFOQ0ZGSzZuc1pTdHQ3UV9TeFlTNnNUaF9LRVlPZDA0UlVfa1NxSVlmdUdSX0NWcFVBNnlIeg?oc=5"
   },
   {
-   "o": "Roya News English",
-   "t": "Nvidia to help build AI center in 'Israel' to predict health risks",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ER2FhV3RKbldPSTJ0NmF4T3JhOHN2Tm9naFdYcTJLdk84eGxyVGkzRThsUmVTazFBOV9fWEZWcHFRaWpzYkpHRw?oc=5"
-  },
-  {
-   "o": "DiarioBitcoin",
-   "t": "Xsens conecta captura de movimiento con la plataforma de Nvidia para entrenar humanoides",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlloNTJYNE14MHpzMERtR0VhMVUtWGN1VGplYVVBRmNPZWNJLXRpQVFONXFNV0Z6dG80YmxJUFBRMnlNUWhTZGp4X29DRWVWNjU3bnUwNFZOTkF0ekZtNFlDNDE0QWtiS3A5S0lLejBLNDZnRFI0R0RXTjIxRHhXazU3VmFZMWNBQjluTGVLaHpHUll0OFRJR2FlOHpTT2x3VVBVQmNaLWF5VFlPY28yTzJueElncWxpb1RnbzBnZTlJTHNvZmdTVV9B?oc=5"
-  },
-  {
-   "o": "Radio Royal",
-   "t": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON29JQnNLVHRKUnRLWVdLTV85d2RfU2g5Njl0M2xOaGtuSENnaW5RX25NMDVVb0diVE1aa0lpd0ZhQzljTUpMdlBTNUFMNGpKSGNPcGRWUkIxRTY2WFFfa3JjT2Q1UFNYMTlLNFlmMVlzU0xUMXoyNnJPZlhvVUh3bTgyNFVONXR1Y1ZnOThNTFZqY05xZTBhZjAwelJEaHZFdnVmWldqSzM3MEN3SjFxNDNycw?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "UK, EU Agree on Temporary Flexibilities to Dodge 10% EV Tariffs in 2027",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnpLV0Jid2wtNnY1MWZUbHVIZEhlWndLQ2ZHMURma2lkd1BlbWxYOTNKZWlJTWhQTTk0RjV2cWZESnpsSTlHeXdXakFBX1diUEI3OGEyX29WVXloSl9MRGhrbHhUZFBBM3AyU0lrTTZrdXdseGsxWHVROWh5UHN6bGFyRzBhSFVlZ2JWUGRkVnByX3FlTVBjVTdTam1JTVE4Um53cW1kWEQ1R2ZLSlJDYzJ2NjUwWHRNZ3lzaWU1VQ?oc=5"
   }
  ],
  "en_espanol": [
-  "China multa a la fintech Tansun por revelar mal la compra de chips Nvidia",
-  "China multa a Tansun por divulgación de compra de chips Nvidia - Investing.com México",
-  "Xsens conecta captura de movimiento con la plataforma de Nvidia para entrenar humanoides"
+  "UE y Reino Unido suspenden aranceles a los vehículos eléctricos durante dos años",
+  "UE y Reino Unido suspenden aranceles a VE por dos años - Investing.com México",
+  "La UE tiene la intención de reducir los aranceles aduaneros para las exportaciones no petroleras de Venezuela",
+  "H&M afronta un 2027 más caro: los aranceles de EE.UU y el dólar encarecen las prendas que llegarán a sus tiendas",
+  "Colombia y El Salvador reducen aranceles tras firmar ampliación de TLC"
  ],
  "investing": [
   {
-   "t": "China multa a la fintech Tansun por revelar mal la compra de chips Nvidia",
-   "link": "https://es.investing.com/news/stock-market-news/china-multa-a-la-fintech-tansun-por-revelar-mal-la-compra-de-chips-nvidia-3972122"
+   "t": "UE y Reino Unido suspenden aranceles a los vehículos eléctricos durante dos años",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0hGV09HM001cjU2LVNpeUVTaGg5QkZlVFhRTC1ncGdYU1FST25Jb0U1ZGJ1dkJFRm52TFJReHRVU0wtTlM0MG1sWUY5SHBreUhweUVKbVB2WWEtWmpKSmRNMXNPMEx0UmlHN2RERHpzNkFKSngwTzh2cEVIQ0xMN0F0Q29WZkFvVGk1M21Pa1lBYUJMVnJtYzJsT0pqVmJXajh2RENtQm1sbFNFZ1QyOHVIeXp6bW9GSXVQVjNRY1lPMDE0OHBmVlNLMA?oc=5"
   }
  ]
 }
