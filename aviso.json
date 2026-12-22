@@ -1,87 +1,81 @@
 {
- "ts": "2026-12-22T10:01:48+01:00",
+ "ts": "2026-12-22T11:30:49+01:00",
  "fichas": [
-  "bank",
-  "bce"
+  "santander"
  ],
- "medios": 13,
- "normal": 0.5,
- "titular": "Azimut Says Bank Of Italy And ECB Initiate Authorization For FSI To Buy Banca Di Sconto And Form TNB",
- "medio": "TradingView",
- "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ0dHeW41RjdpQV9UeWhjVmFMQ3lQMkduVU9MZ0JFN2pVWExQVU9rMWZVSGYxYnZoR0ZtckQ0NEx2b1o1dWh5WFJXczZpNk9fOEZLdVA4aE9OMXVfV01YZkZZdU93ekI3TkMxUV9CT0Vqa0NrVDFDd2hac2ZFSDc3Ri1DQWhYeEJEalFlLXVtVVhPVEpsWjd3cjl0T04zOGd2dlYzNnBxLXFacFdUcGVLMjdEd0RuTFI4TDRvbk1TQmstcTlIRldDbTQ4b2lxREVHWUxUZGczbHBQTGxhVUlXTjlhNXkwdlhTSWxKbkFOcWlYU0pmMEdZNnhJcG5KSms?oc=5",
+ "medios": 20,
+ "normal": 6.3,
+ "titular": "El segundo premio del sorteo de la Lotería de Navidad deja en Santander y Muriedas 2,5 millones de euros",
+ "medio": "Europa Press",
+ "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeHZMX0g1ZUhPb1dZbjJDMGpDLWdoTDN0ekQ1NHQ5Q29PNkRpYm5tR2UtU3pzMnBvUlhWczZnenpQbHotM2NVTXNjYnZtWDNpdEhPV0hET1RZa01lWnNSU0JFOFlIdEZ0a3JUNjBkNm43Z3QtZU5iTFF6WnJ6alN1MUxqazVpTzdyQTBvNEJLRzA2eENxVVhZR01LTlI4UUdCSVlhRW9LckVuQmxUR2o3bUtqYkNnd3lNLW1VTEc4ZTl1akYzcU1OUEVkaU93U3lFZGJYUi1TVFBFNm9B?oc=5",
  "titulares": [
   {
-   "o": "Ammon News",
-   "t": "European Central Bank warns people to keep emergency cash at home as cyberattacks surge",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3RFNDeUY1WG5HTGExV3NUMWVPaHhSZTc5X3FUQU9OVHdLY3dBNXlqZEVraThmZ3dKN2JVeW10ZVhIeU1yeEJoalR5RlJYUQ?oc=5"
+   "o": "Ifomo Noticias 24h",
+   "t": "Herido un motorista de 55 años tras una caída en Santander",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdFlIZjFMMFlkLXBHdVp3MGpqUWw4YW1vVEFnNDFwb1FfQzlxYW5ydGt0aV9vWVZOTEJMMVZubmNPSmVQVng2MXF6RUw4bllSc2JHby1tbGp3NmxRN3BkS1hwTENDN1VBbkQwRGs1X1lfZXg2V09CUUt4SXVGUXllajl0M3BRb1dDaWI1N18wQlRHVUdRNnYxUmpiUHRxWjY1OEVaeVljTC1TaklHU3RmdDRYV1NrZHRjUThlZ0lJcnZYeVNiM0k3N3U1OXBQWkXSAdQBQVVfeXFMTnBsRVllTTkyRTBSSWtWRTVRcGRRMzRzY3lZZE1jeXpVT1BwTUl1NThseEk1UUpLUll0QTI1LUVIR3JIdS1YcjV1SGlLOXZmTm13dnpoNkU0X2R4aDVJYVBkVW4tMXlPdnUzSHZTc1gtX2ZjZGJkZEhnaGVCQ2Zwb3JQUVdwd1VQU081QUJ0QTllNkNhbi1VYlNWVTBqRHEwbUNBRWRtY1BJd0wxMVZhQ0VSaXNBWXRUTnZqZTFmT0NIaWMxcWVCVk9QR0FJMDB3X1JVYVo?oc=5"
   },
   {
-   "o": "Valencia Plaza",
-   "t": "Bank of America confía en Bankinter: sube su peso en el banco doméstico hasta rozar el 3,94%",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTkd2ZFdYWG9zYlRjRFdoU042YWtiWDBKY205UmZaMzU3d1lfRkJIZ21McmJYdE5HNGJGUzh6OWU3OE4zRk05ZlEzWGI5a2NRRTB0WExfSFVodWRzS2pMSjg3cjYxSS1RNEoyR3ZheXRrNTZXRncxY2E0MlNjdERENVZPM0g0ZWh6T0pCdDBrWHN6WEVjT1ViaEY3U3pYV0J1RUp4cThtZHZycnpac3l3ZC1JX0J6aGJ2Rm0wT3ZUSHFZTGd1emN4aWRJaVh6eHZoOEE?oc=5"
+   "o": "Ifomo Noticias 24h",
+   "t": "Herida una menor de 15 años en un atropello en Santander",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcG1nWW5xcWloM2dnMDZmbFhPcnZKR3E3M0s4ako3cjY3bkhCa3FZdnJpX084dXdoYkpDUWxjZkY4NWhSeFhXSjQ0Y3JFSlFDdlE3VXY2b2JnUGFOaXhpMTktbTNmNVk2YkpqbkNGSGxkOHd3UG83eGNmQ0h4d0xTcnJPenI5SkNfN0lES0Y5Q0Nac3ZxcDVRX0tjNWRQNERjU3ppWFFwRWVuNTFuZkJDclVZUnpVamM5ZGFsT1ZUZTAwNmhKcHfSAcsBQVVfeXFMTmpfWXN5UXpDT0sxVTFlWGVVZDE3YnRTSzc5X3FNeHEzSlFIVk1GQV9vUk9Qc2dPRFQ0Z2thM3dEMkRDY0twQldyRW5vRUdHOElpRWxUNTI4LUtkTkR4SEFaN295azZZMHRzMm9Xejc1TUVzaG5MUGZmMkwxLWRkUWk0aE4zMVNHQmJfUWVhdkFOeHY0YWV5NkplcnlfYnRFZnI5LUU0YTJhdVlMeERVRWRKckNNNjMtOUFTWnlBVExrWjdfWmNGdnlvWk0?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Azimut Says Bank Of Italy And ECB Initiate Authorization For FSI To Buy Banca Di Sconto And Form TNB",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ0dHeW41RjdpQV9UeWhjVmFMQ3lQMkduVU9MZ0JFN2pVWExQVU9rMWZVSGYxYnZoR0ZtckQ0NEx2b1o1dWh5WFJXczZpNk9fOEZLdVA4aE9OMXVfV01YZkZZdU93ekI3TkMxUV9CT0Vqa0NrVDFDd2hac2ZFSDc3Ri1DQWhYeEJEalFlLXVtVVhPVEpsWjd3cjl0T04zOGd2dlYzNnBxLXFacFdUcGVLMjdEd0RuTFI4TDRvbk1TQmstcTlIRldDbTQ4b2lxREVHWUxUZGczbHBQTGxhVUlXTjlhNXkwdlhTSWxKbkFOcWlYU0pmMEdZNnhJcG5KSms?oc=5"
+   "o": "Burladero TV",
+   "t": "Santander licita la Feria de Santiago hasta 2031 tras la salida de Lances de Futuro",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTi1hSzlzNTRjVVhiY2JfZG1NN1ItNEttZmk3alJWdEZkeE5kQUsxU09FOFQ5TGZlNU83cFFKclpEWklremt2SHlVOWNlRHdMQVVjSlRzMUs0YjJfbXBMWTd6VzRvOUdxMEJuNkdBV2pPYWR6dFotdjhRNFd2bndpTkd1RGFfUDlWNjJydFhIRW9TaTRnRW1meWo3OXl3LTl5a2FnVGNQR2hLVTlfdl9Bbko5Z2p1eHUxTVVwYVE5VS1GXzVJRnVCU0hpRUF2QzY5Q2tCT1d1SEs?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Azimut says the Bank of Italy and the ECB have started the authorization process for FSI to buy Banca di Sconto and form TNB",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ25jZUZMQ29SS3VucHo3TzRnNHpURnYyenhtN1NoV0tBeFZocUF3NnJ1bGY5UFBmR2E1NVhkdlJRTEgzNW45NS1YUGdEMEpKdGNGUklzNHN0eWd1bDNQQURFc3RWQnZNUkhfM2lKSFVIUFN5eTZFZ1MxNUU2ZDlQc3dTSGp6NEpDOW5FNGFHVllHalEyUU5mRUoxUFh1Qmd2S1M4QXFSQWZNY2tzMDNWZ1ZWLUNTRTRqdjFHRjJHV0Rnb1ZhOV9yUzN1UHEwQUlKb2I4MVREdzJ4MkdBZVlvd2NMU3BTelVP?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "Acciones: el repunte del S&P 500 se extiende pese a la debilidad de los chips - Deutsche Bank",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdUJ2ZzdaMXBlQlpIUlNqd1c4X0VkTUNGbWNXNjdZcVhrS3NjWG5nS1hwaWlBTEs1dkdTSmFSQUxiV0JCMWVFYVhUTE9aYjJpalNSeVhuMzNpR29ES3pub0liR3VxZ2FILVJvMFZHSmtLbmpMa1BoMTdhT0MweGlTbUt1QklLMFdRczhNZFVkaGlkWXF0MV91MkF4LXBEcThQbTlWWExlMHRJaEpFcG92TmpTTDFNeEJFLS04OU03MGFSQ3BWTmZCMlF5WQ?oc=5"
+   "o": "El Español",
+   "t": "Banco Santander: el fuerte rebote desde los 10 euros eleva la probabilidad de alcanzar nuevos objetivos",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbDNzN2p1a1NxRGI2TElkWU9SZkNpdnQ2Yjh0dndTU0Y2c1J1cWNwYTdJc1NhWG9ZTHZ1ME1va0FYeUhQbWc4M3BXOWcxMmRITGJjbFp0ZHJBWjMwdE1UVGFQRUVPYnRmbjRpLVBpLXJkNkdGaWk2cWtLOXBxMmw4QTFfWkNHX3puWnV0aHp0M3ZtTGQ0bmt5eEd1dlVmdmJSOE4xUVZMTnN3R2ZNUXc5YjFKb1VEa2plQkVhRnppcFBFOGdqTGxMN2h2dGluLXBRMEtuUkFwWG9nLUlIWGZlZWFGa1k5ZWpRQlHSAe8BQVVfeXFMT1c2R1AwQmJRTjVkMlB3c3RqNUxDczdZN09INFFtVng5UEMzU29BUVFqbjVSdHNNZEU0QXlmTDRzOUNyZEtseUs5SlAwZENpSHFybS1yc3pQWWkxNkhBNmZ4MVMtQm5XOHFtSDYweFgxWFdfaXRpQmF0VXNvSDNISm4tdHFHaDNmWUFRMVJ2R1FzeHRUWU9XVTFrdTNxNExkNGowQWNVNGdhN3BRMWdGczQyWG5HTlI4b3EwazEwbWZ3cnZCRXRRWjhVWFVMaHBBa1lmdlRtY2p0SkxJOTlYSFRjcTdXN3BURFJjUERoc2c?oc=5"
   },
   {
    "o": "TradingView",
-   "t": "Crediabank Receives Approvals For €200 Million Acquisition Of 70.03% In HSBC Bank Malta",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQ09MSGVBdUJQd3NhSGNEZEZLU0pkdFl2VFMzSmZHMnczQzJSWVQ5R3NSTHhlV3BxQnJ1dG9jcUY3SkVnZjFJc0t6RDFsWUVoWmJUNHNmbXFGN3JWTWNpMlVFV2pyWEhKd1pfa1E4OWFmQUpsMlpEMWRZVWtESWFkZ1MxNE01aXg5d1NCOWpycWV0WFlpLWNmV1VBU3loUU9Ra2NuMW42OXc3M1RSdXJXYU5FcjlfN2pNbFpzM3N3ck91UEY4Zjk1ZUU3SFBfSFA2cThBRzZpd1lQVkF0dmt2WjhSS0ZhR1VVV05n?oc=5"
+   "t": "Santander reduce a 1.730 los despidos propuestos en su filial tecnológica, según UGT",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53UEdydzBpajd2X241dVpsUXBpUmlUSmFnaVduM0lnTWNEOVJOZmdveUR5bFhjSFJFVU9jcUhxTFNJMmRwTWcyQmY5UTI3SFotTVA4UG5NS1J0TE1RUmZCb2xxOE1IcHMtUjRVU3V5WWFISkJ5dXZj?oc=5"
   },
   {
-   "o": "FourWeekMBA",
-   "t": "ECB: Bank Cyber Incidents Double to 90; Keep Some Cash",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU25ZcUU5Wml5dUozSEtVem1TRXdfLTFBdHBkTjBIdTZBbFFaREx2UkxOamtKTXlsX2lyczB6RXk4YXpkemFCaHBzWnZWUXU1NVVGbHZyVGVFczFFRU80bVZVUHpzMHdfdWRSSnY1dmFrQ2dabGVIS0hBWm0tR2oyWTJLUQ?oc=5"
+   "o": "Finect",
+   "t": "Ana Botín compra 200.000 acciones de Santander por 2 millones",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRFNhUmRBdTh2bktVZEYzaXN5SFVQaW1UbXlTSEpIRzVTT3c4Tzh2S1RnMWNJQ0Jwd2VqX1ZfSjM1N3ExZ2liR3FfRW13b094S0Q3dkVrTjYtZWxNNmw3YTNKd05uaXZpRHNueEhCdWZIUm1TUnBkSE10M2RoS1ZRNFhCRzhpU19zWWwxU0RIaEloc3c0cnd2WWd3dkljVGNlcU8wUHF6azA5dW5sa0ttOVN2MVNrQQ?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "CrediaBank receives ECB and Bank of Greece approvals for its 200 million euro acquisition of 70.03% of HSBC Bank Malta",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTktjWWpQUUZXY3VaMWxKOVdxRWlwcXhBR0RseDZ2UTlqTm9iQmtQOFM2Q2FNNkRzeWZfeEsxUGVwYUR4aVNsckNseXcwalktQnVoQTBQNHdNYlB5ZmpXQ1VSUmFTZ29wY0tPd3dvd3RqMEh4enpEWUpyVVZZWmpCSUYzSkNhN1NtZWVaY0lUMjFtZ1Z2c1dVUzdpMVV2TDNuajlaLWhkVjVLdXFKUFlYZlo0b1RyT3JWRlo4czlqZWY1OW9hc29SZlN4YjRtb2w3bmloTi1ZNzIyTEVUNFZGQ2VJQnpSUQ?oc=5"
+   "o": "Ifomo Noticias 24h",
+   "t": "Avanza la renovación del depósito de El Avellano en Santander",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcC1JY3RmOTVmMFkyeHU4dDNOTkVPeko2VGNrdDdfV2ZYc3BoNmlZWEFLaEJmU1Nia01FR1hTTzdtQVBMNFA2VW5vczVQWGljemNvcHB6R01UcmlqYjZPRTFST1ctRUtadlhmLUFQVE5QWFVUeENndFdYSXo5STB5c3lIZFlUdVBDemtxMzQzcVU3UVAybnpMOHlGWVN0NzFvUkttS3g3S2RvOGZ2eC02cVkxX3EtMWU5RVliMGJzNElNbXF6TFBickZQUzVxUdIB0wFBVV95cUxQWVBmaVo0SVJra0tyR3pkTnlRc0lqQUdfV3NGclVDVmtaWFZNNXJLT1I0ajdSSHU5YlczazNpdjNSdlBkU3hYYkFyYjBSRnRDVDc1Z3lQbWdFQ1hUalRFZERmMVdKYm9DUlVWVXVRN3dMNXl3NDU1T0ZiLW1LcWxNd01NM0o2aXlMLW5qMkF2ajV1cndWQzRXdGczRDk3bGdGcmFHcEUtSV8yVnhraU5KeWhWVlVkajhZQk8zeDFzeU9udnRNVFpiWi1oLWZBSGF2bUZZ?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "SSE vende el 50% del parque eólico Berwick Bank B a CIP",
-   "link": "https://es.investing.com/news/stock-market-news/sse-vende-el-50-del-parque-eolico-berwick-bank-b-a-cip-93CH-3972212"
+   "o": "Yahoo",
+   "t": "El sindicato UGT afirma que Banco Santander planea reducir los despidos en su unidad tecnológica a 1.730.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT1E0VUJodzFVMFRkcWk5QkpyOVRQNFlYNXJLMWZ0bXhFa2RrMjZmMTFhd0IwTWxacmF6c3NaQUFXc2x2aWZrdjhZZlVRVUcwVmFDVzltNE1DY3VsSmxKeGdBWllCbGFpZ1pLTXgxWU9RWWlNVmxNYmg2TG9xZnRreE1JaWVKa00zRUNxdDcwZGgyZzQ?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "4 acciones del DAX a seguir en 2027: SAP, Deutsche Bank, Siemens Energy, Rheinmetall",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTTJuVjF2NkR4dXVqbkNvYmlWTnhwOWdKS1JLZkdsazFiSlZtSHMyQXc3bFdmTkRpdTdsOUp6ZFVxM0w0MHR4aGFJUHVZQnBMemlfNTBSNGR1bEctYzVyeWxSTkhrYlpXbUttbkN0Qm9RUG8tMDJSd2pzUDJJcHFDTi1uV256VkZwdkhDTjJ3eENsd0t3enduRkNsVkNOZFk3Z0JES1J0THRvRnM1OUY3ekY2MGxzTjBqVFNsanNLR28?oc=5"
+   "o": "MarketScreener España",
+   "t": "Santander reduce a 1.730 los despidos propuestos en su filial tecnológica, según UGT",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQby1Kb1htYWFrNDh5blp3MGhrMlQ1clNucEFjMmdOMXlDZDFLcW9rcE9TTm1WalVRUHJPcHlQTGtyMnNFY1o4UGVmVzZiRklsV2x4NEotVnNnMkJVb1dQVlEtYkhLN040V2NWWXNPUDZqbjZSbmxxQ29mUnlZeVJxLU9IZDRhSUY2X1Awa1o4a011U2hFVl85SV8tYi1VcnB5VnpRWVd5VEo2VTNMWlBQa0lHd0FYdVJvcWs1bE1kdThIUF84V2w2LThCY3Q3bVpDcm1PT01R?oc=5"
   },
   {
-   "o": "Zamin.uz",
-   "t": "European Central Bank recommends that people keep cash at home",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZkRKUndLYllzLTY0LVNOQUZ5ZThpUkJRNWdvM0xSaDJMbVRPc3FjT0Rqb3NHN2ZhNmE5eWg4cG9SMlo1Z0FfaTRyazNhZ3BFMWY2bFlqSGd1TENaSEp0OWRaODE1MkVBS0llM0FKRlBQd0tsVkdOeHhBalVGSEhJSUhkSGMxMnVwUlBCMHczT1NCWkJDOXZQVU5QSlVTVkdzYkE?oc=5"
+   "o": "Expansión",
+   "t": "Santander acelera el relevo de los jefes de banca comercial en los países",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVB5UUJtWmdyODRnUzNNaFB6WTgyV0dxdFNjMTJIcVFFbUd1c0k4V3VCd3pLWG9ZZjh2MGE5clFzdlRNVzg4cWtJb1k1YzMza25XYkVHSUs4RnFCb2U0XzVGYnk3NW1BUW5VSW5SUWpMaXkxOUxLbkFUYzZoWXZiYkpTemV4d2VaTXU0TG5TWEFobG1NTE9wbXl4Y3NUZ1BYeUM0NVozLUxFQjY4aFdR0gGvAUFVX3lxTE5GbHVILURJajlZckJodVVaRXNEdElEdHRiS1BEQ3EzaGR1ZjFpazJIcTVBRF9Ydk5kdVBna09CNXZCSTdsR0F4WGNuQThuT212c2g1N3YzeVlSODJJMEd4b1hiV2E1WXNyRWQzNGJCVFdEVWhkdDVkbEZvVlotdGlFT3V5cnhNTS1DS2o4d0NNb1d1SDVXMXVzY3I2N25uQUsxNFg0RHVDdEQ4ak5GNDQ?oc=5"
   },
   {
-   "o": "Estrategias de Inversión",
-   "t": "Bank of America eleva su participación en Bankinter al 3,94%",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaU5fcldCZEJaY09hNUs0VXhSNlZ1bDlYMVBWZ1dkdkFoNzBDdGs5TllMX0E4cUczQ1FYd2RjRHN0V19jYU9MQUstV1RMSXlyejZCblc3clJIcG9XV2FOdzdocDJFZVMydkpfbGZPY2d0Z2FYSTFkZzJDYUY3R1pMUHZZZHVHOENZRXRON3EyeFR6V3VZWHJRc0JJakpsSXNHV2xTNzQ3YzRmTTBLQ3hUVEpVc1dodktUSC1QWHZsMGx1YS1WVGlPRkRndjjSAaYBQVVfeXFMTi1Jdld3cGxvd2o1bms5MTl4Nkp5NVZ2bVBoNk9sdUhhM2NJWkJrMmhFVlpUN0syaWxrNUxRd1JCMGZOS1VwMHkyV1llU0pESkFoZkk4YU9ZVF94WHlDRF83d2hNaTlkMmF3d0h5LUhTOTg4YTRQUmJkajk4RXVoM0V3Y3JCY3QyN1BBLVFoS0pndllnMzM0a0lCUEJoUWM5dER2cDNadw?oc=5"
+   "o": "El Debate",
+   "t": "El muerto tras volcar una narcolancha frente a Burela es un joven de 27 años vecino de Santander",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVlidTNPeUNIbjRnSUN2N1h6dGxwbUJwc0QxeUFkRy11aURqQXF3TmNYNWVONnMxb2ZPTjExU3RJRmVKVjFvRk0zT3Q0YUpjM3JuOGZwa1lkU0lmeVVkQ3B1TTFLVndBV1FZS0lLVjg5VEtiYmIyb1ozLXBLbzhFYnhaVzRSaGFaZ29LWEpTcTZLVjU0V21HS3RzUVBVRWN6V2xJSDhibUdFM0xOcWQ3WHpFZnVYa0ZUNXc2eV9sbnc3VnBMQkJaUXZDVdIB0AFBVV95cUxNdjBwVzhzMmx1MWJNNC1jaDVDTlZISWRhajlUOHRVLVA2VUlIRjAzRzhQYV9SYUZsX1JtSkl4TVp1Y0ZwMGxFb1lPYktLRUFLQk5wYkVDVTdZSGd0R2RVUFlpck5nOEx6SXRFYUNNYk5Na0NTN3RVUDVmSnY4azM4c1p1RFV3ck41OTZQanR2MUpvdlBQOVljel9MT3ZPVTJMMjJiQTdmYWZScUJlVlIyTzJHejNfbXkzYlkzQWdfRjRuMWJjVmR5OVFJM1N4QkFk?oc=5"
+  },
+  {
+   "o": "El Debate",
+   "t": "El muerto tras volcar una narcolancha frente a Burela es un joven de 27 años vecino de Santander",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZVlidTNPeUNIbjRnSUN2N1h6dGxwbUJwc0QxeUFkRy11aURqQXF3TmNYNWVONnMxb2ZPTjExU3RJRmVKVjFvRk0zT3Q0YUpjM3JuOGZwa1lkU0lmeVVkQ3B1TTFLVndBV1FZS0lLVjg5VEtiYmIyb1ozLXBLbzhFYnhaVzRSaGFaZ29LWEpTcTZLVjU0V21HS3RzUVBVRWN6V2xJSDhibUdFM0xOcWQ3WHpFZnVYa0ZUNXc2eV9sbnc3VnBMQkJaUXZDVQ?oc=5"
   }
  ],
  "en_espanol": [
-  "Acciones: el repunte del S&P 500 se extiende pese a la debilidad de los chips - Deutsche Bank",
-  "4 acciones del DAX a seguir en 2027: SAP, Deutsche Bank, Siemens Energy, Rheinmetall",
-  "Bank of America confía en Bankinter: sube su peso en el banco doméstico hasta rozar el 3,94%",
-  "SSE vende el 50% del parque eólico Berwick Bank B a CIP",
-  "Bank of America eleva su participación en Bankinter al 3,94%"
+  "Santander licita la Feria de Santiago hasta 2031 tras la salida de Lances de Futuro",
+  "Banco Santander: el fuerte rebote desde los 10 euros eleva la probabilidad de alcanzar nuevos objetivos",
+  "Ana Botín compra 200.000 acciones de Santander por 2 millones",
+  "Santander reduce a 1.730 los despidos propuestos en su filial tecnológica, según UGT",
+  "Santander aprueba una nueva licitación para la gestión de la Feria de Santiago durante los próximos cinco años"
  ],
- "investing": [
-  {
-   "t": "SSE vende el 50% del parque eólico Berwick Bank B a CIP",
-   "link": "https://es.investing.com/news/stock-market-news/sse-vende-el-50-del-parque-eolico-berwick-bank-b-a-cip-93CH-3972212"
-  }
- ]
+ "investing": []
 }
