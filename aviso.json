@@ -1,31 +1,26 @@
 {
- "ts": "2026-12-23T00:01:28+01:00",
+ "ts": "2026-12-23T00:01:23+01:00",
  "fichas": [
   "anthropic",
-  "bitcoin",
-  "zcash"
+  "zcash",
+  "bitcoin"
  ],
  "medios": 54,
  "normal": 0,
  "red": "investing",
  "titular": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTzJGY3FuV3RacjhDeC0xNVJuU3NQM1pSUURrZjF4TWhjTzNMVkRTRVdJYUhYTU5Rb3RDc2NVdmdpcWk5ZFJBUnUzLWl3ZFhDLXFzNG9rQjhnTHJpVXg1TUZ6dnV5eldLbnMxMWpxeW5IYnlVbE5VaXVwNEVQYVhBWHU1Zi1sYnZoWWRobFJUckhRYzBRdnZwS21TaktjNmw3cXlNTWx6SzZ6RG00QXRYMENuZkZYNDU0bzZEaUROM2IzaWFiU1lHTUMyTVNxU0luYnJXdnZGa2J2cTZzZ2hpOEI1QXJfeTduYnQ5WHFYdGlUR3Azdk5r?oc=5",
+ "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137",
  "titulares": [
   {
    "o": "Investing.com España",
    "t": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTzJGY3FuV3RacjhDeC0xNVJuU3NQM1pSUURrZjF4TWhjTzNMVkRTRVdJYUhYTU5Rb3RDc2NVdmdpcWk5ZFJBUnUzLWl3ZFhDLXFzNG9rQjhnTHJpVXg1TUZ6dnV5eldLbnMxMWpxeW5IYnlVbE5VaXVwNEVQYVhBWHU1Zi1sYnZoWWRobFJUckhRYzBRdnZwS21TaktjNmw3cXlNTWx6SzZ6RG00QXRYMENuZkZYNDU0bzZEaUROM2IzaWFiU1lHTUMyTVNxU0luYnJXdnZGa2J2cTZzZ2hpOEI1QXJfeTduYnQ5WHFYdGlUR3Azdk5r?oc=5"
+   "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137"
   },
   {
    "o": "Oninvest",
    "t": "Anthropic Is Unable to Fully Control Its AI — A Study by the METR Institute",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzBaY1RLUU00S0Nqek5ncFRTMUlaUWZBbV9lRlAwXzZMNEszOXJ5OElISHJmQUdidmZrSHZnX3lCUmtROUNFTVJvVklBd0F5MUZQZ0w5ZmJSRXNTVjFlRHlaX1dpSWpPbllZU0syMVpqN2lWNWMyMDZPOG9VdGs4TDVlcHZhY1B3?oc=5"
-  },
-  {
-   "o": "New York Post",
-   "t": "Silicon Valley heavies are against Anthropic, dumping Claude",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWFVsOHdyemQxUGc5Y1lrUDlRZmVVVUtGdFBlenhmZW0yc2d2TmlEWVh2eXZhblVOaVdRZjhJWUJIbkhPR0VKRDFtZVFDdy1lZVNPRWNEMjhXU3M1WDhpa08xSzdiMW12YjA1RlFoYkhyWkJNR1VGOEFCUWpobDF2alJDWjU2STF1ay1GSmVsdWhVaXZESWE5cERPcWlTRmNELU1sVFBmcWtzUU1JcGVyS2szNkx5MEhIQ3JSSk1mM1QyM2dnVGEzSGFVVzI0eldT?oc=5"
   },
   {
    "o": "Bitcoin News",
@@ -46,6 +41,11 @@
    "o": "Investing.com",
    "t": "Zcash rallies 15% as Anthropic research puts quantum-resistant crypto in focus",
    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHpWUVhZRW42MFZnQXVZdW8xS2lKNFZWeExxUFRFTXhyRk1TdnVUaXV3ZW5XaFRYNEQyNWNISWFKSG9mMGQ0cnV4cUtuNHRIQlZuQnZaOEJJdWQwdE5FQmJhTUE5aVBkX2cwLVRTTVlHVktkZ0dsNjJFdF9ScmVieEtrMUhBLW5MR0dwNmY2RC1mb1FCRm5yaE91eElQMjdVeFB0aEtDSm9jLUJGcHJrdkV6SUZnbXByYlpHNjNTY2lTUHprRnBEQjRSR2hPWkRu?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTzJGY3FuV3RacjhDeC0xNVJuU3NQM1pSUURrZjF4TWhjTzNMVkRTRVdJYUhYTU5Rb3RDc2NVdmdpcWk5ZFJBUnUzLWl3ZFhDLXFzNG9rQjhnTHJpVXg1TUZ6dnV5eldLbnMxMWpxeW5IYnlVbE5VaXVwNEVQYVhBWHU1Zi1sYnZoWWRobFJUckhRYzBRdnZwS21TaktjNmw3cXlNTWx6SzZ6RG00QXRYMENuZkZYNDU0bzZEaUROM2IzaWFiU1lHTUMyTVNxU0luYnJXdnZGa2J2cTZzZ2hpOEI1QXJfeTduYnQ5WHFYdGlUR3Azdk5r?oc=5"
   },
   {
    "o": "https://fomoera.com/",
@@ -77,13 +77,13 @@
   "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
   "Claude de Anthropic impulsa subida de bitcoin y Zcash por computación cuántica",
   "Zcash sube 15% tras investigación de Anthropic sobre cripto cuántica - Investing.com México",
-  "Anthropic limitó durante 14 días el uso de Model 8 para mejorar a sus sucesores",
-  "Acciones cripto suben al dispararse Bitcoin por investigación cuántica de Anthropic - Investing.com México"
+  "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
+  "Anthropic limitó durante 14 días el uso de Model 8 para mejorar a sus sucesores"
  ],
  "investing": [
   {
    "t": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTzJGY3FuV3RacjhDeC0xNVJuU3NQM1pSUURrZjF4TWhjTzNMVkRTRVdJYUhYTU5Rb3RDc2NVdmdpcWk5ZFJBUnUzLWl3ZFhDLXFzNG9rQjhnTHJpVXg1TUZ6dnV5eldLbnMxMWpxeW5IYnlVbE5VaXVwNEVQYVhBWHU1Zi1sYnZoWWRobFJUckhRYzBRdnZwS21TaktjNmw3cXlNTWx6SzZ6RG00QXRYMENuZkZYNDU0bzZEaUROM2IzaWFiU1lHTUMyTVNxU0luYnJXdnZGa2J2cTZzZ2hpOEI1QXJfeTduYnQ5WHFYdGlUR3Azdk5r?oc=5"
+   "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137"
   }
  ]
 }
