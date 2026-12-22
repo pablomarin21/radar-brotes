@@ -1,86 +1,89 @@
 {
- "ts": "2026-12-22T13:03:29+01:00",
+ "ts": "2026-12-23T00:01:28+01:00",
  "fichas": [
-  "bce",
-  "bonos"
+  "anthropic",
+  "bitcoin",
+  "zcash"
  ],
- "medios": 21,
+ "medios": 54,
  "normal": 0,
  "red": "investing",
- "titular": "Los rendimientos de los bonos de la eurozona suben ante las expectativas de subidas de tipos del BCE",
+ "titular": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economy-news/los-rendimientos-de-los-bonos-de-la-eurozona-suben-ante-las-expectativas-de-subidas-de-tipos-del-bce-3972471",
+ "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTzJGY3FuV3RacjhDeC0xNVJuU3NQM1pSUURrZjF4TWhjTzNMVkRTRVdJYUhYTU5Rb3RDc2NVdmdpcWk5ZFJBUnUzLWl3ZFhDLXFzNG9rQjhnTHJpVXg1TUZ6dnV5eldLbnMxMWpxeW5IYnlVbE5VaXVwNEVQYVhBWHU1Zi1sYnZoWWRobFJUckhRYzBRdnZwS21TaktjNmw3cXlNTWx6SzZ6RG00QXRYMENuZkZYNDU0bzZEaUROM2IzaWFiU1lHTUMyTVNxU0luYnJXdnZGa2J2cTZzZ2hpOEI1QXJfeTduYnQ5WHFYdGlUR3Azdk5r?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Los rendimientos de los bonos de la eurozona suben ante las expectativas de subidas de tipos del BCE",
-   "link": "https://es.investing.com/news/economy-news/los-rendimientos-de-los-bonos-de-la-eurozona-suben-ante-las-expectativas-de-subidas-de-tipos-del-bce-3972471"
+   "t": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTzJGY3FuV3RacjhDeC0xNVJuU3NQM1pSUURrZjF4TWhjTzNMVkRTRVdJYUhYTU5Rb3RDc2NVdmdpcWk5ZFJBUnUzLWl3ZFhDLXFzNG9rQjhnTHJpVXg1TUZ6dnV5eldLbnMxMWpxeW5IYnlVbE5VaXVwNEVQYVhBWHU1Zi1sYnZoWWRobFJUckhRYzBRdnZwS21TaktjNmw3cXlNTWx6SzZ6RG00QXRYMENuZkZYNDU0bzZEaUROM2IzaWFiU1lHTUMyTVNxU0luYnJXdnZGa2J2cTZzZ2hpOEI1QXJfeTduYnQ5WHFYdGlUR3Azdk5r?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Lagarde obtiene el visto bueno del BCE para presidir el Foro Económico Mundial y asistir a Davos",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQmtucnd5bUpQUlhZb1NvX3Z5MGJFbE1wbTNIeTRXdnBzc1U0cTdPb000anowVy1fQzhHWWhraG95ZkprVjR3LXAwRF9sLThHSEhEV3gyV0JWQjlUZ0Uzc0hHVllKVWJabi0zdjk5UXFxM0hsN3NPRmoweS1jMzZyNldLeVNLRHBENjF6WENoRnhGTWhzSUcteUE4SW41enVTdGxnUmJ2Z1hrY2RNOVI0RWRpNFFHcThxNzJMWU5UM215emdsTTF1LTE2b0hWR1pCYU1xdl9UM2h2WnNBQm9uaFBIRGliNkU?oc=5"
+   "o": "Oninvest",
+   "t": "Anthropic Is Unable to Fully Control Its AI — A Study by the METR Institute",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzBaY1RLUU00S0Nqek5ncFRTMUlaUWZBbV9lRlAwXzZMNEszOXJ5OElISHJmQUdidmZrSHZnX3lCUmtROUNFTVJvVklBd0F5MUZQZ0w5ZmJSRXNTVjFlRHlaX1dpSWpPbllZU0syMVpqN2lWNWMyMDZPOG9VdGs4TDVlcHZhY1B3?oc=5"
+  },
+  {
+   "o": "New York Post",
+   "t": "Silicon Valley heavies are against Anthropic, dumping Claude",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWFVsOHdyemQxUGc5Y1lrUDlRZmVVVUtGdFBlenhmZW0yc2d2TmlEWVh2eXZhblVOaVdRZjhJWUJIbkhPR0VKRDFtZVFDdy1lZVNPRWNEMjhXU3M1WDhpa08xSzdiMW12YjA1RlFoYkhyWkJNR1VGOEFCUWpobDF2alJDWjU2STF1ay1GSmVsdWhVaXZESWE5cERPcWlTRmNELU1sVFBmcWtzUU1JcGVyS2szNkx5MEhIQ3JSSk1mM1QyM2dnVGEzSGFVVzI0eldT?oc=5"
+  },
+  {
+   "o": "Bitcoin News",
+   "t": "Claude de Anthropic impulsa subida de bitcoin y Zcash por computación cuántica",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTDVScGgwbktxY3ZkNW9tNmlqZHo0eVIwamc3SHM5M2dwRnBVdWc0VlpBOExtNkt3WjJJd0VsajNPX1U2MDU0dmFETThITUsxRWRIb1NrTzRzUFpHQWZKMndBbHl1UUtBeFR1OTM0R1N3YnVHcWh2bVp4TW1TX2J4WXZ3X01ldEw0ZlBPZzNRenBRWVRVXzdvSlRKTFNfaU11d1hONDVYZVhtcVNvdlE3Qk1Rbmc1VTZrS0VDYlgwZw?oc=5"
   },
   {
    "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Rendimientos de bonos de la eurozona suben ante expectativas del BCE - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeW1yVERkZEVHTmN4R3Ruc2N3ME1JZE0wb084VXdaU1NxZ0h0dHRCUVozM0RfbktXTS1kbkwwUy1NZmgtV09qVC1iRXY3X0F6cE9RVUpTWGRvT0VvZ196ekEybWdLMUhERENGenpqUU9jRmpTRVZMTVNWWHJGckVpVlg5SHN6VWZXdFhOY2FzTW9KVmVhd2ZQZ1BzMjcyNE9MbHRQN085blh0NkNjWFF1TjgyNVhReTg0bmx3?oc=5"
+   "t": "Zcash sube 15% tras investigación de Anthropic sobre cripto cuántica - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVlwazB2dzF1TWUxQVpfQUZlNzJsVzBXQ3RHNjh4WlhwbnRBWlcyaDZhMm9HbWFEcF9VNFFETks4bTREdENXZGNBcDBOTHNUUWUxWVBuY1JJVmtqaGZESmlPa3pmX0Zpd1FtRFFNeWg1M1N2cDNEWmJoamViT1dnNk5IS0loOFltR0IybS1CZUE3ZFNnZVVoVDJmRlJHN3A4RWVPQXJvVmkyeG9obGdGU1ltUkVzQjVUaDNDY3BPSThDMTQ?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "Eurozone bond yields climb amid ECB rate hike expectations By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0pJcVJxZGY4QUZzekk0Rjc3WFd3Wk1fVG1JTjFPclRMOFk5aDNROHpNWXJxcHB0MElTUXNwOXpBcDFQWVF3bG41REd5MHIxRHdscUZ2ZVM5eDlBVUlGVW42aWNhSEs4bklMd0Y1X0hHNnhLYjVxTThKdENuWEVXZXlSZDZZSkRISWc1LUZEWkVicUk0dGxPR0prSk9IR0ZRaUF5WE84SENEemJ2eWc?oc=5"
+   "o": "The American Bazaar",
+   "t": "Ashton Kutcher’s $7.5 billion Anthropic bet: From Hollywood to AI",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU44N0RqZnVXN01nRWw3c2lCU1V2dHpac2JXc0dOTVd3M3B2czl1S1lmSnhrYzdZVWptM3llUXNOU0YtMnROajduWXBFbnRaUGhPdGZ5aklrU25SWWp6MUw0Y3pUei1jeFR3aDJ2RkdGalZRWmtFZHJybmJROVNIVEs5RkJQLUo0Tzd1WmlOY2pWaUVJSWNrOGwzcXdkWno0?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Eurozone bond yields climb amid ECB rate hike expectations By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0FpbmJaalFXRWhxMURpZUtMTFhXRHdVOWdmSWlWS2M1azJSQ0xucTFhNjlsSTlhMnZfT3FQUUNUVF9jQ3llQVRfUlBvemd1ZzlOangwNHZTZWtoUnpTaFBESnNndkR0cFBIVWJoRmNOTzNYeVVSSlNFcDJ6TjhfYTlibkJOa0F6ZFhEMUgwam1KWTFKUlZtSVQ4RzlhOW5XR2YwQ2FfeF9Cengxa1E?oc=5"
+   "o": "Investing.com",
+   "t": "Zcash rallies 15% as Anthropic research puts quantum-resistant crypto in focus",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHpWUVhZRW42MFZnQXVZdW8xS2lKNFZWeExxUFRFTXhyRk1TdnVUaXV3ZW5XaFRYNEQyNWNISWFKSG9mMGQ0cnV4cUtuNHRIQlZuQnZaOEJJdWQwdE5FQmJhTUE5aVBkX2cwLVRTTVlHVktkZ0dsNjJFdF9ScmVieEtrMUhBLW5MR0dwNmY2RC1mb1FCRm5yaE91eElQMjdVeFB0aEtDSm9jLUJGcHJrdkV6SUZnbXByYlpHNjNTY2lTUHprRnBEQjRSR2hPWkRu?oc=5"
   },
   {
-   "o": "Mena FN",
-   "t": "ECB Flags AI, Crypto Risks As European Bank Cyber Incidents Double",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2hkd3drMFROdkxpVEl1NUcxcktmc2JDbnh2M0tFYWZPU0RENWlrZjB0RzB4aW4wR2NTd0tkRHZ1anJLa0tZR1cyWFQwUFhKVU5URGNqS2FoM1A0R1AzUFlDekE0SS1KbGRLOGNuZ3hlZ2I5TkM4eGR2TkROMTRzZEh0SXNpclM4Sk5ZRjhIWXQ2OVMtU2s2S0FfOA?oc=5"
+   "o": "https://fomoera.com/",
+   "t": "Anthropic limitó durante 14 días el uso de Model 8 para mejorar a sus sucesores",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04Rm9STFFkN0hCMzZ2Z1U3UktCckkzREdWZWwwQXBJUWd6dmJ6X3ZHTEs5alBBblNaMHgwSUJ1NEZqWXE5VjdoUVl0cnV2dFZBRENrQzAwd0J2SjhqS28zaWVJTQ?oc=5"
   },
   {
-   "o": "Breakingthenews.net",
-   "t": "ECB clears Lagarde for WEF role",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0liUmd1Sm5rdWIwc0pfaVM3eDFmb05jQko1Q0k0ZkJqa1dWZTVXRi1xc3Bsd011LWpNRmQ2Y0dXU1doR0Y4OHY3V1BLUkRNSUhSekNMOGZ6amZ6bFJhQ2JhSG5tUWsxSnlINm4xZWN6WHBYT3h4SVlyYUhISkZkMWVn?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Acciones cripto suben al dispararse Bitcoin por investigación cuántica de Anthropic - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ2Zwd3ZFTnBVTm5IZ2ljWTJLU015TlU0NmZ1dU9iQVFjQ0RuQWhWS3dsNXlSUE0yckg2WkwwVWY2Uk5WSDZwb2N6SWdrNzBUMnZQd3dOV18zaW9MR2kwaUpQQmphencxbDY5RE01YmphdVRlbXFMUUE1bGdqMEZXRS1BM3V3MGw1aGNJeTNaWHhlNnB0cmJpYmVHUzN4YW9RaFQyN3Vfc2hwVFd3WGdRaHgzNnAxb052V1pNcTZpaDMxSWpsWGFRZ0VNMk00WjNYQ1drU0Vn?oc=5"
   },
   {
-   "o": "Traders Union",
-   "t": "Christine Lagarde: ECB clears move to chair World Economic Forum",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZF9GZkxnY3F6XzhoUjJabXE0Z21fanFCU1Y0M0pHY1FkaUdLb0paNEhXb3E2ZkNIaUVFSzBzNkxNY0g0WEdIb29MUGItdUtqZU9seXFxTHJTYm9pMF8yRy13eWxwZzNncVF6ekdpV1VSdVVPbkxtR0g0MWVnVUJ3NDdodUFOSWF5Yi00cHJsSVlSbllSZlBsbThESEkwMk0wV21JQnYzTnU?oc=5"
+   "o": "Investing.com",
+   "t": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTk1MVXhOVGdLODlsbVNYb21GQUNPYVBUeGJXd1c3Z3dyUEtDdURfSmxBQnpkUkZvX1JDOU1tWlhsRW5wWHoxeU9pUGwtVl90bWJmUVJVVi1BWHo0a052dFR3S0FJVVpmSG5Cd1ZBTFBBbEhoYjlMU0RraXNWMzBzRTUtdVJfc0lXaTk2cV9XX2VLLW5RUHZjMUtMSy1QZ24ySlpFMlQyc3ZyVXUyanJpWFRkSC0zcDdzZWkzbGgxREM?oc=5"
   },
   {
-   "o": "TheBanker.com",
-   "t": "Commerzbank chiefs offer to step down amid UniCredit takeover; CrediaBank wins ECB approval for HSBC Malta acquisition",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hWmpMcU9tdTNPTkx0QUNJZDd1WkYzN3poSTNGT25EbTlIMUJzaXZLM2xBNm5remlwbTZSaDhYU3MyTlNWRGhhMkMwM241cGpnZFNNUFpxVExoekpNOUtuNVdMYTlMSVJyWmpTVnFmNWdqNWpOTVl3ZlBB?oc=5"
+   "o": "Bitcoin News",
+   "t": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5"
   },
   {
-   "o": "The Edge Malaysia",
-   "t": "Lagarde gets ECB's approval to join WEF and attend Davos",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VMXdNb0c2UDg4ZDFtTWs1TVFsdk5xMVQzWVNmV0s4cERiUTNOYkhTOHRhOEQzRmp3V2MyVzFsYW13M1pxQ0xOVmhyUmhUbHBl?oc=5"
-  },
-  {
-   "o": "London Daily News",
-   "t": "ECB backs early build-up of releasable bank capital buffers",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMzI3ck5TaEY1Mm90dklnWFpaX1ZoeWtoTDJfc2thT1h2VU5TZkhqNkRvaG90MGlmdWp0SC1wR0lUVVBQZHhRRTg3SXNRU1B6VGlvcFRQeE5OdmM2cUE5ZFE4UzJuVnRQSHl5SjhYRmZheGc5QUxoeEFiUml3WlRqVTE0eG84QVBTYW5GOVZPTm1MRnM?oc=5"
-  },
-  {
-   "o": "Reuters",
-   "t": "Lagarde gets ECB's approval to join WEF and attend Davos",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY1VSTjBVQWViajBxbkE5dkF0Z1JTT0N2cWdRTVVSazFKTlg1QXJNbTEzbkJ0eDY4MEFCUGRraTdKaWotblNUMVF2VjZURkdTaDdGR0NiUWlKVWxwUVpUaUU4Ukxsdm1pWmpQcEVnbG5JT21Oeng1WGpvMllYQ3ZVOC1DRU9HVFZYd1hjVk5YOG0zbTNtRUEwT2ZCSG03c1VxNnpn?oc=5"
+   "o": "Investing.com España",
+   "t": "Las acciones cripto suben mientras Bitcoin repunta por investigación cuántica de Anthropic",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-cripto-suben-mientras-bitcoin-repunta-por-investigacion-cuantica-de-anthropic-3973132"
   }
  ],
  "en_espanol": [
-  "Los rendimientos de los bonos de la eurozona suben ante las expectativas de subidas de tipos del BCE",
-  "Lagarde obtiene el visto bueno del BCE para presidir el Foro Económico Mundial y asistir a Davos",
-  "Rendimientos de bonos de la eurozona suben ante expectativas del BCE - Investing.com México"
+  "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
+  "Claude de Anthropic impulsa subida de bitcoin y Zcash por computación cuántica",
+  "Zcash sube 15% tras investigación de Anthropic sobre cripto cuántica - Investing.com México",
+  "Anthropic limitó durante 14 días el uso de Model 8 para mejorar a sus sucesores",
+  "Acciones cripto suben al dispararse Bitcoin por investigación cuántica de Anthropic - Investing.com México"
  ],
  "investing": [
   {
-   "t": "Los rendimientos de los bonos de la eurozona suben ante las expectativas de subidas de tipos del BCE",
-   "link": "https://es.investing.com/news/economy-news/los-rendimientos-de-los-bonos-de-la-eurozona-suben-ante-las-expectativas-de-subidas-de-tipos-del-bce-3972471"
+   "t": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTzJGY3FuV3RacjhDeC0xNVJuU3NQM1pSUURrZjF4TWhjTzNMVkRTRVdJYUhYTU5Rb3RDc2NVdmdpcWk5ZFJBUnUzLWl3ZFhDLXFzNG9rQjhnTHJpVXg1TUZ6dnV5eldLbnMxMWpxeW5IYnlVbE5VaXVwNEVQYVhBWHU1Zi1sYnZoWWRobFJUckhRYzBRdnZwS21TaktjNmw3cXlNTWx6SzZ6RG00QXRYMENuZkZYNDU0bzZEaUROM2IzaWFiU1lHTUMyTVNxU0luYnJXdnZGa2J2cTZzZ2hpOEI1QXJfeTduYnQ5WHFYdGlUR3Azdk5r?oc=5"
   }
  ]
 }
