@@ -1,82 +1,86 @@
 {
- "ts": "2026-12-22T11:51:26+01:00",
+ "ts": "2026-12-22T13:03:29+01:00",
  "fichas": [
-  "asml"
+  "bce",
+  "bonos"
  ],
- "medios": 9,
+ "medios": 21,
  "normal": 0,
  "red": "investing",
- "titular": "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
+ "titular": "Los rendimientos de los bonos de la eurozona suben ante las expectativas de subidas de tipos del BCE",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-con-ganancias-generalizadas-pese-a-la-caida-de-asml-3972359",
+ "link": "https://es.investing.com/news/economy-news/los-rendimientos-de-los-bonos-de-la-eurozona-suben-ante-las-expectativas-de-subidas-de-tipos-del-bce-3972471",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
-   "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-con-ganancias-generalizadas-pese-a-la-caida-de-asml-3972359"
+   "t": "Los rendimientos de los bonos de la eurozona suben ante las expectativas de subidas de tipos del BCE",
+   "link": "https://es.investing.com/news/economy-news/los-rendimientos-de-los-bonos-de-la-eurozona-suben-ante-las-expectativas-de-subidas-de-tipos-del-bce-3972471"
   },
   {
-   "o": "XTB.com",
-   "t": "Las acciones de ASML caen con fuerza. ¿Qué está ocurriendo exactamente?",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcVhrOTcxS0ZnMm1lUDZWQ05PYktDeDZHWHJ4eUZtU09aaUwtWEp2LVUweDVhWE1udDE4QXA4UXI4UFQzSXhaQXk4eG0xc3gtUmZGb0pkUlVnU1c5UzV5VE11eEFQeEpqUThLX19HeWY4QnNLQm1sNU9FM0hrQ3d2Y25KcjNMeTRyQVptTndjUmVDdjJxSm5CaDBYdnU0SmNDZlRzb01LeGxIQmVXc3d5Xw?oc=5"
+   "o": "MarketScreener España",
+   "t": "Lagarde obtiene el visto bueno del BCE para presidir el Foro Económico Mundial y asistir a Davos",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQmtucnd5bUpQUlhZb1NvX3Z5MGJFbE1wbTNIeTRXdnBzc1U0cTdPb000anowVy1fQzhHWWhraG95ZkprVjR3LXAwRF9sLThHSEhEV3gyV0JWQjlUZ0Uzc0hHVllKVWJabi0zdjk5UXFxM0hsN3NPRmoweS1jMzZyNldLeVNLRHBENjF6WENoRnhGTWhzSUcteUE4SW41enVTdGxnUmJ2Z1hrY2RNOVI0RWRpNFFHcThxNzJMWU5UM215emdsTTF1LTE2b0hWR1pCYU1xdl9UM2h2WnNBQm9uaFBIRGliNkU?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "Why Is ASML Stock Falling Tuesday? - ASML Holding (NASDAQ:ASML)",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSk9Gd1BjZjZxRnFvVWlhQjRWay1JdFpvakVXUkQ0djJ5dXZnNzNYelcwUVpXZGNOdmNJWWtZVWwyeEh4Y2pYdFlOcHowWGpOWDJpQVhBMmpuQVZFQzJULTNmREF2a1RmX3lid3pzbkI0R0JZV204cHRtd19QOWtSM3AtTkRlTm9XWVk5OG1mSk9VWHNwak9jX2N1anpQSlhuNWpMZmJSdU91eWZPWUNvcXFtS3VOTG1rQjB1UEpYUzNhNkliaml4eXZvTUNEcUJTQlA0cA?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Rendimientos de bonos de la eurozona suben ante expectativas del BCE - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeW1yVERkZEVHTmN4R3Ruc2N3ME1JZE0wb084VXdaU1NxZ0h0dHRCUVozM0RfbktXTS1kbkwwUy1NZmgtV09qVC1iRXY3X0F6cE9RVUpTWGRvT0VvZ196ekEybWdLMUhERENGenpqUU9jRmpTRVZMTVNWWHJGckVpVlg5SHN6VWZXdFhOY2FzTW9KVmVhd2ZQZ1BzMjcyNE9MbHRQN085blh0NkNjWFF1TjgyNVhReTg0bmx3?oc=5"
   },
   {
-   "o": "Oninvest",
-   "t": "ASML Shares Fall 3%: U.S. Congress Approves Tighter Export Controls on AI Chips",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSWFZcVg2NUJTbGpQVXotaHFPcEhZcGFtVXVzOXZOUlVqQWxMRHNrZzZqUzFHWDY0QW91QzBSSm5FWmpYcm8tLTA3TmdfUTFZMUtuV1gwNU5CbEhVUmlGNUl5eDlVeVlraWhOSk1XcVpQaC1HVWRsMXlTWU9xQnFvR3ZYMHp2blBkTkxxUXZ5a3ZFSmNwcDZjNURiUm9vYUNQdy1YZUhKTXM3M2pn?oc=5"
+   "o": "Investing.com India",
+   "t": "Eurozone bond yields climb amid ECB rate hike expectations By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0pJcVJxZGY4QUZzekk0Rjc3WFd3Wk1fVG1JTjFPclRMOFk5aDNROHpNWXJxcHB0MElTUXNwOXpBcDFQWVF3bG41REd5MHIxRHdscUZ2ZVM5eDlBVUlGVW42aWNhSEs4bklMd0Y1X0hHNnhLYjVxTThKdENuWEVXZXlSZDZZSkRISWc1LUZEWkVicUk0dGxPR0prSk9IR0ZRaUF5WE84SENEemJ2eWc?oc=5"
   },
   {
-   "o": "AI Weekly",
-   "t": "ASML Warns MATCH Act Will Weaken China Servicing; Shares Fall ~3%",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZzlKTTBVd3hSN2hVT2FtZ3JiUWgtMTdOSm9jMVFfZDVLRVB4THVENkdRTjZEYmxsN3RkeThVWDRsUl9KcW1qSzVWWDlSMFAyNkZudDdQN1VQM25WV0NNeWFBZHJnUWlNcjNhYzVHazJjN2xGcHZUY1VMM3JMeTJzdTdSQTY5WnlGbWpzZ0w5QUhzeUk?oc=5"
+   "o": "Investing.com UK",
+   "t": "Eurozone bond yields climb amid ECB rate hike expectations By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0FpbmJaalFXRWhxMURpZUtMTFhXRHdVOWdmSWlWS2M1azJSQ0xucTFhNjlsSTlhMnZfT3FQUUNUVF9jQ3llQVRfUlBvemd1ZzlOangwNHZTZWtoUnpTaFBESnNndkR0cFBIVWJoRmNOTzNYeVVSSlNFcDJ6TjhfYTlibkJOa0F6ZFhEMUgwam1KWTFKUlZtSVQ4RzlhOW5XR2YwQ2FfeF9Cengxa1E?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Why is ASML stock sliding today?",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPODM5X2JpLUlwWTd0Q01IczBfYUhHTjUtWDFKb3FNUGliZ1ltcHVKWGZ3Z3J0WjR3SDQ0Mlg4MVFPek45NWpMWTFONVRkdjN6ZWc1YUh3ekRSbXNLY2gtMkJiM3ZyNUZXUjdiTlNjZlB3VlpJVk0tWncxeTJpbE4xQVdXMDdhTW9wdHNhbG5WelJmU0ZYVlI0MQ?oc=5"
+   "o": "Mena FN",
+   "t": "ECB Flags AI, Crypto Risks As European Bank Cyber Incidents Double",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT2hkd3drMFROdkxpVEl1NUcxcktmc2JDbnh2M0tFYWZPU0RENWlrZjB0RzB4aW4wR2NTd0tkRHZ1anJLa0tZR1cyWFQwUFhKVU5URGNqS2FoM1A0R1AzUFlDekE0SS1KbGRLOGNuZ3hlZ2I5TkM4eGR2TkROMTRzZEh0SXNpclM4Sk5ZRjhIWXQ2OVMtU2s2S0FfOA?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "¿Por qué cae hoy la acción de ASML?",
-   "link": "https://es.investing.com/news/stock-market-news/por-que-cae-hoy-la-accion-de-asml-93CH-3972310"
+   "o": "Breakingthenews.net",
+   "t": "ECB clears Lagarde for WEF role",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU0liUmd1Sm5rdWIwc0pfaVM3eDFmb05jQko1Q0k0ZkJqa1dWZTVXRi1xc3Bsd011LWpNRmQ2Y0dXU1doR0Y4OHY3V1BLUkRNSUhSekNMOGZ6amZ6bFJhQ2JhSG5tUWsxSnlINm4xZWN6WHBYT3h4SVlyYUhISkZkMWVn?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "ASML stock falls nearly 3% as US chip export curbs threaten China sales",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYmkzQkJhdGJVWFdPd2lNUnRibldWMDBkQzhLd1hKdWZnRUVnQUdSTG9sVGJfUUxfdmt4QnQxSW15eVEyeEIwSFdoQnItNG1zN1F5cUlGQl9BVGotT3B6M29JLS1aVVN5bjNfNm5kR0QtVF92Xy1QRU13N3lrNGpILUFkRWQ1Ujh6d2MtT3NyaUNRSEx6ZFFLYzZ6SFRWMUF6VkdGN29GQ1BFRUR1dUwtdmtfVkhvQ1E?oc=5"
+   "o": "Traders Union",
+   "t": "Christine Lagarde: ECB clears move to chair World Economic Forum",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZF9GZkxnY3F6XzhoUjJabXE0Z21fanFCU1Y0M0pHY1FkaUdLb0paNEhXb3E2ZkNIaUVFSzBzNkxNY0g0WEdIb29MUGItdUtqZU9seXFxTHJTYm9pMF8yRy13eWxwZzNncVF6ekdpV1VSdVVPbkxtR0g0MWVnVUJ3NDdodUFOSWF5Yi00cHJsSVlSbllSZlBsbThESEkwMk0wV21JQnYzTnU?oc=5"
   },
   {
-   "o": "Invezz",
-   "t": "Las acciones de ASML caen casi un 3% por límites de EEUU a chips en China",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMzltMHpWVGN5RlAxVTBpR2pKU1RYa204d3RuNExwcjB1b0lJaExpNzhpMndlbUFNenRlYlVPRGkwa1o2Ynd4LUlsRkVzT25pN2Fad1RuWmdST3hzam03R25UcjRTdDdTYnRRSVEza1Jnc1ZIc3JfNnhPNnNpel9RZVluRVFVcXNpQXN0MmF5dmRET2p5a0tQX2NQVVZIWHFablhiZ0NjWFJFZ3g2b2NRUGlDeF9MbWtIZjZydzZsdw?oc=5"
+   "o": "TheBanker.com",
+   "t": "Commerzbank chiefs offer to step down amid UniCredit takeover; CrediaBank wins ECB approval for HSBC Malta acquisition",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hWmpMcU9tdTNPTkx0QUNJZDd1WkYzN3poSTNGT25EbTlIMUJzaXZLM2xBNm5remlwbTZSaDhYU3MyTlNWRGhhMkMwM241cGpnZFNNUFpxVExoekpNOUtuNVdMYTlMSVJyWmpTVnFmNWdqNWpOTVl3ZlBB?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "ASML mantiene sus planes de inversión, pero advierte de posibles perturbaciones por la MATCH Act de EEUU",
-   "link": "https://www.europapress.es/economia/noticia-asml-mantiene-planes-inversion-advierte-posibles-perturbaciones-match-act-eeuu-20261222100223.html"
+   "o": "The Edge Malaysia",
+   "t": "Lagarde gets ECB's approval to join WEF and attend Davos",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VMXdNb0c2UDg4ZDFtTWs1TVFsdk5xMVQzWVNmV0s4cERiUTNOYkhTOHRhOEQzRmp3V2MyVzFsYW13M1pxQ0xOVmhyUmhUbHBl?oc=5"
   },
   {
-   "o": "PrimeXBT",
-   "t": "ASML shares fall 2.96% after House passes MATCH Act on chip export controls",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSXcyckFneXd4dTRUV3RtaVQ4MHdycHdQOXVsamxiaURaeFpNZ2ZTRkw0Znp0bUpjUU9xLVRmZWZBR0ZINmlBaGJOa0hyQm9RN0ktTUVfTU4xQkZIR0pMNlI0WDk5N25qQ0ktU3lZSXVIMS1BMVZCVFNFZmU0QUtURzRSZGh3b25ZT2FjYmYwYzUwVEtvTVZSME9BTmxpc2w1bEw4?oc=5"
+   "o": "London Daily News",
+   "t": "ECB backs early build-up of releasable bank capital buffers",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMzI3ck5TaEY1Mm90dklnWFpaX1ZoeWtoTDJfc2thT1h2VU5TZkhqNkRvaG90MGlmdWp0SC1wR0lUVVBQZHhRRTg3SXNRU1B6VGlvcFRQeE5OdmM2cUE5ZFE4UzJuVnRQSHl5SjhYRmZheGc5QUxoeEFiUml3WlRqVTE0eG84QVBTYW5GOVZPTm1MRnM?oc=5"
+  },
+  {
+   "o": "Reuters",
+   "t": "Lagarde gets ECB's approval to join WEF and attend Davos",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOY1VSTjBVQWViajBxbkE5dkF0Z1JTT0N2cWdRTVVSazFKTlg1QXJNbTEzbkJ0eDY4MEFCUGRraTdKaWotblNUMVF2VjZURkdTaDdGR0NiUWlKVWxwUVpUaUU4Ukxsdm1pWmpQcEVnbG5JT21Oeng1WGpvMllYQ3ZVOC1DRU9HVFZYd1hjVk5YOG0zbTNtRUEwT2ZCSG03c1VxNnpn?oc=5"
   }
  ],
  "en_espanol": [
-  "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
-  "Las acciones de ASML caen con fuerza. ¿Qué está ocurriendo exactamente?",
-  "¿Por qué cae hoy la acción de ASML?",
-  "Las acciones de ASML caen casi un 3% por límites de EEUU a chips en China",
-  "ASML mantiene sus planes de inversión, pero advierte de posibles perturbaciones por la MATCH Act de EEUU"
+  "Los rendimientos de los bonos de la eurozona suben ante las expectativas de subidas de tipos del BCE",
+  "Lagarde obtiene el visto bueno del BCE para presidir el Foro Económico Mundial y asistir a Davos",
+  "Rendimientos de bonos de la eurozona suben ante expectativas del BCE - Investing.com México"
  ],
  "investing": [
   {
-   "t": "Las bolsas europeas suben con ganancias generalizadas pese a la caída de ASML",
-   "link": "https://es.investing.com/news/stock-market-news/las-bolsas-europeas-suben-con-ganancias-generalizadas-pese-a-la-caida-de-asml-3972359"
+   "t": "Los rendimientos de los bonos de la eurozona suben ante las expectativas de subidas de tipos del BCE",
+   "link": "https://es.investing.com/news/economy-news/los-rendimientos-de-los-bonos-de-la-eurozona-suben-ante-las-expectativas-de-subidas-de-tipos-del-bce-3972471"
   }
  ]
 }
