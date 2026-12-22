@@ -1,79 +1,54 @@
 {
- "ts": "2026-12-22T07:54:33+01:00",
+ "ts": "2026-12-22T09:41:16+01:00",
  "fichas": [
-  "aranceles",
-  "reino",
-  "unido"
+  "inflacion",
+  "oro"
  ],
- "medios": 10,
+ "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "UE y Reino Unido suspenden aranceles a los vehículos eléctricos durante dos años",
+ "titular": "El oro cae al inicio de la semana ante la espera de datos de inflación",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0hGV09HM001cjU2LVNpeUVTaGg5QkZlVFhRTC1ncGdYU1FST25Jb0U1ZGJ1dkJFRm52TFJReHRVU0wtTlM0MG1sWUY5SHBreUhweUVKbVB2WWEtWmpKSmRNMXNPMEx0UmlHN2RERHpzNkFKSngwTzh2cEVIQ0xMN0F0Q29WZkFvVGk1M21Pa1lBYUJMVnJtYzJsT0pqVmJXajh2RENtQm1sbFNFZ1QyOHVIeXp6bW9GSXVQVjNRY1lPMDE0OHBmVlNLMA?oc=5",
+ "link": "https://es.investing.com/news/commodities-news/el-oro-sube-mientras-los-traders-esperan-datos-de-inflacion-en-eeuu-3970959",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "UE y Reino Unido suspenden aranceles a los vehículos eléctricos durante dos años",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0hGV09HM001cjU2LVNpeUVTaGg5QkZlVFhRTC1ncGdYU1FST25Jb0U1ZGJ1dkJFRm52TFJReHRVU0wtTlM0MG1sWUY5SHBreUhweUVKbVB2WWEtWmpKSmRNMXNPMEx0UmlHN2RERHpzNkFKSngwTzh2cEVIQ0xMN0F0Q29WZkFvVGk1M21Pa1lBYUJMVnJtYzJsT0pqVmJXajh2RENtQm1sbFNFZ1QyOHVIeXp6bW9GSXVQVjNRY1lPMDE0OHBmVlNLMA?oc=5"
+   "t": "El oro cae al inicio de la semana ante la espera de datos de inflación",
+   "link": "https://es.investing.com/news/commodities-news/el-oro-sube-mientras-los-traders-esperan-datos-de-inflacion-en-eeuu-3970959"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "UE y Reino Unido suspenden aranceles a VE por dos años - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT201eXlmNDIxT1k0WWpJLXYxVElUd1p2YzdhT3gwTjZrVC1YakU5dHEzc3VBeGdsNkJUTkotUzZneWN4VDI0UWJ4MVRzX2JaNVdESzNqeFJPYkZTY3FUQzZ5SUduWXBCRHM4cUxpdzFJTzI0OTJwMVRpZnJEcFhyMXpEaW5uRDZ4ZGFLaHRyaWpRWGdfMG0telNLcHc0amZfZE80QzFxMEg?oc=5"
+   "o": "Nation Thailand",
+   "t": "Central banks face inflation and AI investment risks in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lTEhlWmRsMWIyYjFwRnFzOThJa1hPOHpNZmJqWjE4Y3drclU1WGNaSXdKZXF6WU0zYmNkWFlEQS1XbHRLOHBRT0t1ZmVwMldHNFYyaFlqOHVDclZEWnYxVEItWlBrRmc?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "EU and UK suspend EV tariffs for two years to aid carmakers",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTzJYci1oVFg3MzdfTHk2NVo5TW9zR0tnTmFfUmNPaXlfcWs4eWlpM1JLRUllemMtUkJEMDBtVi05U1MzdS0xOHNHWVhPbWpVMElPZUdyZy1PUnhKQnQ1WkxDRFdKVS1tMVBOWVhOdU5TVTFrVkZFSDg2QUZWeWhEYUpNb0hMVFRMWlYzOVZfZEFjN0NiNVZLdlgxMllpanpIM0Vva25ZWk12WkFpVV9IYw?oc=5"
+   "o": "Reuters",
+   "t": "Inflation, AI and debt will test central bankers' mettle in 2027",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5"
   },
   {
-   "o": "CounterPunch.org",
-   "t": "Surprise! Exporters Are Still Not Eating Trump’s Tariffs",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2RwUC15VWxMY0ZNaHZWNlZFQ0RPZlRTam5KY25KZnNxaDg5VnJibEZCSHFUWDY1RG8zcGoya0k5TUJ4SkRBSGZYQkR1VUxLYkgteGFPdS1HcUJ2Yml4SDFQZGFPYjBaX2xmZWNUSG9wQ1p5NGt6WFNhN19QXzAza2w0OWxteERCYkc4MEtCUWJJNW5MRXJQVGVtTQ?oc=5"
+   "o": "FinanceFeeds",
+   "t": "Global FX Market Summary - Hawkish Fed Bets, Sticky Core Inflation & Hormuz/AI Shocks Test Markets - 21 December 2026",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU0RXczFsZUJZRUMwOHcwQTJ5M0hTejVTZU1OMi1DazNTMjhtbzZQLVJ5dExxamlPMTcwZmxBQkl2N2dkT3gwVFlCMU9WRVBzY09IM0h2cEtId2lEdWx3Z1VUTDJ4MXRCRHVMNDZ2RHJsYjJpR1paZHJjTnpoZUMwekh1ODZyeG1hSmtKeEdYbzFVNncxNGkzcU5CcEJyb1g5ci1hcUlTUWRKVXdRM0JvdTBJVWV0a004THlXSktMbHd1R0xQXzFCNjJrOEhHMmJSS0E?oc=5"
   },
   {
-   "o": "UkrMedia News",
-   "t": "Ukraine raises electricity distribution tariffs for 2027",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVTRkTkhWUGZ4VGN1MXZjaWs0bXIwVHRaNjlxOWZqWE1rWW9PSm5DWUw1bmU5QmQ1RDlHYjZNbU1WVlRYVUlIMzE4N1dIc0lIbk8wZ1JYeUktRm5YaFlBaWJ5al9wNUhWX05oQkpzR19WWXU0QnJLeG82c1RLSmowMjh3b3BPLVA1TkZTTjVXVmlvZFVXMFE?oc=5"
+   "o": "Vietnam.vn",
+   "t": "USD recovers slightly after profit-taking, awaiting US inflation reports.",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUXhtYUxMRmxPWThaalRkeXIweWppbnMtdElmbC1HM051Yzk1SVROWnFuNlBGNnFiZm56b1YyVUJKMENXTWVxVzNnaFg4NGhwN0ctc3N3Zm93VjV1cnlFRWhvSVd4OFVrX1Fsc2NWeFZPWnktUW1ZZmJtcWFYVVhyLXZEaFpmd2FBWi1yeGVLNDA?oc=5"
   },
   {
-   "o": "Container News",
-   "t": "US and Colombia reach reciprocal trade framework to ease tariffs and facilitate cargo flows",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1MzQ2hBVlYzel9mcGo5RDYzcG1Nc1JndU00T1ktbzhScnU3Z3pONHpZRmdzZl9qS2p0ajBYOVNBOWgwenBmeDhXTjFnODZhTUhuUTYtQVBsWGpvaXZseXliWThma0tvdkFqdll5QVZlMHJ0Y0g0Vlk5eS1KcTlaaU9GcmR5bV9QQWFLc3ltVjdieXVvSVR0WHVfTE1VOGU2YlRpTlIwdl9CcXF1dTFPU3VoQk5JdjkwOTUw?oc=5"
-  },
-  {
-   "o": "Informat.ro",
-   "t": "La UE tiene la intención de reducir los aranceles aduaneros para las exportaciones no petroleras de Venezuela",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcW05dTUzTXBicGhWdFljVU1DWXVsWnd5UnFxNTZxWDc3THpzUEd5UUs4QTBKUDFXMVBNUUl1UFFYaE5YNjVqNFhBclB3ckNLalVvdUx5MktQYzY2T0pmQll3RnAtVVRYWlpfMTdmVnBQNGVqVnVZRlVaSTkwZlZ1TEZUdVNGeUFoYXhlVkdzU04xT3ZMcnpkaHM0MmZSdjE2OFROb2tCMTVHUGRxMWc0?oc=5"
-  },
-  {
-   "o": "Merca2.es",
-   "t": "H&M afronta un 2027 más caro: los aranceles de EE.UU y el dólar encarecen las prendas que llegarán a sus tiendas",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuQ055dTBPVUw3Ql9feUpIQktMMDRVcDdQNkhwUnNhNzRvaHR1MlN6UUhQOHd0RG5FSXpjZFpGdWFoNWpqV0hfSjlvNWtaWko2STg3MHNweDFwN3MteTNza2piZ0NQY200c0lxMmVyOG10UQ?oc=5"
-  },
-  {
-   "o": "La Nación Costa Rica",
-   "t": "Colombia y El Salvador reducen aranceles tras firmar ampliación de TLC",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRDJ3LVFyZWdkWF9uSXZxVm9NRDhxbmJiQlhNRHZiRmJjYzk0LVVaU0JnRVB3YjIyWDJmQ3lIYzdFUFdySkg2VURZamxIUXFfZEFYb0xpR29vekxKdUYtWXVENmoxSnJ3ZHZrSDc4U2d3b3NmZjY0dHRIOVFOQ0ZGSzZuc1pTdHQ3UV9TeFlTNnNUaF9LRVlPZDA0UlVfa1NxSVlmdUdSX0NWcFVBNnlIeg?oc=5"
-  },
-  {
-   "o": "www.marketscreener.com",
-   "t": "UK, EU Agree on Temporary Flexibilities to Dodge 10% EV Tariffs in 2027",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVnpLV0Jid2wtNnY1MWZUbHVIZEhlWndLQ2ZHMURma2lkd1BlbWxYOTNKZWlJTWhQTTk0RjV2cWZESnpsSTlHeXdXakFBX1diUEI3OGEyX29WVXloSl9MRGhrbHhUZFBBM3AyU0lrTTZrdXdseGsxWHVROWh5UHN6bGFyRzBhSFVlZ2JWUGRkVnByX3FlTVBjVTdTam1JTVE4Um53cW1kWEQ1R2ZLSlJDYzJ2NjUwWHRNZ3lzaWU1VQ?oc=5"
+   "o": "Ammon News",
+   "t": "Dollar steadies ahead of key US inflation reading",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92VjZXRXhWakJsWmc5c3JGX0Etbk1NLWNpR3h6SDIxTEJsNnp2T3ZMaHZYbV8wUmFaWnF6UEhHY2twalhxejNnUVN3RTV6QQ?oc=5"
   }
  ],
  "en_espanol": [
-  "UE y Reino Unido suspenden aranceles a los vehículos eléctricos durante dos años",
-  "UE y Reino Unido suspenden aranceles a VE por dos años - Investing.com México",
-  "La UE tiene la intención de reducir los aranceles aduaneros para las exportaciones no petroleras de Venezuela",
-  "H&M afronta un 2027 más caro: los aranceles de EE.UU y el dólar encarecen las prendas que llegarán a sus tiendas",
-  "Colombia y El Salvador reducen aranceles tras firmar ampliación de TLC"
+  "El oro cae al inicio de la semana ante la espera de datos de inflación"
  ],
  "investing": [
   {
-   "t": "UE y Reino Unido suspenden aranceles a los vehículos eléctricos durante dos años",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR0hGV09HM001cjU2LVNpeUVTaGg5QkZlVFhRTC1ncGdYU1FST25Jb0U1ZGJ1dkJFRm52TFJReHRVU0wtTlM0MG1sWUY5SHBreUhweUVKbVB2WWEtWmpKSmRNMXNPMEx0UmlHN2RERHpzNkFKSngwTzh2cEVIQ0xMN0F0Q29WZkFvVGk1M21Pa1lBYUJMVnJtYzJsT0pqVmJXajh2RENtQm1sbFNFZ1QyOHVIeXp6bW9GSXVQVjNRY1lPMDE0OHBmVlNLMA?oc=5"
+   "t": "El oro cae al inicio de la semana ante la espera de datos de inflación",
+   "link": "https://es.investing.com/news/commodities-news/el-oro-sube-mientras-los-traders-esperan-datos-de-inflacion-en-eeuu-3970959"
   }
  ]
 }
