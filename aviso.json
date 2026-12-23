@@ -1,55 +1,86 @@
 {
- "ts": "2026-12-23T02:49:49+01:00",
+ "ts": "2026-12-23T05:04:49+01:00",
  "fichas": [
-  "petroleo",
-  "proximo",
-  "oriente"
+  "nvidia",
+  "blackwell",
+  "gpu"
  ],
- "medios": 6,
+ "medios": 37,
  "normal": 0,
  "red": "investing",
- "titular": "El petróleo se estabiliza tras subir un 3% por ataques en Oriente Próximo",
+ "titular": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-subir-un-3-por-ataques-en-oriente-proximo-3973238",
+ "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "El petróleo se estabiliza tras subir un 3% por ataques en Oriente Próximo",
-   "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-subir-un-3-por-ataques-en-oriente-proximo-3973238"
+   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+   "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909"
   },
   {
-   "o": "The Financial Express",
-   "t": "US stocks end lower as Nvidia sinks 4.6%; chip curbs and oil price rattle markets",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObDZnNlhnYTNPQl8tX2lNSUlfT1VrYmZMcFk0YUkyRGlBbGUxS3NrT0t4V2NhUFNObnhja2FQQzAtMXFKdFRhdnlZOS1TanI1Wmx4UjJqQXVQNG51SGJUQk5USGRqRVlUbXJvUmdodmFCS25FRmVyRGN3OXFuVk1oSVlFd2c0OW1TVlZPeW54SVhWbUVJYnFHeUxvMTlSYzVRV0tnN3RoTFpYUHNBRFA5QWt3bnZzTU1HMlA1OG05Q0hPOFNJeFkwSWlOOEt1YTRLX1FHWHZUaUwzSHE2OGpQdFZReXlzbjVYOVB1X19zVGQ0bktTUV9n0gH-AUFVX3lxTE1BR1Zyd2ltWW5KVk9relhkZS02WU5iWXVXaU5TYms4UlE4OEV1ZmJITFV0dkhIYlhod3NzbWJIYjh3cUJhSWszUlBiY20wcldCOUVPN05wVDUtLTRBTDdvU09KcklVeXpOU0d2MWxMNUdzNE10M2hXVTczcGFQdmJyQmNkdnFsUmVmVk9vUWs0Qk9mX3k5SmZDQVROeXQtdnVFSFlBbWxHRlk1TExxdF85Rm9BOVUwYS0yN0dGZllfV0hTQ2ZjbTZXODFjRU5MbzVncGRWRkVHVTRPTGFKd2huWjl5OFY2ejNmYnRQTlowLWxtbHROUnF5aGtONW5n?oc=5"
+   "o": "TRT World",
+   "t": "US intelligence finds Nvidia chips in Iranian drones — report",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MbnpPSFY5SWFDWkh5MnFjajY1RVJrOWcwdTRfMnNCd254bG82aC1xdHBmenFLWk9mWnRsV19iZkZnVU1UNWswQXhoaXpSSjhkZWh4cEh3US0?oc=5"
   },
   {
-   "o": "Mining.com.au",
-   "t": "Oil jumps, Nvidia downgraded ahead of more US inflation data",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjN0RkxLY2xUQ29uTDdqYlNUZVpBOFRYREd2TFVxV3k5VkNhLU1CYjFVbXdVM1VWbTQ4T3RyNkNMVElkSXNVaWZGQWp4WkcwczA0ek1EZUZBbXBUMVlGUF8zcEd2Y2xWVUNfWVdqcVliYW1nRzM0SnAwNDllSHV5b0VQUGp3bjdqdVE?oc=5"
+   "o": "AsiaOne.com",
+   "t": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go, World News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWNqVmM2d081OEVHbTVuQ3NsRUxBSVBfNXlEV0VidXZUQUIwejZOS3VDZVZIeS10emVnTU9zbVBMWlctdVM0cDRJeVlLVUNHSmlRWXpDQ21pTkNHUmdKQlhFVThObGlXX3pmeG8wQi1TbjFqQmhsdGJwOXVvc0tCZ0laUlNhWnlENk1EN1BOUk12MWxOZm1oNVdpU1NkSFhvdEs5bnFYQXY5dkZsTUI5cXJQTlc5MHM?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks"
+   "o": "Citywire",
+   "t": "Wednesday papers: US Congress passes AI chip curbs after Nvidia ‘spy’ affair",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTE1EMURYcGluNlQzSS1zV1A2dHlWbFVOYmhQcGlQSTJPc19JaE5aSzZ3WV94M1M4NU5WQUNTS0RmVHYweElCTFg1TjZjcm9JQl9icExhVTZRbTNPN2c3a2hXVmhtS1cwb0FUY2JVUlNQbU1NQ1VfRWkzbVZJQWxDZWxBbG9wdWtWMzQ0bHhaQTBuNm5HUG1vWER4TXZPWVZ3ZldPcDEwZkZfOUhpVU9Qa0pHZUVqNjdSbUEydjVITThhbElC?oc=5"
   },
   {
-   "o": "Bloomberg.com",
-   "t": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5"
+   "o": "BusinessToday Malaysia",
+   "t": "Nvidia Faces Credit Rating Downgrade Over Governance And Internal Control Gaps",
+   "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPcU40dkJnSG5JYWUxWFN5bzFOYTdTOFZmVzJ0M2pKQUZoazluZU1UOTBkUUE0ZU1kV1B1dGpMckZPYUpEbWJfMWN0aFVvTWdHRm5yaTkwd0l4ZjI4SFozRUtWcEVwR0ljWXMxQ1MyWkJqX0h5Q0hxTXh4OW0xMkNqSDYtOU1Vdk80Tk9tR0xEUnlzM0NXVDZJQWRUbzVEUTlYRHlHbV9XRnpyN0ZpR1Y4a3lEMXpLR3BBbWNqcVlaZE1nUUxQaHJIMVRmamVVM0ZGYjMyOW5WNnBmaWtRZGlkb0w5SlZQY0VJcWNsVWU4b1dzT0lXdUpfZE5ZUUdnN2R0TjdSbjBlLXNVeUc1UzU4M3I5VnhXT3lBVUlnYlJOci11eFQ2WGlONlZkTXpNVmkzMXRMdHVLQ3hrd29rUTJ6MzRNUUFPUkh2MlotTWFVaUY0MjAxRGRmN05Ha2Q1Y1NQTndV?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Futures Edge Up as Fed's Inflation Gauge Looms; Nvidia Slips on Downgrade, Oil Jumps on Mideast Attacks",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZdFhFLVk5RjNYV1diUnlKU1AzQ0NsdEhWSFVmLWRlRVF0Y3A5clR0dWloZlZtNUZiLTFMS21FSzZLZldhZV8xaXRxMUdwdG5pMktmeWdxRWRSazBGVmZDVU5oTFdueGY3ZmlnYzBGenpyZEwtTGc?oc=5"
+   "o": "The Business Times",
+   "t": "Nvidia saga shows Singapore the trouble with being friends with a superpower",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRC1SNkcwZjU5VDc2eWZhclZ2ZWNBZEdZbnVWUEpsQzlaMGhaWFRobnRoR3ZFMFJ3bkRJTkJEcUkzOW9RRzdoNUVSbVgtWVoxRHJzX1BfeWNQTW9nX1FCbEVZOHlaYW0xT3lQRWE4Q2NNX1RzWm5QNDBQdEtlY1NRUWtTTWxiUy04WEN0Mk43bXZobzVnQ1BRWXl6WXVOUm5qVWlOVlVhTGd6OEYxd0I4?oc=5"
+  },
+  {
+   "o": "Communications Today",
+   "t": "S&P downgrades Nvidia by one notch",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83MHd3aUVIT0xZTTVYYlRRczZTRzU2RjlEbDh2elM0RkY0WjZqQkg4enF5ekdsRDZCVE9KLWxEYlE1SS1oV3RtaDFCdzZycWlSNXc3UFd3bkdnS2RIOXg0MndMRS1SeklQa3FfcVBSZjBaZlVtaWQ1R1V4X0g?oc=5"
+  },
+  {
+   "o": "24/7 Wall St.",
+   "t": "Why Did Nvidia Bring Back Jensen Huang? Its Board Just Told Congress",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYTBPV2ZjNzNuVlcwc2RsVWJ0b1VCRERYLU0wY28zUXJSN2FoMEZGRXZ2TFdZM0lrZW9sVXBpdGdOeHJIeWVVbV85a2pkdDBnVUF2eWRDUGx4WGtWNkd0czVkaXRWbURQRWg4MVl4Wk83QzBqRVZ0N1ZYbXBUMGRXX1ptLXVWZ3RlNDBZZER4YV94WlhBSjdsOWFZQ0oxdU1GTzRHbjAwSDNPLWhVQUI1UQ?oc=5"
+  },
+  {
+   "o": "People Matters Global",
+   "t": "Nvidia CEO Jensen Huang says he 'let employees down', vows to win back their trust",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVl1NFA1RlRpUWh4SWVQb1ozVThKSlJhZVA0ckZlcGVkU1kteDdNRk0yMkFWRDhxdGUzZmkwWHB2ZXRZek9lX3lpbkFsZy1GQzM3TzBBcDZTQTQ4SkZ4MHRGQnhlYlpkT05URFUwOUQtRjJtMUtIM3ZVVm1FQW5aMXJIMVZDRGI4UFJBcEg4Y3NkdFhMR1d2cjNObnItTjNUTG1QcVZQeUk1QWNTWlJFZEJTTmFfY0RnNlh6M3FWUjhlVGtBSDFrdG82UUVtTTlO?oc=5"
+  },
+  {
+   "o": "재경일보",
+   "t": "Jensen Huang revela su plan de sucesión: \"Si me atropellara un autobús\"",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96RFlCbU5zUVI5WlMzNFVlandwZHpPSWtKUmdsSzhmN0hMclpQUFo1RTJwQTFoaTlhM2tyMmg5M3NSWXhCbXQ1dS00VXdtT0FMQkd3NGg1aHVTZlY4RUlsSlVn?oc=5"
+  },
+  {
+   "o": "Gulf News",
+   "t": "Nvidia chips found in Iranian drones: report",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd004WUpsQkdkVmx0clNVMndkb0VnQVl0S3A4VlEzbVJwWUdnUVEtU3pSanRsR0hEUlZDOWw3VHEweFJlMm45YTE1cHBMMkxyV0MwaVdjUnhIVHFYVWxHTmNGZTNYRl9Ucmdqak1jTVdKOU5RZU9BRGlmUmpYeWNkaTZKMXVGeVZiUEtzdzVCVHd1Njd3UHfSAagBQVVfeXFMUExzS1RUc1dtZ3haWFlCZHM5MGFIZnYxb3U0NGNnZ0NFN2pvOGVtdnVqcDJuZl84SGhlOENIbFBMN19JZjZzblFGUUxXeXRnSUpOREZBMXJVeUptWW5XZWU4M3p3VkhOUml3dklGZGU1YzRwMmVpalFWaEtSdktFUVVWUExtcW1heXBQYWs2MEtVcmVmZEZRb0dGX2VwRkFBWVJmZWNIT2hG?oc=5"
+  },
+  {
+   "o": "TRT World",
+   "t": "US intelligence finds Nvidia chips in Iranian drones — report",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRVc3RUFBNjl2dDJVWnhnNzFjVVplZTNpcnUyNXZRRG9zclZOZm1QU0Z3bU9HbTBiNXJkQTBYZWlrWmozOG1BbDFtcms5NmFOUUZTR0cyczdHNU9iWlg1Nk1fd09FM2hFS3hEVnBrek9JT1l2ZWlnOEtEdDVoNFg2YldNTEw5SmtKdGJvRWotYTV1OXRicGg0dDlyb0thaHpvR19XNGhiYnptSHFSbC1rVWhhek1Hbnp5R2ZwYUxiT3VqMFNBN1JWU1E3aldVQQ?oc=5"
   }
  ],
  "en_espanol": [
-  "El petróleo se estabiliza tras subir un 3% por ataques en Oriente Próximo"
+  "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+  "Jensen Huang revela su plan de sucesión: \"Si me atropellara un autobús\""
  ],
  "investing": [
   {
-   "t": "El petróleo se estabiliza tras subir un 3% por ataques en Oriente Próximo",
-   "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-subir-un-3-por-ataques-en-oriente-proximo-3973238"
+   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+   "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909"
   }
  ]
 }
