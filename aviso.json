@@ -1,75 +1,76 @@
 {
- "ts": "2026-12-23T15:08:29+01:00",
+ "ts": "2026-12-24T00:37:17+01:00",
  "fichas": [
-  "november",
-  "inflacion",
-  "fed"
+  "chip",
+  "nvidia",
+  "wallstreet",
+  "reported"
  ],
  "medios": 12,
- "normal": 0.7,
- "titular": "Inflation gauge closely watched by Fed rises 3.4% year over year in November",
- "medio": "Investing.com",
- "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjhVaExFQVFpeGpXM3lfR01CVk1XRjYzODlUdlRXc0ZnakkwSmRwaDlNX185dG1YWmdvallEUUpYbUxDX1FkLUZoYmh4c2ZEM3F6V1NERndqSjUtdW5qVUpueVZjWVg2V3NBYUlXZVY3SmN0Qm1aOG9Fd3d0cl84Sk9teU5xYXBYYUNRZEE1cDhTWE5GeWxwMUtVcEdtNE93SXRRZEN3emZoZXhvU1UyOV9scFVsUHVDYXhKTTRuWVBFYnVHaTFtVXRKUmNDQQ?oc=5",
+ "normal": 3.7,
+ "titular": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+ "medio": "The Motley Fool",
+ "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa1luaGM2RXRZaHptS1pPbmluTVlRb2xBd2JRNVBtSElPR3Nia29Jc1JSNEZsQURyN3NKeEdsMXBDWk1uZEs2RDNDTFJHMlVqWWJtQWRnY2lyM0E3OFlhX2hjVWE5djZyUkRWdE1qOUdXdERPejBtb0Nlb0c2Q2t0RHVWNUhZQ0tNd3hzXzcyM3hBUlBrUjhCTVFLM0trLWZIWWprVWV4cXhUTVdpLUMtVGlQVlZrU243b3I1OFB1MGV5b1dxSzJkUGNYTE5JQ2xOcGl5SU9PVzRxLTA1a3JKSFNZVzA0MzlTbTFheDJyVQ?oc=5",
  "titulares": [
   {
-   "o": "Kalkine",
-   "t": "How Might the Release of November PCE Figures Shape January Fed Rate Expectations for iShares 20+ Year Treasury Bond ETF (NASDAQ:TLT)?",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMXhQbkdIOHdQQTlGVHZIdFBZSjV2bGdTWkNlclJCeTFKdS1ybkFGTkQ0ZHpHTUcwVHRhSEIycGNLcWdzMXkyejdxZlNCSHZWV3ZvaDAyUEtDM19hOUo1aUpjai1aaE1OWTlzcXl2cm9JZE5uM3BBMXdLUlRObGVFMmJPQmM4M1g4QUMzSmlWbk9OSXAzSDJMcElHYm0ySWhSdU10VEVGVmFNUncxWW80QzMzdjVKLUthYjJscndObHd1MTZCWFJpLW1RYzFhRHNwd2F6dWd4RTZ5YWoyU1MyTWdiWW1lWEc2bGh6Z1RweWhlMTlkZXNocDFJLW43Mk5L?oc=5"
+   "o": "GuruFocus",
+   "t": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNzcwTFhyOUdveEt0clR1U3cxZWI4SmNiMVB4YlNINXlyQWJNenNQTDNSLW9RbUQ1U2hqbThVTmlzRV9BOXFqYnZ3RzFqLWhId0JoOFM3Q3JzaU1LVTJOb09MNEo4aWhlYVotYzdWTTBaZm1YSHdZdldhSzZ4NDRldXZhdVJZRl9OaGhuSWpBVnR4ejJ2b2NsSkJrUVlyUFBGcHIyVEVUNW4wUHhOQkZOajh4S2F3d0poT2dCYkpBYkNCazd0MkRfZGdmWXVnNDhPTExwemFVUUI0SkwxdnJ5aDF1SWFmMlF6ZDl3MjNWRDVwTnJJQ2V4ekZRUDlzck9QZXhCQXF6YjZCcW96TkRiVTNhSEI2bXU5azVpbm9ydmx4VTg?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Fed's preferred inflation gauge was 3.8% in November, higher than expected",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcnJZY29OZ3RxWlVxR0xuc0hLRDNTSHdoalQ1MDBncVpMX01xcHJ2ZzNkZXdXcmJRTDMzanN3b1R3ZXhDY1hYRVlyMXh1NzdtUE13NVNuYldVLU14OWZEZ3RsVEVwc0JiSC1j0gFwQVVfeXFMUEk2bXd4ZC1ibFplZjlXWWZBUmVrbllCR1NFSHhOVlRRMXZjYUg2bWpQbEVxbUVVZGNCNXZVZjN1blZDVmI5a256U0Zaa3RpQmtDTGlnNXpjTjBGX1ZXSm1JbEpOU3Vsc2hxd3RSdVp4YQ?oc=5"
+   "o": "AD HOC NEWS",
+   "t": "S&P 500 Closes 0.82% Higher at 7,378.44 on Chip Rebound",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjVMWHd2cXVZSjF0TFVmc0prY05BTTJpalRENnNIcEx4dzVYSy1TdFR6Sm9vNWxRVGQ5akg5Sml1Y3gtZnp2b1pRdDVHNUhkNjVNbkw0STRVeGtkTGtnc2toUy1vTG1RLW1teXcxQldDWnpjb0VUMElyWTVYTTZTSWJfUWFkeS10T0hoemtFMS03VmxieVVXRmFuOUdMeHYwVVAxbUdfSW4ySXFKU2I1MnlycWdpQXBYMGpTZV90MVpsZDlFb2dz?oc=5"
   },
   {
-   "o": "cwibc.co.id",
-   "t": "November PCE Report Tests Fed Rate Outlook",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52enVobnhsSEhHQXRiaXhJeWtma3NJTnRyUGItZEFxZ2RCamxVU3hmNWZvZ3N1QzY0OFVNaU1QMzBHUVdIVDl3T3JDTzlybVdiNXZLcG1yUV9pcDd0Ync2RjA1UVpjWk5r?oc=5"
+   "o": "GuruFocus",
+   "t": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZFp6N3hGUlNwMm84MG9MSkFXV2lVVGlNMmtKVzdRQUsxSGU5RDI5RVVMSGxXTjdKQ0pnOTdSQ1ZlcEg0N1hObnE4SnU5NlJOeEI3MndrVDhtdjB4andjbEJEajh2SVduSW1ySWNJMXRSMkh3djJ0bnZ5SjZDR2lJOWluRFVYcmdOWTR1WDhmenp3M1VOLUE?oc=5"
   },
   {
-   "o": "CNBC",
-   "t": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
-   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   "o": "GuruFocus",
+   "t": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0NLeFM1cThzMDI5azdNM2YwYVVaM3piQVNleHc5c0p1Y216Q185TWVhZjlTR1daYk4yZXVoRjNkM2N6cjBZNVlFb3RuQ2V1Sy1uTnZnWkxaekxvamRzcFIzWjVJLXphRzRNS3kzMzJzTk8taV9KYTVkTHhaWmk4UFlqYXh0WHp1X1Ffa0NNTDlnLUc5UUY5Zw?oc=5"
   },
   {
-   "o": "StreetInsider",
-   "t": "U.S. core PCE seen holding steady year on year in November, Truflation predicts",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmF1S3JDcmF6a3pqTmVJYVhraF9vU3puMURtTWRIR0RuWWxVcEI0OXhuY19Jbk9rajZBNDdVbzViWTh4YUtFc2RQR091ZEdIOHNjVFNicDRoajlzTkh2cVZmb1hDVkNvQ1h2dmxON3FIY28tc1N2VUwxMTZJSDh5UWg2TjZqQWViMXJEVVZrOU5nR2lKUi1yeVNhTHNUQ1JUdEN2SWk1YktPYUYtay1BcGdHZURwTTlhMS14N19JUE9pbmR2YnpwZ1hOUXVDUk5h?oc=5"
+   "o": "The Motley Fool",
+   "t": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa1luaGM2RXRZaHptS1pPbmluTVlRb2xBd2JRNVBtSElPR3Nia29Jc1JSNEZsQURyN3NKeEdsMXBDWk1uZEs2RDNDTFJHMlVqWWJtQWRnY2lyM0E3OFlhX2hjVWE5djZyUkRWdE1qOUdXdERPejBtb0Nlb0c2Q2t0RHVWNUhZQ0tNd3hzXzcyM3hBUlBrUjhCTVFLM0trLWZIWWprVWV4cXhUTVdpLUMtVGlQVlZrU243b3I1OFB1MGV5b1dxSzJkUGNYTE5JQ2xOcGl5SU9PVzRxLTA1a3JKSFNZVzA0MzlTbTFheDJyVQ?oc=5"
   },
   {
-   "o": "Limapagi",
-   "t": "November PCE Report Tests US Inflation and Fed Rate Outlook",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BVHRJX2w3OVlKNnFXSV9vUkxPVlNtRjY0YWVTXzY5SThnZmtwR2xvbHYtOUtpY1VQV3RHQVRyN0RrUGlQTFhXU1B0V2E0eUpKSEJFem1nQjdRM0FaRDk5VDlscFY3ZXBnNUpkQWZB?oc=5"
-  },
-  {
-   "o": "Investing.com India",
-   "t": "Inflation gauge closely watched by Fed rises 3.4% year over year in November",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZndTNnVpcVBBQkxXdmd6VmVBMzA2MnVyNVNxZ0xoNnBCcTZtNFN5QTFBV3IzTmhDNDFMT2xQTmxmQzdLeThJRWZ4eERxZUZlVDNhYXZubE41dUFYd1paV0hhOG1xVEFfbTctdUo5TG9LZUFjM0RfdzhoakwtcUJ5OG9NRFBiX3poU2M3Z21NWjFCMjlrRG1mUmpkRWVwdk1aTGlMZlBURTRpZFlLcWpFZjdDMGp3M3ZScndNNVBibXFDQTlCcXpQd2RVWVE?oc=5"
-  },
-  {
-   "o": "Fox Business",
-   "t": "Fed's favored inflation gauge remained elevated in November",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFNF93bUNleVRYYTJIeE1uS21nXzJXUUxBNXVjUldlNWtwa2VMSUd3TzJsUU4yb2VLbHB5Smw4ZHM2a3FlNUJ1a2VsT0dKMmV1MW5fX0FmMTd2dHBuQm9CUk1BalI4Ymt2M2N1dVFSZVQzVzBvV2NZQ2dB0gF_QVVfeXFMT2dHUlB1VmxGZm5rcUlCdzVvNjI4Q1NqS25WNVJXdk9UQzZSYURIQXhvY2hIaFNLVkdNVHFVajhrdHFDVFNsWkV1ZFRBNHR1VjRPZWF2VHcwSnNIMGVxRHFrcWFmM0VCR1FDTWJUc0V1YzcyN3VxMGpJazVkS1R4Zw?oc=5"
-  },
-  {
-   "o": "MarketWatch",
-   "t": "Cheaper gas eased inflation in November, but price pressures linger",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c77e865-bc03-4a98-b680-edbf8b985b14&mod=mw_rss_bulletins"
-  },
-  {
-   "o": "WSYR",
-   "t": "Fed’s preferred inflation metric held steady in November",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUFqNFpDTERNN0pmODN1TGFDcko4QVFuYUEzSUJlUEEtWUZ6czV6cmFGUGk3NnItX0hYTGpuaFRrRDdWN0x3a0dtaHREX1lpWDhnckJWSjNKenZabDNjd19IazBJUm44LTlpYUNSWEducDRIQzR2NU8xVGlrdll1MGVkdzVXVFl4dGd0SWtmQk9tQkZFYzQ3T2hxVdIBoAFBVV95cUxOdWJVOHRvb3hXdU00NW1DZDFEZE9XQkZhM1FpaXlfOXBBWTJqRTBQazQ5WXpQQ1FLbWxZYWpvU0xFbzhNbkh4WU5qb3FnSHAxYTVDZmgwNjBRdklWYzZRUFljOVhPaGlpOUFQM0x0SFhxUHNyTjh1YmJuLWRZdGIyZHhGQWNFQ3dFakNPdndaTjVHVllNZnZFY05FMlBQYW5G?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Inflation gauge closely watched by Fed rises 3.4% year over year in November",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjhVaExFQVFpeGpXM3lfR01CVk1XRjYzODlUdlRXc0ZnakkwSmRwaDlNX185dG1YWmdvallEUUpYbUxDX1FkLUZoYmh4c2ZEM3F6V1NERndqSjUtdW5qVUpueVZjWVg2V3NBYUlXZVY3SmN0Qm1aOG9Fd3d0cl84Sk9teU5xYXBYYUNRZEE1cDhTWE5GeWxwMUtVcEdtNE93SXRRZEN3emZoZXhvU1UyOV9scFVsUHVDYXhKTTRuWVBFYnVHaTFtVXRKUmNDQQ?oc=5"
+   "o": "Simply Wall St",
+   "t": "Intel (INTC) Following China AI Chip Commitments, Is The Valuation Story Changing?",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3poem1YT2pyTnVsR0MxU3JRazJpUDdkRDc5Tkt6eDdOTDFRcjl3akhlbVh4MllXcVFtSlFLaExWU1ZwRTB5U0JWXzRERHBLSU9POTlmbkFaQXFqTC1aMk44bERVaF9rRnExYURia2JQQTB6OGFqREwxWE9KWV9qV1VVV3IzZ1U2clNXSU1DY0d2cTZzSDRMQVJ5ZldQY0IxUGtwMWRtUG95bXBOOHZteUZVeGVhUmM3Z0pnZkc0eUE2SEpKZ25FMUF30gHPAUFVX3lxTE1iTlBGWURMMl9GVFRyazcxN1F0LWQ0RjVpSVVsWXQzeVVsS1ZpMjZSN0JFaW9NcXAyZXBiRUR4SFZqRUx1ajJnZkpDcS1KSjFaQUVvVkVRZFpTYlBXNUN5a3pIRmJlOHNvYmVlV1NDS1NyLUcwcWd3RXo3WktiQ2hILWdiU3RYb3Uyek9DUDkwN284VUdObkZJQ1RhdUc4S0pjRFp4Mzgxd1VQZEpEVHNiUVZTb1BseVMzelZhZ2h4ZUY3TVExQVU1ODA1ekcwcw?oc=5"
   },
   {
    "o": "Yahoo Finance",
-   "t": "Monthly US inflation slows as expected in November",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEFxNUJMTm56U0hnek9iNFFCN2ZLVmdCZWhwZnd3cVA4Mnc4ZXNZSHpfNk9DMEV3MExlanJ0cHRfQlF3dWdRREdPNk5MTjhyZ2dRbURpYjNCWXVBbGFSMDhCUW82UkZkaVk1cGlsNkVES0dOYldIYzNCNlRReDJHZEdlbmZMejlwaUtXQzI1bFNvRkZPeDlLWW9RNHdWTXA2ZWc?oc=5"
+   "t": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalJfSnBfQmFjMjh2YkpyMkkwQkRodTBCR01WT2RqbzhUcTNyMFdsRnF4SDZzTkVrWnB2ejQ1RGRJb3BTZVRYQ1JabnNsNkdlTThoNUdHUXZyYXBXMVViWF9GZUVDMWE3VDJaOEtDdjJzLVFpMW5GdkJCMzhtU2xlb3JsekNpZ0NCUDc0VHBnNnItQzVK?oc=5"
+  },
+  {
+   "o": "Nasdaq",
+   "t": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGVvVWJOa0I4dG5vU2s4WUxjQ09KYjVYM1YyeDAxbTBZZlo1UU5hb2xTbFFjeU12SXVQejZUSUJtc3lWNGNKVUxDeGVrUjBqbGU2d1g4NV96dzVKdnhmUjduUk1SN2thdVBmS1FHdnA5SmRYODVENjB3ZG1qcW9pdkxad2k4R1JGZ2JGVDlDOTBBRk95YzM1dDV0TVFUQWQzc3JXTkNKaFA1YUo5R1Z0THJNLUduRkpXZEM1Mw?oc=5"
+  },
+  {
+   "o": "The Globe and Mail",
+   "t": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNc3JpWUdlbEllY0hRekhicUoyOGR0SEc5aTl6eWhZMXZQMmFiX2lFUGtfZGpnLTRiV1RSV2FzYm90ZzRYZzNhM1Zwc3JDY1RpeW14ZzdLakNmX3ZzcjVnNXI3WDYtVTU4eEJxLTFjV2ZsbGRVUE9mcmM3T19PeDZHMDhFS3A3QzF0MkN4Y25pSy05dzQzVWZPVmFGT2lYS0ZCR0VBRkkzQmxST3FHczNxMElrSmFaaUowMlRsUkFwcjhKMWl2SzdVUm81VUdDb090WHdLc0hNTDhid25iX1hjSmxWZXVpZktnTkQ4NmNhOHQ4NXgyUUoyOVcwWTZnN1NsR2hLb1JGQ0hHei13RFhDdTFR?oc=5"
+  },
+  {
+   "o": "Law Commentary",
+   "t": "Senator Urges FBI to Seize Nvidia CEO’s Devices in Chip Smuggling Investigation",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamxveVhXdFk0SEZ2YUN0R3BMTmVTSzgxMHhwOGo1Sm83dE5kd2JCTUk4MTZkX290WHpCaEVRS2xISktyVVNSN3BMUUxLM1VBSF9KMkZWN0FoRWRld3RHQTFiSjB3MXBmUDFtSXRhTXRhTDZzWG9lNUNGSjk3SHRhTkFMcVdoRm5KbHlteU1pd0FMN2hoeXlBcC05YUs?oc=5"
+  },
+  {
+   "o": "The Motley Fool",
+   "t": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5"
+  },
+  {
+   "o": "The Globe and Mail",
+   "t": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUDJteEhmRENVYWF6ZGJ4S0RTUUlLLVhQYVZUMlhRZTVZSnF3dGlsMWxGc0hWcnBadmd6TDVvY2NHakhUYUJZUlZOUVVlWGVSNS1qOGZKMllCX3M1RzRiTllWZ011SWtBd0RvLXFLWHJQSWl1anJMZ3M3cDh5RjdZbmVVVWVBaXFrUTBGdC1KS2hRaEdHWkRwNXhoYnJJN3ZnZnlTdUR5ZVJFRi0tenluRUstZnJnMy1DS3JWR2U2SzdDb01DdGFTN1RlQkRyYlpZQkNHMzhPQUVEWEtZMVFSQjh0OEpoaVkycktJOGdUdVFjVHZTdklYb3IweW5lLWx0YWxCRV9yZXZFRTJoUU1R?oc=5"
   }
  ],
  "en_espanol": [],
