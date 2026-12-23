@@ -1,89 +1,55 @@
 {
- "ts": "2026-12-23T00:01:23+01:00",
+ "ts": "2026-12-23T02:49:49+01:00",
  "fichas": [
-  "anthropic",
-  "zcash",
-  "bitcoin"
+  "petroleo",
+  "proximo",
+  "oriente"
  ],
- "medios": 54,
+ "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
+ "titular": "El petróleo se estabiliza tras subir un 3% por ataques en Oriente Próximo",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137",
+ "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-subir-un-3-por-ataques-en-oriente-proximo-3973238",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-   "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137"
+   "t": "El petróleo se estabiliza tras subir un 3% por ataques en Oriente Próximo",
+   "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-subir-un-3-por-ataques-en-oriente-proximo-3973238"
   },
   {
-   "o": "Oninvest",
-   "t": "Anthropic Is Unable to Fully Control Its AI — A Study by the METR Institute",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTzBaY1RLUU00S0Nqek5ncFRTMUlaUWZBbV9lRlAwXzZMNEszOXJ5OElISHJmQUdidmZrSHZnX3lCUmtROUNFTVJvVklBd0F5MUZQZ0w5ZmJSRXNTVjFlRHlaX1dpSWpPbllZU0syMVpqN2lWNWMyMDZPOG9VdGs4TDVlcHZhY1B3?oc=5"
+   "o": "The Financial Express",
+   "t": "US stocks end lower as Nvidia sinks 4.6%; chip curbs and oil price rattle markets",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObDZnNlhnYTNPQl8tX2lNSUlfT1VrYmZMcFk0YUkyRGlBbGUxS3NrT0t4V2NhUFNObnhja2FQQzAtMXFKdFRhdnlZOS1TanI1Wmx4UjJqQXVQNG51SGJUQk5USGRqRVlUbXJvUmdodmFCS25FRmVyRGN3OXFuVk1oSVlFd2c0OW1TVlZPeW54SVhWbUVJYnFHeUxvMTlSYzVRV0tnN3RoTFpYUHNBRFA5QWt3bnZzTU1HMlA1OG05Q0hPOFNJeFkwSWlOOEt1YTRLX1FHWHZUaUwzSHE2OGpQdFZReXlzbjVYOVB1X19zVGQ0bktTUV9n0gH-AUFVX3lxTE1BR1Zyd2ltWW5KVk9relhkZS02WU5iWXVXaU5TYms4UlE4OEV1ZmJITFV0dkhIYlhod3NzbWJIYjh3cUJhSWszUlBiY20wcldCOUVPN05wVDUtLTRBTDdvU09KcklVeXpOU0d2MWxMNUdzNE10M2hXVTczcGFQdmJyQmNkdnFsUmVmVk9vUWs0Qk9mX3k5SmZDQVROeXQtdnVFSFlBbWxHRlk1TExxdF85Rm9BOVUwYS0yN0dGZllfV0hTQ2ZjbTZXODFjRU5MbzVncGRWRkVHVTRPTGFKd2huWjl5OFY2ejNmYnRQTlowLWxtbHROUnF5aGtONW5n?oc=5"
   },
   {
-   "o": "Bitcoin News",
-   "t": "Claude de Anthropic impulsa subida de bitcoin y Zcash por computación cuántica",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTDVScGgwbktxY3ZkNW9tNmlqZHo0eVIwamc3SHM5M2dwRnBVdWc0VlpBOExtNkt3WjJJd0VsajNPX1U2MDU0dmFETThITUsxRWRIb1NrTzRzUFpHQWZKMndBbHl1UUtBeFR1OTM0R1N3YnVHcWh2bVp4TW1TX2J4WXZ3X01ldEw0ZlBPZzNRenBRWVRVXzdvSlRKTFNfaU11d1hONDVYZVhtcVNvdlE3Qk1Rbmc1VTZrS0VDYlgwZw?oc=5"
+   "o": "Mining.com.au",
+   "t": "Oil jumps, Nvidia downgraded ahead of more US inflation data",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZjN0RkxLY2xUQ29uTDdqYlNUZVpBOFRYREd2TFVxV3k5VkNhLU1CYjFVbXdVM1VWbTQ4T3RyNkNMVElkSXNVaWZGQWp4WkcwczA0ek1EZUZBbXBUMVlGUF8zcEd2Y2xWVUNfWVdqcVliYW1nRzM0SnAwNDllSHV5b0VQUGp3bjdqdVE?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Zcash sube 15% tras investigación de Anthropic sobre cripto cuántica - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdVlwazB2dzF1TWUxQVpfQUZlNzJsVzBXQ3RHNjh4WlhwbnRBWlcyaDZhMm9HbWFEcF9VNFFETks4bTREdENXZGNBcDBOTHNUUWUxWVBuY1JJVmtqaGZESmlPa3pmX0Zpd1FtRFFNeWg1M1N2cDNEWmJoamViT1dnNk5IS0loOFltR0IybS1CZUE3ZFNnZVVoVDJmRlJHN3A4RWVPQXJvVmkyeG9obGdGU1ltUkVzQjVUaDNDY3BPSThDMTQ?oc=5"
+   "o": "Bloomberg",
+   "t": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/gold-holds-three-day-drop-as-higher-oil-fans-inflation-risks"
   },
   {
-   "o": "The American Bazaar",
-   "t": "Ashton Kutcher’s $7.5 billion Anthropic bet: From Hollywood to AI",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU44N0RqZnVXN01nRWw3c2lCU1V2dHpac2JXc0dOTVd3M3B2czl1S1lmSnhrYzdZVWptM3llUXNOU0YtMnROajduWXBFbnRaUGhPdGZ5aklrU25SWWp6MUw0Y3pUei1jeFR3aDJ2RkdGalZRWmtFZHJybmJROVNIVEs5RkJQLUo0Tzd1WmlOY2pWaUVJSWNrOGwzcXdkWno0?oc=5"
+   "o": "Bloomberg.com",
+   "t": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Zcash rallies 15% as Anthropic research puts quantum-resistant crypto in focus",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdHpWUVhZRW42MFZnQXVZdW8xS2lKNFZWeExxUFRFTXhyRk1TdnVUaXV3ZW5XaFRYNEQyNWNISWFKSG9mMGQ0cnV4cUtuNHRIQlZuQnZaOEJJdWQwdE5FQmJhTUE5aVBkX2cwLVRTTVlHVktkZ0dsNjJFdF9ScmVieEtrMUhBLW5MR0dwNmY2RC1mb1FCRm5yaE91eElQMjdVeFB0aEtDSm9jLUJGcHJrdkV6SUZnbXByYlpHNjNTY2lTUHprRnBEQjRSR2hPWkRu?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTzJGY3FuV3RacjhDeC0xNVJuU3NQM1pSUURrZjF4TWhjTzNMVkRTRVdJYUhYTU5Rb3RDc2NVdmdpcWk5ZFJBUnUzLWl3ZFhDLXFzNG9rQjhnTHJpVXg1TUZ6dnV5eldLbnMxMWpxeW5IYnlVbE5VaXVwNEVQYVhBWHU1Zi1sYnZoWWRobFJUckhRYzBRdnZwS21TaktjNmw3cXlNTWx6SzZ6RG00QXRYMENuZkZYNDU0bzZEaUROM2IzaWFiU1lHTUMyTVNxU0luYnJXdnZGa2J2cTZzZ2hpOEI1QXJfeTduYnQ5WHFYdGlUR3Azdk5r?oc=5"
-  },
-  {
-   "o": "https://fomoera.com/",
-   "t": "Anthropic limitó durante 14 días el uso de Model 8 para mejorar a sus sucesores",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04Rm9STFFkN0hCMzZ2Z1U3UktCckkzREdWZWwwQXBJUWd6dmJ6X3ZHTEs5alBBblNaMHgwSUJ1NEZqWXE5VjdoUVl0cnV2dFZBRENrQzAwd0J2SjhqS28zaWVJTQ?oc=5"
-  },
-  {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones cripto suben al dispararse Bitcoin por investigación cuántica de Anthropic - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZ2Zwd3ZFTnBVTm5IZ2ljWTJLU015TlU0NmZ1dU9iQVFjQ0RuQWhWS3dsNXlSUE0yckg2WkwwVWY2Uk5WSDZwb2N6SWdrNzBUMnZQd3dOV18zaW9MR2kwaUpQQmphencxbDY5RE01YmphdVRlbXFMUUE1bGdqMEZXRS1BM3V3MGw1aGNJeTNaWHhlNnB0cmJpYmVHUzN4YW9RaFQyN3Vfc2hwVFd3WGdRaHgzNnAxb052V1pNcTZpaDMxSWpsWGFRZ0VNMk00WjNYQ1drU0Vn?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTk1MVXhOVGdLODlsbVNYb21GQUNPYVBUeGJXd1c3Z3dyUEtDdURfSmxBQnpkUkZvX1JDOU1tWlhsRW5wWHoxeU9pUGwtVl90bWJmUVJVVi1BWHo0a052dFR3S0FJVVpmSG5Cd1ZBTFBBbEhoYjlMU0RraXNWMzBzRTUtdVJfc0lXaTk2cV9XX2VLLW5RUHZjMUtMSy1QZ24ySlpFMlQyc3ZyVXUyanJpWFRkSC0zcDdzZWkzbGgxREM?oc=5"
-  },
-  {
-   "o": "Bitcoin News",
-   "t": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "Las acciones cripto suben mientras Bitcoin repunta por investigación cuántica de Anthropic",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-cripto-suben-mientras-bitcoin-repunta-por-investigacion-cuantica-de-anthropic-3973132"
+   "o": "BigGo Finance",
+   "t": "Futures Edge Up as Fed's Inflation Gauge Looms; Nvidia Slips on Downgrade, Oil Jumps on Mideast Attacks",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZdFhFLVk5RjNYV1diUnlKU1AzQ0NsdEhWSFVmLWRlRVF0Y3A5clR0dWloZlZtNUZiLTFMS21FSzZLZldhZV8xaXRxMUdwdG5pMktmeWdxRWRSazBGVmZDVU5oTFdueGY3ZmlnYzBGenpyZEwtTGc?oc=5"
   }
  ],
  "en_espanol": [
-  "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-  "Claude de Anthropic impulsa subida de bitcoin y Zcash por computación cuántica",
-  "Zcash sube 15% tras investigación de Anthropic sobre cripto cuántica - Investing.com México",
-  "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-  "Anthropic limitó durante 14 días el uso de Model 8 para mejorar a sus sucesores"
+  "El petróleo se estabiliza tras subir un 3% por ataques en Oriente Próximo"
  ],
  "investing": [
   {
-   "t": "Zcash sube un 15% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-   "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137"
+   "t": "El petróleo se estabiliza tras subir un 3% por ataques en Oriente Próximo",
+   "link": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-subir-un-3-por-ataques-en-oriente-proximo-3973238"
   }
  ]
 }
