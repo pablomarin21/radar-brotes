@@ -1,88 +1,87 @@
 {
- "ts": "2026-12-23T13:36:10+01:00",
+ "ts": "2026-12-23T14:41:29+01:00",
  "fichas": [
-  "anthropic",
-  "chevron",
-  "exxonmobil"
+  "inflacion",
+  "fed"
  ],
- "medios": 50,
+ "medios": 18,
  "normal": 0,
  "red": "investing",
- "titular": "Anthropic sube en preapertura; Chevron y ExxonMobil bajan",
+ "titular": "El indicador de inflación favorito de la Fed sube un 3,4% interanual en noviembre",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnZKeVhWdGwwOXpTRmtxalRsRDdiTGhuUEJmaHVaVXdoQzVxVE95Wk5jTGZ4NlVvM3dtdDh5ajdNc3ZhRXI2S2E4bWx0bDdnSnpLeTA4QXVhRDdSOGpfX2twWm8tQ29JOTRUUkYyY3B5Ulc1ZEhRZkU4X3dMUk1kY2ViNnFlRmZtY1ZQSkxEQTFJN3dVUEt2UjROQTFwbVNSZHlVS0txNGtKMzlBdU9wWFB3?oc=5",
+ "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ002M2dTVWVaam5CRmVTWG5iUlhZd29CZEZyQjQxMzQtUmlobVJXd2NQYkd5TmRJMGc4VUpuTWxCY0JlODkxMkN1d1JUUDM2bldIZlhLT29RZ043N3hudHFsaUpsY1FRU2NPMFdBa2VIZnd5YmxLUkFMQ1VoZDF5dF9RWk1zbUhrVUNNS1p2OGhQZjVNeFFWam5qdnlIN0ZJVzNVLVdTMENKSV9OcGlwZHpGWmNVTW1odVFBVmcyckdEaG1WVE8zcVI1enNLVDNXNkFv?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Anthropic sube en preapertura; Chevron y ExxonMobil bajan",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnZKeVhWdGwwOXpTRmtxalRsRDdiTGhuUEJmaHVaVXdoQzVxVE95Wk5jTGZ4NlVvM3dtdDh5ajdNc3ZhRXI2S2E4bWx0bDdnSnpLeTA4QXVhRDdSOGpfX2twWm8tQ29JOTRUUkYyY3B5Ulc1ZEhRZkU4X3dMUk1kY2ViNnFlRmZtY1ZQSkxEQTFJN3dVUEt2UjROQTFwbVNSZHlVS0txNGtKMzlBdU9wWFB3?oc=5"
+   "t": "El indicador de inflación favorito de la Fed sube un 3,4% interanual en noviembre",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ002M2dTVWVaam5CRmVTWG5iUlhZd29CZEZyQjQxMzQtUmlobVJXd2NQYkd5TmRJMGc4VUpuTWxCY0JlODkxMkN1d1JUUDM2bldIZlhLT29RZ043N3hudHFsaUpsY1FRU2NPMFdBa2VIZnd5YmxLUkFMQ1VoZDF5dF9RWk1zbUhrVUNNS1p2OGhQZjVNeFFWam5qdnlIN0ZJVzNVLVdTMENKSV9OcGlwZHpGWmNVTW1odVFBVmcyckdEaG1WVE8zcVI1enNLVDNXNkFv?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Anthropic sube en preapertura; Chevron y ExxonMobil bajan - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHBLeE1jVXJGRkVTWW12MjlRMlZyUU5iUnlLMlRLXzR0Q2dtejdOZnRtVWVvMjZEbDkzRmdnSG1EWWtjV3YyVHlUVkhDT0ZTQ0g3X2lTLUdlcVBXV1VYdG9iNVZKS0NSUkpCNVRNeHlEOU9iRXVueXZxeTBtazJ5b1pMbV94RVpJbVQ2YkdseHVNX3dXVDFnLUp0VU5tVWlveVQzWnFHMUtvY2o0aE5MQURn?oc=5"
+   "o": "Limapagi",
+   "t": "November PCE Report Tests US Inflation and Fed Rate Outlook",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BVHRJX2w3OVlKNnFXSV9vUkxPVlNtRjY0YWVTXzY5SThnZmtwR2xvbHYtOUtpY1VQV3RHQVRyN0RrUGlQTFhXU1B0V2E0eUpKSEJFem1nQjdRM0FaRDk5VDlscFY3ZXBnNUpkQWZB?oc=5"
   },
   {
-   "o": "Investing.com South Africa",
-   "t": "Citi sees Anthropic revenue topping $1 trillion by 2031, backs $185 target",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ1ZhdWFlZmRkdkJZTUw1cEYtQkpZQ1ExRjI1Z3Nwb0tGeTRvX1B5c3JjdWU1eTVHSUN2aE55VEpqWWpkR2ZCUlNCR1BXWG82alpkcks5X3NhYS1qaHIwNEJ3ek1Bdl9GWWtGU25IdDR1UEl6Zkk4M1pwQm93N0JPUk5yMlhuaGpZdWR3aEphQTR3TENVbFh0aFVuZmZPaTBsazF2YkJBd3V3OHJiUllfWmpBMjNHblJqM1lEbndpZmNZUXhRbmc?oc=5"
+   "o": "CNBC",
+   "t": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
   },
   {
-   "o": "Crypto Briefing",
-   "t": "OpenAI, Anthropic and Meta race to own voice AI with new speech tools",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPMlZOWkVBOEk0ZVNoTG9hNjBSNTVCejFxbTVIODhuYWhiaTZ1bGttTHEtZEs4VVRqZkxHNC1jdjVPQmJjMmxaNnJmMkNlWXRmaHNMQmQ2Q1lFQjF5azR4Ukh5b2ppNVZqZUFrZGtwSno?oc=5"
+   "o": "CNBC",
+   "t": "Fed's preferred inflation gauge was 3.8% in November, higher than expected",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcnJZY29OZ3RxWlVxR0xuc0hLRDNTSHdoalQ1MDBncVpMX01xcHJ2ZzNkZXdXcmJRTDMzanN3b1R3ZXhDY1hYRVlyMXh1NzdtUE13NVNuYldVLU14OWZEZ3RsVEVwc0JiSC1j0gFwQVVfeXFMUEk2bXd4ZC1ibFplZjlXWWZBUmVrbllCR1NFSHhOVlRRMXZjYUg2bWpQbEVxbUVVZGNCNXZVZjN1blZDVmI5a256U0Zaa3RpQmtDTGlnNXpjTjBGX1ZXSm1JbEpOU3Vsc2hxd3RSdVp4YQ?oc=5"
   },
   {
-   "o": "IFLScience",
-   "t": "Anthropic Updates Claude’s Constitution, Explicitly Asking AI To Not Kill The Human Species",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmgwZE9od29mRWtvaEplcXZ1aVdiaDVWS245azB4OE56VFRETkplYlpGWFVrZjRpbWdVRlNJUkQ1Q25zLWF0ZGlJUTdMQ3BXN3E3Mjh2aG9NNlhHOGphZXdoVXBWR25BN3JTM2lVcFkydjQtVFlWLXZYRmxndXpxM1gtV1lBWThWc3VLSGZJY05DZXpYXzIyN2VaMHR1ZkVBUVRnLTVoalE3ZWZ3M25tTWR1cUlfdHlFTW82eE0yRQ?oc=5"
+   "o": "qz.com",
+   "t": "Dow futures add 187 points as investors await Fed's inflation gauge",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqNmk0MTE5dnNxcm5rRGI1bGVGY1k2NnVVRUZ3YXd3Q09hYU1YZEpfMHV5WWZyUGxQRDEtSjh1TWZxbHVuRTc2REQxVW02aEdFUDlNMWpHckpHOEk4X1FBd1BWQk9NVXhqc01jYmxzdw?oc=5"
   },
   {
-   "o": "YourStory.com",
-   "t": "Anthropic sees AI building better versions of itself by 2027",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pdzZlYVBzeEstbUwzX0ZQRGNnZEttaVViaXg3SzFYdGo1cmxmd05BXzR6RWZQNktTMHp0MHRfVGJGUnpQZFNOTDVxeXRuOEcxNjBMUkFSMExDMlhBbXJyeUNXV0YtTUNxZmxuVTNQNGk?oc=5"
+   "o": "Bloomberg",
+   "t": "US Stock Futures Steady as Traders Await Key PCE Inflation Print",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print"
   },
   {
-   "o": "Investing.com Australia",
-   "t": "Citi sees Anthropic revenue topping $1 trillion by 2031, backs $185 target",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQkxLOXhYdV9QZ3hXUDl4dXJ6SG93MmN5N1JCNkxCS2w2OXdXRVpmSm8xdk5mc2R1NDk3Tk9YVTlNa3gzbmdyMDR4TzRLcE1UYVJoc3E1WnEzdXVySkFBS0Myc3N4U2pLaWVrNkNzY2RHdFVTb19NWUp5YVVtNmUwaXlEcUl6OFMtZ1dUdHBza3BlU0p4aTRKckx3VWxseXNnbkJPLUtiNnB0UEh0dnBESjA4WTVlZHFISUdkT05Pb3lBM1Bndnc?oc=5"
+   "o": "XTB.com",
+   "t": "Apertura de mercado: Las acciones suben antes del dato de inflación de EE. UU.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV0xOdl9wNmZ2S2NBc1lDZ0w4SEdVcjNpLV91V0NINGwyZ2xOTzk0U1lEaXBqZFRSMHVaUE1qMndxWlNNS01MZFQ0T2lBc0xWU1p6bk1xcEM4RE5FQ2lmd1U1UmJ1SldkX2ZvNVZITFFTTlRRZTFlWTgxMW9IMUtFMkcxRGRaTlU1SUx5akJxUXpFYkZrWG9FWUNCaVo5SXVLallfSGtlaDZKMlZveVRYMEZJWHd0TW1sQ1JXbWxYRzNYWFZTb1RUeUo1X3gySVhZOGthRA?oc=5"
   },
   {
-   "o": "Mashable India",
-   "t": "Elon Musk Says '2027 Will Be Super Weird' As AI Agents Take Over Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFd6ZmR5cjFuenlqRW1JcjhieHVTN3g5TXlVRXlvaHpPSDBObm12dGJLajR2cDd4a0ZIRlp4blN1bUZjbEQzNDVOTXQwOVo5cGRWY1J6YlZDb1lQSENxZTJrTlAzQi1NX3B2bjdhdk0zdktUWGhzM2RianZMa0VuWWpLbGh5OHlmU203eDlodTd1WHBBYzhkaWNlaWpiYTg4WW90cmFDS3VMTGY0?oc=5"
+   "o": "XTB.com",
+   "t": "Apertura de mercado: Las acciones suben antes del dato de inflación de EE. UU.",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbDREZ0JWUDkzWXlBZXB0UGRoRzZVenF1em9rYnhfbWlvRjlEVE9uNXBralY3T3JEQko2N0ljdm1tcUlTYktDbFFxeW5NWnJUY3ZZOU00b3JaX3k2MWVNX24tZXRBdVZEc1RMV2JkVDlhc09Jd2JNZVpLZFl2cE9zb0k5VGdhelpNVHphMERiODVlZXVTWjNybGlnMi1yOU84Q19nby1Sc1p5NEZtamRDb2JHck9lTzl6ZzJvS0F6cGk4ZWw3ZkdvZGdLMVpIaUFfSjd5SXdR?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Citi sees Anthropic revenue topping $1 trillion by 2031, backs $185 target",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObE9UVWttSU5zR290enBPY1pKZlNsSE9zelRaZElsNUQxY2NzMVZvNXp0U3dfV25PNGZQblk1bXZIb2ZFalBTdW9pT2lGSnNDLXU0OFNTbWFYQzBVd0w3R19vdWt2dVNReXdzeXI2UktIRS1naFpSOXo5SzhyNEZjaDJvRmEwSVNvYTYxZU5GRWhOdnA1NVRnTE5jTjlYMGc0cklUU0JyWGF1c3ZINGtFM09tb0p6UmdUYkV6MGtReWNiR193RDVn?oc=5"
+   "o": "SRN News",
+   "t": "US stock futures steady before inflation data; AI trade watched",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcmNNdVNDU1pXcDFwZWJLWEpBOXQ2cXVJaTBUR3BKZUU0LVhMX1BHLVN6RE8yVXY3R0N5dnJmQ2V1TFFVU3JQeUZySkpUeWZMRE1hWmozNWxJNEtESDU2UDhzTVJmU0RzVmxwYlFRbDRCNG1aajY4Si0xYXN1emdnYWZHN2RTZE5LZ25pWExJaw?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Citi prevé ingresos de Anthropic en $1 billón para 2031 - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdEZZVzlaX1dORHZudUhUbHIxUVVseUtlUHZ4NkQwN3RnX1AzZ1BYVWVBbUZFdzhxQUpwdVVoSExXUC14bnQxdGxmb0oxbDktZ2N6d3RLVW03N3p2MTgwT20tcGZaYWRGSzJBUl9ndWExQUVpclVsbFVoV3BPSXBPckR0YkR1U1pFT256XzlPNmM5NDJBMk5PNHo3SUl0eVkzZlhkT2c3djAtQlhoR2JV?oc=5"
+   "o": "Kitco",
+   "t": "US stock futures steady before inflation data; AI trade watched",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHc3cnZKWXJPXy1CQVVxRl9LQ2JiMk14ZkxCWk5IMmxvT3VBSThjbVFtc1ZlVFVFbU1KWFBzUDJyN0c1ZGlNSm9rUmZ3cVdrcHdoMkJfSldpcm1FdEFuUU9nZEt2ajlnb0J5Qi11eVdodFRQdDRocHhoSWU1TmJOWjIxdV8xa3l0MnBKOWFGLXRWX0h2dGtBeUF1UkdTWFhmanBJU2ZLeWNGUQ?oc=5"
   },
   {
-   "o": "Daily Mail",
-   "t": "The robots really run Anthropic, bombshell report reveals",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY2pkdVlvWmtSUFAycDJGQTB4cnZiZWRBVU5QUG53NU90M2JkQjU2TlYxS2V3S0FZd3ptdEtaYzNrMng2TjFqZ1dWT3Ezc2U2aDBPaTFfSEY4dkdhTzI0eDJhdHBhM28zRWltWGNuT3pGZjI2WlpzUXMxTVgweHRvYWtYQkR4VGZRTzE5V2tBdF9ObUdv?oc=5"
+   "o": "TradingKey",
+   "t": "Los futuros de las acciones de EE. UU. suben ligeramente antes de los datos de inflación del PCE a medida que disminuye la presión vendedora sobre las acciones de chips",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDBmTW5DNkZrQTRmaFpRRk41LVM4UUppOU5qZk93bGphVXdvczNhQ3V0V1pDa3kwcjR1MTY2MXc2X1pRUXZsNFhKT1VvZlFsLU02Wi1PNGwzZ0FhUy0yWWNRU1NsZVN6aVk2Q2E2Z2hPNUl1eEN3TW5mQk40amctUnhQOE9wWEpYSWdIeHB1WDEteE5laWd0cThyckZwZi1ORS0wLWRwN3hxNThhYUxCb0NWZkdWWEdvM0ZCVFJVTQ?oc=5"
   },
   {
-   "o": "Ambito",
-   "t": "Alertan por un informe advirtió que Anthropic no puede supervisar por completo a sus propios agentes de IA",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ3F1Tno2TFdWUmVfVXNyU194QVYteng3V2xWQkU2Wkc2VHFrUTZnRVNJcFpyVV8zMExfMzFmQlR4dHRtMzNhNVo3MjdHUmpVbjc5X1daUkZDOTJaRzhoUkwycHJQNktrT05UU3RFYl90MmhlM0JJWVgzSTdtZEQ0ZzZUaVlyUHg4M0FmVEFyQkw4ZnBMS1hTRjI2N3ZiU3NzWE8wN3VJUl80SExWLXdObnpWQzlLT3R4NkZKSlVNdWIxSnVpS3BTaXc2SVZEVGk5WHfSAdcBQVVfeXFMTmU0dlZ5dUdTTDBoajlvWG0wRThua19tRmVmSk95aUl3V0VFcTNab3k4NHJTY0Nrc09xQmk1OTM0eGg2VnJDZ0w4aFBGMVpfZDdNM2hhYjVlc1JvekgwdFhQY040OGkySkRWVUJSVGR2TXJoazl4ckVtUTNkNGRkcjhrQWI0Vnd5Ymd5bFhlYVpJRVJvRlZnenA5RUgzdEJHNnR5Ql9IbGtaeThNaDZqSWRYSmtmMG42VEtfNjNjV3BMV2Z5XzJkRUE4NnVkWThmZ0dyb01MNHc?oc=5"
+   "o": "marketscreener.com",
+   "t": "Stock Futures Rise Ahead of Key Inflation Data",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHFWRkVSVUk4RmV4TVNFVTRUQ1dCS1FYV2dYUUxWakZnY2czQndQREVhdTVzaDBfdURyaGdIVi01aVRnRERwQ2FNRFlTNmtTeWE5SEdTa1k3VEQzRDUySzYtZFRCTEgxcmdFcFpkRXRnajE3VEZMNEVUZF9kOFpnOW42NHpRZnJ4M2hzLW9yU3dBalJxUHUzNlBpRktwd25N?oc=5"
   }
  ],
  "en_espanol": [
-  "Anthropic sube en preapertura; Chevron y ExxonMobil bajan",
-  "Anthropic sube en preapertura; Chevron y ExxonMobil bajan - Investing.com México",
-  "Citi prevé ingresos de Anthropic en $1 billón para 2031 - Investing.com México",
-  "Alertan por un informe advirtió que Anthropic no puede supervisar por completo a sus propios agentes de IA"
+  "El indicador de inflación favorito de la Fed sube un 3,4% interanual en noviembre",
+  "Apertura de mercado: Las acciones suben antes del dato de inflación de EE. UU.",
+  "Apertura de mercado: Las acciones suben antes del dato de inflación de EE. UU.",
+  "Los futuros de las acciones de EE. UU. suben ligeramente antes de los datos de inflación del PCE a medida que disminuye la presión vendedora sobre las acciones de chips"
  ],
  "investing": [
   {
-   "t": "Anthropic sube en preapertura; Chevron y ExxonMobil bajan",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMnZKeVhWdGwwOXpTRmtxalRsRDdiTGhuUEJmaHVaVXdoQzVxVE95Wk5jTGZ4NlVvM3dtdDh5ajdNc3ZhRXI2S2E4bWx0bDdnSnpLeTA4QXVhRDdSOGpfX2twWm8tQ29JOTRUUkYyY3B5Ulc1ZEhRZkU4X3dMUk1kY2ViNnFlRmZtY1ZQSkxEQTFJN3dVUEt2UjROQTFwbVNSZHlVS0txNGtKMzlBdU9wWFB3?oc=5"
+   "t": "El indicador de inflación favorito de la Fed sube un 3,4% interanual en noviembre",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ002M2dTVWVaam5CRmVTWG5iUlhZd29CZEZyQjQxMzQtUmlobVJXd2NQYkd5TmRJMGc4VUpuTWxCY0JlODkxMkN1d1JUUDM2bldIZlhLT29RZ043N3hudHFsaUpsY1FRU2NPMFdBa2VIZnd5YmxLUkFMQ1VoZDF5dF9RWk1zbUhrVUNNS1p2OGhQZjVNeFFWam5qdnlIN0ZJVzNVLVdTMENKSV9OcGlwZHpGWmNVTW1odVFBVmcyckdEaG1WVE8zcVI1enNLVDNXNkFv?oc=5"
   }
  ]
 }
