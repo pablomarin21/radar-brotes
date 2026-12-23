@@ -1,30 +1,20 @@
 {
- "ts": "2026-12-23T14:41:29+01:00",
+ "ts": "2026-12-23T15:08:29+01:00",
  "fichas": [
+  "november",
   "inflacion",
   "fed"
  ],
- "medios": 18,
- "normal": 0,
- "red": "investing",
- "titular": "El indicador de inflación favorito de la Fed sube un 3,4% interanual en noviembre",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ002M2dTVWVaam5CRmVTWG5iUlhZd29CZEZyQjQxMzQtUmlobVJXd2NQYkd5TmRJMGc4VUpuTWxCY0JlODkxMkN1d1JUUDM2bldIZlhLT29RZ043N3hudHFsaUpsY1FRU2NPMFdBa2VIZnd5YmxLUkFMQ1VoZDF5dF9RWk1zbUhrVUNNS1p2OGhQZjVNeFFWam5qdnlIN0ZJVzNVLVdTMENKSV9OcGlwZHpGWmNVTW1odVFBVmcyckdEaG1WVE8zcVI1enNLVDNXNkFv?oc=5",
+ "medios": 12,
+ "normal": 0.7,
+ "titular": "Inflation gauge closely watched by Fed rises 3.4% year over year in November",
+ "medio": "Investing.com",
+ "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjhVaExFQVFpeGpXM3lfR01CVk1XRjYzODlUdlRXc0ZnakkwSmRwaDlNX185dG1YWmdvallEUUpYbUxDX1FkLUZoYmh4c2ZEM3F6V1NERndqSjUtdW5qVUpueVZjWVg2V3NBYUlXZVY3SmN0Qm1aOG9Fd3d0cl84Sk9teU5xYXBYYUNRZEE1cDhTWE5GeWxwMUtVcEdtNE93SXRRZEN3emZoZXhvU1UyOV9scFVsUHVDYXhKTTRuWVBFYnVHaTFtVXRKUmNDQQ?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "El indicador de inflación favorito de la Fed sube un 3,4% interanual en noviembre",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ002M2dTVWVaam5CRmVTWG5iUlhZd29CZEZyQjQxMzQtUmlobVJXd2NQYkd5TmRJMGc4VUpuTWxCY0JlODkxMkN1d1JUUDM2bldIZlhLT29RZ043N3hudHFsaUpsY1FRU2NPMFdBa2VIZnd5YmxLUkFMQ1VoZDF5dF9RWk1zbUhrVUNNS1p2OGhQZjVNeFFWam5qdnlIN0ZJVzNVLVdTMENKSV9OcGlwZHpGWmNVTW1odVFBVmcyckdEaG1WVE8zcVI1enNLVDNXNkFv?oc=5"
-  },
-  {
-   "o": "Limapagi",
-   "t": "November PCE Report Tests US Inflation and Fed Rate Outlook",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BVHRJX2w3OVlKNnFXSV9vUkxPVlNtRjY0YWVTXzY5SThnZmtwR2xvbHYtOUtpY1VQV3RHQVRyN0RrUGlQTFhXU1B0V2E0eUpKSEJFem1nQjdRM0FaRDk5VDlscFY3ZXBnNUpkQWZB?oc=5"
-  },
-  {
-   "o": "CNBC",
-   "t": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
-   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+   "o": "Kalkine",
+   "t": "How Might the Release of November PCE Figures Shape January Fed Rate Expectations for iShares 20+ Year Treasury Bond ETF (NASDAQ:TLT)?",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMXhQbkdIOHdQQTlGVHZIdFBZSjV2bGdTWkNlclJCeTFKdS1ybkFGTkQ0ZHpHTUcwVHRhSEIycGNLcWdzMXkyejdxZlNCSHZWV3ZvaDAyUEtDM19hOUo1aUpjai1aaE1OWTlzcXl2cm9JZE5uM3BBMXdLUlRObGVFMmJPQmM4M1g4QUMzSmlWbk9OSXAzSDJMcElHYm0ySWhSdU10VEVGVmFNUncxWW80QzMzdjVKLUthYjJscndObHd1MTZCWFJpLW1RYzFhRHNwd2F6dWd4RTZ5YWoyU1MyTWdiWW1lWEc2bGh6Z1RweWhlMTlkZXNocDFJLW43Mk5L?oc=5"
   },
   {
    "o": "CNBC",
@@ -32,56 +22,56 @@
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvcnJZY29OZ3RxWlVxR0xuc0hLRDNTSHdoalQ1MDBncVpMX01xcHJ2ZzNkZXdXcmJRTDMzanN3b1R3ZXhDY1hYRVlyMXh1NzdtUE13NVNuYldVLU14OWZEZ3RsVEVwc0JiSC1j0gFwQVVfeXFMUEk2bXd4ZC1ibFplZjlXWWZBUmVrbllCR1NFSHhOVlRRMXZjYUg2bWpQbEVxbUVVZGNCNXZVZjN1blZDVmI5a256U0Zaa3RpQmtDTGlnNXpjTjBGX1ZXSm1JbEpOU3Vsc2hxd3RSdVp4YQ?oc=5"
   },
   {
-   "o": "qz.com",
-   "t": "Dow futures add 187 points as investors await Fed's inflation gauge",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqNmk0MTE5dnNxcm5rRGI1bGVGY1k2NnVVRUZ3YXd3Q09hYU1YZEpfMHV5WWZyUGxQRDEtSjh1TWZxbHVuRTc2REQxVW02aEdFUDlNMWpHckpHOEk4X1FBd1BWQk9NVXhqc01jYmxzdw?oc=5"
+   "o": "cwibc.co.id",
+   "t": "November PCE Report Tests Fed Rate Outlook",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52enVobnhsSEhHQXRiaXhJeWtma3NJTnRyUGItZEFxZ2RCamxVU3hmNWZvZ3N1QzY0OFVNaU1QMzBHUVdIVDl3T3JDTzlybVdiNXZLcG1yUV9pcDd0Ync2RjA1UVpjWk5r?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "US Stock Futures Steady as Traders Await Key PCE Inflation Print",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print"
+   "o": "CNBC",
+   "t": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
+   "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
   },
   {
-   "o": "XTB.com",
-   "t": "Apertura de mercado: Las acciones suben antes del dato de inflación de EE. UU.",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV0xOdl9wNmZ2S2NBc1lDZ0w4SEdVcjNpLV91V0NINGwyZ2xOTzk0U1lEaXBqZFRSMHVaUE1qMndxWlNNS01MZFQ0T2lBc0xWU1p6bk1xcEM4RE5FQ2lmd1U1UmJ1SldkX2ZvNVZITFFTTlRRZTFlWTgxMW9IMUtFMkcxRGRaTlU1SUx5akJxUXpFYkZrWG9FWUNCaVo5SXVLallfSGtlaDZKMlZveVRYMEZJWHd0TW1sQ1JXbWxYRzNYWFZTb1RUeUo1X3gySVhZOGthRA?oc=5"
+   "o": "StreetInsider",
+   "t": "U.S. core PCE seen holding steady year on year in November, Truflation predicts",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmF1S3JDcmF6a3pqTmVJYVhraF9vU3puMURtTWRIR0RuWWxVcEI0OXhuY19Jbk9rajZBNDdVbzViWTh4YUtFc2RQR091ZEdIOHNjVFNicDRoajlzTkh2cVZmb1hDVkNvQ1h2dmxON3FIY28tc1N2VUwxMTZJSDh5UWg2TjZqQWViMXJEVVZrOU5nR2lKUi1yeVNhTHNUQ1JUdEN2SWk1YktPYUYtay1BcGdHZURwTTlhMS14N19JUE9pbmR2YnpwZ1hOUXVDUk5h?oc=5"
   },
   {
-   "o": "XTB.com",
-   "t": "Apertura de mercado: Las acciones suben antes del dato de inflación de EE. UU.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbDREZ0JWUDkzWXlBZXB0UGRoRzZVenF1em9rYnhfbWlvRjlEVE9uNXBralY3T3JEQko2N0ljdm1tcUlTYktDbFFxeW5NWnJUY3ZZOU00b3JaX3k2MWVNX24tZXRBdVZEc1RMV2JkVDlhc09Jd2JNZVpLZFl2cE9zb0k5VGdhelpNVHphMERiODVlZXVTWjNybGlnMi1yOU84Q19nby1Sc1p5NEZtamRDb2JHck9lTzl6ZzJvS0F6cGk4ZWw3ZkdvZGdLMVpIaUFfSjd5SXdR?oc=5"
+   "o": "Limapagi",
+   "t": "November PCE Report Tests US Inflation and Fed Rate Outlook",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BVHRJX2w3OVlKNnFXSV9vUkxPVlNtRjY0YWVTXzY5SThnZmtwR2xvbHYtOUtpY1VQV3RHQVRyN0RrUGlQTFhXU1B0V2E0eUpKSEJFem1nQjdRM0FaRDk5VDlscFY3ZXBnNUpkQWZB?oc=5"
   },
   {
-   "o": "SRN News",
-   "t": "US stock futures steady before inflation data; AI trade watched",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcmNNdVNDU1pXcDFwZWJLWEpBOXQ2cXVJaTBUR3BKZUU0LVhMX1BHLVN6RE8yVXY3R0N5dnJmQ2V1TFFVU3JQeUZySkpUeWZMRE1hWmozNWxJNEtESDU2UDhzTVJmU0RzVmxwYlFRbDRCNG1aajY4Si0xYXN1emdnYWZHN2RTZE5LZ25pWExJaw?oc=5"
+   "o": "Investing.com India",
+   "t": "Inflation gauge closely watched by Fed rises 3.4% year over year in November",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZndTNnVpcVBBQkxXdmd6VmVBMzA2MnVyNVNxZ0xoNnBCcTZtNFN5QTFBV3IzTmhDNDFMT2xQTmxmQzdLeThJRWZ4eERxZUZlVDNhYXZubE41dUFYd1paV0hhOG1xVEFfbTctdUo5TG9LZUFjM0RfdzhoakwtcUJ5OG9NRFBiX3poU2M3Z21NWjFCMjlrRG1mUmpkRWVwdk1aTGlMZlBURTRpZFlLcWpFZjdDMGp3M3ZScndNNVBibXFDQTlCcXpQd2RVWVE?oc=5"
   },
   {
-   "o": "Kitco",
-   "t": "US stock futures steady before inflation data; AI trade watched",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHc3cnZKWXJPXy1CQVVxRl9LQ2JiMk14ZkxCWk5IMmxvT3VBSThjbVFtc1ZlVFVFbU1KWFBzUDJyN0c1ZGlNSm9rUmZ3cVdrcHdoMkJfSldpcm1FdEFuUU9nZEt2ajlnb0J5Qi11eVdodFRQdDRocHhoSWU1TmJOWjIxdV8xa3l0MnBKOWFGLXRWX0h2dGtBeUF1UkdTWFhmanBJU2ZLeWNGUQ?oc=5"
+   "o": "Fox Business",
+   "t": "Fed's favored inflation gauge remained elevated in November",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFNF93bUNleVRYYTJIeE1uS21nXzJXUUxBNXVjUldlNWtwa2VMSUd3TzJsUU4yb2VLbHB5Smw4ZHM2a3FlNUJ1a2VsT0dKMmV1MW5fX0FmMTd2dHBuQm9CUk1BalI4Ymt2M2N1dVFSZVQzVzBvV2NZQ2dB0gF_QVVfeXFMT2dHUlB1VmxGZm5rcUlCdzVvNjI4Q1NqS25WNVJXdk9UQzZSYURIQXhvY2hIaFNLVkdNVHFVajhrdHFDVFNsWkV1ZFRBNHR1VjRPZWF2VHcwSnNIMGVxRHFrcWFmM0VCR1FDTWJUc0V1YzcyN3VxMGpJazVkS1R4Zw?oc=5"
   },
   {
-   "o": "TradingKey",
-   "t": "Los futuros de las acciones de EE. UU. suben ligeramente antes de los datos de inflación del PCE a medida que disminuye la presión vendedora sobre las acciones de chips",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDBmTW5DNkZrQTRmaFpRRk41LVM4UUppOU5qZk93bGphVXdvczNhQ3V0V1pDa3kwcjR1MTY2MXc2X1pRUXZsNFhKT1VvZlFsLU02Wi1PNGwzZ0FhUy0yWWNRU1NsZVN6aVk2Q2E2Z2hPNUl1eEN3TW5mQk40amctUnhQOE9wWEpYSWdIeHB1WDEteE5laWd0cThyckZwZi1ORS0wLWRwN3hxNThhYUxCb0NWZkdWWEdvM0ZCVFJVTQ?oc=5"
+   "o": "MarketWatch",
+   "t": "Cheaper gas eased inflation in November, but price pressures linger",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c77e865-bc03-4a98-b680-edbf8b985b14&mod=mw_rss_bulletins"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Stock Futures Rise Ahead of Key Inflation Data",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeHFWRkVSVUk4RmV4TVNFVTRUQ1dCS1FYV2dYUUxWakZnY2czQndQREVhdTVzaDBfdURyaGdIVi01aVRnRERwQ2FNRFlTNmtTeWE5SEdTa1k3VEQzRDUySzYtZFRCTEgxcmdFcFpkRXRnajE3VEZMNEVUZF9kOFpnOW42NHpRZnJ4M2hzLW9yU3dBalJxUHUzNlBpRktwd25N?oc=5"
+   "o": "WSYR",
+   "t": "Fed’s preferred inflation metric held steady in November",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUFqNFpDTERNN0pmODN1TGFDcko4QVFuYUEzSUJlUEEtWUZ6czV6cmFGUGk3NnItX0hYTGpuaFRrRDdWN0x3a0dtaHREX1lpWDhnckJWSjNKenZabDNjd19IazBJUm44LTlpYUNSWEducDRIQzR2NU8xVGlrdll1MGVkdzVXVFl4dGd0SWtmQk9tQkZFYzQ3T2hxVdIBoAFBVV95cUxOdWJVOHRvb3hXdU00NW1DZDFEZE9XQkZhM1FpaXlfOXBBWTJqRTBQazQ5WXpQQ1FLbWxZYWpvU0xFbzhNbkh4WU5qb3FnSHAxYTVDZmgwNjBRdklWYzZRUFljOVhPaGlpOUFQM0x0SFhxUHNyTjh1YmJuLWRZdGIyZHhGQWNFQ3dFakNPdndaTjVHVllNZnZFY05FMlBQYW5G?oc=5"
+  },
+  {
+   "o": "Investing.com",
+   "t": "Inflation gauge closely watched by Fed rises 3.4% year over year in November",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMjhVaExFQVFpeGpXM3lfR01CVk1XRjYzODlUdlRXc0ZnakkwSmRwaDlNX185dG1YWmdvallEUUpYbUxDX1FkLUZoYmh4c2ZEM3F6V1NERndqSjUtdW5qVUpueVZjWVg2V3NBYUlXZVY3SmN0Qm1aOG9Fd3d0cl84Sk9teU5xYXBYYUNRZEE1cDhTWE5GeWxwMUtVcEdtNE93SXRRZEN3emZoZXhvU1UyOV9scFVsUHVDYXhKTTRuWVBFYnVHaTFtVXRKUmNDQQ?oc=5"
+  },
+  {
+   "o": "Yahoo Finance",
+   "t": "Monthly US inflation slows as expected in November",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEFxNUJMTm56U0hnek9iNFFCN2ZLVmdCZWhwZnd3cVA4Mnc4ZXNZSHpfNk9DMEV3MExlanJ0cHRfQlF3dWdRREdPNk5MTjhyZ2dRbURpYjNCWXVBbGFSMDhCUW82UkZkaVk1cGlsNkVES0dOYldIYzNCNlRReDJHZEdlbmZMejlwaUtXQzI1bFNvRkZPeDlLWW9RNHdWTXA2ZWc?oc=5"
   }
  ],
- "en_espanol": [
-  "El indicador de inflación favorito de la Fed sube un 3,4% interanual en noviembre",
-  "Apertura de mercado: Las acciones suben antes del dato de inflación de EE. UU.",
-  "Apertura de mercado: Las acciones suben antes del dato de inflación de EE. UU.",
-  "Los futuros de las acciones de EE. UU. suben ligeramente antes de los datos de inflación del PCE a medida que disminuye la presión vendedora sobre las acciones de chips"
- ],
- "investing": [
-  {
-   "t": "El indicador de inflación favorito de la Fed sube un 3,4% interanual en noviembre",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ002M2dTVWVaam5CRmVTWG5iUlhZd29CZEZyQjQxMzQtUmlobVJXd2NQYkd5TmRJMGc4VUpuTWxCY0JlODkxMkN1d1JUUDM2bldIZlhLT29RZ043N3hudHFsaUpsY1FRU2NPMFdBa2VIZnd5YmxLUkFMQ1VoZDF5dF9RWk1zbUhrVUNNS1p2OGhQZjVNeFFWam5qdnlIN0ZJVzNVLVdTMENKSV9OcGlwZHpGWmNVTW1odVFBVmcyckdEaG1WVE8zcVI1enNLVDNXNkFv?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
