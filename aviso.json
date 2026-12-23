@@ -1,86 +1,88 @@
 {
- "ts": "2026-12-23T05:04:49+01:00",
+ "ts": "2026-12-23T09:26:14+01:00",
  "fichas": [
-  "nvidia",
-  "blackwell",
-  "gpu"
+  "inflacion",
+  "ftse"
  ],
- "medios": 37,
+ "medios": 14,
  "normal": 0,
  "red": "investing",
- "titular": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+ "titular": "FTSE 100: Las acciones suben antes de los datos de inflación de EE.UU.",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909",
+ "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-suben-antes-de-los-datos-de-inflacion-de-eeuu-3973382",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
-   "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909"
+   "t": "FTSE 100: Las acciones suben antes de los datos de inflación de EE.UU.",
+   "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-suben-antes-de-los-datos-de-inflacion-de-eeuu-3973382"
   },
   {
-   "o": "TRT World",
-   "t": "US intelligence finds Nvidia chips in Iranian drones — report",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MbnpPSFY5SWFDWkh5MnFjajY1RVJrOWcwdTRfMnNCd254bG82aC1xdHBmenFLWk9mWnRsV19iZkZnVU1UNWswQXhoaXpSSjhkZWh4cEh3US0?oc=5"
+   "o": "Finanzas.com",
+   "t": "El IBEX 35 acelera al rebote antes de la inflación en EEUU",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcldtem9NNmU5UUpZck43M3dWZ1dIclM5RFVRQ1JNRWgwdm81OUduOS1DSUxPZ1drUU1pU1czM0Rkamc4aVE0T0lKWGk1YnZLbzBGaWlyMDN2Z2huQW0xY2J6eFotNWZqVC1xcERRVWZCbUtGNTJtSU9zcnUzLWUwVnBnVjdhMEtJ0gGOAUFVX3lxTFB4UktqRDZUSFVJSlI0R3lLRFU3NTlLckpKMHYzWTZEdVdiaTFCNkRZNllvczlNMy1UUHpiS0VlZTliTHBzS0dHYkhReGlRem1GZlZ3VVlXYkl4MU4wNFpYSjB5OHBWVldZbWVtMzQ3MTlFY1FxaFYxdktLUXA2bTM1V0ZTb1Y3b1U2LTUteGc?oc=5"
   },
   {
-   "o": "AsiaOne.com",
-   "t": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go, World News",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWNqVmM2d081OEVHbTVuQ3NsRUxBSVBfNXlEV0VidXZUQUIwejZOS3VDZVZIeS10emVnTU9zbVBMWlctdVM0cDRJeVlLVUNHSmlRWXpDQ21pTkNHUmdKQlhFVThObGlXX3pmeG8wQi1TbjFqQmhsdGJwOXVvc0tCZ0laUlNhWnlENk1EN1BOUk12MWxOZm1oNVdpU1NkSFhvdEs5bnFYQXY5dkZsTUI5cXJQTlc5MHM?oc=5"
+   "o": "AskTraders.com",
+   "t": "US GDP and Inflation Preview: Fed’s Core Gauge Last Hit 3.3%",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXJXdXZoUndUNmZEaF83VjZUWTRIZUJ5clJhTWZBVW1KQTk1a1FseXAxTDRlNUpRaDZjb1pQc3JUNDUzX3RkZnRma0M2Ykt0WEtGREdYLU1vT1BTR0dnS2FEUXkzRThWQnZSTnBLSFJVdmpMSV9SX3lodHdKUHZudWgxcWlkM2Y4Vl9HQy1OeHB2SFpRZmo2eEZB?oc=5"
   },
   {
-   "o": "Citywire",
-   "t": "Wednesday papers: US Congress passes AI chip curbs after Nvidia ‘spy’ affair",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTE1EMURYcGluNlQzSS1zV1A2dHlWbFVOYmhQcGlQSTJPc19JaE5aSzZ3WV94M1M4NU5WQUNTS0RmVHYweElCTFg1TjZjcm9JQl9icExhVTZRbTNPN2c3a2hXVmhtS1cwb0FUY2JVUlNQbU1NQ1VfRWkzbVZJQWxDZWxBbG9wdWtWMzQ0bHhaQTBuNm5HUG1vWER4TXZPWVZ3ZldPcDEwZkZfOUhpVU9Qa0pHZUVqNjdSbUEydjVITThhbElC?oc=5"
+   "o": "PrimeXBT",
+   "t": "S&P 500 futures fall 0.42% as Fed’s preferred inflation gauge looms",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY1NOZXhTQ3RzdWxKdHI5cDl5REZBNkZ4eVp5czBBb3lTeE9zUXRMT3Y4SHFtYWU3S1FEa2p6SUpZb2R5SEozQzN1R0JVRkNERy1PWkV2Mi1YeXpRN05hUGJyTXJIUXpMa19lSEhZSGl4T25wN0ZwdFMzdy1wX1lQaEdZN21NWW9iQUs5YjJqcy1CeGlCWnc?oc=5"
   },
   {
-   "o": "BusinessToday Malaysia",
-   "t": "Nvidia Faces Credit Rating Downgrade Over Governance And Internal Control Gaps",
-   "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPcU40dkJnSG5JYWUxWFN5bzFOYTdTOFZmVzJ0M2pKQUZoazluZU1UOTBkUUE0ZU1kV1B1dGpMckZPYUpEbWJfMWN0aFVvTWdHRm5yaTkwd0l4ZjI4SFozRUtWcEVwR0ljWXMxQ1MyWkJqX0h5Q0hxTXh4OW0xMkNqSDYtOU1Vdk80Tk9tR0xEUnlzM0NXVDZJQWRUbzVEUTlYRHlHbV9XRnpyN0ZpR1Y4a3lEMXpLR3BBbWNqcVlaZE1nUUxQaHJIMVRmamVVM0ZGYjMyOW5WNnBmaWtRZGlkb0w5SlZQY0VJcWNsVWU4b1dzT0lXdUpfZE5ZUUdnN2R0TjdSbjBlLXNVeUc1UzU4M3I5VnhXT3lBVUlnYlJOci11eFQ2WGlONlZkTXpNVmkzMXRMdHVLQ3hrd29rUTJ6MzRNUUFPUkh2MlotTWFVaUY0MjAxRGRmN05Ha2Q1Y1NQTndV?oc=5"
+   "o": "Europa Press",
+   "t": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
+   "link": "https://www.europapress.es/economia/macroeconomia-00338/noticia-inflacion-industrial-modera-196-noviembre-abaratamiento-refino-petroleo-20261223090031.html"
   },
   {
-   "o": "The Business Times",
-   "t": "Nvidia saga shows Singapore the trouble with being friends with a superpower",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRC1SNkcwZjU5VDc2eWZhclZ2ZWNBZEdZbnVWUEpsQzlaMGhaWFRobnRoR3ZFMFJ3bkRJTkJEcUkzOW9RRzdoNUVSbVgtWVoxRHJzX1BfeWNQTW9nX1FCbEVZOHlaYW0xT3lQRWE4Q2NNX1RzWm5QNDBQdEtlY1NRUWtTTWxiUy04WEN0Mk43bXZobzVnQ1BRWXl6WXVOUm5qVWlOVlVhTGd6OEYxd0I4?oc=5"
+   "o": "www.tmgm.com",
+   "t": "US PCE inflation data in focus as Japanese Yen consolidates against US Dollar",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaEhNWHBlZVctcDV3MU1tcUpkSk80b29KMlRnbWVtOEY1aXZkOUs2aVJXZ2hxUGN4RG8tOEpLbXFHSkNMSEZmZWFMeGFmTmQxYTRlWE5lREtRNnEzaXNLSzJFTG9reWNfdHk2NGJYMUhwemx3SU9oeDFRaVo5TXFoRlM4TkNaY3hVamd2c2c0Q28zaW4zMVk0ZkhYNGxlZS1OUElEV3lIVG1iR1dXMFE1SzNhOWctX2NjdnJMZ2M1clZfNlVhaTF0LWg3R2IxQjN2U181TE9jXzVnb1VoU3lXOQ?oc=5"
   },
   {
-   "o": "Communications Today",
-   "t": "S&P downgrades Nvidia by one notch",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83MHd3aUVIT0xZTTVYYlRRczZTRzU2RjlEbDh2elM0RkY0WjZqQkg4enF5ekdsRDZCVE9KLWxEYlE1SS1oV3RtaDFCdzZycWlSNXc3UFd3bkdnS2RIOXg0MndMRS1SeklQa3FfcVBSZjBaZlVtaWQ1R1V4X0g?oc=5"
+   "o": "NAI500",
+   "t": "Precious Metals Under Pressure: Gold and Silver Fall for Third Day Ahead of US Inflation Reading",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa2oxUGVndml1VGFTRUk2MlN4aGZ4dy1YUHJrUmM1Q2NGVjBkQU5qZnZZLXYxcGJOSHZwSklKVlY5S1g1dE1TT3lFTUZvWTZjQktYeGNUTUp6dk03cVBKTUFzQkRRZWhGN0FUTkZ6VmJJNy1DYnBOY2YtR3BPd1lTRnpVWkhyTkF1d1A3QTNQR0xwM3hQaFBMWW1XTTBmS2dCbXZXVDhFbTZBM2FxZm5QVzNrMVdUdFNjX09NNnVDQlU3bnZQVEdF?oc=5"
   },
   {
-   "o": "24/7 Wall St.",
-   "t": "Why Did Nvidia Bring Back Jensen Huang? Its Board Just Told Congress",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYTBPV2ZjNzNuVlcwc2RsVWJ0b1VCRERYLU0wY28zUXJSN2FoMEZGRXZ2TFdZM0lrZW9sVXBpdGdOeHJIeWVVbV85a2pkdDBnVUF2eWRDUGx4WGtWNkd0czVkaXRWbURQRWg4MVl4Wk83QzBqRVZ0N1ZYbXBUMGRXX1ptLXVWZ3RlNDBZZER4YV94WlhBSjdsOWFZQ0oxdU1GTzRHbjAwSDNPLWhVQUI1UQ?oc=5"
+   "o": "FlipItMoney",
+   "t": "Stock futures dip ahead of key Fed inflation gauge release: Live updates",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONERKc3E1S0pJRTNBSWUtM2pCSTZlM2NFMDFLWGJMZjdZZEhYSjRBaVR6VUN3d1NOaEVUTVQ2dHMxODk1czk2ZkxUUnV4YXpxZl9Db25zV3F2dmVXSF9KdnAxMzVIaGNkLXFRZW9kX1hZc2xpb3ZVMkhVTGx3ODJfVW1EbmZpQWpxa2VUS3ZpblI1LTF4endPbDJaREwtWVE?oc=5"
   },
   {
-   "o": "People Matters Global",
-   "t": "Nvidia CEO Jensen Huang says he 'let employees down', vows to win back their trust",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYVl1NFA1RlRpUWh4SWVQb1ozVThKSlJhZVA0ckZlcGVkU1kteDdNRk0yMkFWRDhxdGUzZmkwWHB2ZXRZek9lX3lpbkFsZy1GQzM3TzBBcDZTQTQ4SkZ4MHRGQnhlYlpkT05URFUwOUQtRjJtMUtIM3ZVVm1FQW5aMXJIMVZDRGI4UFJBcEg4Y3NkdFhMR1d2cjNObnItTjNUTG1QcVZQeUk1QWNTWlJFZEJTTmFfY0RnNlh6M3FWUjhlVGtBSDFrdG82UUVtTTlO?oc=5"
+   "o": "The Economic Times",
+   "t": "Yuan edges higher against dollar ahead of US inflation data; China-US chip tensions in focus",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRkc1ZUxmRmcyczg1dGdzN2hyRTNFcGRRSGhtbHktUUI4ZklHY2Ytc3lnY0tCNWVQcmw5bnNBS1JfWUFEUElqcXhLNldRaXBaNXpBMXRqVWMweG9Eb0tJSnllMmJFNDltQ1JmOEhTa2g5bzdmZFFKMVdVRWR4TDJONGsxVHpaSTBHeGU4VTB0NGxlRmpwc3AzX3ZJSW5oY002d2trVWJHQngyMWNKRnNMOVUwS05kVkxOa051OXd6R3p3MndfazA4cTMxWXVCYTVYdTFxSjRrUU0tVlU0endPSkt2MHd4WUVFQUF6NW8xc3p5Z1RmT1RDaVlyaTnSAYICQVVfeXFMUFFwUWt6UEN6RWZsYjlYTnB6aVZuTEZGekhzbUFZc1lGSHRMQ0pPT0JPUnpzNGt4RHJtVmdWR3RQYkg3MG9hMC0xM3BXWGRDOGpfVDY5WnB0VTNlaFYxZmN5a2E4VHkxSTFyQjlaQ0hydGZQMkNzb0o2djJCaXBlLVdIX3haTk1Fb3daSmp2cXN6cHN3R3pwNGtzT29SVUlobzZQTE1kZkVTby1xRnhHRmFmV3QybDc1dzRrQ3VFZDZzbFFSTG1tVGprWjM1ZWhWaEVQOUFlTnU0RjZ6SGljbUFJTFVKS0pvNFl0OTAwSnV0NkVyOE5Qc3hLb05rLTJBSGhn?oc=5"
   },
   {
-   "o": "재경일보",
-   "t": "Jensen Huang revela su plan de sucesión: \"Si me atropellara un autobús\"",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96RFlCbU5zUVI5WlMzNFVlandwZHpPSWtKUmdsSzhmN0hMclpQUFo1RTJwQTFoaTlhM2tyMmg5M3NSWXhCbXQ1dS00VXdtT0FMQkd3NGg1aHVTZlY4RUlsSlVn?oc=5"
+   "o": "Investing.com España",
+   "t": "El oro se encamina a tres sesiones de pérdidas antes de datos clave de inflación en EE.UU.",
+   "link": "https://es.investing.com/news/commodities-news/el-oro-mantiene-perdidas-mientras-el-petroleo-aviva-temores-de-inflacion-3972065"
   },
   {
-   "o": "Gulf News",
-   "t": "Nvidia chips found in Iranian drones: report",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd004WUpsQkdkVmx0clNVMndkb0VnQVl0S3A4VlEzbVJwWUdnUVEtU3pSanRsR0hEUlZDOWw3VHEweFJlMm45YTE1cHBMMkxyV0MwaVdjUnhIVHFYVWxHTmNGZTNYRl9Ucmdqak1jTVdKOU5RZU9BRGlmUmpYeWNkaTZKMXVGeVZiUEtzdzVCVHd1Njd3UHfSAagBQVVfeXFMUExzS1RUc1dtZ3haWFlCZHM5MGFIZnYxb3U0NGNnZ0NFN2pvOGVtdnVqcDJuZl84SGhlOENIbFBMN19JZjZzblFGUUxXeXRnSUpOREZBMXJVeUptWW5XZWU4M3p3VkhOUml3dklGZGU1YzRwMmVpalFWaEtSdktFUVVWUExtcW1heXBQYWs2MEtVcmVmZEZRb0dGX2VwRkFBWVJmZWNIT2hG?oc=5"
+   "o": "Vietnam.vn",
+   "t": "La Reserva Federal mantiene su compromiso con el objetivo de inflación del 2% bajo la dirección de Kevin Warsh.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV2FYT2hpMkhGQk1ZVXN5SU5uTE93WXFKRktYMVh4R2lIZEtvY281SmFPaDg3NXdwaHZsbzFQVzVWNmJTd2ZkTV82bXRsR1JpeWMyODhzUTJ3elJHczRFWUJFR1EtX1ItUEM4NmVQNjAwVjV5VU1rWHNLbmh2NWtlcDRRZVRIX1pHVzhPUWx3?oc=5"
   },
   {
-   "o": "TRT World",
-   "t": "US intelligence finds Nvidia chips in Iranian drones — report",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRVc3RUFBNjl2dDJVWnhnNzFjVVplZTNpcnUyNXZRRG9zclZOZm1QU0Z3bU9HbTBiNXJkQTBYZWlrWmozOG1BbDFtcms5NmFOUUZTR0cyczdHNU9iWlg1Nk1fd09FM2hFS3hEVnBrek9JT1l2ZWlnOEtEdDVoNFg2YldNTEw5SmtKdGJvRWotYTV1OXRicGg0dDlyb0thaHpvR19XNGhiYnptSHFSbC1rVWhhek1Hbnp5R2ZwYUxiT3VqMFNBN1JWU1E3aldVQQ?oc=5"
+   "o": "İlke Haber Ajansı",
+   "t": "Gold prices steady as investors await key US inflation data for Fed rate clues",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSDUzQzdOc2dVXzZUbnIxYzBRWElURnpXSGNBTHk2M0VqaDNtcEswTDByMzZEajBDVXlBSmN1ME8tbWk0a3Y5R2ptVkhMRm9aeXNmMVBEeFBkaUtWSjVLdV9ISU0zZDlwVkRKS1loenZWaEw4bVBuODl2akQ2RlpNMGRvVUdwcVppOVFBNUVQa3czREJObjlGVDVyMG44Vks0alhDcTRNTk45X0JLSUFaVkVMSHdHb1pxd05V?oc=5"
   }
  ],
  "en_espanol": [
-  "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
-  "Jensen Huang revela su plan de sucesión: \"Si me atropellara un autobús\""
+  "FTSE 100: Las acciones suben antes de los datos de inflación de EE.UU.",
+  "El IBEX 35 acelera al rebote antes de la inflación en EEUU",
+  "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
+  "El oro se encamina a tres sesiones de pérdidas antes de datos clave de inflación en EE.UU.",
+  "La Reserva Federal mantiene su compromiso con el objetivo de inflación del 2% bajo la dirección de Kevin Warsh."
  ],
  "investing": [
   {
-   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
-   "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909"
+   "t": "FTSE 100: Las acciones suben antes de los datos de inflación de EE.UU.",
+   "link": "https://es.investing.com/news/stock-market-news/ftse-100-las-acciones-suben-antes-de-los-datos-de-inflacion-de-eeuu-3973382"
   }
  ]
 }
