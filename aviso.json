@@ -1,78 +1,78 @@
 {
- "ts": "2026-12-24T00:37:17+01:00",
+ "ts": "2026-12-24T02:24:01+01:00",
  "fichas": [
-  "chip",
-  "nvidia",
-  "wallstreet",
-  "reported"
+  "nissan",
+  "toyota"
  ],
  "medios": 12,
- "normal": 3.7,
- "titular": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
- "medio": "The Motley Fool",
- "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa1luaGM2RXRZaHptS1pPbmluTVlRb2xBd2JRNVBtSElPR3Nia29Jc1JSNEZsQURyN3NKeEdsMXBDWk1uZEs2RDNDTFJHMlVqWWJtQWRnY2lyM0E3OFlhX2hjVWE5djZyUkRWdE1qOUdXdERPejBtb0Nlb0c2Q2t0RHVWNUhZQ0tNd3hzXzcyM3hBUlBrUjhCTVFLM0trLWZIWWprVWV4cXhUTVdpLUMtVGlQVlZrU243b3I1OFB1MGV5b1dxSzJkUGNYTE5JQ2xOcGl5SU9PVzRxLTA1a3JKSFNZVzA0MzlTbTFheDJyVQ?oc=5",
+ "normal": 1.7,
+ "titular": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks By Reuters",
+ "medio": "Investing.com",
+ "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3FZNk5ZdEd2NUVGZ1I2SkoxVHpOOXF4X1pjVnYxaUY2WEViZ3dhRXo4eGRqdFI0TktGcU1fN1dkNGJLVHgybGplUFBKYXdsQ01iV3RHR3JnT3ZrWWhuSk1QcnFZS1V3RlpzOEJreW9hc2pQRG9scmJIYmpwTnVYbmdzc0RVam9kdU5fVEhUbnZCNVk4MXhvOU4xX29jTm5yY2cwR05fVDFTUzNnb0FEaVpNX3FIRF9fQnp5Wmo1ZlNzckE?oc=5",
  "titulares": [
   {
+   "o": "US News Money",
+   "t": "Nissan Shares Surge Most in 2 Years on Reports of Toyota Tie-Up Talks",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWGFabnFKRXR4X3kyY2lQMkNidnM4TklEa3llU3cySDVWdEpGSU1jSTBIODBXN0NFSlBLOXJCN293WUlla1VVWC14Q191UnlFUWNOUGRUTHdSUlJHajRvZTMyd0JNRjdvbWtBOC1wODNMWU1qVG5WSjFHcVF3UjM1aGxPbThrWVFROUN2LTVZaHJwMTZTUEs3X3d0dmZIRXAzcS0tWW1yUFJwLWJ4WkFaVnFzZzlpZTZEWmtKOGhvNUJMQXhhSlozUA?oc=5"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTYwVENER3JaVzhTU1Rvell4VFFkQ0RySWdaUFNVVXQ1R0d1T2xHQWVkNEpRVmxsTHY4MGo3YzJRYmN1OHJJTVdMMEszRDg4RmIzVHd6M29uelhBSzFqelM0enJvcWE3WVh5VXUyTHUxZ1RkcDc1YTBCSEtZYk5mR1Z1dVhCVk5qcGF5R1RTd2pCb3RQbkw0Y3BjeVpfOGM0YmFPZ09PT0djZDlkakpybkFhZjl2WFJXZ1hTNWd1dw?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "Las acciones de Nissan registran su mayor subida en dos años tras las informaciones sobre una alianza con Toyota",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMkpYQzlpU3l2VDhROHZ5ZFJxX2dDN1FpYkp6UHlCNlJhV2JHNkVveGRkQ21PT1ZrRjlXcURpQVcySmx5OWYzNTZzSEZuS1N1MVdHRDFUODhXai1PRG1kbjVVSXh2cFIwQ2hBWTZYamNoQlFzNUJkRmxNVElITjAzMy1KVzNTb2dvdmNXbVBVS2VrV28zMUZLTW1iaVREcE1sdnlIMk03Q0hJbS1wTG9OX2hFWlNLZVpjVXlMMWpjcnprc2JlTTZvQzVIYkpXcXRtOWsxazVzQ2pHS3Vad04xV3lGQzFETElwbmI3Vg?oc=5"
+  },
+  {
+   "o": "The Lufkin Daily News",
+   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZTctSnZmazh1TlpsODVJT2hIUGo5N0t6dXowSkVVWjhqM2xvbHF5R0FNNmNaVG5rRkpQbTdEc0NhTTFxMjd6VHlpQXEySHZEdlU0Umk5WHRsRnh5T3pQT2RSSXdubnRtRldpZjk3VHUtTTY1dWU2QnFFWExWb0phTDJaT0ZQdmF1cXJTTDhCODNObllqZnJSejJIa0Vab2x5VlJ3RlRhZE9UbG9XM1J4VGUwR0lkVGM3S0owWWZHMmJnZjFFTHdkNHVTdWhpQklBUU0xMVFDUXdodTlOekJfM1ZyX2JpYkY4S0dUb2RKXzVtNDlLWGNwMFhyQ3A4Zw?oc=5"
+  },
+  {
+   "o": "CNA",
+   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOE9CWk44dlRMVzhJdWxONTRDaWE0OU9FUWZLZ1B4RF9LRTIyc0dtTnFMaUxYelpSU2l3UDRwd3NSLVlWY2tTVExJQ2FXcVhTdUlIZENNX0RfaWVDSHgxQ0Vyek1pa0RGa0l2czJCNml4eDNOZWFyVmtzTnBsd1FYbENfdlNxMkZoWWRiLWNhcWZWN004dFhEdVczcjRTMTNMazN3SVE0bEpVS0F3dWpvMG5R?oc=5"
+  },
+  {
+   "o": "The Daily News | Texas' Oldest Newspaper",
+   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORFBjSVIwektkZ2xkU2xkZV9QYlBiU3RJaVcwTktuM3Z5bU15WmdBWnNqMkJ6Mzc1QTBlcHFVVmFoc1hwWThmTnFEbElRbDhNX25mTzZHRGVMSWZXLXZ2OVJsUXhQN3I5c3Iwb3BNWnFIRW1SX1lkNDd6RXk4WHNoQlNLVk4tOXNoeGxtVGMyc0liRjU5bTdBSTNxdDluaHhPN2YyRUFXTEh5SWs5dTR1TEhzTS00a2IzdGk3YlhTZy00OEljXzdXLVNwN0p3Y1pEVExHSE1Cc1drS2VCYUNGQzBwR2x1Y24tcXRfaWRWZ01nSWhvaWh2X0lB?oc=5"
+  },
+  {
+   "o": "Reuters",
+   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5"
+  },
+  {
+   "o": "Investing.com",
+   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3FZNk5ZdEd2NUVGZ1I2SkoxVHpOOXF4X1pjVnYxaUY2WEViZ3dhRXo4eGRqdFI0TktGcU1fN1dkNGJLVHgybGplUFBKYXdsQ01iV3RHR3JnT3ZrWWhuSk1QcnFZS1V3RlpzOEJreW9hc2pQRG9scmJIYmpwTnVYbmdzc0RVam9kdU5fVEhUbnZCNVk4MXhvOU4xX29jTm5yY2cwR05fVDFTUzNnb0FEaVpNX3FIRF9fQnp5Wmo1ZlNzckE?oc=5"
+  },
+  {
+   "o": "KELO-AM",
+   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks - KELO-AM",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQTVEbnVET3VObjVwQU0zU0dwTkl6bnRocEp4MHI0RFRPOHgxeU1rMGtyaF9PZ0hGTUEwdENBd2JZeFRmMGdHWG5HNldyRDhMVzJfSllYb01aTkY1dUJuS3czX2tqT2E0dTBKUkFRWkRxM1NOS1pyY3dXYzJqSE1MdkNmbmJWck44cXRIejg4UTdrTm1lVm5GTGVDdnc4RmM?oc=5"
+  },
+  {
+   "o": "WKZO",
+   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcV92Y0hPY2dMRHhfQ3ZlOTFrQlZtOERJRTR4YnB3YWt2bWVMQW4wdm1RdmRPS2p3dkMxVFAzeGFDUDQ5Wld1a252SkZSNGs1bW1pUEpvVk9oSHF3TmRGWXVBSU5oTlg1ZFdPSE1HQkNoNEp6Ymx1VTFhdVBmWUVuTFZleUxFOElfVmNOMVRFeWhEX2FTdnZ2Q20xUlFuVnM?oc=5"
+  },
+  {
+   "o": "1470 & 100.3 WMBD",
+   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVERBdmNSMUNwS3RSa3lTUkstX01PUE9YREFqcEJCdjJ3UlRhRXV2c0Z1b3lGWjBwN05hUjVwZTNMSmUzR3J5UVNDZnZZVlJpa3RRRkdBQW9xcGd3c25ma3hqYjZ0OWkzbEhZeGJlaXJ6TjR6d0JsYmRzNXVzeWlTaVZtRnFJZUgyZlI2VFppd1Y3QU9qa2xBWHd3enJCQXVhZ05UYnBR?oc=5"
+  },
+  {
    "o": "GuruFocus",
-   "t": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPNzcwTFhyOUdveEt0clR1U3cxZWI4SmNiMVB4YlNINXlyQWJNenNQTDNSLW9RbUQ1U2hqbThVTmlzRV9BOXFqYnZ3RzFqLWhId0JoOFM3Q3JzaU1LVTJOb09MNEo4aWhlYVotYzdWTTBaZm1YSHdZdldhSzZ4NDRldXZhdVJZRl9OaGhuSWpBVnR4ejJ2b2NsSkJrUVlyUFBGcHIyVEVUNW4wUHhOQkZOajh4S2F3d0poT2dCYkpBYkNCazd0MkRfZGdmWXVnNDhPTExwemFVUUI0SkwxdnJ5aDF1SWFmMlF6ZDl3MjNWRDVwTnJJQ2V4ekZRUDlzck9QZXhCQXF6YjZCcW96TkRiVTNhSEI2bXU5azVpbm9ydmx4VTg?oc=5"
-  },
-  {
-   "o": "AD HOC NEWS",
-   "t": "S&P 500 Closes 0.82% Higher at 7,378.44 on Chip Rebound",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjVMWHd2cXVZSjF0TFVmc0prY05BTTJpalRENnNIcEx4dzVYSy1TdFR6Sm9vNWxRVGQ5akg5Sml1Y3gtZnp2b1pRdDVHNUhkNjVNbkw0STRVeGtkTGtnc2toUy1vTG1RLW1teXcxQldDWnpjb0VUMElyWTVYTTZTSWJfUWFkeS10T0hoemtFMS03VmxieVVXRmFuOUdMeHYwVVAxbUdfSW4ySXFKU2I1MnlycWdpQXBYMGpTZV90MVpsZDlFb2dz?oc=5"
-  },
-  {
-   "o": "GuruFocus",
-   "t": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZFp6N3hGUlNwMm84MG9MSkFXV2lVVGlNMmtKVzdRQUsxSGU5RDI5RVVMSGxXTjdKQ0pnOTdSQ1ZlcEg0N1hObnE4SnU5NlJOeEI3MndrVDhtdjB4andjbEJEajh2SVduSW1ySWNJMXRSMkh3djJ0bnZ5SjZDR2lJOWluRFVYcmdOWTR1WDhmenp3M1VOLUE?oc=5"
-  },
-  {
-   "o": "GuruFocus",
-   "t": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0NLeFM1cThzMDI5azdNM2YwYVVaM3piQVNleHc5c0p1Y216Q185TWVhZjlTR1daYk4yZXVoRjNkM2N6cjBZNVlFb3RuQ2V1Sy1uTnZnWkxaekxvamRzcFIzWjVJLXphRzRNS3kzMzJzTk8taV9KYTVkTHhaWmk4UFlqYXh0WHp1X1Ffa0NNTDlnLUc5UUY5Zw?oc=5"
-  },
-  {
-   "o": "The Motley Fool",
-   "t": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa1luaGM2RXRZaHptS1pPbmluTVlRb2xBd2JRNVBtSElPR3Nia29Jc1JSNEZsQURyN3NKeEdsMXBDWk1uZEs2RDNDTFJHMlVqWWJtQWRnY2lyM0E3OFlhX2hjVWE5djZyUkRWdE1qOUdXdERPejBtb0Nlb0c2Q2t0RHVWNUhZQ0tNd3hzXzcyM3hBUlBrUjhCTVFLM0trLWZIWWprVWV4cXhUTVdpLUMtVGlQVlZrU243b3I1OFB1MGV5b1dxSzJkUGNYTE5JQ2xOcGl5SU9PVzRxLTA1a3JKSFNZVzA0MzlTbTFheDJyVQ?oc=5"
-  },
-  {
-   "o": "Simply Wall St",
-   "t": "Intel (INTC) Following China AI Chip Commitments, Is The Valuation Story Changing?",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPd3poem1YT2pyTnVsR0MxU3JRazJpUDdkRDc5Tkt6eDdOTDFRcjl3akhlbVh4MllXcVFtSlFLaExWU1ZwRTB5U0JWXzRERHBLSU9POTlmbkFaQXFqTC1aMk44bERVaF9rRnExYURia2JQQTB6OGFqREwxWE9KWV9qV1VVV3IzZ1U2clNXSU1DY0d2cTZzSDRMQVJ5ZldQY0IxUGtwMWRtUG95bXBOOHZteUZVeGVhUmM3Z0pnZkc0eUE2SEpKZ25FMUF30gHPAUFVX3lxTE1iTlBGWURMMl9GVFRyazcxN1F0LWQ0RjVpSVVsWXQzeVVsS1ZpMjZSN0JFaW9NcXAyZXBiRUR4SFZqRUx1ajJnZkpDcS1KSjFaQUVvVkVRZFpTYlBXNUN5a3pIRmJlOHNvYmVlV1NDS1NyLUcwcWd3RXo3WktiQ2hILWdiU3RYb3Uyek9DUDkwN284VUdObkZJQ1RhdUc4S0pjRFp4Mzgxd1VQZEpEVHNiUVZTb1BseVMzelZhZ2h4ZUY3TVExQVU1ODA1ekcwcw?oc=5"
-  },
-  {
-   "o": "Yahoo Finance",
-   "t": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQalJfSnBfQmFjMjh2YkpyMkkwQkRodTBCR01WT2RqbzhUcTNyMFdsRnF4SDZzTkVrWnB2ejQ1RGRJb3BTZVRYQ1JabnNsNkdlTThoNUdHUXZyYXBXMVViWF9GZUVDMWE3VDJaOEtDdjJzLVFpMW5GdkJCMzhtU2xlb3JsekNpZ0NCUDc0VHBnNnItQzVK?oc=5"
-  },
-  {
-   "o": "Nasdaq",
-   "t": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGVvVWJOa0I4dG5vU2s4WUxjQ09KYjVYM1YyeDAxbTBZZlo1UU5hb2xTbFFjeU12SXVQejZUSUJtc3lWNGNKVUxDeGVrUjBqbGU2d1g4NV96dzVKdnhmUjduUk1SN2thdVBmS1FHdnA5SmRYODVENjB3ZG1qcW9pdkxad2k4R1JGZ2JGVDlDOTBBRk95YzM1dDV0TVFUQWQzc3JXTkNKaFA1YUo5R1Z0THJNLUduRkpXZEM1Mw?oc=5"
-  },
-  {
-   "o": "The Globe and Mail",
-   "t": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNc3JpWUdlbEllY0hRekhicUoyOGR0SEc5aTl6eWhZMXZQMmFiX2lFUGtfZGpnLTRiV1RSV2FzYm90ZzRYZzNhM1Zwc3JDY1RpeW14ZzdLakNmX3ZzcjVnNXI3WDYtVTU4eEJxLTFjV2ZsbGRVUE9mcmM3T19PeDZHMDhFS3A3QzF0MkN4Y25pSy05dzQzVWZPVmFGT2lYS0ZCR0VBRkkzQmxST3FHczNxMElrSmFaaUowMlRsUkFwcjhKMWl2SzdVUm81VUdDb090WHdLc0hNTDhid25iX1hjSmxWZXVpZktnTkQ4NmNhOHQ4NXgyUUoyOVcwWTZnN1NsR2hLb1JGQ0hHei13RFhDdTFR?oc=5"
-  },
-  {
-   "o": "Law Commentary",
-   "t": "Senator Urges FBI to Seize Nvidia CEO’s Devices in Chip Smuggling Investigation",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNamxveVhXdFk0SEZ2YUN0R3BMTmVTSzgxMHhwOGo1Sm83dE5kd2JCTUk4MTZkX290WHpCaEVRS2xISktyVVNSN3BMUUxLM1VBSF9KMkZWN0FoRWRld3RHQTFiSjB3MXBmUDFtSXRhTXRhTDZzWG9lNUNGSjk3SHRhTkFMcVdoRm5KbHlteU1pd0FMN2hoeXlBcC05YUs?oc=5"
-  },
-  {
-   "o": "The Motley Fool",
-   "t": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5"
-  },
-  {
-   "o": "The Globe and Mail",
-   "t": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUDJteEhmRENVYWF6ZGJ4S0RTUUlLLVhQYVZUMlhRZTVZSnF3dGlsMWxGc0hWcnBadmd6TDVvY2NHakhUYUJZUlZOUVVlWGVSNS1qOGZKMllCX3M1RzRiTllWZ011SWtBd0RvLXFLWHJQSWl1anJMZ3M3cDh5RjdZbmVVVWVBaXFrUTBGdC1KS2hRaEdHWkRwNXhoYnJJN3ZnZnlTdUR5ZVJFRi0tenluRUstZnJnMy1DS3JWR2U2SzdDb01DdGFTN1RlQkRyYlpZQkNHMzhPQUVEWEtZMVFSQjh0OEpoaVkycktJOGdUdVFjVHZTdklYb3IweW5lLWx0YWxCRV9yZXZFRTJoUU1R?oc=5"
+   "t": "(NSANY) Nissan Shares Surge 14% on Renewed Honda Merger Talks",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNW1vdlVXZDRZSm1MelhrUU9UamREM3dEOXplTndhUmVlQVdnd19IMl84Wk9PMVF0a1JTbExQX21JeV80RUlaTG9mcFFIYU5PM1RlOUt4a0MzdC1hZ1NyclpkeUlNNGx1RTdvaGJtR1p5Q2VNREtKZnZUX2VWbVBnc3g5TkhCekR1MWVwOElZREhva3g1OFlsa2RjT2psdw?oc=5"
   }
  ],
- "en_espanol": [],
+ "en_espanol": [
+  "Las acciones de Nissan registran su mayor subida en dos años tras las informaciones sobre una alianza con Toyota"
+ ],
  "investing": []
 }
