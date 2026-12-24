@@ -1,78 +1,80 @@
 {
- "ts": "2026-12-24T10:51:15+01:00",
+ "ts": "2026-12-24T11:18:15+01:00",
  "fichas": [
-  "us-china",
-  "china",
-  "petroleo",
-  "wallstreet"
+  "bce",
+  "stournaras"
  ],
- "medios": 29,
- "normal": 9.3,
- "titular": "Shares advance on US-China trade truce extension and a rally by US stocks - News-Press NOW",
- "medio": "News-Press NOW",
- "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQV1F2LUFfNS04dW1WY3BiZ3JUSldjdUJPTVZ4UVhZSnBxMnhZRjhkQURfbUQwSDhvRjkyZ3lNQno0aE4yNmhlQ1BOTnlIaDlHN2RiU3Q2Y0c3cEhQdFl6MVNaOVFJTGdMRG0xU3I4bWQ3bWFETlVDVkR1cVVqeWlkNzNjS3laN0ZiaFB1RFIzOGxlYVI5UWxZODhqNFIzUkxKemUyeUk2Z21tc05fMi10Y2Eyal9SQWR2LVB0c3BEUnBxWlltOVlTeUtIUU8xdGF2VUxTSVozenFwbU5mejM3aUVDYnAyUVVFaFBTSmcxZENLazMzWHk1VFZjeFA?oc=5",
+ "medios": 10,
+ "normal": 1.1,
+ "titular": "Reuters interview with ECB policymaker Stournaras",
+ "medio": "www.marketscreener.com",
+ "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxtS3A1dWI5eFQwQ3RzTWZuQ2ZVWGZVWS0yM1RCUG9jOHlqckpqaEk3MllOQXNYaktGdTZEdWdBWnBZTzhiTEt3bFdKbXBNNFBBQklOX29aSlRyZGlWRkhOajhLZHhrWU1JZkNfZ2tRTTE2WGFTdW1mcVFBLXgxdjhweGhUSkhPc3VrNWxyaWRLZGExTmV1SGFyVTlYZ0I5TnZuRA?oc=5",
  "titulares": [
   {
-   "o": "The Sun Chronicle",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQWpFZWNuUUF6bkN1UjUwVmNrdXh4Vkd5X2lORmx0OXpVZ1RJZHB1eTFOM2Yxbm41VGUzXzA2Qm1jemltTWhkLXQwMExTdmtJZy1jb0NQMjRVbUZ4S244dWI2TjRubzdMbGgzU3hZbjA1Y3l0YVlZSE1EQ2dlUW16RzRJdFVWR0lFQ0tFdnowVFdidzdfYWhLSFJYMXE0NFMzMGVkOFRFNU9lSmE0WXBpOXFyQXZZd0dVUUhDVGlIeWtTQ0xZeFozNUZJUDNiTVZySUs2TF9yZTFQVHRhWEdkRWtnUXplU2l6Smd3Mm54WTZ4YU1ZRFpz?oc=5"
+   "o": "investingLive",
+   "t": "ECB policymaker Stournaras signals a pause in February, markets eye a mid-year rate hike",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTNxWWFwbW51enEtaFg1aXExWDFOT244Y2l1NGcwb1V6OW4xREgzeVV4NTZMLVowdXZ6YjBqQTlmZ0thSkkxVUlQV28xdF9lekEtWm5jRUN6RWx1MklKSzFWSjlXWW9ua2FsR3hJM2NEOUNJUWxPQXhOV0p1b3E4S1liZU42eHdKOHBmdlFCdm56NjhpUzNEMVU3NDAxM01kOFJLMnplZXE1bFlpSDJmXzlSV3BTZFRpV1RaamhDM3d2WTZzSDZz?oc=5"
   },
   {
-   "o": "The Joplin Globe",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTmZpQWluNHA2bWtIN0h3ZkJBdVRKcVd4MVpJazN0NE5QMHBabDBuNkRnN2g4aTNVT0c5SlptTFQ2QWdabTJkeC0wWHRGWUhKenNxYWJNYnVSWWJ4UjdDTHNnQlMtYUNOdHFGZ085UnhpTjJqX2xSa1VqeTRtN0lBaVAyZk5KOU9aYnAzVUw1dHdtZnBtS3EzaDFfeTJFSmtkZDBlREJDN09WX2V2OEE2bmpxLWt3NVpmbEtTdTBFbUh3N010RGkxa0k4b1MxcXdOTzJ2NjI3REpMRWcxdWM5MEFMd0pPTDVXV0NZOXhOQjBCeW43V25yVGJUbHc0Y1JFTGZOZHlVTQ?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "Reuters interview with ECB policymaker Stournaras",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxtS3A1dWI5eFQwQ3RzTWZuQ2ZVWGZVWS0yM1RCUG9jOHlqckpqaEk3MllOQXNYaktGdTZEdWdBWnBZTzhiTEt3bFdKbXBNNFBBQklOX29aSlRyZGlWRkhOajhLZHhrWU1JZkNfZ2tRTTE2WGFTdW1mcVFBLXgxdjhweGhUSkhPc3VrNWxyaWRLZGExTmV1SGFyVTlYZ0I5TnZuRA?oc=5"
   },
   {
-   "o": "Bluefield Daily Telegraph",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdkRmem1MVjNIOXpGbGlNanBvS0M3Y0w1cmJudVlfRFA4UEJpNldhWTdvamVSSllKS21YWjc3dHdIbkYzMXlKVVVleUdJY3RMRjhlZGc1SVRUeWdzZHhYcjZDTmJJX2xKT1hyUUt1NTdzVFpkWlA4WWY3b2ZRRTdiS243Q1RnUzRLeXQzbmV0VkpZYlduOUZfR2RKTUlON3A1M1gtRDNYT0l2emhkS1d1RGFCM2x1SzY5dVVNSldDaE5tQUM1WUtPWGsyOHowZ01Zdjd1UVBXcHhVd05KcVZwSFhlbUlmZnR0MmZncA?oc=5"
+   "o": "Business People España",
+   "t": "Schnabel (BCE) admite que se tardó en detectar la inflación",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOV9SaGVRZ2pfaERObHp0bUJWajdtS1ZoajVxRFp1RTBCbGliXzduaFNnczhsSzJaR0FfendHcXBKT0xlM2hPbVZkY3lLYWZTaE9uSElqZWlKMVJNaGhmeFZjS0hLM3p1M29TV2lDSFJkLXd6UFlfbG5mYzVBSHVyZk92VTkyZnNTU19DQ0luRGk1YjZQSzlNX3dXa1IzUXltNGZRUE9vQi1QN2lYWm1NSEtBei1xUQ?oc=5"
   },
   {
-   "o": "News-Press NOW",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks - News-Press NOW",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQV1F2LUFfNS04dW1WY3BiZ3JUSldjdUJPTVZ4UVhZSnBxMnhZRjhkQURfbUQwSDhvRjkyZ3lNQno0aE4yNmhlQ1BOTnlIaDlHN2RiU3Q2Y0c3cEhQdFl6MVNaOVFJTGdMRG0xU3I4bWQ3bWFETlVDVkR1cVVqeWlkNzNjS3laN0ZiaFB1RFIzOGxlYVI5UWxZODhqNFIzUkxKemUyeUk2Z21tc05fMi10Y2Eyal9SQWR2LVB0c3BEUnBxWlltOVlTeUtIUU8xdGF2VUxTSVozenFwbU5mejM3aUVDYnAyUVVFaFBTSmcxZENLazMzWHk1VFZjeFA?oc=5"
+   "o": "Reuters",
+   "t": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcHhZRzQ2VXJVSG8yWTJYMzQxZG1jM0kzUE1hNlU4dUNwR3l1aDNBTV9ERURKRVJSaTQ1TThrVkpkbnI5ZW80VlZOemlFYXAtZERmajdTWTZhX1pkcmVFQlhQV0htRXFlSGtpRkxLOHoyY1huQWE1SHJIMW00RDdrUWtwRWJ5dF9vQnVoRmVtdzJsVnNreWtydjNjOW9LZU81MU1DMmg3RXpVZjFSeGJYaUV2OA?oc=5"
   },
   {
-   "o": "Eagle-Tribune",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks - Eagle-Tribune",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWjBUcjZfMzR4bDdtVHN6VE9oeGp0VGlXMkhrQnZMWEFQckY4c1Q2anlJeHBsYVF2Z1hEU05sZFNaMXdRLTFaaEFWVEtGMm5iT00wbDNBLWVGV0Q3V1hTdGl1cjMwTTZMM3JLV2hsS2tQSjE5eUNCRUZpS21SU3h0UVc0bThtY2VvQ0JlckQxemRnZlAwaGYyMlpwNjA5ZEVFSm9uUEduZXl1b2ZKbVM0RnFGSHZMSE92VVc2d25SS29obllINkF3X0ZDU1F2Z25USXMwZVdOYjdULU9nZnRCdldEaGo0TURyVS1NcVdMdWw?oc=5"
+   "o": "PrimeXBT",
+   "t": "ECB very likely to pause rate hikes at next meeting, Stournaras says",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNURuejJ3M01qVXlaTXdycmNDaVFsUWU4N3lkWkxjM2RBR2t2ZFJiZG5sc1BHRTZGTllFMkdveTUydXJmc2d1V0t4bk10X0Y2Y2M3UFd3VnZZMGRaLTUzZmtlRTVJbl9XYmJtSmk4YWNXWURLaDFEV2xFYkluUU9CWDFlNVQtdE1vS2hFVGZSOVVzUFRtY1lYWmp3?oc=5"
   },
   {
-   "o": "Ottumwa Courier",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQa012YUg4X0pLSmxMbnZ6dmtkMTJ4X0FOdm9obnFyWXpHVTliNHhNb1FYY0lMVktRRWNLVUlIbHN2WDRmcW5md2llTlVXSzVndnE4QUxqUnVub2cxWG9vRUJoMk1hblNfUkFtRXBURk5fLVFrd1g2TkNvRS1taEtqc243dERlZ2hCUC0zSWNRUThFT2ZiVTF0cjRBM0VjZXZoNHRIdkF6NmN6Ym1FbjdoNkNGc0NDcXN0UHU0emF5cUR6MDBOajZ2eFM4YVNNUG5NRll3WVUwUV9IVW1aUFlUUEgyYWgwTTRHcVV3NWFSVHBBZ2c2YnIwN0tOM0RCS3JwVGNV?oc=5"
+   "o": "Uruguay Al Día",
+   "t": "La economista alemana Schnabel reconoce que el BCE tardó en identificar las presiones inflacionarias y califica la situación como un error",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONVlKZWROQ2ZkNmNnay16WTVNem55OURXR0FKaEhwQ0p4NUxJOGU3VXUxNU5ZcDV3SWJIUkJEZlNPRHRLbEVYVnhSYm5xUktJUUZKU1Byc3FXdGRLRlI2ZzFFY1lja2EtNzZjWFRCVjJCOTlSSFduUGJPdVhOZTJzQjFFeWU5QWtIQjZwa2RsUVR6bTljS3J3SWpoYXowYkRMUmhiTTllUGxWZW9QeDB4bnJtZTZWRWtDTXpndG96c3ppdE1KaVdXTlZtUUtrSjJHQmpPZ2Zkem9mLS1wazdsTm8xTG44b1FfYzBEdTVLN3N1bFhVcGtWWDhzYw?oc=5"
   },
   {
-   "o": "Corsicana Daily Sun",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPeVRJVmhNTUFGbGs3NzZKTW91bHFta0pJbnBqSEI0T3VKOXQ4MHJvNENHQkhReVRQdU5xektlQUl0aHRkRXZ5OFJvQ3BqSDNibFZjN0RWUUlFVU4yTUpHajFQUmdpLTRaWWx5QWRXMWFrZDN0MkE5NGV5aVhiYmVFcjlfRmhTdDcycDZMZHNPbWROT0E3RDZadjdBUnprUHA2YUJpV2lDM3JPUDlYdWxTeWdrX194S3NxbXZ5bWdENjZGajVZSmlJZENZZEJxbEpCOElYWEswUHBKRm5GWFd0Q3RJWXQySXNFd0ZhVVg5UzZOQjA0VjM2UUtn?oc=5"
+   "o": "FXStreet",
+   "t": "ECB’s Stournaras: ECB likely to pause rate hikes at its next meeting",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNkwwdDBhb0lPWGhLNHh0YUhOY1NLWjRCZUIzY0I3UkYxaEJUNUg0UV9mc29lM2k2dk5hOS0xTUplc1o4ZUtwN3VuVU1pVmd3Y0hRbDJuLXJrdEdVUUtpc1BteERPOUdMazBGVUtERFRZSU9Lak55TUtLNkl3dlo2MHRUUk14a0lXOE5ybk5Jczhfc21qRy1uMC1iUFBheENVMk5uYThnY2tzR0pYY1E?oc=5"
   },
   {
-   "o": "The Batesville Daily Guard",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaHdLTFBydHRYY3N0dnZJcjlUaGZjZ2h2MHdZa09rdUdFNllzNURXU3JibUI0TC1aT0laN3BFazZHUWRSbHpZTGdEa1RKbWtSaVFIcGpMSUp3SFk4eVhyRHlzNThJSW92WWFXLUpGZkJXVjF6U0tfRnRLNlVuZHVSbnRxWE91dDBKUVExZ1QtbDVKVkRCbkpEaERtYW96VFhuaWpHdFByWjVDWnRDWXRrV0w3YktxTEJRay1ZMkFPMVJMd2hXWEpUaTR1Tm5BMDFzVmthcm9BdzB6eVZSeXZxWWgyMWlMbWdmUTJDb05TdWZCQjF5?oc=5"
+   "o": "FXStreet",
+   "t": "BCE: Probablemente se detendrán las subidas de tipos en la próxima reunión – Yannis Stournaras",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDBrbDFONExlcVNaa3BKUmZUcTdUdUdxME52eHlQWnJnX1VjU1g1Y18wUnVzZkZQTVFWSmF4M1I4SjlWTENaZ25PRW9jRVhBTTlYdnRBc04yT2xtc3A2Z0NzZUV2TFNobXE2LXNydjM2bC1URFEySXVvdmZqNmFJUzNYak9uUDZfS29DUzdmemNEQmd2WHQ4SnY5RW81ZDdIQzRPR0lFYkFPRnh2YTR0NnhSbVdxOHp4N0tnVENMNXQ4amM3NVJCSEp4UXJ5UQ?oc=5"
   },
   {
-   "o": "The Killeen Daily Herald",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYWxULUJMTEJNVF82STFiOUNLakx2R1lDREdnVllhVVpwMWNWV3FvYVUwTnhVZmpFVWl2VV9KX0dxZVB2YlUza0lCdnFyTlVNSWV0NnBESVRjNmVtMTZVbGsyVHJxd1R5aDlBWTBEVklFWXRybU9HTjNqMjVQbGNTV0RuTUtzaXRzSm1tNDdwdUJFZnRjSHVhQ2hERjJYaDA4UWRZeW1sSnFqS3ZaaFlsQzNUUDYwOTEtYVRVb0dpb0tsZHZ5cWFiWkhNSVhzMWVlbVRmQml5VjZ2bFhKQi1PSTlwSmVhQkRWVEE?oc=5"
+   "o": "Traders Union",
+   "t": "ECB policymaker sees likely rate pause as energy prices fall",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1g1QVh5WHZWV004alk3Y18tMGw5S3pSWmlKYW5yYjhTN2dyUlp3LW0wUVgzUjFEeW5qLXN0TUF3V2tZamRmRVZmcmdjeVlGQ0xEZkNVSVhXZGZVSXFFLVlZWHk0S3lBUmFwZXFFOFhSMmh1b2lBbmpkQTFyM1Y5YU9ZRTl6eGllTjM5RGxDQQ?oc=5"
   },
   {
-   "o": "Herald Bulletin",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNbVJVZEZ3OXFzc2ZYVXBFT1kyYjBMUUtGVEc2djVKeEx0UWZ5cnRPN3hBSmxZeDM1YVNHazNXOHNOM0RKN2VxaGhnbGdnWFJwLWUtYWRyQ2s4d085LW44RUxTNmxMcXRQTC1xX1NLYW1INnNnbUV1QXh4SDUyX0hsd25uR3V3bGp5M3E1US0tSUs2WHNLbmFHQnJncF91SzlpSzhJYjE3QW5rSjRDRWpxVFZLTnE4R2U5dXlsZlVmVFQzYnJBUE01SnFJYW9RZ0NIN0pLMzhGZjFESHpvZTRwNUpMelhRc1huNVBDNjdvYUZySVJzRWNuQlhmT25haC1DYnc?oc=5"
+   "o": "The Standard (HK)",
+   "t": "ECB likely to pause rate hikes at next meeting, Stournaras says",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOWxpMmtUdjJvUVVUTDhmbEtSVDE3ZExHUXJodjJseUw5d3NRSmQ0SnJSd0llUS1Rb1ZqdlNoNGhCZE4tUFEyNXNaWFlHeThxSWloWTY1MWNjRHJ6dFVWckR4a3BOWlIzX2dMdWQtTnYya3E1VEgybFczdEdQMWRYNEpQRHpleUpiT21ELUpIU08wZno4QzVyNm4yQkNRR1pURElZZ2owNEFTdDNBdEt2X3NoTWhrR0E?oc=5"
   },
   {
-   "o": "ConchoValleyHomepage.com",
-   "t": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOVVHSzZrWXlmeGlIb1dtbW5EOEE1TGx1a1hZTmVTR3JJdzNUcTl4QmtleVlvNXhkM3JuaWVFRUR4clNBVGVrNlRWbThBN0JrOTRucENLRGdpcnFIVDFwcmhfM1JxMi1HWXJLTTBZcEVraUcwOE9maFF6MHBya1JtdGg4SjJrc2Y3cmlaSFlQV2Qyc19fYTZaNHprblRyWlAtN1hrUDVtVjBBN1ZHYWZDeThwcHI3ZWJsQmkyQ3JjVE1CbWwxckZwcHZ3VEtQZjjSAdQBQVVfeXFMTmIyRUh6ZHNyeHZCT29yQWdUZjVTTzlqZU1KOVZpOXJLMXVEdzQ4VmhJOTI2TDZJWG1NSkhKbFJScG5fLVpESUtlcXg3LXU1M0NKdXd3b09jaVlNa2tDdlo1NF9fWEhaSzZIWXBBX3RQU2lRbE5ZOVRRbmRBc2JzZEFzWm1LdmdDRE00dUNSR01VTUpHMjJEQkZBaG5iVEd0TU96bFpSN1FJSGoxV1Myemg1NnhNb1pFZWtiOUNBbEs5YWY5Q1NvRDhFV2hWdHFybDlQZW8?oc=5"
+   "o": "www.tmgm.com",
+   "t": "ECB’s Stournaras: ECB likely to pause rate hikes at its next meeting",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNenQ1ZjhvVmxvY3N0STNRYW04ZVYySmhNRlJrbDZPZ0lRRGVtUC03bVNacUpoX29UTlozdTJDbllWX0tYZ2VZV2lBTGRVOWpvaWNtdHU5T2xXX2V3a0xvbjVhNEV0elNLUERYN2F5VTVzV1UtajFtRzNOWlNuUVR4YXRwZW94MDRqdmtSWGVJWmxKYzVDZ3VrLWRIUEtrMHJFSDRKUXB2MUdMelR1eG45bVctVXMwRGZvQkRDVGZEWUZuVHBNZktOVlRocS0?oc=5"
   },
   {
-   "o": "Post Register",
-   "t": "Shares advance on US-China trade truce extension and a rally by US stocks",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPaHloeVNkODdvR0ZZdkV0WGJtaWVTZVdPWU16TDdsWDFsVnV2U2pkWi1GUHNuc3hwQUtZSXJNOWVIdVVvd1ctNnNRZ1dyc01ETVdFTHYzS04wMWg4Vy00U2djWXozbmxxUmhZMnRyb0JFMW9VQUxnb0kwVjYyakxkOHZDb0htMktscGtQRmJkU3FOYW5FV2FTZTJ5TnhxUGdSbnNWTDlYYjlFcGNzbUhiYldYSHhRbDB6V1FlQ3Y1LVFPNjJURk9LSmZCOVVXaElmU3dlUENfb1Q5R3dOYWwzRVJsdHdFSTFGV3lySXg4T0piRHc?oc=5"
+   "o": "www.tmgm.com",
+   "t": "ECB’s Stournaras: Next meeting likely to bring a pause in rate hikes",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTUs0ZXZ3VjVmbWw3b0M3bUgyeHkxVjJMZGtEZmR2aU9mdkdmTmVzd3k4WldNd1hONWZSdVZUSTVoQTB0VHJvV2p4REYxVEFaYkU1V2hxR0JKZ3YzSHZfQzd6SnBkOExuODhXdk9PRmZIT1pES0h0bFdySDZLRVNqWnFMeUlrcFl4MmNBYUJQRHNJZTdPS1FHZmVJcWRueUNqNUFfMGlxb0FDb0Z0SXhROFRyUjQwbXB3c2RSd084RTRBekR0NEtGcFF1T2FrZw?oc=5"
   }
  ],
- "en_espanol": [],
+ "en_espanol": [
+  "Schnabel (BCE) admite que se tardó en detectar la inflación",
+  "BCE: Probablemente se detendrán las subidas de tipos en la próxima reunión – Yannis Stournaras",
+  "La economista alemana Schnabel reconoce que el BCE tardó en identificar las presiones inflacionarias y califica la situación como un error"
+ ],
  "investing": []
 }
