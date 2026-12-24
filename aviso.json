@@ -1,78 +1,86 @@
 {
- "ts": "2026-12-24T02:24:01+01:00",
+ "ts": "2026-12-24T06:06:01+01:00",
  "fichas": [
-  "nissan",
-  "toyota"
+  "inflacion",
+  "divisas"
  ],
  "medios": 12,
- "normal": 1.7,
- "titular": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks By Reuters",
- "medio": "Investing.com",
- "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3FZNk5ZdEd2NUVGZ1I2SkoxVHpOOXF4X1pjVnYxaUY2WEViZ3dhRXo4eGRqdFI0TktGcU1fN1dkNGJLVHgybGplUFBKYXdsQ01iV3RHR3JnT3ZrWWhuSk1QcnFZS1V3RlpzOEJreW9hc2pQRG9scmJIYmpwTnVYbmdzc0RVam9kdU5fVEhUbnZCNVk4MXhvOU4xX29jTm5yY2cwR05fVDFTUzNnb0FEaVpNX3FIRF9fQnp5Wmo1ZlNzckE?oc=5",
+ "normal": 0,
+ "red": "investing",
+ "titular": "Divisas asiáticas suben y el dólar retrocede tras datos de inflación de EE.UU.; won y yuan lideran alzas",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/forex-news/divisas-asiaticas-suben-y-el-dolar-retrocede-tras-datos-de-inflacion-de-eeuu-won-y-yuan-lideran-alzas-3974148",
  "titulares": [
   {
-   "o": "US News Money",
-   "t": "Nissan Shares Surge Most in 2 Years on Reports of Toyota Tie-Up Talks",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWGFabnFKRXR4X3kyY2lQMkNidnM4TklEa3llU3cySDVWdEpGSU1jSTBIODBXN0NFSlBLOXJCN293WUlla1VVWC14Q191UnlFUWNOUGRUTHdSUlJHajRvZTMyd0JNRjdvbWtBOC1wODNMWU1qVG5WSjFHcVF3UjM1aGxPbThrWVFROUN2LTVZaHJwMTZTUEs3X3d0dmZIRXAzcS0tWW1yUFJwLWJ4WkFaVnFzZzlpZTZEWmtKOGhvNUJMQXhhSlozUA?oc=5"
+   "o": "Investing.com España",
+   "t": "Divisas asiáticas suben y el dólar retrocede tras datos de inflación de EE.UU.; won y yuan lideran alzas",
+   "link": "https://es.investing.com/news/forex-news/divisas-asiaticas-suben-y-el-dolar-retrocede-tras-datos-de-inflacion-de-eeuu-won-y-yuan-lideran-alzas-3974148"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTYwVENER3JaVzhTU1Rvell4VFFkQ0RySWdaUFNVVXQ1R0d1T2xHQWVkNEpRVmxsTHY4MGo3YzJRYmN1OHJJTVdMMEszRDg4RmIzVHd6M29uelhBSzFqelM0enJvcWE3WVh5VXUyTHUxZ1RkcDc1YTBCSEtZYk5mR1Z1dVhCVk5qcGF5R1RTd2pCb3RQbkw0Y3BjeVpfOGM0YmFPZ09PT0djZDlkakpybkFhZjl2WFJXZ1hTNWd1dw?oc=5"
+   "o": "marketscreener.com",
+   "t": "Indian shares subdued as US inflation data reinforces rate hike bets",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUdIVm5vejJTYkhvNXZ4bHhwWXVhMEw5NU1WMTNXQTZVQmU5QnZHcHBHa1k4RHgyUW1LdVNMOU9MMXk1S0MzaGNKWXpLTVNzOHF2X2p5S3pwTzd3d3Y5eDA1YlJjVFR2SDR4cE54TjFWOGZNdXl1azBrRjNwSEFma1otcHh3bTVDa1ZhQjctcnA3cWVxWEdpNWM5ZktUV1hTZXRZWFQ3eEZieVNLTnRWb3UwdEpMbUMxeEI2ZklR?oc=5"
+  },
+  {
+   "o": "Zawya",
+   "t": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQREdXVzRCT2tuWDBHdnRaSmVYY1R6QTVlZ2ZPTHZtZktPM3VGQ05IeHpWSjJvQWFiMW1MeGN3TDNPX2dRdGFUOV9veHhTZF8xcUxDQ1d4cElpUFJtWU9OUW9qZC1SaUtjMVRlalFCd2oyYjBzWV9OVlRGSmJpQ1pSeS1tenZIc1I4YjRNLWlIa0hJM3FDeGg2eGZGSjAwYk9iV3g0dXN3c2lLNGpfQlFGWS0ycl9pTGVzRXhaNGZpNGFFSXRERGc?oc=5"
+  },
+  {
+   "o": "Rediff Money",
+   "t": "Markets Decline on US Fed Rate Hike Fears, Inflation Concerns",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWURIWVhpc3NIcjVOTW9IQzBDbEhFR0JFT0JkT0ZDQ3l2NEh6YjN6VXcyOXZQTEhSa2ZPR3JkVVVIdHh4c3ljaE4zdjZBaUozV3NZcWtmMFo0NU5MdmI2OTcwOFhKM0JlZGFXVFEwSzFzOXFqT05TbmNjQTNlSFg4RkEwX3pBbG9HZ2VmdTgxam5vSkI5VHFuQi1KOFgtbnlnLW96QTVNLWFidV93cUtSczBB0gG3AUFVX3lxTE9hZGdGOWsxOC1CcHVXNDhnRllENXNsX0RnOXVXeWNaRjgwN29PSTVydzR1aHlpb2Z2bW50NU1nc2NXbzg0TTRNOUE5X1BObUt3S2VmVURnT3o5N1hGeVcwUEVPRzNCS3pJQ19nbUN5WHhmVEp0c3g0VGVjOC1lNXN4c2RubjhOcXEzc3ZPSUZ3SkVLYU05cVR0TzB2WEFPMmZIdkQtZUxiNURLaTlCYTJTNFhXMHg0Yw?oc=5"
+  },
+  {
+   "o": "Diario El Día de La Plata",
+   "t": "Wall Street en verde, pese a la inflación de EE UU",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDBpeE1nWDFxcjluWmdiQlRZM0dtWV9TaW9xbmNaSk9hbmNVYkFCY2R1dm9WclpSdl9jS21VY3hiQmdzcEZUMlRzamk3X25YZDhta1F4aVdSdHVxczZXbEx4aEFmYTNLOFFVU3NfOXZhQjNENkc3eVVxckxDSzQ5Nm9qUVh6VTNMUmk4S0Z3Y3Jwdnl0UGEzaThQbGN0X2pQbWc?oc=5"
+  },
+  {
+   "o": "The Business Times",
+   "t": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1Nvei00ZWRuOUNxRFM2enMxWWdKRHh4WkRzSXN3Uy1mQnotQXYtS1pUUlRDVDJPMzFkUFBfX1JXak02ekxQaW1hLVhvdThpQUZ6Nk5wWnNlNHJmOUdDTnF5ZklPS1gzX0dmQWVYc0xOcEd5NklSRy1IQkNWTmdRYzdPUlNvcElhdG81dTNpYmZSNWJKV1dVYnN0ejUxQzJmdkI3ODhQLWU5UF9uVkRnMDhmamlBc1hVb2JuU3JodkQ3ek91X3RIamlWdG0?oc=5"
+  },
+  {
+   "o": "www.tokenpost.com",
+   "t": "Bank of Japan Governor Says AI Demand Adds to Inflation Pressure",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWjh5NWpQMGRrNDV4QmV5bWRiTjVzUEpnb3U3WGtwem1WX2I5di1lWjhBaXI5aHVtdmRMZjZ4aDVtaGFfWEx3ZjAwQWRIcGUwVmpISlgyajlNa0k?oc=5"
+  },
+  {
+   "o": "Zawya",
+   "t": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHdjc0Q5dEZfU2piVVFBSGFIektfMWpkVFVmLTVTekZFVVJjN3lDVTEtTHJ1SmdValpKOXI3TmIzdUxCV3hSMjZvOGhOT3dOYUNxdkZQZWd2UENCcjFjdjVyS2VOWHZrWlJLSEpXLWpxdzJoRmpYNmRvWkxaYktGcnhGUWRXRk1aUWo0YWxyMEVKSXpKSTVuSUFyV2VVaXdqM0Fub2VxSzJpTHc?oc=5"
+  },
+  {
+   "o": "marketscreener.com",
+   "t": "Indian shares subdued at the open as US inflation data reinforces rate hike bets",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlRHU1lVUW55MkxWRngyYW9yYkljejVZREhLLTg3dXNMMHFod3pUMnhrZWNPVkpXN3lvSHZtQldMNnlYNFNQMGZzamNERG5HSEgwcmd3aHFUOTFvUDlac0lFRlFDR2NHcnhvd2lWMEViZG9aMndUMTI5Wm5YNERiN2xMbUlWYkdsaWRmd2ZMdFVNMENLQWQwZjNzdjBYX3FuN3Z5ZVhyekIwb2NSdE1ibjJpbU5yajM3TFB0am52bnJaOWx1T3h5MkpwQWZLdw?oc=5"
   },
   {
    "o": "MarketScreener España",
-   "t": "Las acciones de Nissan registran su mayor subida en dos años tras las informaciones sobre una alianza con Toyota",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMkpYQzlpU3l2VDhROHZ5ZFJxX2dDN1FpYkp6UHlCNlJhV2JHNkVveGRkQ21PT1ZrRjlXcURpQVcySmx5OWYzNTZzSEZuS1N1MVdHRDFUODhXai1PRG1kbjVVSXh2cFIwQ2hBWTZYamNoQlFzNUJkRmxNVElITjAzMy1KVzNTb2dvdmNXbVBVS2VrV28zMUZLTW1iaVREcE1sdnlIMk03Q0hJbS1wTG9OX2hFWlNLZVpjVXlMMWpjcnprc2JlTTZvQzVIYkpXcXRtOWsxazVzQ2pHS3Vad04xV3lGQzFETElwbmI3Vg?oc=5"
+   "t": "La bolsa india abre a la baja tras reforzar los datos de inflación de Estados Unidos las apuestas de subidas de tipos",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcDNNRFZLXzlmT1c4dmhOblU2a2FoZjdRWWxGbUJBWEVicVBQWlM4UnEzNEtxV0k3SGJnbFViU09IaE9VU2xRNnJxVzl0aGg0WnVRTEZLMjlFY0pCR0tmcWhyY3JMOUpjSnBkckhpZEhKTkVDYXVnNTdrQkQwNnRwblowc3FveHYxX0FLQi1nZWNySkxkVkhrSjZIVUZqbm1FbUdGUTlCNERMUGY0aEVKOFdsYUtSQkd2TUhHbkpEbHB5WVBZTzBWdFJFR00tT1NaR0M3WDl2X1BrMW1VcHBnZ1lESkFLNjJuSmlqNA?oc=5"
   },
   {
-   "o": "The Lufkin Daily News",
-   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZTctSnZmazh1TlpsODVJT2hIUGo5N0t6dXowSkVVWjhqM2xvbHF5R0FNNmNaVG5rRkpQbTdEc0NhTTFxMjd6VHlpQXEySHZEdlU0Umk5WHRsRnh5T3pQT2RSSXdubnRtRldpZjk3VHUtTTY1dWU2QnFFWExWb0phTDJaT0ZQdmF1cXJTTDhCODNObllqZnJSejJIa0Vab2x5VlJ3RlRhZE9UbG9XM1J4VGUwR0lkVGM3S0owWWZHMmJnZjFFTHdkNHVTdWhpQklBUU0xMVFDUXdodTlOekJfM1ZyX2JpYkY4S0dUb2RKXzVtNDlLWGNwMFhyQ3A4Zw?oc=5"
+   "o": "Political Wire",
+   "t": "Inflation Remains Well Above Fed Target",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbmRSa3Q5Y1pDcWNMSVRGcmlxanNSajRtOERqSHhRS2RmZ0N4SmJUd1g2T0FtQl9hRWhqNFgyMkJvR2hNZ2VwWlZIWGJTMVNCeS1hV3ZMeWsyVXZYS1VXVkY3WDJBV0o4V1RESThnYWJhOU5GWUppemdZUkhHZ3doUGNJbw?oc=5"
   },
   {
-   "o": "CNA",
-   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOE9CWk44dlRMVzhJdWxONTRDaWE0OU9FUWZLZ1B4RF9LRTIyc0dtTnFMaUxYelpSU2l3UDRwd3NSLVlWY2tTVExJQ2FXcVhTdUlIZENNX0RfaWVDSHgxQ0Vyek1pa0RGa0l2czJCNml4eDNOZWFyVmtzTnBsd1FYbENfdlNxMkZoWWRiLWNhcWZWN004dFhEdVczcjRTMTNMazN3SVE0bEpVS0F3dWpvMG5R?oc=5"
-  },
-  {
-   "o": "The Daily News | Texas' Oldest Newspaper",
-   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORFBjSVIwektkZ2xkU2xkZV9QYlBiU3RJaVcwTktuM3Z5bU15WmdBWnNqMkJ6Mzc1QTBlcHFVVmFoc1hwWThmTnFEbElRbDhNX25mTzZHRGVMSWZXLXZ2OVJsUXhQN3I5c3Iwb3BNWnFIRW1SX1lkNDd6RXk4WHNoQlNLVk4tOXNoeGxtVGMyc0liRjU5bTdBSTNxdDluaHhPN2YyRUFXTEh5SWs5dTR1TEhzTS00a2IzdGk3YlhTZy00OEljXzdXLVNwN0p3Y1pEVExHSE1Cc1drS2VCYUNGQzBwR2x1Y24tcXRfaWRWZ01nSWhvaWh2X0lB?oc=5"
-  },
-  {
-   "o": "Reuters",
-   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzF2VDRPX2lMZUN2TV9vSHhsNG4tYUZkdmhFV3pZXzdsaWY5cXVMV0syTENCUF9nbV9ybjdqT3dHeEo4Wm5GbHNUNnpCRjBURENvRk9yX2tSbU5zRDJKdHZvNGtBTnhwUU5QSUtZRGR0NnV2YVNBWUxEQ2t0ZFI2cGZHaXFfOEYtVnpkaEJyZG1fMTNkNTJ4U1BJMGcyZm5DeVpwdG5OcmlWWWdX?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks By Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY3FZNk5ZdEd2NUVGZ1I2SkoxVHpOOXF4X1pjVnYxaUY2WEViZ3dhRXo4eGRqdFI0TktGcU1fN1dkNGJLVHgybGplUFBKYXdsQ01iV3RHR3JnT3ZrWWhuSk1QcnFZS1V3RlpzOEJreW9hc2pQRG9scmJIYmpwTnVYbmdzc0RVam9kdU5fVEhUbnZCNVk4MXhvOU4xX29jTm5yY2cwR05fVDFTUzNnb0FEaVpNX3FIRF9fQnp5Wmo1ZlNzckE?oc=5"
-  },
-  {
-   "o": "KELO-AM",
-   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks - KELO-AM",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQTVEbnVET3VObjVwQU0zU0dwTkl6bnRocEp4MHI0RFRPOHgxeU1rMGtyaF9PZ0hGTUEwdENBd2JZeFRmMGdHWG5HNldyRDhMVzJfSllYb01aTkY1dUJuS3czX2tqT2E0dTBKUkFRWkRxM1NOS1pyY3dXYzJqSE1MdkNmbmJWck44cXRIejg4UTdrTm1lVm5GTGVDdnc4RmM?oc=5"
-  },
-  {
-   "o": "WKZO",
-   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcV92Y0hPY2dMRHhfQ3ZlOTFrQlZtOERJRTR4YnB3YWt2bWVMQW4wdm1RdmRPS2p3dkMxVFAzeGFDUDQ5Wld1a252SkZSNGs1bW1pUEpvVk9oSHF3TmRGWXVBSU5oTlg1ZFdPSE1HQkNoNEp6Ymx1VTFhdVBmWUVuTFZleUxFOElfVmNOMVRFeWhEX2FTdnZ2Q20xUlFuVnM?oc=5"
-  },
-  {
-   "o": "1470 & 100.3 WMBD",
-   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVERBdmNSMUNwS3RSa3lTUkstX01PUE9YREFqcEJCdjJ3UlRhRXV2c0Z1b3lGWjBwN05hUjVwZTNMSmUzR3J5UVNDZnZZVlJpa3RRRkdBQW9xcGd3c25ma3hqYjZ0OWkzbEhZeGJlaXJ6TjR6d0JsYmRzNXVzeWlTaVZtRnFJZUgyZlI2VFppd1Y3QU9qa2xBWHd3enJCQXVhZ05UYnBR?oc=5"
-  },
-  {
-   "o": "GuruFocus",
-   "t": "(NSANY) Nissan Shares Surge 14% on Renewed Honda Merger Talks",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNW1vdlVXZDRZSm1MelhrUU9UamREM3dEOXplTndhUmVlQVdnd19IMl84Wk9PMVF0a1JTbExQX21JeV80RUlaTG9mcFFIYU5PM1RlOUt4a0MzdC1hZ1NyclpkeUlNNGx1RTdvaGJtR1p5Q2VNREtKZnZUX2VWbVBnc3g5TkhCekR1MWVwOElZREhva3g1OFlsa2RjT2psdw?oc=5"
+   "o": "The Economic Times",
+   "t": "Dollar gains as inflation, growth data back Fed hike bets",
+   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPa01BRDUtbkxSQ3lUbWhIWEw0REwzYnRsSmtUV0ttREdrVEhRNVpQTzBnMlh2UE8wX2MtLXJfMUQwU0lIc2lfMWxtYjhTUzNBZ0tINDdSLXJEdVVIZXRjT0N2cW5jLTR2OTNIeGJ1V1FVSFU5dFpLUThyU0RWYmVvOFlMSk9sQnZNV1ViWWczMUhGOFQ1WGMtYTNpNVFfX19rdTBrRG9YSzV6VlpkaWhILW9YOHItVFp5R2RUTHk0WkNaeWJZMlV4eHB5UDEwckdnWnB6Unc5YW5nOGpTU251cm1WQTYyOHhzWjgydTVPa3QxUjZ4TXBDbC05dW9sOGV1aF8xQ29nQlpTeWFDaGl4QWZFbnphaGRQMVVTSzZrVGRxNV95b1VVOTB0d2pjdHlXMlYtODdhd1RzQdIB1gFBVV95cUxQdTg5SmdOOGZ4UlBLRmVRZG14dlE1YTdkNXpTQVdkaUU0Mk9uaEUwZzRwc1ZhdkphVE4zdFoxZVdGWXBwdlVUcGhsWVM2SFZQVy0wWnllbTZWTlN4dmlCNkxqLUNWMW03V2paNXlIQjAwYjVoel9ZVGU4bjdxUEdTZVhtMllfM0VoREY1SkQyemdqclY1dF9ZU1JxRTFtczAxdTVXbDhWQkZHVGlpcEdOWWdHSWhiUDloUXkwTXh3SFI3WF93d196Y3lVMkF3NXVyNUZ2UGF3?oc=5"
   }
  ],
  "en_espanol": [
-  "Las acciones de Nissan registran su mayor subida en dos años tras las informaciones sobre una alianza con Toyota"
+  "Divisas asiáticas suben y el dólar retrocede tras datos de inflación de EE.UU.; won y yuan lideran alzas",
+  "Wall Street en verde, pese a la inflación de EE UU",
+  "La bolsa india abre a la baja tras reforzar los datos de inflación de Estados Unidos las apuestas de subidas de tipos"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Divisas asiáticas suben y el dólar retrocede tras datos de inflación de EE.UU.; won y yuan lideran alzas",
+   "link": "https://es.investing.com/news/forex-news/divisas-asiaticas-suben-y-el-dolar-retrocede-tras-datos-de-inflacion-de-eeuu-won-y-yuan-lideran-alzas-3974148"
+  }
+ ]
 }
