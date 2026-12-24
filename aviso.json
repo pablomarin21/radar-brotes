@@ -1,78 +1,87 @@
 {
- "ts": "2026-12-24T06:27:15+01:00",
+ "ts": "2026-12-24T06:51:15+01:00",
  "fichas": [
-  "boj",
-  "japan",
-  "bank",
-  "ia"
+  "toyota",
+  "china"
  ],
- "medios": 13,
- "normal": 0.7,
- "titular": "BREAKING NEWS: Bank of Japan chief Ueda says AI trends are key to rate hike decisions",
- "medio": "Japan Wire by Kyodo News",
- "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42cUNRUkkzbzhXaC1rT1J6ZE90c0NqUlFkWWc2bXoyY0traUJzRUY3dVYyc1lDai1pWjF2cy1iemFRWDVJWHJWdnpXQmRTaXBwVGdzRGw2TzZ5QQ?oc=5",
+ "medios": 10,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las ventas globales de Toyota caen por décimo mes consecutivo por China",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/stock-market-news/las-ventas-globales-de-toyota-caen-por-decimo-mes-consecutivo-por-china-3974153",
  "titulares": [
   {
-   "o": "Reuters",
-   "t": "Japan moving to new phase in digital finance, BOJ executive says",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5"
+   "o": "Investing.com España",
+   "t": "Las ventas globales de Toyota caen por décimo mes consecutivo por China",
+   "link": "https://es.investing.com/news/stock-market-news/las-ventas-globales-de-toyota-caen-por-decimo-mes-consecutivo-por-china-3974153"
   },
   {
-   "o": "Fresno Bee",
-   "t": "Japan moving to new phase in digital finance, BOJ executive says",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TcjVmNjBWTkpIUjRIRVdsMDRYME9xSEdZeVUyamRyaEZaTElNMkhlbnJ0c0Z6QUFIUGw5ZDRwQlAtWFNjWTUtemNTejJ6M29xVFNsbGV6dHJnaEhveUt3bVd0TVpVZzNCeEhiMTBwemRVM3BpX2syQXB2ekRpU1U?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Acciones de Nissan suben 13% por posible fusión con Honda y Toyota - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjYtLUg3ZWh6YXZfQm5NMDJqb2wyUWpTWXRiemJrWUV4dm5hOXNCd05lcl9GY2VsQ3BVV2VyMTZTTWEwVXdiQjFBVHFnVnNOMm8xYTZjOU40WV9EdVMyd1dWYmxMY293ZDd6Mi01bnBfcjZwa3BMM2ZJYjdlRDdwUTlmTVJNSFhxdGpIS1FDWFNncGJRcmxGNXNuSVM3UnpQLVpNZzRkUlFNWFdyUno2QnpvakpodjAxWVYzRkdn?oc=5"
   },
   {
-   "o": "Japan Wire by Kyodo News",
-   "t": "BREAKING NEWS: Bank of Japan chief Ueda says AI trends are key to rate hike decisions",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42cUNRUkkzbzhXaC1rT1J6ZE90c0NqUlFkWWc2bXoyY0traUJzRUY3dVYyc1lDai1pWjF2cy1iemFRWDVJWHJWdnpXQmRTaXBwVGdzRGw2TzZ5QQ?oc=5"
+   "o": "Autocar Professional",
+   "t": "Nissan Shares Surge Nearly 15% Amid Toyota Engine Talks: Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMVdJOThpYzJfOUJna0xDMDBsaWUxcUg4dDRtN1lieHQxYVdoaFhnencwRWRSTGFucExqZldpaW5zU2lQQlZRZDE3aFFIQzRNVmJZQm5oZUJraG4waU1Gb1doZ3hiY2RscmgwcFE4U0tqeTJoTm82aFRlcGNfSGR0UFc4VkQ2SVBDSjBiUXRlSm5zZ0hfSnAyaVpiZWNyektpeEhWU0UycVRIa25q0gG0AUFVX3lxTFBfNDd1Z3lOUDE2ZXh4X1lMZ29vVVdXbzBqbks5NFIxemVQbEhaeTR0S3UtRmhWQThKaHkteGxBUkNRckZvZnNibjdwSjQwMXZhTGRsbmY1UHR5Q2ZtSk5DWllreXBJQk5sOHNoaXlLam54XzBhUGVmMGtYbHdlUG1WclN3U195cXJhaTdDazhRcnQydXV0dTItcGVkelZvOGhZUkpITTFuMHFUVUM3SHZmLWJURg?oc=5"
   },
   {
-   "o": "Traders Union",
-   "t": "Bank of Japan steps up work on blockchain settlement",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmw0Skh0RG42RDdTem01WDlSak9QaUxhV3RaTTlzRVZmOW5TNllQSzE2WS1jZFpESF8yMUdDRkVOWDFfNC0tQndKWnpZMXRCYmlfWkdXNWxTTG5aZ2RRYkQtcGNsckhuTDlPQXhNVGRSNGVpSlNDZmExblZFV2VIcFlYYkZQajZ4WDd0U1Fwc2ppdy1qTFBrRVRWVDQzenpi?oc=5"
+   "o": "The Economic Times",
+   "t": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXlkVlREY3hnOFRDLUxyVUVTRWhuNVA3MzZ2eDVVb2R5MzhOQjNuLXhOcks0YmZZZlFOOTFfVEN4Y282VVdwTC16NWRuUWFRcVk3Sy00MTJ2dlZRNngwN3ZQeUZGamdIc0NoX1MwcEVVX2FiMkNlcUFGTE00TzFrUk1QOTUyNjBySFhSQnVCd3BPQmtldF9NVlY2ak1OaHduX1BNQU5GVHVHZWY5NkF5Zmo4N3B6SXFnU0Q3dXFuSUpxal9MdkZYLWVsUE1PYlZFekhTbkdnbnBUSzRNV2kyalp6bEs?oc=5"
   },
   {
-   "o": "www.tokenpost.com",
-   "t": "Bank of Japan Governor Says AI Demand Adds to Inflation Pressure",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWjh5NWpQMGRrNDV4QmV5bWRiTjVzUEpnb3U3WGtwem1WX2I5di1lWjhBaXI5aHVtdmRMZjZ4aDVtaGFfWEx3ZjAwQWRIcGUwVmpISlgyajlNa0k?oc=5"
+   "o": "Investing.com",
+   "t": "Nissan shares jump 13% on revived Honda merger, Toyota tie-up reports",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZV9EelgzVENpSGhpSkQ1c3BvSExabFdPbmh1VHBqeFpjOVlDVURmQTNDWUZ5Y2YzNkdiR0syMUN3VXpGV3ZUblFkVHN6T0hTdFFkY2ZBT0JBbDZ6enM4WE1xbVRIV0VTc00tTU1mejlrOFZOV1hSWkNZLU1ndFdsSG9MeWY2S3J3LV9sdERSSkl2WWxFVkFjZlpKZ2tZSkxkV2k0MFgxaGRMTGZUTzRCUXNWSmtRd3VFSFJNUGVpS3A?oc=5"
   },
   {
-   "o": "The Japan Times",
-   "t": "The Bank of Japan is now among the ranks of the normies",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUhFVHBJa3JkQk5WVUlWOHZPZG5sU1RxMkpGVG91dmIyem9jZGVRNFRtN3RIX0pmMzMxbHlyMVBiVWJvemRWMzZIMDc1a21Ua2hQQmVwWnYwMkpyN2tmbzJHUGV5RDJCNXVEaUxLNFl4QTlTUHRMZWlmLWtKOFphOA?oc=5"
+   "o": "Investing.com España",
+   "t": "Las acciones de Nissan suben un 13% por posible fusión con Honda y acuerdo con Toyota",
+   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nissan-suben-un-13-por-posible-fusion-con-honda-y-acuerdo-con-toyota-3974150"
   },
   {
-   "o": "The Daily News | Texas' Oldest Newspaper",
-   "t": "Bank of Japan (BOJ) Governor Kazuo Ueda attends a press conference, in Tokyo",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOckJNRGtMSm9RZS03ODhkOUNycUhtcWt2YU1UMFFVaG9keVY2TUZHbUtmaHRBUG55TERfcjhUV1VqX19SX3V1VEgwNXBMdURpcWFIaXBneHUtZWpXN1BGSURqQ0lnNEJ5N2NBNS1nbi1Jd1RFN0Nsa25GOTlnakUtRlJEU2huNzZ2eGtpUENjeV9pb05PVVcyQnI3SXc2bG4tNk1QRnFkQ3JaeURMY1pybERpMjhmRlJnLXpQTHpTaktYbU1MZEQ4eGUwRU1RZzJNSFN3aWJnQW93dXJnQ2JJQ2MwS3Z6TTBnZ2hib1JJZkJWQ1dWQklzRGxFaDU?oc=5"
+   "o": "Investing.com España",
+   "t": "Las acciones de Nissan suben un 13% por posible fusión con Honda y acuerdo con Toyota",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdE56V0NKeUJROHFabFZRWFMxdkdGcVQ0ajJJS2RxYXJBLUVxOEFzSm1USS1LQ1c5Y2ZrZG9BeG8zMjlZYXVEQ2pXWlNoR0RFcTdzMGNLeDJhUzg1Nm5rRi1ERzJwZVZCRVpDdTNGMlNxdWlWVDdHUEFRQTEwVHpNRnJ2eEQ2bFhFSUJXdVZsQktQOWJXdU1ZUkpxYzF2TlRIbWdNTVIyMGNUWHhid1Q5R3VVTWtuNGYyX1U0dndVUjYyMVM4SlVxcnlfblVyaUlzeEdOcm93bw?oc=5"
   },
   {
-   "o": "Reuters",
-   "t": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5"
+   "o": "El Economista",
+   "t": "Nissan sube casi 15% por negociaciones con Honda y Toyota",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFVhdU1CSk9kcFJoU0JRZDJCUzVPdWxsUkd6a1hUUXU3U2ZtYkVCUXpMRi1oT1VfVVYzVHR0bk9qamRqNmdtTFJvRW4xN29CbExYU3RYb0ZLMHpNWmNrMXF3TS0xTEtMY1R2Q251UDIyRlo5a1FEWlJOd0hQdXdPcTBLSnVRYzhlM3VsbVVQN3hwel9qZTQyTkZzOTdiSFJ4c2JsUEJB0gGrAUFVX3lxTE1YTU03T2FKWU8wMjZCNnd2NTdaVndoRi1SaVRCa1UtdXphZzdoX3NraUpRRV9rek1iaHJKUU1pNkxjY25yUmJNTklVc3BpTmNVa2kybC0zWFRUYm42NXF1TUtSS1o1dXM4TW5tRklQTHd0bVNZLVhRc094TFJ2ZEFGeEhKc2JUSlBwRFJMU3p6OEpNQW54QThWcmg4ZWJQLXZoS2g5MDVkaDJTVQ?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Bank of Japan Governor Ueda Says AI Trends Are Key Input for Rate-Hike Decisions, Will Adjust Easing Based on Economy and Prices",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xVmZoWEhFMjdOSjFYX2xtYUp0MnFfdkdmTTZJbXhVTlB1NXgtNGdKYXVHSnBRbGJyS2JmcGVWUWVCbklUTzJUb3d1OEs2S1BYei1IcWJTOG5oQmZ4SW16NWdVMXFNYkprQjN4N0Q0dExULVc1Qmc?oc=5"
+   "o": "Fortune India",
+   "t": "Nissan revives merger talks with Honda, explores Toyota hybrid technology tie-up; shares jump over 14%: Report",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa3hwbVpDUHEzLUJKRktUY1ZJR0lZek84eFctdmRRbjdtaUM1S3FmU1RUZXJMd0FNM0FYN1MxMTJKNm9fZUFIeGVlZWhBcDRjTmZLUGhtY25aMk9NQnJqR3JhRFpBZzMxTERBY1h2YVVkYkhkWmloZzJQUV9BcVN0Y2FGdi1pUFQ2ZGZWNGNKWVB4MklLTXV3V3RNV1VpcTYyYXM5eDlIZmNjUEpsZVZsel9RUXJNOHFTNzJpdVN6dkFWcXZoRlhnNkpvWXFfTU85NC15MGQtWmlvaW5ueUx1T9IB7gFBVV95cUxOSDdEX1N6ME1ELUtRT05oOEdwVFNQWGpYRUZjTzR4aHVlQXpURDNQRGh0c2FmV1pFMFhaMThzU2JCVGhMRzlUSzAzMEFieTJwV3ltcjhkZDI4VWlhWWJLelJnYURKTmtGcGdlZERYbUJfTlR4R3BIMG9wVGtkdmpvQmdKVzBSSTNJWVdFOWE1Y1ZQNG9KQUZ3QUt5X2ktQmpGLWlNOXdCVkRnRnc4OHByNE9OY0Fqc1hFa3lBLXYtSG9maF9iXzBWc1JjNlZNeW9DWS1ydzZubWgtY0V5Zm1RSDNoUlVnQlJNcl9BQUtB?oc=5"
   },
   {
-   "o": "UA.NEWS",
-   "t": "Bank of Japan chief names AI a factor in the pace of rate hikes — Channel NewsAsia",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHpMX3p5LUpNUGZNdDZHbUpHNG5LWHNIT1FSNzROTDNQRW84NEdXNjM4dGpzVE5xc2FlNDVWQThjTTV1NG9vZXJaZktGTVB3UHhxWXB1SUdNVlFyODI0dFBZRUFJQkpJcDY3a0p4Ti1RUExuZ0hBUVk3X2YyRmloTmdjOXVEWTdjMmhjUTNDQzVBeGljWVdjczlvM18xVHRwdTltM2pweFBmVXRTQWlMVDBUeE1oS2Rla0djSg?oc=5"
+   "o": "Bloomberg",
+   "t": "Toyota Car Sales Fall For Tenth Month as China Slump Worsens",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/toyota-car-sales-fall-for-tenth-month-as-china-slump-worsens"
   },
   {
-   "o": "NewsBytes",
-   "t": "Bank of Japan advances blockchain pilot tests for retail CBDC",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnY3cjgxUlpJZ3RmaUt2SmdZWTY2V3NEU1hNVXB3Tk1jTFdsa2hlTHNzVW1RdXV4eXJFeG5VUE5DU254NWVDVUlEZks4aGFmX0FVS1lPLU13UmFGRVhSekIyWk13WTNFV0lxSThTVzJENW1EQjQ3YVhWZjBPbmdyRDBGMzdVZ2dIOHA3cXUtZHRiYnNRenJjLU5QaVA0NHVXb3VZU29rcDdOSG5XMkE?oc=5"
+   "o": "PRESS Insider",
+   "t": "Nissan explores Toyota engine deal as Honda merger talks resume: report",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SSjB1Q0RKenJtUTJDYTBCZ3hfeWQzXzlqRWhtWC1DU3pfb0ZDWHIyUmFyUmZ6c1hFSXBnT3RhelQ5c2s0M3FycURWQnBab09hSXA1T0txS3JiTmZvT3U4ZmdscE44ZEN5VjNKeFNteURVTGZZOWtWOUFjc3cxRVE?oc=5"
   },
   {
-   "o": "WSJ",
-   "t": "BOJ Governor Sees AI as Key Factor in Policymaking",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXFGb0xISFpfdDBTdExnTzZaSnFjYVdhNkZvRld1bGpXeGJJUWUxZi1JOUludDAxSG81MjN0Vl8yVWZBS1hwYy1pMDdWWHhhYXFBd3pwd3lBV3lGUlhTWEFzbkUyaFZORWVDUEMwVkt3UE04WEdIQnZ1cF81S0xjVTdBeVEzMnRGYnJSeDBCQUNVVVVSX1lBRF9hMHJxYkZNSTVUN2tB?oc=5"
+   "o": "hi99.com",
+   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2tTY1d2dGhSTVliZGJPQlVsWnhOZjZyZndSaHJaQ2Vvd0N6MXd0RC1rc1lmQUU1S2hrMVFmdXlsN2tnQThhcEZUY1UyS01DSWZoSHlOa0VGRnFmdEhDMk14MG5EelBValBFNVFBQ29pbXRBejlYWVBKSWhyOFhhVXQxVnlVbXR4Q2h3U3k2ZHFxOHFITk9ja3VqNUtDQkk?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Las ventas globales de Toyota caen por décimo mes consecutivo por China",
+  "Acciones de Nissan suben 13% por posible fusión con Honda y Toyota - Investing.com México",
+  "Las acciones de Nissan suben un 13% por posible fusión con Honda y acuerdo con Toyota",
+  "Las acciones de Nissan suben un 13% por posible fusión con Honda y acuerdo con Toyota"
+ ],
+ "investing": [
+  {
+   "t": "Las ventas globales de Toyota caen por décimo mes consecutivo por China",
+   "link": "https://es.investing.com/news/stock-market-news/las-ventas-globales-de-toyota-caen-por-decimo-mes-consecutivo-por-china-3974153"
+  }
+ ]
 }
