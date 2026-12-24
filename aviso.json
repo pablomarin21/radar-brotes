@@ -1,45 +1,36 @@
 {
- "ts": "2026-12-24T06:06:01+01:00",
+ "ts": "2026-12-24T06:27:15+01:00",
  "fichas": [
-  "inflacion",
-  "divisas"
+  "boj",
+  "japan",
+  "bank",
+  "ia"
  ],
- "medios": 12,
- "normal": 0,
- "red": "investing",
- "titular": "Divisas asiáticas suben y el dólar retrocede tras datos de inflación de EE.UU.; won y yuan lideran alzas",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/forex-news/divisas-asiaticas-suben-y-el-dolar-retrocede-tras-datos-de-inflacion-de-eeuu-won-y-yuan-lideran-alzas-3974148",
+ "medios": 13,
+ "normal": 0.7,
+ "titular": "BREAKING NEWS: Bank of Japan chief Ueda says AI trends are key to rate hike decisions",
+ "medio": "Japan Wire by Kyodo News",
+ "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42cUNRUkkzbzhXaC1rT1J6ZE90c0NqUlFkWWc2bXoyY0traUJzRUY3dVYyc1lDai1pWjF2cy1iemFRWDVJWHJWdnpXQmRTaXBwVGdzRGw2TzZ5QQ?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Divisas asiáticas suben y el dólar retrocede tras datos de inflación de EE.UU.; won y yuan lideran alzas",
-   "link": "https://es.investing.com/news/forex-news/divisas-asiaticas-suben-y-el-dolar-retrocede-tras-datos-de-inflacion-de-eeuu-won-y-yuan-lideran-alzas-3974148"
+   "o": "Reuters",
+   "t": "Japan moving to new phase in digital finance, BOJ executive says",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXZHMlNiQXZISTlpMlhJMW5raUtROFM1cFM3LVFweHBoN3hhT3NXdGgtSU1KSjdJWXRnS1Itd3d2QXREQnR5Tk4wM005a2xEQktEUjhKUkFoRG9lbmIyUG5sLUJaV2hiX05Va19ENkNmY0h4RFpNWnNaYVZGVUFQREI5OGVmZkMtSG5Za3FSbDFkVlVSUGVnaDNkNnVlVEFmZ2JfOEhxRQ?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Indian shares subdued as US inflation data reinforces rate hike bets",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOUdIVm5vejJTYkhvNXZ4bHhwWXVhMEw5NU1WMTNXQTZVQmU5QnZHcHBHa1k4RHgyUW1LdVNMOU9MMXk1S0MzaGNKWXpLTVNzOHF2X2p5S3pwTzd3d3Y5eDA1YlJjVFR2SDR4cE54TjFWOGZNdXl1azBrRjNwSEFma1otcHh3bTVDa1ZhQjctcnA3cWVxWEdpNWM5ZktUV1hTZXRZWFQ3eEZieVNLTnRWb3UwdEpMbUMxeEI2ZklR?oc=5"
+   "o": "Fresno Bee",
+   "t": "Japan moving to new phase in digital finance, BOJ executive says",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TcjVmNjBWTkpIUjRIRVdsMDRYME9xSEdZeVUyamRyaEZaTElNMkhlbnJ0c0Z6QUFIUGw5ZDRwQlAtWFNjWTUtemNTejJ6M29xVFNsbGV6dHJnaEhveUt3bVd0TVpVZzNCeEhiMTBwemRVM3BpX2syQXB2ekRpU1U?oc=5"
   },
   {
-   "o": "Zawya",
-   "t": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQREdXVzRCT2tuWDBHdnRaSmVYY1R6QTVlZ2ZPTHZtZktPM3VGQ05IeHpWSjJvQWFiMW1MeGN3TDNPX2dRdGFUOV9veHhTZF8xcUxDQ1d4cElpUFJtWU9OUW9qZC1SaUtjMVRlalFCd2oyYjBzWV9OVlRGSmJpQ1pSeS1tenZIc1I4YjRNLWlIa0hJM3FDeGg2eGZGSjAwYk9iV3g0dXN3c2lLNGpfQlFGWS0ycl9pTGVzRXhaNGZpNGFFSXRERGc?oc=5"
+   "o": "Japan Wire by Kyodo News",
+   "t": "BREAKING NEWS: Bank of Japan chief Ueda says AI trends are key to rate hike decisions",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42cUNRUkkzbzhXaC1rT1J6ZE90c0NqUlFkWWc2bXoyY0traUJzRUY3dVYyc1lDai1pWjF2cy1iemFRWDVJWHJWdnpXQmRTaXBwVGdzRGw2TzZ5QQ?oc=5"
   },
   {
-   "o": "Rediff Money",
-   "t": "Markets Decline on US Fed Rate Hike Fears, Inflation Concerns",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWURIWVhpc3NIcjVOTW9IQzBDbEhFR0JFT0JkT0ZDQ3l2NEh6YjN6VXcyOXZQTEhSa2ZPR3JkVVVIdHh4c3ljaE4zdjZBaUozV3NZcWtmMFo0NU5MdmI2OTcwOFhKM0JlZGFXVFEwSzFzOXFqT05TbmNjQTNlSFg4RkEwX3pBbG9HZ2VmdTgxam5vSkI5VHFuQi1KOFgtbnlnLW96QTVNLWFidV93cUtSczBB0gG3AUFVX3lxTE9hZGdGOWsxOC1CcHVXNDhnRllENXNsX0RnOXVXeWNaRjgwN29PSTVydzR1aHlpb2Z2bW50NU1nc2NXbzg0TTRNOUE5X1BObUt3S2VmVURnT3o5N1hGeVcwUEVPRzNCS3pJQ19nbUN5WHhmVEp0c3g0VGVjOC1lNXN4c2RubjhOcXEzc3ZPSUZ3SkVLYU05cVR0TzB2WEFPMmZIdkQtZUxiNURLaTlCYTJTNFhXMHg0Yw?oc=5"
-  },
-  {
-   "o": "Diario El Día de La Plata",
-   "t": "Wall Street en verde, pese a la inflación de EE UU",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDBpeE1nWDFxcjluWmdiQlRZM0dtWV9TaW9xbmNaSk9hbmNVYkFCY2R1dm9WclpSdl9jS21VY3hiQmdzcEZUMlRzamk3X25YZDhta1F4aVdSdHVxczZXbEx4aEFmYTNLOFFVU3NfOXZhQjNENkc3eVVxckxDSzQ5Nm9qUVh6VTNMUmk4S0Z3Y3Jwdnl0UGEzaThQbGN0X2pQbWc?oc=5"
-  },
-  {
-   "o": "The Business Times",
-   "t": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV1Nvei00ZWRuOUNxRFM2enMxWWdKRHh4WkRzSXN3Uy1mQnotQXYtS1pUUlRDVDJPMzFkUFBfX1JXak02ekxQaW1hLVhvdThpQUZ6Nk5wWnNlNHJmOUdDTnF5ZklPS1gzX0dmQWVYc0xOcEd5NklSRy1IQkNWTmdRYzdPUlNvcElhdG81dTNpYmZSNWJKV1dVYnN0ejUxQzJmdkI3ODhQLWU5UF9uVkRnMDhmamlBc1hVb2JuU3JodkQ3ek91X3RIamlWdG0?oc=5"
+   "o": "Traders Union",
+   "t": "Bank of Japan steps up work on blockchain settlement",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmw0Skh0RG42RDdTem01WDlSak9QaUxhV3RaTTlzRVZmOW5TNllQSzE2WS1jZFpESF8yMUdDRkVOWDFfNC0tQndKWnpZMXRCYmlfWkdXNWxTTG5aZ2RRYkQtcGNsckhuTDlPQXhNVGRSNGVpSlNDZmExblZFV2VIcFlYYkZQajZ4WDd0U1Fwc2ppdy1qTFBrRVRWVDQzenpi?oc=5"
   },
   {
    "o": "www.tokenpost.com",
@@ -47,40 +38,41 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HWjh5NWpQMGRrNDV4QmV5bWRiTjVzUEpnb3U3WGtwem1WX2I5di1lWjhBaXI5aHVtdmRMZjZ4aDVtaGFfWEx3ZjAwQWRIcGUwVmpISlgyajlNa0k?oc=5"
   },
   {
-   "o": "Zawya",
-   "t": "Gold lacklustre as sticky inflation reinforces Fed rate-hike bets",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMHdjc0Q5dEZfU2piVVFBSGFIektfMWpkVFVmLTVTekZFVVJjN3lDVTEtTHJ1SmdValpKOXI3TmIzdUxCV3hSMjZvOGhOT3dOYUNxdkZQZWd2UENCcjFjdjVyS2VOWHZrWlJLSEpXLWpxdzJoRmpYNmRvWkxaYktGcnhGUWRXRk1aUWo0YWxyMEVKSXpKSTVuSUFyV2VVaXdqM0Fub2VxSzJpTHc?oc=5"
+   "o": "The Japan Times",
+   "t": "The Bank of Japan is now among the ranks of the normies",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUhFVHBJa3JkQk5WVUlWOHZPZG5sU1RxMkpGVG91dmIyem9jZGVRNFRtN3RIX0pmMzMxbHlyMVBiVWJvemRWMzZIMDc1a21Ua2hQQmVwWnYwMkpyN2tmbzJHUGV5RDJCNXVEaUxLNFl4QTlTUHRMZWlmLWtKOFphOA?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Indian shares subdued at the open as US inflation data reinforces rate hike bets",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSlRHU1lVUW55MkxWRngyYW9yYkljejVZREhLLTg3dXNMMHFod3pUMnhrZWNPVkpXN3lvSHZtQldMNnlYNFNQMGZzamNERG5HSEgwcmd3aHFUOTFvUDlac0lFRlFDR2NHcnhvd2lWMEViZG9aMndUMTI5Wm5YNERiN2xMbUlWYkdsaWRmd2ZMdFVNMENLQWQwZjNzdjBYX3FuN3Z5ZVhyekIwb2NSdE1ibjJpbU5yajM3TFB0am52bnJaOWx1T3h5MkpwQWZLdw?oc=5"
+   "o": "The Daily News | Texas' Oldest Newspaper",
+   "t": "Bank of Japan (BOJ) Governor Kazuo Ueda attends a press conference, in Tokyo",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOckJNRGtMSm9RZS03ODhkOUNycUhtcWt2YU1UMFFVaG9keVY2TUZHbUtmaHRBUG55TERfcjhUV1VqX19SX3V1VEgwNXBMdURpcWFIaXBneHUtZWpXN1BGSURqQ0lnNEJ5N2NBNS1nbi1Jd1RFN0Nsa25GOTlnakUtRlJEU2huNzZ2eGtpUENjeV9pb05PVVcyQnI3SXc2bG4tNk1QRnFkQ3JaeURMY1pybERpMjhmRlJnLXpQTHpTaktYbU1MZEQ4eGUwRU1RZzJNSFN3aWJnQW93dXJnQ2JJQ2MwS3Z6TTBnZ2hib1JJZkJWQ1dWQklzRGxFaDU?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "La bolsa india abre a la baja tras reforzar los datos de inflación de Estados Unidos las apuestas de subidas de tipos",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcDNNRFZLXzlmT1c4dmhOblU2a2FoZjdRWWxGbUJBWEVicVBQWlM4UnEzNEtxV0k3SGJnbFViU09IaE9VU2xRNnJxVzl0aGg0WnVRTEZLMjlFY0pCR0tmcWhyY3JMOUpjSnBkckhpZEhKTkVDYXVnNTdrQkQwNnRwblowc3FveHYxX0FLQi1nZWNySkxkVkhrSjZIVUZqbm1FbUdGUTlCNERMUGY0aEVKOFdsYUtSQkd2TUhHbkpEbHB5WVBZTzBWdFJFR00tT1NaR0M3WDl2X1BrMW1VcHBnZ1lESkFLNjJuSmlqNA?oc=5"
+   "o": "Reuters",
+   "t": "BOJ chief highlights AI as key factor affecting rate-hike pace, timing",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEhZRTR3VTRLSTdDWHlFcUdNVms5NWxuRWhOWnNsMnF5Z2FfaUkzUUpHbGZjMGRKWDRsbnJXeXdzbjlOZWFrc2FKTXZjMlBBTjRxUkhCYmpwLVBfRlZWemt2bFQxNUpwUW9oQVFWd1ZlN3I5Yzc2NTk3c0tRRXdjckVzMXYxbmhmb2NzLS1HajI1SWJDdzQzUXVpZlA0RUlwNUw5djBsZlBOYXVVTmVVQ0RCZ1c2UQ?oc=5"
   },
   {
-   "o": "Political Wire",
-   "t": "Inflation Remains Well Above Fed Target",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbmRSa3Q5Y1pDcWNMSVRGcmlxanNSajRtOERqSHhRS2RmZ0N4SmJUd1g2T0FtQl9hRWhqNFgyMkJvR2hNZ2VwWlZIWGJTMVNCeS1hV3ZMeWsyVXZYS1VXVkY3WDJBV0o4V1RESThnYWJhOU5GWUppemdZUkhHZ3doUGNJbw?oc=5"
+   "o": "BigGo Finance",
+   "t": "Bank of Japan Governor Ueda Says AI Trends Are Key Input for Rate-Hike Decisions, Will Adjust Easing Based on Economy and Prices",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xVmZoWEhFMjdOSjFYX2xtYUp0MnFfdkdmTTZJbXhVTlB1NXgtNGdKYXVHSnBRbGJyS2JmcGVWUWVCbklUTzJUb3d1OEs2S1BYei1IcWJTOG5oQmZ4SW16NWdVMXFNYkprQjN4N0Q0dExULVc1Qmc?oc=5"
   },
   {
-   "o": "The Economic Times",
-   "t": "Dollar gains as inflation, growth data back Fed hike bets",
-   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPa01BRDUtbkxSQ3lUbWhIWEw0REwzYnRsSmtUV0ttREdrVEhRNVpQTzBnMlh2UE8wX2MtLXJfMUQwU0lIc2lfMWxtYjhTUzNBZ0tINDdSLXJEdVVIZXRjT0N2cW5jLTR2OTNIeGJ1V1FVSFU5dFpLUThyU0RWYmVvOFlMSk9sQnZNV1ViWWczMUhGOFQ1WGMtYTNpNVFfX19rdTBrRG9YSzV6VlpkaWhILW9YOHItVFp5R2RUTHk0WkNaeWJZMlV4eHB5UDEwckdnWnB6Unc5YW5nOGpTU251cm1WQTYyOHhzWjgydTVPa3QxUjZ4TXBDbC05dW9sOGV1aF8xQ29nQlpTeWFDaGl4QWZFbnphaGRQMVVTSzZrVGRxNV95b1VVOTB0d2pjdHlXMlYtODdhd1RzQdIB1gFBVV95cUxQdTg5SmdOOGZ4UlBLRmVRZG14dlE1YTdkNXpTQVdkaUU0Mk9uaEUwZzRwc1ZhdkphVE4zdFoxZVdGWXBwdlVUcGhsWVM2SFZQVy0wWnllbTZWTlN4dmlCNkxqLUNWMW03V2paNXlIQjAwYjVoel9ZVGU4bjdxUEdTZVhtMllfM0VoREY1SkQyemdqclY1dF9ZU1JxRTFtczAxdTVXbDhWQkZHVGlpcEdOWWdHSWhiUDloUXkwTXh3SFI3WF93d196Y3lVMkF3NXVyNUZ2UGF3?oc=5"
+   "o": "UA.NEWS",
+   "t": "Bank of Japan chief names AI a factor in the pace of rate hikes — Channel NewsAsia",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHpMX3p5LUpNUGZNdDZHbUpHNG5LWHNIT1FSNzROTDNQRW84NEdXNjM4dGpzVE5xc2FlNDVWQThjTTV1NG9vZXJaZktGTVB3UHhxWXB1SUdNVlFyODI0dFBZRUFJQkpJcDY3a0p4Ti1RUExuZ0hBUVk3X2YyRmloTmdjOXVEWTdjMmhjUTNDQzVBeGljWVdjczlvM18xVHRwdTltM2pweFBmVXRTQWlMVDBUeE1oS2Rla0djSg?oc=5"
+  },
+  {
+   "o": "NewsBytes",
+   "t": "Bank of Japan advances blockchain pilot tests for retail CBDC",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdnY3cjgxUlpJZ3RmaUt2SmdZWTY2V3NEU1hNVXB3Tk1jTFdsa2hlTHNzVW1RdXV4eXJFeG5VUE5DU254NWVDVUlEZks4aGFmX0FVS1lPLU13UmFGRVhSekIyWk13WTNFV0lxSThTVzJENW1EQjQ3YVhWZjBPbmdyRDBGMzdVZ2dIOHA3cXUtZHRiYnNRenJjLU5QaVA0NHVXb3VZU29rcDdOSG5XMkE?oc=5"
+  },
+  {
+   "o": "WSJ",
+   "t": "BOJ Governor Sees AI as Key Factor in Policymaking",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXFGb0xISFpfdDBTdExnTzZaSnFjYVdhNkZvRld1bGpXeGJJUWUxZi1JOUludDAxSG81MjN0Vl8yVWZBS1hwYy1pMDdWWHhhYXFBd3pwd3lBV3lGUlhTWEFzbkUyaFZORWVDUEMwVkt3UE04WEdIQnZ1cF81S0xjVTdBeVEzMnRGYnJSeDBCQUNVVVVSX1lBRF9hMHJxYkZNSTVUN2tB?oc=5"
   }
  ],
- "en_espanol": [
-  "Divisas asiáticas suben y el dólar retrocede tras datos de inflación de EE.UU.; won y yuan lideran alzas",
-  "Wall Street en verde, pese a la inflación de EE UU",
-  "La bolsa india abre a la baja tras reforzar los datos de inflación de Estados Unidos las apuestas de subidas de tipos"
- ],
- "investing": [
-  {
-   "t": "Divisas asiáticas suben y el dólar retrocede tras datos de inflación de EE.UU.; won y yuan lideran alzas",
-   "link": "https://es.investing.com/news/forex-news/divisas-asiaticas-suben-y-el-dolar-retrocede-tras-datos-de-inflacion-de-eeuu-won-y-yuan-lideran-alzas-3974148"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
