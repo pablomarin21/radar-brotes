@@ -1,87 +1,82 @@
 {
- "ts": "2026-12-24T06:51:15+01:00",
+ "ts": "2026-12-24T10:30:15+01:00",
  "fichas": [
-  "toyota",
-  "china"
+  "bce",
+  "schnabel"
  ],
- "medios": 10,
- "normal": 0,
- "red": "investing",
- "titular": "Las ventas globales de Toyota caen por décimo mes consecutivo por China",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/las-ventas-globales-de-toyota-caen-por-decimo-mes-consecutivo-por-china-3974153",
+ "medios": 12,
+ "normal": 2.7,
+ "titular": "La alemana Schnabel admite que el BCE tardó en reconocer las presiones inflacionistas: \"Fue un error\"",
+ "medio": "Europa Press",
+ "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcmtaQXViMUc2MGl3QVRZU3I5UmRDRVdVbTQ0b2NRMzNCNThOVnZCakNjYXNOemcxWDFDTEVDdlVBMkxrbG81NU9UUlU0VW9GaHlpbkZJLTlxSXYwb0c5X01zQWtDUUJ5SFBkOC1GR3N6NDRaUHJHdDlZaUJkU2NTeDJ0MkZSaHFzUW9MRm1KMEhPUjhwVktJUGNDeDhTUXFYNXdkOGlGY0o3eVhnMldRelZjZVNPMk1NU0JreTdtalJIT0JwLXFiamZFZTkyYkFYR01Yd21LdHhPcnRmNks5djVIU2drd3IycTNyRXlR?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Las ventas globales de Toyota caen por décimo mes consecutivo por China",
-   "link": "https://es.investing.com/news/stock-market-news/las-ventas-globales-de-toyota-caen-por-decimo-mes-consecutivo-por-china-3974153"
+   "o": "CurrencyNews.co.uk",
+   "t": "Pound to Euro Forecast: BoE, ECB Rate Expectations in Focus for 2027",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY3pTeU5ERThIaGFuYk1scldsaThkZW1kUFgxVF9wU2NkX0Z0eGZxaGY2RERXbjQ5WUlCeUR6MkhXZHRfWG9FWkN3QlZJOHViNmNNazJJTk44VWZtR0lxSlB0emRDd1JoYWlDc2p3b09JWjJwV0lTR2NKdERRZHY1SHo3QUR5N2x0SG9sV21WOFh3SGx2WTEwZ3pOcEJuUUVhNi1mYzlFeXNPYUNFZE9YejJmRmNWazB4cjNZTGJoc0Zxa2p5?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones de Nissan suben 13% por posible fusión con Honda y Toyota - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMjYtLUg3ZWh6YXZfQm5NMDJqb2wyUWpTWXRiemJrWUV4dm5hOXNCd05lcl9GY2VsQ3BVV2VyMTZTTWEwVXdiQjFBVHFnVnNOMm8xYTZjOU40WV9EdVMyd1dWYmxMY293ZDd6Mi01bnBfcjZwa3BMM2ZJYjdlRDdwUTlmTVJNSFhxdGpIS1FDWFNncGJRcmxGNXNuSVM3UnpQLVpNZzRkUlFNWFdyUno2QnpvakpodjAxWVYzRkdn?oc=5"
+   "o": "Traders Union",
+   "t": "ECB weighs inflation risks after December rate rise",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYXA1aVRUTTl5TWU5Z3h4WktIcUNVSzVkaTE0em9fMFRUamFlMTRWTGNoVm9IY0dIQlJlNkJMQlQ1M2RPYkhtWm9nYXIwaHhvUTVTN3k4M0xEWjdOLWFqdFMwY2wxWDNJbE0zaG55bmlUYWp4cDNFN09vWDA4YVFtVHJrbHM2Y3UtRUZQeGNQQ2w5Zw?oc=5"
   },
   {
-   "o": "Autocar Professional",
-   "t": "Nissan Shares Surge Nearly 15% Amid Toyota Engine Talks: Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMVdJOThpYzJfOUJna0xDMDBsaWUxcUg4dDRtN1lieHQxYVdoaFhnencwRWRSTGFucExqZldpaW5zU2lQQlZRZDE3aFFIQzRNVmJZQm5oZUJraG4waU1Gb1doZ3hiY2RscmgwcFE4U0tqeTJoTm82aFRlcGNfSGR0UFc4VkQ2SVBDSjBiUXRlSm5zZ0hfSnAyaVpiZWNyektpeEhWU0UycVRIa25q0gG0AUFVX3lxTFBfNDd1Z3lOUDE2ZXh4X1lMZ29vVVdXbzBqbks5NFIxemVQbEhaeTR0S3UtRmhWQThKaHkteGxBUkNRckZvZnNibjdwSjQwMXZhTGRsbmY1UHR5Q2ZtSk5DWllreXBJQk5sOHNoaXlLam54XzBhUGVmMGtYbHdlUG1WclN3U195cXJhaTdDazhRcnQydXV0dTItcGVkelZvOGhZUkpITTFuMHFUVUM3SHZmLWJURg?oc=5"
+   "o": "MLQ.ai",
+   "t": "ECB's Schnabel says staying loose too long was a mistake, leaves March open",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkJCdG5KVzdTb1FseW8yb0xzUlpSZzMwblZhQlJ2c1hNc2U4VXVudFI3UTE2cEhDN2pTYnhLc2NuTEdMTzEtdEhaYkMwWHpGN1BiOUQ4YnRHTUloNmFmZ2JIbEMzcWNwVEE4NnZxcE9GUHEwai1LZ1MtZDkyLWdFcGg4S3MtWm03ZlJtTWVLUENQek5NRTFkVm9n?oc=5"
   },
   {
-   "o": "The Economic Times",
-   "t": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMXlkVlREY3hnOFRDLUxyVUVTRWhuNVA3MzZ2eDVVb2R5MzhOQjNuLXhOcks0YmZZZlFOOTFfVEN4Y282VVdwTC16NWRuUWFRcVk3Sy00MTJ2dlZRNngwN3ZQeUZGamdIc0NoX1MwcEVVX2FiMkNlcUFGTE00TzFrUk1QOTUyNjBySFhSQnVCd3BPQmtldF9NVlY2ak1OaHduX1BNQU5GVHVHZWY5NkF5Zmo4N3B6SXFnU0Q3dXFuSUpxal9MdkZYLWVsUE1PYlZFekhTbkdnbnBUSzRNV2kyalp6bEs?oc=5"
+   "o": "Philenews",
+   "t": "ECB wants banks to save more capital while profits are high",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZU9MSUN1NGNFcDdCZEZYNUZxMUY4WkVjeGpQZWhEbTVjeGQ4SVFOdl9hU1BIMlNXQXY3S3V6ZVctNkZxNnd2NDlUNFpRVDlUZVlkSXQxQ043MGlfMUN2OERGT3ozYWpVUjhoMHpwN1FrSHo0T2d6bjkwaUNNa016bA?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Nissan shares jump 13% on revived Honda merger, Toyota tie-up reports",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZV9EelgzVENpSGhpSkQ1c3BvSExabFdPbmh1VHBqeFpjOVlDVURmQTNDWUZ5Y2YzNkdiR0syMUN3VXpGV3ZUblFkVHN6T0hTdFFkY2ZBT0JBbDZ6enM4WE1xbVRIV0VTc00tTU1mejlrOFZOV1hSWkNZLU1ndFdsSG9MeWY2S3J3LV9sdERSSkl2WWxFVkFjZlpKZ2tZSkxkV2k0MFgxaGRMTGZUTzRCUXNWSmtRd3VFSFJNUGVpS3A?oc=5"
+   "o": "Europa Press",
+   "t": "La alemana Schnabel admite que el BCE tardó en reconocer las presiones inflacionistas: \"Fue un error\"",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcmtaQXViMUc2MGl3QVRZU3I5UmRDRVdVbTQ0b2NRMzNCNThOVnZCakNjYXNOemcxWDFDTEVDdlVBMkxrbG81NU9UUlU0VW9GaHlpbkZJLTlxSXYwb0c5X01zQWtDUUJ5SFBkOC1GR3N6NDRaUHJHdDlZaUJkU2NTeDJ0MkZSaHFzUW9MRm1KMEhPUjhwVktJUGNDeDhTUXFYNXdkOGlGY0o3eVhnMldRelZjZVNPMk1NU0JreTdtalJIT0JwLXFiamZFZTkyYkFYR01Yd21LdHhPcnRmNks5djVIU2drd3IycTNyRXlR?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de Nissan suben un 13% por posible fusión con Honda y acuerdo con Toyota",
-   "link": "https://es.investing.com/news/stock-market-news/las-acciones-de-nissan-suben-un-13-por-posible-fusion-con-honda-y-acuerdo-con-toyota-3974150"
+   "o": "Demócrata",
+   "t": "Schnabel reconoce que el BCE prolongó demasiado los estímulos tras la pandemia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNT2lqREtsUk5PR3laS0RHNjhhYXQ1TlNESXc4X2d1cU9fR2lSM3pnV1lrRVdLajdEMnROcWRLQUJNRWtjY2J2blBFTFhwQ2hyRzZCMjRud2ZBM2VZWXIwdFhBT2xFSEl0blhRWHl3UndqaFpRYVFzTGM0TmZZT1Z5ekdacGFxeVd6em9hVjlGVElpVVprZ0RPQUdQM3lENTdYX3ZXNXR0d0Eta3k3VUExMm9NWdIBuAFBVV95cUxPLVZQU0oxVC00dFdnSEpFUlZiTURxdzF3SmsxTzV2MUs2TTh1UFFRWG9pY2tGMXZabHF1ZnpqMHg3NkhfLUVlXzhCRTFFSnJ2U3FEN1VRU0Y2M21FbnY5R0JLQ2Q0YmcxcHBmZ3pnM0dnMldMb0I4UmlNM0xmYTZzX0xjMlllcTVwWjdySExJTFM4ZENqSjJTU2ZFSHJSb2hMRDRydDlNVjIyN3RzVVlqZGtJQ1NXQXFo?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de Nissan suben un 13% por posible fusión con Honda y acuerdo con Toyota",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdE56V0NKeUJROHFabFZRWFMxdkdGcVQ0ajJJS2RxYXJBLUVxOEFzSm1USS1LQ1c5Y2ZrZG9BeG8zMjlZYXVEQ2pXWlNoR0RFcTdzMGNLeDJhUzg1Nm5rRi1ERzJwZVZCRVpDdTNGMlNxdWlWVDdHUEFRQTEwVHpNRnJ2eEQ2bFhFSUJXdVZsQktQOWJXdU1ZUkpxYzF2TlRIbWdNTVIyMGNUWHhid1Q5R3VVTWtuNGYyX1U0dndVUjYyMVM4SlVxcnlfblVyaUlzeEdOcm93bw?oc=5"
+   "o": "Demócrata",
+   "t": "Schnabel admits that the ECB prolonged the stimulus for too long after the pandemic",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ205bEM0aTdsZ3oya0NMTXVzYVJGNmh2VTlJUmRKb1RIZTlVd2w5RmNWTVFEN3NmLU9aRHNqYWJRUnBVS3psTUd0Tk00blpkd0J6TUdBcjNRc3JPNmhaV3VnM3lXeF9NMjZKeTNEaFlTenZSRUdCLXZxNG9OWnhNUUtzdlJvOUE3aUphSExJVVJPZDR3SmtVTXdFelo2SHQzRU96X1ZKSklFNFJkcHN0S09aV0RKdlVqM3ItNtIBwgFBVV95cUxOTXBuSjJhLUQ5X3FVSTNhNWJSUWd2R01BN1F0NVl3N0RXcWhLX2N5bGQwZWc3R2I3WnV3VFdnTG84UTIteDhNUHo2azdXU3lQQW51VjlsRThIbUk4d3lCcnJTX1lYZkFiWVZvdFpoV01FcW5RZVF5QjdNckFUeFZ6RWtzeUl0bzZEU2JFWW1uMXR2ZjM5QkxrYnRoU3diRG1rZWdRU2cyVHhEX0R3bko3X1k0ZFp2UW5kMm9wMmV6YVdTdw?oc=5"
+  },
+  {
+   "o": "El Boletín",
+   "t": "Schnabel admite que el BCE se equivocó al mantener los tipos de interés bajos durante demasiado tiempo tras la pandemia",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcm15b1BHQk9zd0NKT1Rld0RpTTB2M1pYLXFQR0xEanR0eDQ2S1c4VkFpYU1zWWtXWFowWGlfakMzUVR5RzZjLXAtQ1A2NVloMG45eUxRTlliZkI1Ykd4UTQ0YW5wWUVJaHl0ckJfekNMeUduN2RjSENjWkFRc043UW5CZmYzVEluNzNia2ZsUVQ3QnB0ZU1wNTMzTWZROG5fMWpIX1hJbVltaXVnWjl0dVlOckJOUFRtMmFrR21Zb0pOUTRDZFoyYmVqZ2tzVFZVbF9TckllZ1hzSjQ4MHZZ0gHkAUFVX3lxTFB3WFQ1UGczbjBFaEMtVmZaUDJacDVRWGFmSUpabEFMMlRkNjhFTURWUWVldHFqMmprdTh3cE9WLWRzNFlNSFJ1RXB0ZThxNm10YzU4TDdla0dPN0hwVG5Ud0lwbUdOdGVKV0hBMGp4VlRSR01laUlfNjdzaEVkanVEQ09JeHJzVEpRMXVZREE1QmlSN0VRcnZnNFA1TldyV0pFTjV1X1F3TXFHZ1lfMmEtenBXdHZxeUNVbUpJc09QOHR5ekVBZElLRWJxUzFNMnVLbVhsbVJNSnpPRS1DVENFbjdESA?oc=5"
   },
   {
    "o": "El Economista",
-   "t": "Nissan sube casi 15% por negociaciones con Honda y Toyota",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZFVhdU1CSk9kcFJoU0JRZDJCUzVPdWxsUkd6a1hUUXU3U2ZtYkVCUXpMRi1oT1VfVVYzVHR0bk9qamRqNmdtTFJvRW4xN29CbExYU3RYb0ZLMHpNWmNrMXF3TS0xTEtMY1R2Q251UDIyRlo5a1FEWlJOd0hQdXdPcTBLSnVRYzhlM3VsbVVQN3hwel9qZTQyTkZzOTdiSFJ4c2JsUEJB0gGrAUFVX3lxTE1YTU03T2FKWU8wMjZCNnd2NTdaVndoRi1SaVRCa1UtdXphZzdoX3NraUpRRV9rek1iaHJKUU1pNkxjY25yUmJNTklVc3BpTmNVa2kybC0zWFRUYm42NXF1TUtSS1o1dXM4TW5tRklQTHd0bVNZLVhRc094TFJ2ZEFGeEhKc2JUSlBwRFJMU3p6OEpNQW54QThWcmg4ZWJQLXZoS2g5MDVkaDJTVQ?oc=5"
+   "t": "La alemana Schnabel admite que el BCE tardó en reconocer las presiones inflacionistas: \"Fue un error\"",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOLUVVeTNwd2tJTER4MExqSDFjTU50S2Jxb0pPcTI0amg4QjNJRTh1MXROSzBoT3dGT1JNYXlLaTZjaFNLQlYtWkVydEt5alBDbWY4N1BZQm0xampHd19HS19Vb2dlX1VYZlVsZ3BsR3ZDMFNOcURfNl9rbFYtWTNfaVg1aC1uSURyMjl6OXA5aTVVN2ROY0VfN2pRNzdqVE1SZVpaUGw0QU1VQ0EzcnNQeEZDMmtRcUh0MlE5ZDRTUlpzWklVRklXc2h0a0FjejNLdnNkMjlZLVptUkxVamV3bWNILWlLVjJVVTdWM3lNVm1MMG9zT0xEVGxfU3FPVFhtOGVuTzlqb0_SAfMBQVVfeXFMTXhBcDlGWEFPYmlmZUItR2lsTjdEWHdYdjZzdEFtZ2xnbVJSdF9ZdGNJWnd1RUllN3h0UGRJbzR2STc5LXViRUlLM0ZodFZpUURlOUFOa0RKdEhRNy1vUmJkQUdsWHREUEpZR3Bmc2gyUlYzYklHOVpGR1RUWHdsa191RXNlVXVRT0FWdGNXZzZLaGhacW9MUnRKNjhMOVdsWnFSeFhGYWJnNzVadHBDNklmVERJbjFadTNucmxjTkpPS0dHckxtOEpzeWdGOVR0dWxvVFRTdDFzRjlJSmFqdnNnb0RabzJDeTh1OThYUXFheWNN?oc=5"
   },
   {
-   "o": "Fortune India",
-   "t": "Nissan revives merger talks with Honda, explores Toyota hybrid technology tie-up; shares jump over 14%: Report",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa3hwbVpDUHEzLUJKRktUY1ZJR0lZek84eFctdmRRbjdtaUM1S3FmU1RUZXJMd0FNM0FYN1MxMTJKNm9fZUFIeGVlZWhBcDRjTmZLUGhtY25aMk9NQnJqR3JhRFpBZzMxTERBY1h2YVVkYkhkWmloZzJQUV9BcVN0Y2FGdi1pUFQ2ZGZWNGNKWVB4MklLTXV3V3RNV1VpcTYyYXM5eDlIZmNjUEpsZVZsel9RUXJNOHFTNzJpdVN6dkFWcXZoRlhnNkpvWXFfTU85NC15MGQtWmlvaW5ueUx1T9IB7gFBVV95cUxOSDdEX1N6ME1ELUtRT05oOEdwVFNQWGpYRUZjTzR4aHVlQXpURDNQRGh0c2FmV1pFMFhaMThzU2JCVGhMRzlUSzAzMEFieTJwV3ltcjhkZDI4VWlhWWJLelJnYURKTmtGcGdlZERYbUJfTlR4R3BIMG9wVGtkdmpvQmdKVzBSSTNJWVdFOWE1Y1ZQNG9KQUZ3QUt5X2ktQmpGLWlNOXdCVkRnRnc4OHByNE9OY0Fqc1hFa3lBLXYtSG9maF9iXzBWc1JjNlZNeW9DWS1ydzZubWgtY0V5Zm1RSDNoUlVnQlJNcl9BQUtB?oc=5"
+   "o": "www.marketscreener.com",
+   "t": "ECB likely to pause rate hikes at next meeting, Stournaras says",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMmRUVmNrUW90YjA2YmRRcnNMUHpoSXByZDI2UmkyVDhZZS05S0ZkSExpeUYtU3l0OVItSWQ4amlwdlF4cEJ3ZFpScTR4WHZPNmNpRjN1eW1UYTJONWtTZVIzekxFeWQ4WHk5WFY2OXR5R0ExU0Y5NmdMOFdRRUIxNjNLV0RVSl84bG9SOFRRY1hPTnUtWmZERy1xXzZiY1o3UXFxbWRFYXk0enFYbTh6RmFsQnpNZlJKaWNUUzRCdzRfQkpsRTdkZzBTVU81UVJpZ19JOWZPLUdkM1VPWlNBaHRKRjlUeDdyb2lQYk9VT0hIeDF0U0pabkJIcVVvbzFKTzJxSjk1NHFodWxWNHNoem02bjNkbkNUTTNuTTBLaGJnRHo4Sjlzaw?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Toyota Car Sales Fall For Tenth Month as China Slump Worsens",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/toyota-car-sales-fall-for-tenth-month-as-china-slump-worsens"
+   "o": "MarketScreener España",
+   "t": "Es probable que el BCE pause las subidas de tipos en su próxima reunión, según Stournaras",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR1I5c0dic3ZuVXlNZE5JazB5QThKYzc3aWFEUzcxNXBWM21LbkhTOXZtcmRDRjdwYWc0QVRJT1d2NTBfWDVuelJFaHlfNlhOUkllNTVNaUE4SjQ4ZUlhaUhMNExhWTZudW9mNF9jSUJLVDRlUU5fMHZ0VFVJYUF2eVJoN1gxaTE0Zmw5c0NGeHc1SGpmZ1ZvTUV5VXk3S2cwWi1nX2dNQ0lBd3huVmd3c3NQMXd6MGpSdTJTYUlBbGlzeURiSTYzaHRobkpYaTZmWjZWaWhiU1BzVVph?oc=5"
   },
   {
-   "o": "PRESS Insider",
-   "t": "Nissan explores Toyota engine deal as Honda merger talks resume: report",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SSjB1Q0RKenJtUTJDYTBCZ3hfeWQzXzlqRWhtWC1DU3pfb0ZDWHIyUmFyUmZ6c1hFSXBnT3RhelQ5c2s0M3FycURWQnBab09hSXA1T0txS3JiTmZvT3U4ZmdscE44ZEN5VjNKeFNteURVTGZZOWtWOUFjc3cxRVE?oc=5"
-  },
-  {
-   "o": "hi99.com",
-   "t": "Nissan shares surge most in 2 years on reports of Toyota tie-up talks",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb2tTY1d2dGhSTVliZGJPQlVsWnhOZjZyZndSaHJaQ2Vvd0N6MXd0RC1rc1lmQUU1S2hrMVFmdXlsN2tnQThhcEZUY1UyS01DSWZoSHlOa0VGRnFmdEhDMk14MG5EelBValBFNVFBQ29pbXRBejlYWVBKSWhyOFhhVXQxVnlVbXR4Q2h3U3k2ZHFxOHFITk9ja3VqNUtDQkk?oc=5"
+   "o": "Revista Capital",
+   "t": "Schnabel reconoce que el BCE mantuvo los estímulos demasiado tiempo ante la inflación",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdjJYRENic1duNmdIdVYzZG1WYktMS0lDMzFSMXVBcDZfNDE5NWFZMTVRVGw3SUJjR3dFS2hMc25BSzQ5SmJjOXRMVGhlT0ZTSG0tZjQ2V3JxM0NhSll1S21oRDVCVjl5UURlcnVibGZMLXRGeXFEMzdyTi02OE5YVXdLLWU1c2tISmZjTFJzRGpsYUZjb0VxZFBqc0RPYjA3Tm16SU0waGlJa0twWmNRY2F5Ri1tTF9MZVdDMEtR?oc=5"
   }
  ],
  "en_espanol": [
-  "Las ventas globales de Toyota caen por décimo mes consecutivo por China",
-  "Acciones de Nissan suben 13% por posible fusión con Honda y Toyota - Investing.com México",
-  "Las acciones de Nissan suben un 13% por posible fusión con Honda y acuerdo con Toyota",
-  "Las acciones de Nissan suben un 13% por posible fusión con Honda y acuerdo con Toyota"
+  "La alemana Schnabel admite que el BCE tardó en reconocer las presiones inflacionistas: \"Fue un error\"",
+  "Schnabel reconoce que el BCE prolongó demasiado los estímulos tras la pandemia",
+  "Schnabel admite que el BCE se equivocó al mantener los tipos de interés bajos durante demasiado tiempo tras la pandemia",
+  "La alemana Schnabel admite que el BCE tardó en reconocer las presiones inflacionistas: \"Fue un error\"",
+  "Schnabel reconoce que el BCE mantuvo los estímulos demasiado tiempo ante la inflación"
  ],
- "investing": [
-  {
-   "t": "Las ventas globales de Toyota caen por décimo mes consecutivo por China",
-   "link": "https://es.investing.com/news/stock-market-news/las-ventas-globales-de-toyota-caen-por-decimo-mes-consecutivo-por-china-3974153"
-  }
- ]
+ "investing": []
 }
