@@ -1,80 +1,60 @@
 {
- "ts": "2026-12-24T11:18:15+01:00",
+ "ts": "2026-12-25T04:10:25+01:00",
  "fichas": [
-  "bce",
-  "stournaras"
+  "inflacion",
+  "uruguay"
  ],
- "medios": 10,
- "normal": 1.1,
- "titular": "Reuters interview with ECB policymaker Stournaras",
- "medio": "www.marketscreener.com",
- "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxtS3A1dWI5eFQwQ3RzTWZuQ2ZVWGZVWS0yM1RCUG9jOHlqckpqaEk3MllOQXNYaktGdTZEdWdBWnBZTzhiTEt3bFdKbXBNNFBBQklOX29aSlRyZGlWRkhOajhLZHhrWU1JZkNfZ2tRTTE2WGFTdW1mcVFBLXgxdjhweGhUSkhPc3VrNWxyaWRLZGExTmV1SGFyVTlYZ0I5TnZuRA?oc=5",
+ "medios": 6,
+ "normal": 0,
+ "red": "investing",
+ "titular": "El banco central de Uruguay sube los tipos al 6,25% para anclar la inflación",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/world-news/el-banco-central-de-uruguay-sube-los-tipos-al-625-para-anclar-la-inflacion-3973913",
  "titulares": [
   {
-   "o": "investingLive",
-   "t": "ECB policymaker Stournaras signals a pause in February, markets eye a mid-year rate hike",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQTNxWWFwbW51enEtaFg1aXExWDFOT244Y2l1NGcwb1V6OW4xREgzeVV4NTZMLVowdXZ6YjBqQTlmZ0thSkkxVUlQV28xdF9lekEtWm5jRUN6RWx1MklKSzFWSjlXWW9ua2FsR3hJM2NEOUNJUWxPQXhOV0p1b3E4S1liZU42eHdKOHBmdlFCdm56NjhpUzNEMVU3NDAxM01kOFJLMnplZXE1bFlpSDJmXzlSV3BTZFRpV1RaamhDM3d2WTZzSDZz?oc=5"
+   "o": "Investing.com España",
+   "t": "El banco central de Uruguay sube los tipos al 6,25% para anclar la inflación",
+   "link": "https://es.investing.com/news/world-news/el-banco-central-de-uruguay-sube-los-tipos-al-625-para-anclar-la-inflacion-3973913"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Reuters interview with ECB policymaker Stournaras",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxtS3A1dWI5eFQwQ3RzTWZuQ2ZVWGZVWS0yM1RCUG9jOHlqckpqaEk3MllOQXNYaktGdTZEdWdBWnBZTzhiTEt3bFdKbXBNNFBBQklOX29aSlRyZGlWRkhOajhLZHhrWU1JZkNfZ2tRTTE2WGFTdW1mcVFBLXgxdjhweGhUSkhPc3VrNWxyaWRLZGExTmV1SGFyVTlYZ0I5TnZuRA?oc=5"
+   "o": "BigGo Finance",
+   "t": "Food and Fuel Costs Underpin Tokyo's December Core CPI, Up 3.1% Year-on-Year to a One-and-a-Half-Year High",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16NEJISTMwcE9ySlh1TFBwOWtLUVpQMHJqQ0liZFFjNTQxblM1YXFodnhtbnJ2d1E4MWtZUWozZzFPRjgxQ2swdGs5SFhGVzJEa3ZHVVlvdE84WTR0TGpJLUxkazQtQjgyRGZGVGZEbkFheUtEYVE?oc=5"
   },
   {
-   "o": "Business People España",
-   "t": "Schnabel (BCE) admite que se tardó en detectar la inflación",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOV9SaGVRZ2pfaERObHp0bUJWajdtS1ZoajVxRFp1RTBCbGliXzduaFNnczhsSzJaR0FfendHcXBKT0xlM2hPbVZkY3lLYWZTaE9uSElqZWlKMVJNaGhmeFZjS0hLM3p1M29TV2lDSFJkLXd6UFlfbG5mYzVBSHVyZk92VTkyZnNTU19DQ0luRGk1YjZQSzlNX3dXa1IzUXltNGZRUE9vQi1QN2lYWm1NSEtBei1xUQ?oc=5"
+   "o": "NewsBytes",
+   "t": "Tokyo inflation reaches 3.1% in December after subsidies end",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcVE1SUpGOUI0bVV6bnh3cm94N3FUT1lULXlCaGhBQUtHQkVMUm9IWFd1aWJKekpfSTZNTmUwTlhkcUZFeGVyWEJuTFpmZlpNZkNjUDd3TWt4ZGZ0QVpsYnZVS09LcXZXQXVKUHkxcklJcUs1V09Ma0RHTGppdlJ0RXNBY09ZRXlIb3pnVWhqZFkwNkx6WUIxTm84dTRwN0NiSEg3eGhTWmU3UQ?oc=5"
   },
   {
-   "o": "Reuters",
-   "t": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcHhZRzQ2VXJVSG8yWTJYMzQxZG1jM0kzUE1hNlU4dUNwR3l1aDNBTV9ERURKRVJSaTQ1TThrVkpkbnI5ZW80VlZOemlFYXAtZERmajdTWTZhX1pkcmVFQlhQV0htRXFlSGtpRkxLOHoyY1huQWE1SHJIMW00RDdrUWtwRWJ5dF9vQnVoRmVtdzJsVnNreWtydjNjOW9LZU81MU1DMmg3RXpVZjFSeGJYaUV2OA?oc=5"
+   "o": "The Japan Times",
+   "t": "Tokyo inflation exceeds 3%, keeping BOJ on track for hikes",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS3drOGxxTTlsZms2NktMWFo5SUx3US1JdDFieVRSWXBmcV92WHN4TUtQV3hpUmJyTEpRNVplVFIwX0ZBdEJFZ2prSDRybXIzYXdpNzhpNnZCNFVPVHJDTURIenhMTm5SYkN2aXczaVhJRjlabVNxQlFLQXdOWmpBV1F0WVpCbkNZcUdFYlRvem8?oc=5"
   },
   {
-   "o": "PrimeXBT",
-   "t": "ECB very likely to pause rate hikes at next meeting, Stournaras says",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNURuejJ3M01qVXlaTXdycmNDaVFsUWU4N3lkWkxjM2RBR2t2ZFJiZG5sc1BHRTZGTllFMkdveTUydXJmc2d1V0t4bk10X0Y2Y2M3UFd3VnZZMGRaLTUzZmtlRTVJbl9XYmJtSmk4YWNXWURLaDFEV2xFYkluUU9CWDFlNVQtdE1vS2hFVGZSOVVzUFRtY1lYWmp3?oc=5"
+   "o": "Yahoo Finance",
+   "t": "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWXdtTGYyZGRuT0VrOUY3SUtDSkc2QjBPYTljaGFCOUZBdEdCMGcteGNoamJKUE5JNm5nelBTWEJRQnExRXhsN0JiMVk3MWdHM2JTaGFtc0NGR2pmbFZnRXlFckpkeEpsRkJKclFjdGJmYjBQR2llemhRWDRON0tNOF9rM3htZFViM29MbUR3SVFoR09uMGI1OGxreE1hWUtGZlZFS2JpMTNnVlVYUWR0RkRHU3E1cnFhXzh1cEthaXgxWEt2NUZ3d1dyY040SmFBbXc?oc=5"
   },
   {
-   "o": "Uruguay Al Día",
-   "t": "La economista alemana Schnabel reconoce que el BCE tardó en identificar las presiones inflacionarias y califica la situación como un error",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONVlKZWROQ2ZkNmNnay16WTVNem55OURXR0FKaEhwQ0p4NUxJOGU3VXUxNU5ZcDV3SWJIUkJEZlNPRHRLbEVYVnhSYm5xUktJUUZKU1Byc3FXdGRLRlI2ZzFFY1lja2EtNzZjWFRCVjJCOTlSSFduUGJPdVhOZTJzQjFFeWU5QWtIQjZwa2RsUVR6bTljS3J3SWpoYXowYkRMUmhiTTllUGxWZW9QeDB4bnJtZTZWRWtDTXpndG96c3ppdE1KaVdXTlZtUUtrSjJHQmpPZ2Zkem9mLS1wazdsTm8xTG44b1FfYzBEdTVLN3N1bFhVcGtWWDhzYw?oc=5"
+   "o": "TOKENPOST",
+   "t": "Tokyo Core Inflation Rises to 3.1% as Bank of Japan Weighs Rates",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51bWtUYWxBdkFKOHZwMHROZzh5VVlNdTAxa2dtckVVb25HQ0pVSG40QjVRc3RDS0xpSGFON1pzdWxTVjJDS0tHOTlOYjVuRDJzS1FOS2JpUEVVUQ?oc=5"
   },
   {
-   "o": "FXStreet",
-   "t": "ECB’s Stournaras: ECB likely to pause rate hikes at its next meeting",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNkwwdDBhb0lPWGhLNHh0YUhOY1NLWjRCZUIzY0I3UkYxaEJUNUg0UV9mc29lM2k2dk5hOS0xTUplc1o4ZUtwN3VuVU1pVmd3Y0hRbDJuLXJrdEdVUUtpc1BteERPOUdMazBGVUtERFRZSU9Lak55TUtLNkl3dlo2MHRUUk14a0lXOE5ybk5Jczhfc21qRy1uMC1iUFBheENVMk5uYThnY2tzR0pYY1E?oc=5"
-  },
-  {
-   "o": "FXStreet",
-   "t": "BCE: Probablemente se detendrán las subidas de tipos en la próxima reunión – Yannis Stournaras",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDBrbDFONExlcVNaa3BKUmZUcTdUdUdxME52eHlQWnJnX1VjU1g1Y18wUnVzZkZQTVFWSmF4M1I4SjlWTENaZ25PRW9jRVhBTTlYdnRBc04yT2xtc3A2Z0NzZUV2TFNobXE2LXNydjM2bC1URFEySXVvdmZqNmFJUzNYak9uUDZfS29DUzdmemNEQmd2WHQ4SnY5RW81ZDdIQzRPR0lFYkFPRnh2YTR0NnhSbVdxOHp4N0tnVENMNXQ4amM3NVJCSEp4UXJ5UQ?oc=5"
-  },
-  {
-   "o": "Traders Union",
-   "t": "ECB policymaker sees likely rate pause as energy prices fall",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1g1QVh5WHZWV004alk3Y18tMGw5S3pSWmlKYW5yYjhTN2dyUlp3LW0wUVgzUjFEeW5qLXN0TUF3V2tZamRmRVZmcmdjeVlGQ0xEZkNVSVhXZGZVSXFFLVlZWHk0S3lBUmFwZXFFOFhSMmh1b2lBbmpkQTFyM1Y5YU9ZRTl6eGllTjM5RGxDQQ?oc=5"
-  },
-  {
-   "o": "The Standard (HK)",
-   "t": "ECB likely to pause rate hikes at next meeting, Stournaras says",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOWxpMmtUdjJvUVVUTDhmbEtSVDE3ZExHUXJodjJseUw5d3NRSmQ0SnJSd0llUS1Rb1ZqdlNoNGhCZE4tUFEyNXNaWFlHeThxSWloWTY1MWNjRHJ6dFVWckR4a3BOWlIzX2dMdWQtTnYya3E1VEgybFczdEdQMWRYNEpQRHpleUpiT21ELUpIU08wZno4QzVyNm4yQkNRR1pURElZZ2owNEFTdDNBdEt2X3NoTWhrR0E?oc=5"
-  },
-  {
-   "o": "www.tmgm.com",
-   "t": "ECB’s Stournaras: ECB likely to pause rate hikes at its next meeting",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNenQ1ZjhvVmxvY3N0STNRYW04ZVYySmhNRlJrbDZPZ0lRRGVtUC03bVNacUpoX29UTlozdTJDbllWX0tYZ2VZV2lBTGRVOWpvaWNtdHU5T2xXX2V3a0xvbjVhNEV0elNLUERYN2F5VTVzV1UtajFtRzNOWlNuUVR4YXRwZW94MDRqdmtSWGVJWmxKYzVDZ3VrLWRIUEtrMHJFSDRKUXB2MUdMelR1eG45bVctVXMwRGZvQkRDVGZEWUZuVHBNZktOVlRocS0?oc=5"
-  },
-  {
-   "o": "www.tmgm.com",
-   "t": "ECB’s Stournaras: Next meeting likely to bring a pause in rate hikes",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTUs0ZXZ3VjVmbWw3b0M3bUgyeHkxVjJMZGtEZmR2aU9mdkdmTmVzd3k4WldNd1hONWZSdVZUSTVoQTB0VHJvV2p4REYxVEFaYkU1V2hxR0JKZ3YzSHZfQzd6SnBkOExuODhXdk9PRmZIT1pES0h0bFdySDZLRVNqWnFMeUlrcFl4MmNBYUJQRHNJZTdPS1FHZmVJcWRueUNqNUFfMGlxb0FDb0Z0SXhROFRyUjQwbXB3c2RSd084RTRBekR0NEtGcFF1T2FrZw?oc=5"
+   "o": "Investing.com España",
+   "t": "La inflación del IPC de Tokio alcanza su nivel más alto en 18 meses en diciembre",
+   "link": "https://es.investing.com/news/economic-indicators/la-inflacion-del-ipc-de-tokio-alcanza-su-nivel-mas-alto-en-18-meses-en-diciembre-3974473"
   }
  ],
  "en_espanol": [
-  "Schnabel (BCE) admite que se tardó en detectar la inflación",
-  "BCE: Probablemente se detendrán las subidas de tipos en la próxima reunión – Yannis Stournaras",
-  "La economista alemana Schnabel reconoce que el BCE tardó en identificar las presiones inflacionarias y califica la situación como un error"
+  "El banco central de Uruguay sube los tipos al 6,25% para anclar la inflación",
+  "La inflación del IPC de Tokio alcanza su nivel más alto en 18 meses en diciembre"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "El banco central de Uruguay sube los tipos al 6,25% para anclar la inflación",
+   "link": "https://es.investing.com/news/world-news/el-banco-central-de-uruguay-sube-los-tipos-al-625-para-anclar-la-inflacion-3973913"
+  }
+ ]
 }
