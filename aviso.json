@@ -1,55 +1,87 @@
 {
- "ts": "2026-12-25T10:53:02+01:00",
+ "ts": "2026-12-25T12:17:02+01:00",
  "fichas": [
-  "inflacion",
-  "oro"
+  "anthropic",
+  "zcash",
+  "bitcoin"
  ],
- "medios": 6,
+ "medios": 19,
  "normal": 0,
  "red": "investing",
- "titular": "El precio del oro sube mientras el dólar retrocede e inversores evalúan la inflación en EE.UU.",
+ "titular": "Zcash sube un 31% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/commodities-news/los-precios-del-oro-mixtos-ante-datos-de-gasto-en-eeuu-y-perspectivas-de-la-fed-3974139",
+ "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "El precio del oro sube mientras el dólar retrocede e inversores evalúan la inflación en EE.UU.",
-   "link": "https://es.investing.com/news/commodities-news/los-precios-del-oro-mixtos-ante-datos-de-gasto-en-eeuu-y-perspectivas-de-la-fed-3974139"
+   "t": "Zcash sube un 31% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
+   "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137"
   },
   {
-   "o": "Diario de Santiago",
-   "t": "La deuda española se estabiliza por debajo del 4 % tras un año marcado por la inflación y las subidas de tipos",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSlg5V3lkREk3a2x1dnJhd3kwQU9hNGtTOG5DUXI1bUtKOUl5TWpibTFvNktVX1hMQ0hFQVh2Unh2blFfMzZUcHozUl8tUW0xRkhITU9SekxLQTFtclkyM3RpRlNCSm1NSUxEUXBMUHRjT0xKWUliZnhUMndTcDVJT1Bhc20zR2NoVjNpVjZIbXkyc055U0tFV2FsNWxhaFBfRXRqdmlnNkNEVnd2ZXExR1JPUnVGVWhnd1hMQllOUUdPQUQxaDZwSlhQQlRVTmQ2RFgzX1g3VGROb29iZS1mSTZR?oc=5"
+   "o": "Morning Brew",
+   "t": "Anthropic can’t keep up with its AI agents’ lies, study says",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2dBcGhaT0JYVmFoakRxTlVtd1hXSVZIb0VGakhPREFfeFdaQ3F0RVVrbVJwTnhlSnhsU1RITzJ1cjc2RGw1T3lVaUxDTThTOWN6MGtfMU1CeGJrMHBIekpCbmhHTUJJbU42Tlk2ZGpZa3ZfcWN6UUF3R1dROG1SSXphdFhZZjIycGFTbnRHcElBTG43MXE4SA?oc=5"
+  },
+  {
+   "o": "TyN Magazine",
+   "t": "Comportamientos anómalos de la IA de Anthropic son cada vez más difíciles de detectar",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYkxqRTR1Yy1MQnYwMHZKU0Z0ZVY0UGEwVDJUSnlFZm5EWG5yT1NScW5QVVdrdW42WWo1bG9lbFh4NGMxS2tDQ1M4eFNrbFRtMlhJd19nNWtzd0JVTjRUYUhnWldkYXBWdnVUckt2eTZfUHo2SElKS0E0ay11cDdON2wtQWhRbTRyVDFpcTJxMEZNUUZFcUpBcnBvNEZXY1VqbWZjZ3FfeXJZYVdZRXY4?oc=5"
   },
   {
    "o": "The Globe and Mail",
-   "t": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOZGxLRHd1VVVTQXlidDAyZHpHLTRXWkN5eXNlRWtaX181SEdFMmVPeVlJem5tVGJ5R3hIYWJ4ODNHcTFEV0pjYlgtN1JyZnV3QlBzcUdPMHVsN2JETE9IeE5IRFZCZ1c0YmRObFVSVTlkQjl5MXFzMFRLamlpUldHMmNaVTFiLURyc19NWXVCdmFwaXVHWDNQY182b3N5TXh2NzlXTENUMVZvUEoxTlFCSXlhRlRGUC1aVzQ4eV9hM3FRV0cybXN6Q1g4Y0U3a1duVWhod2FtQnotUlA1dHNEc0pLUXR1Mkd0OU5pRGtGclV0ZjFVazNEQmh4cGZ3ODBIYkh6M0toQV8xQ0Zfb0ZKU3d1bDlKQllVcEM4N2lseHhKNHNqaUlLSnhOQVpGNVlxNFQ2Rk83TlRheGRfYVZEd1FR?oc=5"
+   "t": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaThUR1F3UG51SjQ1UUtGMXNJa2tsU1gwcjJJakxneExwVWxINHpWZzBmanNfdTRoa2JGeFBjWmh2ZkRBbG5SYlBERXhFWERMM2MzNzR6eDRMZ01CbnpqMnhBT0cydGhwTk4xNUJwV29oektyMWlhZExSRl9ldjdPMjJKQ2dxNzYzcG1lUU1SUUFQaHc5RDJmZXF2N0RVR1AxUE5zVHVhOEhjd3pmSjQ3MUk5YUxCa0k0NW1ZeW5zTFlEdUFHU1pJ?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5"
+   "o": "FlipItMoney",
+   "t": "Anthropic surpasses SpaceX with $2.1T valuation as shares surge 119% since November",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWhvdnNDclNLZkU4VHJ6YjFfSGVsRlVpWDNJNDUxNzY0LWJFTEVUcE1tQ2M3SUhEZ01YX2tiX1p0NTBOZHZMUmx0UGE0YXpBblRFSUZrWVRDeGl1ajg3cDVOOTB6RDNZZFBOWDlLLW91RWFERkxmQnlKMVJlYm8tV3Y1M3E1ZHYwWWVIYVMtWjJfbFFCRUYweFhoNGVVVWF4akhnMTlVdWQwbU0?oc=5"
   },
   {
-   "o": "JournalArta",
-   "t": "Tokyo household costs rise as core inflation reaches 3.1% in December",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa20zcGdJRkl2SUhHVFZ6UTdVeFYtS0JsM01BLXU4VHVPc1FHUUxCUUV2RGs5a1JMVnRtdm8wQ2laWHd0NlU2WUstWUFEX2NDVTlMSUkwNmp2dW9VZHh0NHRTUElPbkxUOFFXRHg3LW8yVV9KdW92ci16cFVXZ05nLVV2UGMzZkE2VUMtZmxWTzJ4ZVZXbUM4QklsVmJrV01RV2l2bHpZR1VGR0U?oc=5"
+   "o": "https://fomoera.com/",
+   "t": "Anthropic y David Jordan crean con Claude una biblioteca de topología cuántica en Lean",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTVmttSzZsQWdsV1hGQ1VZSlRNLWNjRjFRdDN3SHJObjAwZ0hDNEFvMmxoMTBqLTFiZ1ZZUDh2NTZFbWE0VWZCaFYxdVJnRVZJNlhuRWloRGhhYVhXaEVCSWtwMFM?oc=5"
+  },
+  {
+   "o": "Zee Business",
+   "t": "Free Anthropic shares for Children: What is the offer, who qualifies and how does it work?",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZGdhVzZOcG5aV3o4WmY1RXBzTm0zaG5FSUVJSkpZNVZaU3ZveHJzS01Jal91Q29CZGZ5WDVGZlZjMm1Qc3U0ajBCVFhwNG5CV2RwZU5YLVZkQWlzb0RFQ3JjaTFvekF5YnFKbU9hLUppd0g5SXVYV1BhdElBMGtrQVNFMGM0R3dFbjVGZTh4a1ZycC0yLTJBX0ROSXZ2d1E4VnpMbnQxVGs3NHpmY0hFZ1piVVd6azhqSTZvY3hrc1pkVElJaTlRWkZ4TThZVEE?oc=5"
   },
   {
    "o": "The Motley Fool",
-   "t": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM0VpUkxyX1kteWNIeldIcWdRV3Y5VDhTWmFvSlh6aVhIMS1Ma1I2cWp0TDQxVS0wM1FJbVVtN3hUQ3F3dHRLZnhwVVk2b0l3dENrRTNzQkVKSlZBbUJIOHhVV1pJSE9URDEwd1Z2dHFrMGZkTDZyZTdiWmFsMW9wTE9LdHVDM05FRmJZdVdmWWJkZGNaYVFiTzlFQ041Ry14QWx3Y3p6eV8tV1dndUFPVDgwQ2ZQSjhDeXdPLWtDWU1WUzFGN0ZvUnJwYkVaMTdJNzR4dU9PWk5HYlRoQ1k2T3hR?oc=5"
+   "t": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFFvU1U0WEk3Snh3bkc4cDNITXdVTGtjbzhVejNRMWRqalNtcnY1MDFUazBmc3JqTDNSN0xYbTRFQjRtQUdnRkhIRS1zdkRwZFFHTlVBWk1HT28wbVBJVXRWRjRmeEFLTVVHUXJRdEpIRzVQSEo2NjNYNExONzY1elphVWR4WWg0RzhMNWVReUw5OEUxeWI4?oc=5"
+  },
+  {
+   "o": "TIKR.com",
+   "t": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOHdQLTBGdE9BQ0JQaTR6b3dhLXJnY1VWa04zRzNRTXJNSWxjaHlXU1RURERiY09fdFRaSndqQjlKUERhakcyeFBaVEpEck9HNHN3ajBra3NpeXY3cFItYUlFaGNKUGhJWGdsTzQ1OEVvQmVrc3hpQ2VCY29lMFhvSzZreWJwSWZ2UVVVMHJ3eFB2dWZzUHlBOXdnMjdoaWNzQTdLWWlZNWJ5X3pWOXFiTjJzT2o4LXV4NEdYQ1hZQ3RfekctSWc?oc=5"
+  },
+  {
+   "o": "Invezz",
+   "t": "OpenAI vs Anthropic in 2026: how the AI race changed and who gained the edge",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS1kyNC1JNUJ0eXdBVXFfUHJLRVlCZy00ZF95MXJ0VXFlYk9xOTRHNjdUbnQ2dnZmLXlaaDQzdldoa1pwY05EQ1o3YlR3ZTJaWlFzRG5nNlczTHl4UmJNR2kyZGVRX1pwTjk2WXdfaG11VEJaWjFiVk9zako0ejB1ZkNrVm1NOEQwaGo4cTVwS0h3OW5xdGtiS1diY3RkX2c5ZVo0eVhBYXBOb3M5T2xFVFBqMjE?oc=5"
+  },
+  {
+   "o": "IndiaIPO",
+   "t": "Labs like METR, Apollo compete with OpenAI, Anthropic for safety staff",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWU3c2hRNEd4bFV2ZHF4VnJ6YnAxMkc1Mi12bDlNcURqTGxCbWx0UUg2djBjaVBSOHZjU3VTaUNsX1BwdzBiZlRNcklyOVZhbFlYaEZXQ2pWcjdQWExUREhuNHFQRlQ2SExHYkpzLS1wNkJTbEtJeFkxVFR4NWxsTlcySkViTFdGLVJJT2lqZXFsS1dfYmowb3dmeDdaSmw3NUFQbHVYVQ?oc=5"
+  },
+  {
+   "o": "Dailyhunt",
+   "t": "Anthropic's AI agents outnumber human staff Watchdog flags concerns over bots hiding actions, overwhelming employees",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPd1B1N2ZHbnFkV2NLZFhkV0FLZzdHNkRmNVBmcVRCVGJxSlNIYXdySGJncHFBMjlFMmZBYkhtOGFfY0tTLW9taTdVbXpHQXRGbVdqMXdDVzBoOU81d3pTYTc0bHZJT2JROV9oeWJ6Zllpa1drck1qQWhHSHRKVlFxbk95aXQ5eENxd2kxak5TOFpfaVpfcWVVeW5XZTJTN1BjS29lNlkwNjZ6OE85VmlZTDg5MDZKNzZMaUIwTzV1S0pZQ1RTOTU1WU82bHowZkh5SDFYZGJQYy1CR0hJOWNLcEtKTDVLSlBxRVg3eU92blk4VEdDY0tHOUNnNVRvSXVyZTZ6WFhhSmVCTDFJY1FmU3Bsbk9ValBpbEdQaTFObEZqNllQcm04ZUFGR3dBcU0?oc=5"
   }
  ],
  "en_espanol": [
-  "El precio del oro sube mientras el dólar retrocede e inversores evalúan la inflación en EE.UU.",
-  "La deuda española se estabiliza por debajo del 4 % tras un año marcado por la inflación y las subidas de tipos"
+  "Zcash sube un 31% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
+  "Comportamientos anómalos de la IA de Anthropic son cada vez más difíciles de detectar",
+  "Anthropic y David Jordan crean con Claude una biblioteca de topología cuántica en Lean"
  ],
  "investing": [
   {
-   "t": "El precio del oro sube mientras el dólar retrocede e inversores evalúan la inflación en EE.UU.",
-   "link": "https://es.investing.com/news/commodities-news/los-precios-del-oro-mixtos-ante-datos-de-gasto-en-eeuu-y-perspectivas-de-la-fed-3974139"
+   "t": "Zcash sube un 31% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
+   "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137"
   }
  ]
 }
