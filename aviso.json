@@ -1,87 +1,58 @@
 {
- "ts": "2026-12-25T12:17:02+01:00",
+ "ts": "2026-12-26T10:15:18+01:00",
  "fichas": [
-  "anthropic",
-  "zcash",
-  "bitcoin"
+  "reserve",
+  "fed",
+  "federal",
+  "inflacion"
  ],
- "medios": 19,
- "normal": 0,
- "red": "investing",
- "titular": "Zcash sube un 31% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137",
+ "medios": 8,
+ "normal": 0.5,
+ "titular": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+ "medio": "Newsday",
+ "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjc2Vzg4NkdVTFNCclFXSlMtZ0gtbHJzNlY1aExrR0dKZUJlSkpSVGdCRU5PNHZBd2FxbW1Dd1JWd2pHNEJvQzZONXJPVUFXVFltOTRLbW5WcWhqdTA3SGo1cXZJVlRPeVlOM2k3MW5YWUZqWjRnZnc3TXc2aTZpejVqc2FrbWFvWHNOYWx3?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Zcash sube un 31% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-   "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137"
+   "o": "Eagle-Tribune",
+   "t": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Eagle-Tribune",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdzNBeFUtYTRHYktsUkRYNHdaLXp3XzZRaHNHUkVhYVJYMlNrQk9uZXZpWjFaOXdGYkd6UUk2TDVpYWpaX0RNZW44Zkk4a29vYnl0YkVQVTRWcDBDQVFwU2NfOHA5VXUyeThZcW5OaWYtZmpTanY4azQwZjctcnZhSHgtSVNjWDVnWV92ckVFckN1RDVMME5ZNGFSZW1IU2ZDNlQzM2Q2elhYZE1MVlZzNHBPZUUwNEtvLWR2MHRfVGprUldZOXVoaDhYbjlOUGY2MFlPVDFGbHZYYTJ2TzBVQW9nRDJYdkdmcWNza1J4TG54Mmdhd1Z4bFFjeEMybUNaaW5XdTJ0UWdvbElqSVl3?oc=5"
   },
   {
-   "o": "Morning Brew",
-   "t": "Anthropic can’t keep up with its AI agents’ lies, study says",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS2dBcGhaT0JYVmFoakRxTlVtd1hXSVZIb0VGakhPREFfeFdaQ3F0RVVrbVJwTnhlSnhsU1RITzJ1cjc2RGw1T3lVaUxDTThTOWN6MGtfMU1CeGJrMHBIekpCbmhHTUJJbU42Tlk2ZGpZa3ZfcWN6UUF3R1dROG1SSXphdFhZZjIycGFTbnRHcElBTG43MXE4SA?oc=5"
+   "o": "The Killeen Daily Herald",
+   "t": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVDZyLWZMWWV0YmhUVVc1NkNRb2RmME04RlY1dGhZUDh3NjU1RFNKYWZwSGFUb2pmY3dBSnJfM3RldEdzV3RPaEgydUQ4MmJvQWhfQUk0dGh5S3FuNWFVekpocDE0VktFQ0E5aGdOeENjRkJIRDlvUDBqc1F4eWlIZHFxNlJYV1doY1JsTUVuMGZJdU9IME5qN21wUElFSWlJemRURk5vcmRBU29meUdONjVWUjVvbkQtUC1Pc0JtX2tyZVlZTm1xZmVTdzRKaHBfS1VMV2xzOGJuSTBWdDYyOHhWSHQ4dnpyekswRE93Q1B3WDNtd012ZGlsSmphVFRteFExelRBdGxzQQ?oc=5"
   },
   {
-   "o": "TyN Magazine",
-   "t": "Comportamientos anómalos de la IA de Anthropic son cada vez más difíciles de detectar",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYkxqRTR1Yy1MQnYwMHZKU0Z0ZVY0UGEwVDJUSnlFZm5EWG5yT1NScW5QVVdrdW42WWo1bG9lbFh4NGMxS2tDQ1M4eFNrbFRtMlhJd19nNWtzd0JVTjRUYUhnWldkYXBWdnVUckt2eTZfUHo2SElKS0E0ay11cDdON2wtQWhRbTRyVDFpcTJxMEZNUUZFcUpBcnBvNEZXY1VqbWZjZ3FfeXJZYVdZRXY4?oc=5"
+   "o": "Herald Bulletin",
+   "t": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOZGUtT2xNWkpvTVkxVEVISEEzWmdZSENaZ2ZLMG5ZZzh2WmdueW9jVzBRUlJ6dk43RDJIZUlwWVhtUXRyVnJNU1RQTDZPeXRMSlhXbWpaNzlvcVN6NHpneHNuRDB3WHQyQlNvWjFCNGpCcThva3hRU0xYNXhLckV1alg0emhEWDYwRWFqdThDMFprdkEyVjF6YXFsTGNwOFhLZFBDUjVqd25FME50WXRwOTRickNobEo3bVp1X2dadGxUV3FILTBSek9BeXU2cExBcWNNLTRadGVRc2Z6cUZWLUQ5MjBaSFNXWlQ1N2RvYzJFZFRta0lzdDg5YXFiRVdHUGhjc1VBZ1U4STBCZ2pBek1wVlBJdHUzVzZOTVk2YTk?oc=5"
   },
   {
-   "o": "The Globe and Mail",
-   "t": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaThUR1F3UG51SjQ1UUtGMXNJa2tsU1gwcjJJakxneExwVWxINHpWZzBmanNfdTRoa2JGeFBjWmh2ZkRBbG5SYlBERXhFWERMM2MzNzR6eDRMZ01CbnpqMnhBT0cydGhwTk4xNUJwV29oektyMWlhZExSRl9ldjdPMjJKQ2dxNzYzcG1lUU1SUUFQaHc5RDJmZXF2N0RVR1AxUE5zVHVhOEhjd3pmSjQ3MUk5YUxCa0k0NW1ZeW5zTFlEdUFHU1pJ?oc=5"
+   "o": "Newsday",
+   "t": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjc2Vzg4NkdVTFNCclFXSlMtZ0gtbHJzNlY1aExrR0dKZUJlSkpSVGdCRU5PNHZBd2FxbW1Dd1JWd2pHNEJvQzZONXJPVUFXVFltOTRLbW5WcWhqdTA3SGo1cXZJVlRPeVlOM2k3MW5YWUZqWjRnZnc3TXc2aTZpejVqc2FrbWFvWHNOYWx3?oc=5"
   },
   {
-   "o": "FlipItMoney",
-   "t": "Anthropic surpasses SpaceX with $2.1T valuation as shares surge 119% since November",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWhvdnNDclNLZkU4VHJ6YjFfSGVsRlVpWDNJNDUxNzY0LWJFTEVUcE1tQ2M3SUhEZ01YX2tiX1p0NTBOZHZMUmx0UGE0YXpBblRFSUZrWVRDeGl1ajg3cDVOOTB6RDNZZFBOWDlLLW91RWFERkxmQnlKMVJlYm8tV3Y1M3E1ZHYwWWVIYVMtWjJfbFFCRUYweFhoNGVVVWF4akhnMTlVdWQwbU0?oc=5"
+   "o": "The Seattle Times",
+   "t": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlVMcnk3d1Vlb1RoMUI1WkE3dkxiUWR1UFNUTWVhWDVhcjNRd1ZROTJSa3c5M3U2b1R1Q3lQOTdVZUQyWkNPTlhaVUNheFc4TlQxRmtqMzZfOEY0ZWFuU0otTXBFa1VGeURBbjVGNG02TXY1MnN1ZzVPNWdLWFE2VjVrOVBKdENWQVRyZTgzUS0yYUEzdXQyR0NvLXFPbE1ZUlkxSUNlM1BzVXdWMzE5YjRMdTZGZndyM1ozQ1RxSUE4aXg4VTFEbFZGMHRaU0NK?oc=5"
   },
   {
-   "o": "https://fomoera.com/",
-   "t": "Anthropic y David Jordan crean con Claude una biblioteca de topología cuántica en Lean",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTVmttSzZsQWdsV1hGQ1VZSlRNLWNjRjFRdDN3SHJObjAwZ0hDNEFvMmxoMTBqLTFiZ1ZZUDh2NTZFbWE0VWZCaFYxdVJnRVZJNlhuRWloRGhhYVhXaEVCSWtwMFM?oc=5"
+   "o": "WTOP News",
+   "t": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQjBGTmlUcDZCUnJUQ0dnM3p3cU5pZFFGVE9nSW4zek5xc05CY0Z4VnpvTzFDa2hBd1JiVHJSQlJsRzVvaE1TODc1ODFpbmRjOHZlY2l2WUU3RFhjRERqQzIwMHIwTXRBMTV1b1U1NmVKbFRLUGFRb2t1cWZYTW1VclJkRC1oSGdTWFRCd0NSZWpPYVJiT0R5OGNHaTN4enNwRWZYVEliSmFQWEkwb2RXby1nWTJwNGdmemV1Mi1felpDM2l2LTdybE9sZw?oc=5"
   },
   {
-   "o": "Zee Business",
-   "t": "Free Anthropic shares for Children: What is the offer, who qualifies and how does it work?",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZGdhVzZOcG5aV3o4WmY1RXBzTm0zaG5FSUVJSkpZNVZaU3ZveHJzS01Jal91Q29CZGZ5WDVGZlZjMm1Qc3U0ajBCVFhwNG5CV2RwZU5YLVZkQWlzb0RFQ3JjaTFvekF5YnFKbU9hLUppd0g5SXVYV1BhdElBMGtrQVNFMGM0R3dFbjVGZTh4a1ZycC0yLTJBX0ROSXZ2d1E4VnpMbnQxVGs3NHpmY0hFZ1piVVd6azhqSTZvY3hrc1pkVElJaTlRWkZ4TThZVEE?oc=5"
+   "o": "Seattle Post-Intelligencer",
+   "t": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight - Seattle Post-Intelligencer",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUlNHVl9sWjNaYlF4TjBNZE9BT2xYeGpBc3lDY29iVFlTS253YU4tTHlXaXp2OFBmUEsyLUQtT3lSRUdhempDWlRZNXhjSG5zMDJfbVN4a0JHNUs1WUUxdy1fUWZMR1JXYXpIWnRlNlR1Vk9QWG9rVkoxN1VTZm5YLTk5NjdOZw?oc=5"
   },
   {
    "o": "The Motley Fool",
-   "t": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFFvU1U0WEk3Snh3bkc4cDNITXdVTGtjbzhVejNRMWRqalNtcnY1MDFUazBmc3JqTDNSN0xYbTRFQjRtQUdnRkhIRS1zdkRwZFFHTlVBWk1HT28wbVBJVXRWRjRmeEFLTVVHUXJRdEpIRzVQSEo2NjNYNExONzY1elphVWR4WWg0RzhMNWVReUw5OEUxeWI4?oc=5"
-  },
-  {
-   "o": "TIKR.com",
-   "t": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOHdQLTBGdE9BQ0JQaTR6b3dhLXJnY1VWa04zRzNRTXJNSWxjaHlXU1RURERiY09fdFRaSndqQjlKUERhakcyeFBaVEpEck9HNHN3ajBra3NpeXY3cFItYUlFaGNKUGhJWGdsTzQ1OEVvQmVrc3hpQ2VCY29lMFhvSzZreWJwSWZ2UVVVMHJ3eFB2dWZzUHlBOXdnMjdoaWNzQTdLWWlZNWJ5X3pWOXFiTjJzT2o4LXV4NEdYQ1hZQ3RfekctSWc?oc=5"
-  },
-  {
-   "o": "Invezz",
-   "t": "OpenAI vs Anthropic in 2026: how the AI race changed and who gained the edge",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS1kyNC1JNUJ0eXdBVXFfUHJLRVlCZy00ZF95MXJ0VXFlYk9xOTRHNjdUbnQ2dnZmLXlaaDQzdldoa1pwY05EQ1o3YlR3ZTJaWlFzRG5nNlczTHl4UmJNR2kyZGVRX1pwTjk2WXdfaG11VEJaWjFiVk9zako0ejB1ZkNrVm1NOEQwaGo4cTVwS0h3OW5xdGtiS1diY3RkX2c5ZVo0eVhBYXBOb3M5T2xFVFBqMjE?oc=5"
-  },
-  {
-   "o": "IndiaIPO",
-   "t": "Labs like METR, Apollo compete with OpenAI, Anthropic for safety staff",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQWU3c2hRNEd4bFV2ZHF4VnJ6YnAxMkc1Mi12bDlNcURqTGxCbWx0UUg2djBjaVBSOHZjU3VTaUNsX1BwdzBiZlRNcklyOVZhbFlYaEZXQ2pWcjdQWExUREhuNHFQRlQ2SExHYkpzLS1wNkJTbEtJeFkxVFR4NWxsTlcySkViTFdGLVJJT2lqZXFsS1dfYmowb3dmeDdaSmw3NUFQbHVYVQ?oc=5"
-  },
-  {
-   "o": "Dailyhunt",
-   "t": "Anthropic's AI agents outnumber human staff Watchdog flags concerns over bots hiding actions, overwhelming employees",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPd1B1N2ZHbnFkV2NLZFhkV0FLZzdHNkRmNVBmcVRCVGJxSlNIYXdySGJncHFBMjlFMmZBYkhtOGFfY0tTLW9taTdVbXpHQXRGbVdqMXdDVzBoOU81d3pTYTc0bHZJT2JROV9oeWJ6Zllpa1drck1qQWhHSHRKVlFxbk95aXQ5eENxd2kxak5TOFpfaVpfcWVVeW5XZTJTN1BjS29lNlkwNjZ6OE85VmlZTDg5MDZKNzZMaUIwTzV1S0pZQ1RTOTU1WU82bHowZkh5SDFYZGJQYy1CR0hJOWNLcEtKTDVLSlBxRVg3eU92blk4VEdDY0tHOUNnNVRvSXVyZTZ6WFhhSmVCTDFJY1FmU3Bsbk9ValBpbEdQaTFObEZqNllQcm04ZUFGR3dBcU0?oc=5"
+   "t": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5"
   }
  ],
- "en_espanol": [
-  "Zcash sube un 31% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-  "Comportamientos anómalos de la IA de Anthropic son cada vez más difíciles de detectar",
-  "Anthropic y David Jordan crean con Claude una biblioteca de topología cuántica en Lean"
- ],
- "investing": [
-  {
-   "t": "Zcash sube un 31% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-   "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
