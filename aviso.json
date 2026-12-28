@@ -1,87 +1,71 @@
 {
- "ts": "2026-12-28T11:17:58+01:00",
+ "ts": "2026-12-28T11:38:58+01:00",
  "fichas": [
-  "cuba",
-  "world"
+  "broadcom",
+  "ia",
+  "comprar",
+  "erste"
  ],
- "medios": 50,
- "normal": 9.3,
- "titular": "World shares are mixed and US futures slip after US launches strikes on Cuba - News-Press NOW",
- "medio": "News-Press NOW",
- "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaHU3QVFjR0pwMDFKdjM1OU5qVlpLNDZVQTVLNks3d0I4bXEwMFprcEdJcnBXdXBsUDF5ckdNSGFNNS1RUExsUl9KSWswdU5vQ1pvVkRNLXlEdlZGZmFYb0wwMFlwWHdyeERxM0RIZDhobEJyT2VNZDlBc0trM2F6RGR1ZU9RZUxpXzVkS0dUZHppRkFJNmJ6R3RCV2dVN1RiVVEtQWV3UUhNTDFmdmVvVHA0M2Q2T0UxWUNtMDZsOHBDQXMzSU5jTUtZR0hqOXBad2M2T1FoaFpzSXB1WkZrVGJRYTh4WmVNclJUbzNMeEh6eHU1LTRUbUczU3lNbmNU?oc=5",
+ "medios": 7,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Erste Group sube Broadcom a Comprar por el crecimiento en IA",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/analyst-ratings/erste-group-sube-broadcom-a-comprar-por-el-crecimiento-en-ia-93CH-3974687",
  "titulares": [
   {
-   "o": "El Boletín",
-   "t": "El Ibex 35 abre con leves subidas tras el ataque de EEUU a Cuba y con el petróleo al alza",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHFZVEJDcFBmU0hvaXp3R2VlNGRKa2pmTWZLVC0ySmlHX0pqRUkwV2pGNllIMXBfbG45TG9MYjZqdGkwNXFwSUdIaGFMZ2pfTzFkLVBkYTRGWFdieGpxZ0kxMlgxeVVxa1ljUW03OTZjM2NPYnNRVkJvYXNyRlNjbHV5Z01ULUROTHNHb1NaTFFRU1BpUWxIbnhCd2RtekpnaTc4blN2SEVuQnZoODUxUHhobWg3eVnSAbwBQVVfeXFMT2hpT2wtUHJKMkRpYm8xVWp3blB6dElUYVVxMy1nODhXaUFkdWh1MGZTVjNyYTZyekowNWVHS29MdUdpTHN4Q20taVFDZDhDTXFaT3ZZRTZaZ09qdk1JZHIyb0ltdUM4TkRWcWpqQXFnSVRnWjRKZkVYR2JGUFM0OUVZWi00NnZjWG1ISExWTThXeXNLWGtkSkNQYmVreTMza21MOEFUNFNHel9sZkFvX0d5V1lYMUxfM3lIS3g?oc=5"
+   "o": "Investing.com España",
+   "t": "Erste Group sube Broadcom a Comprar por el crecimiento en IA",
+   "link": "https://es.investing.com/news/analyst-ratings/erste-group-sube-broadcom-a-comprar-por-el-crecimiento-en-ia-93CH-3974687"
   },
   {
-   "o": "Martí Noticias",
-   "t": "Minuto a minuto. Operación Especial en Cuba",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV0RkWEpRTFdXOUxTeUZMRkZzLVplT3N3eks3TnVLUGVId3d0YkVyWk9SSTVwb0kzdUxxWDRMZFQ2X3A1VTAwWXJvZEFIVzNQZE1VWDFjaTktS0g5ZjlhWG9qX2NRWE9TQ2VvUVlSdld0NXVodlptLTQwbHp3VEtFUQ?oc=5"
+   "o": "Investing.com",
+   "t": "Erste Group upgrades Broadcom stock rating to Buy on AI growth",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRzJ6Vml2UGZjT1REWm1IQjZrd2ZBbmVfbktKSHhLa3dxSHNQX1pqZlZ4UjRPaGxRbG1sWDFtYXNwRHVxbjI0NGVRQU1XV2xWbVFuNGpXSzloNzVtNGNFV1dvU2Y5VlB3cVNtRTFoaGoxUlpvdDRwbHJWajRsSElWYzMwYTUyUi1JRllIeG9yWWRfd0QyU0Rxci16NXhKeWJSY09qT08xblp4ZFk3QzRvWWg3Q1pDMkowTHNwUkZaQQ?oc=5"
   },
   {
-   "o": "Alicante Plaza",
-   "t": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU a Cuba",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11cFdfcXh2bWI1aWtIMDBrdExSYjRDa2dIRGRSbGI2VmctT0VMS0l2MzRmcktmSERzM19sdVJkOFV5LUVCYVhYNnN0Y2ZqYUNmNGV5ZDdqM1k0YVJzbW1fTFlxRnZMZWd6MW43bTdHS2g?oc=5"
+   "o": "Investing.com UK",
+   "t": "Erste Group upgrades Broadcom stock rating to Buy on AI growth",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYUY1VHJ6aXg1R2dPQzBYWEJHeE14QkxzbjRIV3NZa3k0T1IxYWs0RFN4QzI5dU43by1GTThsbVJfVm84dFdxNjBvem04MElhaHJSSkl4NGFaUzkzTnVXSy02Z2NsVFhzNVlWcndUcjVNQXJlMmt1LTA2dGFMNFpoZW9qUnBzenp0YVEyclZTSmR1cm9fQlBXVWV1SFpOWjRZN1hqRl80UDUxc2Y0U19wSkdNV2c4Xy1pR0k1WjRJVFI?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "La Bolsa de Estocolmo abre al alza; Estados Unidos ataca Cuba",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRXkya01GZnlSd0w1T0pxanhEMFkzakZ5SWk0LXJfd2MwR3lGMDQwcndCQ2V5WVZaZFdwWTk0UmRJU0FlTVdNVGdqNE9LcExfRGxiZHpDQXo0Q0ZLeEJPLUhOUGptOTVWZzM5SF9KSm1Sd3lRSDVxTWU0b1UzWXh3ZnBkTHM1NkpPM09mY3IyaWdfcjViVVRNMEViWUhERHlvMFFLa0x5QmI3cHZsTjl1S2FHcWVlUTQ?oc=5"
+   "o": "The Globe and Mail",
+   "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOaXBBMmU5WkxFMVByeHppSGQtckJpdkljdjlXa1p4aWNvaHFzd2pTZldrNDBBdF81a3d6ZVVYOUpuU3NPMjlWVmxnb0p0a3dvdlVQWUJwS3RHRkZyVGNTV2FBMWQ4eHFaT3l2aGItX3lueDBfWmxLSmx5RjNQMU5nYURKaEJHdE50c2RmU21MazJGTHZGVTBydGRRUTdQRkkzRHBVVXcta1RidDNGcDZBUzhjLVdUdkZnZEp2QnJiYy1ibzhzOUJxaDFqVXNNVk9NeVd6TVc3ZUFtWm1JUWZrbGRVVkxUNzdLa1k4YzN6RG5pbmIyUk5Ob2JmVjZodnNYTy1FdFpXNUU5cXRyNXY2cWhMdzhhTTFjblgxRU1yNA?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand"
+   "o": "The Globe and Mail",
+   "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPOXliZXVZOWZ4d2QwYkhxV1FlMnBNUnpqcjg2X1pRa0JqNmJsQmpUY3Y3OGZVaWF1TDFQcWd5QTVOVjNYNkdUZGo0VS0tZDItYll1VnEyZlZaaWVzUm9uRmpUR3ZSUU9JT0diYXl4eHNKZVlHLWRYNHl0dDVSMExwYVJHNHJCNmNjTkFWdkNoZmQ5ZXNYZmZfbXE2Xy1Rd2VyUXZQQzZxMS1NcW9yLTM2d0F4N3d0U0tZZU5mWm1xU3RZZ3NvODhJRkx4RzhmazJtencxNm1HMXVyR1Y5UHlfQ3BGbkVqTUhFTHg1WDIxLWhGNTFwVDNlNF9xY016ekxWNkQ2OU5Zb2V5ak1hQTVPX0w0VC0yQjQ3?oc=5"
   },
   {
-   "o": "Valencia Plaza",
-   "t": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU a Cuba",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YRGVkYjk5dTZMazVRazNIQTR5VXhHNjZ1b3U4aXk3R2M2YTJjZ0N1djBDUGFWNGdoMDhFenZvVTJ6UDZTck05dkk5MU9lVFVkOWVjX1ZZbmZmWlpPNkNUUFJtRVZFRENpb3lkdlFaaw?oc=5"
+   "o": "The Globe and Mail",
+   "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRGlFdUU3OUVOcEhGZE5Wd3dnUTJZSnc1a01PTkF4eHdMamxjY0RMV2dVbklmUEV0RVF6YWswME5fY05LanM4Nmt1VWF5RWMzSzdocHk4blhuWUVzU002enJDSUwzOUstd1NjVWxXcHBteHJ0TGpPQXFweU5CcmFlbTBocWxUYzM5YWpKOEZOcUpZejZqSkVVS0lmcUpBMmRHLUVZeUszVUFLSDdlTTYxMVNIRjZfWTBnWHktMEk1ODRyaW9zZjRsbVZyckhrYkNSYWlENG9PSGM5a3VRS01kd0xXWWpHS2ZjV2pqNFRjOGVzdy14VGxJOWktOENWWmF4c2NZdUhNVVBZSEhoUDZTLXVnSGxqSU9CZ3k4ckFDS0JyQQ?oc=5"
   },
   {
-   "o": "The Times of India",
-   "t": "US strikes Cuba, Trump shares pictures of 'weapons buildup': What we know so far",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ2otUkpHa0JkLVBNdEFkeF9NQXZ4dXQwZFpZdW91VEtiQ3hfS2d3ZGxTUm9jVmtFZHp5aG96RW9NZ2tZLWJfQlFQZmlIY1BTNW5DMTlOOFl1al9ybmhqZ25FM0xCczYtVF80TXU2bU1sckFST2c0eDhFSlFVSm4xVkU3OExWLVRhWkwxY0ZuUlE0YS1iYjFIakwzTVFqcVF1bWI3Z2F1LTF1SG9WQkFxUm9GVDJMUFdaX0RrMzJLd2NBazdWUk5uRVZ6RWV3Q01IMlBkV3djM1hndVZWWHpoLU9VejJON0NhRFpF0gHwAUFVX3lxTE1iaW1EZHNYU1U4UDJqLVl4OE1QYUItYkpHcXl5U3pRVld0czdtNTBNdmx1YlRhRFJjMjZmRGV6UDFodWYzdnJKZVFxNEhmRmFwUzBHSWdIYjFka3Q0VjVXWkRDU0ZRdFYzWkpPWDN3b1RyMUFUZ3BYenpKQXR4TkppdjRLRkJvSUFBc2djOUVDbTRueTRVb1JLRW1EWFUzY0JxN18zR1U3cVZVOGR1b0M3cEhhTXJzdUxDa21mMlBfTkFfRWhJV3E0czc3QVhjT1ZYS1BrdWR0UEZHR2RGVGN2dWVETlZ5eTc0dmFvRDc2bw?oc=5"
+   "o": "Nasdaq",
+   "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT19fU3BEQ2xUQTdUWjNIbTlJWkQ4R2pKeTloS2h3VVN0eTRZa2Q1emQxTV8tSTlhOFM2NGhQYldIM0lUQUN0U1NVQmlHblhMZTZwSU1HWmh2Q3dSN1dLN2FJMlcxREh0THhFNG4tS0xEaEF6V2hSaVBuLUl0cWJwdzQ4OTNOYjg3MGhOZTRRaWltTzB5OFNOaUJqUFVpR2g0NV9FVk1RTU52TU1EbHkyZlJkczdNWTRrYVZHN2dB?oc=5"
   },
   {
-   "o": "ABC",
-   "t": "Trump califica la operación de «éxito» y avisa a Cuba: «Si lanzan acciones ofensivas, se enfrentan a un ataque más contundente»",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmx5QVBueXQzREl6REgtMnhQUVZ5X2pTRTBaMmRkY3VQX2UxTWxSVGV3SVVHckJWc2JKWlZXUDJOSFZiLWtGRnVXVmFhZjBDMGhSNkxRQzVyY1NLckJCbi03M1VnQWxqSmcwMUFtcmIyU2hpNTRFZnpWYnFaazR2alQwejFxUlVoUEdKcnJCdjFhWDQ4cXJES2dTaXdGYnRqMTVaUEFid9IBrAFBVV95cUxQTWFjNTFZYm9jSzdGVDFPQjlyS2dLcWRUbjBzeDBUUzJTaWc2VXM2akZfUDdNUDRhYkVjM2ZmSnI2WVJDUDdOOVB5NHhJMGtIYzd4WGhwV2IyQjVleDV5WWJISG1sX2s4WVhCNlh6QjN4TXpLZDZYOFJWeXBuUTdYYnVHai1XQUV3aHczQWdWZUh0bXJ2YURBYmJXb3VOelBfRGwzQUFtVzJkekth?oc=5"
+   "o": "AskTraders.com",
+   "t": "Broadcom, Amazon, Synopsys: 3 Top Analyst Tech Picks for 2027",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2NwQjg3bDVfc2RHUFdNR3dFZnpPZTU1ODVVeDF5aThDQXQyMTVfZF82RURyR214ampVUEY4WEViTnctcDQ4SlgtVkYybENsMklWano2VnNKaUxxbzBrcEVqVHp2czc4ODlLcW85R3VueWl1b0pqZUNPSWlqZkFtcl9ZMkJQQ3FVemFYWUlMREFET0hhVjhPbUVFMA?oc=5"
   },
   {
-   "o": "The Joplin Globe",
-   "t": "World shares are mixed and US futures slip after US launches strikes on Cuba",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTkl5cnI2cFlkNzdYaHpJZHBZZzNFYVROWUdXRTRCeEU0cFhoRVFLeWQyallVTnJIdzhNMml5RHBTam1kSEQ4c0VWOWNOLUIzdUNERHZVcUh5d1F4VjZLcG4zRFgxcEItRjB6U2dtYVd1TmhldF9yMUZRTW5LX3ozbGh1ZFlieHdBWUo1UFI0Q2w3VTlnajdSakFNQVo3NFNQMUUxaUgzX1FaT1Z3LVFteXZxUlpKT0lpYUt5YWowNC00TUZNOXFWZ0FnYWprdG1ValIwT2ZscUdkTFNzTVh6NEVQRzVkRWNGaEJLN2dib2pnR3BaUm9oNkpGQldjSzd4SHhXTnJFVzNPc0k?oc=5"
-  },
-  {
-   "o": "Rocky Mount Telegram",
-   "t": "World shares are mixed and US futures slip after US launches strikes on Cuba",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU1lPd1JDUXRSN3NKSG9BTjF0Z3hWNDRRLUVrVjM2c1dDXzB2bnQ1VFZLUzRSSVh0SVhJOHRlcENRc0Fsa3F6eUF6RE5iOURzMnJpcXdDcHEzNm5rTGlnSjRLbWxFQy02TDdvWlJuOUkwU1c4SXdJOUNDM1NoZGI0TDRsb2xJd1R3MWJEMDFUUGl6V0ZCLVVsdUNUcDQ1bXJxR0FzNTZsa3FNbnktS2Y2Z0RlUmI1RmMybmE5ZTgtX2pNSVNDeHhzbzYxaDc4UVNtNTRxVWFWNWxwZ296T2llRGliWVFrNlpOYUdKaUpMV242MW1aQ3JFcnJuMGpFTXFu?oc=5"
-  },
-  {
-   "o": "record-eagle.com",
-   "t": "World shares are mixed and US futures slip after US launches strikes on Cuba - record-eagle.com",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQVpKck5JUHgzcHg4bnIzaGZ0N203MVZkNGZrc0ppUzh1VmgySjZXTlROd0o2TmJSN1ZSeUEwbjFPcjNPZEpOZkJSMUVSQnBUM3hfZGZvMXpQY19ZdlQxOE01N1BpVVlCQVM1UTRTdXRCdDE5bVVwUGEyR0NiN2lTX1RXNzVkUzktR0MzVXBmY2lRUjJaTjI5QWRNdmRPQWcwdDJLZ1VkX0lqZEswaXF6bC0weldRWEpvM0djRkR1U3FuTUdtbjV0ZERoS3d3bmhmcTN3SGwyMk1NRnhta082QjRXczNjTjZ0dVBRcWt0YnNVUnR1R21EY1lwaw?oc=5"
-  },
-  {
-   "o": "Oskaloosa Herald",
-   "t": "World shares are mixed and US futures slip after US launches strikes on Cuba",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMVRMdXRjRVQ0THpzSlRUUi0zNE5jZmdwVlQ4U1FHcW82NVZyUVMyT0tVUnZNdkR5QVRGM0x1QU54V2dnNmpROUw3dzUwYlhnQ2dCd21NNHoyaDJQWkM0QURYck03d2RuNmIzNVZ6dUZwQ2pkWXJMRk0yMlBhbm5LYjhlaFl6UWJVQWx6WG9JN0pyeUZiWUlkZ2p0Unp6X3BYYU53aGNmT2dNdnZhR3llX3NJaFFwVUhob0twU0lJLU1nSG5ZTGVMTFpxVk9LTW56Q1d6OV9qVHBrY2QtU1JSemtGTkhMM2x1RG83N1psOUJ1VzVOdTlyTjE5VU5Sdkln?oc=5"
+   "o": "The Motley Fool",
+   "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVzhuLXh3TmRYa29NYVNnOGtkOXM0WFhEZ1duX1dPVnZPcU91ekg4SHZSRTlGTDF0YWtVekgxcHNLVGwxbW1URXVIWXgxRGZLZkJZV3I5cEg5MFlaU0lWZTdDb1NPLVgzWUlpbm92M0dXaHdQQ1p1VnZTb2tzTU81OUtlT1hZWkF5WVlrRVhVSk9rZ0VOX2RDaktuS0ZyUDBmSlU5R1Q2VFY1TWZPNDY5aVZ5YU45MmxwNTlKd0h1Nk5SWk1JbXlxNEZMSzJhU2ZBWnVwakU2bkxqZElDYXZ2dWYzQ2hPTzZy?oc=5"
   }
  ],
  "en_espanol": [
-  "El Ibex 35 abre con leves subidas tras el ataque de EEUU a Cuba y con el petróleo al alza",
-  "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU a Cuba",
-  "El Ibex 35 sube un 0,1% en la apertura hasta los 19.546 puntos tras el ataque de EEUU a Cuba",
-  "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU a Cuba",
-  "Los futuros del Dow Jones caen por los ataques contra Cuba, las restricciones a los chips y la cautela de la Fed"
+  "Erste Group sube Broadcom a Comprar por el crecimiento en IA"
  ],
  "investing": [
   {
-   "t": "Aerolíneas y cruceros caen antes de la apertura tras el ataque de EE.UU. a Cuba",
-   "link": "https://es.investing.com/news/stock-market-news/aerolineas-y-cruceros-caen-antes-de-la-apertura-tras-el-ataque-de-eeuu-a-cuba-3974674"
+   "t": "Erste Group sube Broadcom a Comprar por el crecimiento en IA",
+   "link": "https://es.investing.com/news/analyst-ratings/erste-group-sube-broadcom-a-comprar-por-el-crecimiento-en-ia-93CH-3974687"
   }
  ]
 }
