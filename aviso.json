@@ -1,92 +1,87 @@
 {
- "ts": "2026-12-28T13:28:17+01:00",
+ "ts": "2026-12-28T13:49:20+01:00",
  "fichas": [
-  "nvidia"
+  "bitcoin"
  ],
- "medios": 9,
- "normal": 1.6,
- "titular": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+ "medios": 7,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Bitcoin cae y se encamina a un descenso del 17% en diciembre",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909",
+ "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-acerca-a-los-50000-dolares-mientras-el-cripto-extiende-el-rebote-navideno-3974493",
  "titulares": [
   {
-   "o": "Cryptonews.net",
-   "t": "Nvidia shares fall 3% premarket after Singapore charges former customer Megaspeed",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45cGNXZ19UNzRYMm1yZHRPYWdXVTFrR0tCeFYzNDJRRm9nQTdHazA5bXZtbTZHTE5zd1lfSVZBVFROLVM4ZlJUOW5QZ25haWRYNHhzbkF3?oc=5"
+   "o": "Investing.com España",
+   "t": "Bitcoin cae y se encamina a un descenso del 17% en diciembre",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-acerca-a-los-50000-dolares-mientras-el-cripto-extiende-el-rebote-navideno-3974493"
   },
   {
-   "o": "Benzinga",
-   "t": "'Big Short’ Investor Steve Eisman Says He Sold Nvidia: ‘The Easy Money in AI Has Been Made’",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmlaaUlGaFhiOG9TbWVyY3h4WmNJMExmTDh1T3VYc1hKaV9tMDc0S0RfRlN3bGU4VlJqd1U3VHdMX3ZDWUQ1dXVPb0VTTkdRNEtMMFE0R2pMRVNYSktnQ0NlR2VSX1pWUy04QTZJdjdwaEplSDZ5bmhyeVNNMFI2RFdRR2RVdHIxbHZVOTJHSGt5a2ZERFNvN0hzbTVRa2c?oc=5"
-  },
-  {
-   "o": "Crypto Briefing",
-   "t": "‘Big Short’ investor Steve Eisman says he sold his Nvidia shares",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVkxDQnFUN2tDVzh3ekdRdE1yZGF4OC04ei12VlZiWWp0RUFlWnlzRlpnSW5keWNoM01PeWRPeGNhYTZtS2l5NzBlWnpBSDJBQ29SeHktcUUtc3hjdFp4cURBaTdNT0pRci1jdA?oc=5"
-  },
-  {
-   "o": "MarketWatch",
-   "t": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2cf991b2-4d18-42b1-87e6-9d9d0d5c4bb0&mod=mw_rss_bulletins"
+   "o": "Rankia",
+   "t": "Mt. Gox mueve 1.660 millones de dólares en bitcoin: ¿puede caer el precio?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSHVNVjRqY2o0Y2l3Q3VoSUtEdEhKSVY2RzA1ZzhFenRzVkN0NXpFejR1RnNtN3djalRSaFdzbXlzRXBoQ210UGpPNTgxbW0wZ3BGWXVzN29FVmtjQWZpM2tFeXZCNmc0QXlSYXpVN0ZDTFR5SHpoN3hMcFRBX1kzNnJGNnBnRFBYX2dYRWJqRnc?oc=5"
   },
   {
    "o": "Investing.com España",
-   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
-   "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909"
+   "t": "Bitcoin sube cerca de los 50.000 dólares, pero la confianza sigue siendo débil",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-cerca-de-los-49000-dolares-por-preocupaciones-de-liquidez-3974567"
   },
   {
    "o": "Investing.com España",
-   "t": "Reacciones de expertos y analistas a la salida del director ejecutivo de Nvidia, Jensen Huang",
-   "link": "https://es.investing.com/news/technology-news/reacciones-de-expertos-y-analistas-a-la-salida-del-director-ejecutivo-de-nvidia-jensen-huang-3926134"
+   "t": "Bitcoin sube hasta los 49.500 dólares impulsado por el optimismo en torno a la seguridad cuántica",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-cerca-de-los-47600-dolares-mientras-la-seguridad-cuantica-llega-a-los-bancos-3974160"
   },
   {
    "o": "Investing.com España",
-   "t": "El director ejecutivo de Nvidia, Huang, dimite",
-   "link": "https://es.investing.com/news/technology-news/el-director-ejecutivo-de-nvidia-huang-dimite-3925708"
+   "t": "El cofundador de Zcash advierte que Bitcoin debe adaptarse a la amenaza cuántica",
+   "link": "https://es.investing.com/news/cryptocurrency-news/el-cofundador-de-zcash-advierte-que-bitcoin-debe-adaptarse-a-la-amenaza-cuantica-3973914"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Bitcoin extiende ganancias hasta 46.600 dólares gracias a investigación de Anthropic",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-49000-dolares-tras-investigacion-de-anthropic-sobre-amenazas-cuanticas-3973228"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Zcash sube un 31% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
+   "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137"
   },
   {
    "o": "Expansión",
-   "t": "Los accionistas tienen una oportunidad para evitar más escándalos como el de Nvidia",
-   "link": "https://www.expansion.com/economia/financial-times/2026/12/22/accionistas-oportunidad-evitar-escandalos-nvidia.html"
+   "t": "El precio del Bitcoin hoy, 21 de diciembre: el Bitcoin se recupera de la caída y vuelve al alza",
+   "link": "https://www.expansion.com/mercados/bitcoin/2026/12/21/precio-bitcoin-hoy-21-diciembre-bitcoin-recupera-caida-vuelve-alza.html"
   },
   {
-   "o": "Emergent",
-   "t": "Epoch AI: Nvidia AI chips use 6-9% of global EUV capacity",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41ODhvQjhMdWhMNVByUkFhQ2hUWlVlZWR5enlkWmZ0T0RkcG9VREhhSF9WUHdoRnRCcEo1dlVuZHFBZDgyLVk1YzU4aTFmb0pqOFEzVlRJYTZ3bFotVXVwZzBJYTB4MEREbEZUZlU2MFM4Z2ZEaUxrOV9Md3Y?oc=5"
+   "o": "Cinco Días",
+   "t": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
+   "link": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html"
   },
   {
-   "o": "CNBC",
-   "t": "Stocks making the biggest moves premarket: Nvidia, CoreWeave, Coinbase & more",
-   "link": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html"
+   "o": "Cinco Días",
+   "t": "Renta 4 cierra uno de los dos ‘hedge funds’ españoles de criptomonedas",
+   "link": "https://cincodias.elpais.com/criptoactivos/2026-12-16/renta-4-cierra-uno-de-los-dos-hedge-funds-espanoles-de-criptomonedas.html"
   },
   {
-   "o": "Cryptonews.net",
-   "t": "Nvidia shares fall 3% premarket after Singapore charges former customer Megaspeed",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrOHRZeXAxRUxPNTRKZEMxQWNlS2JrN0NzOXVkM1g5SGtKWHBZTE84aWVfcF9GYUFFcVpzQ3U3ZmRJX19LOXJWMUx5cVdBR2liNTdkRHFB?oc=5"
+   "o": "Tacoma News Tribune",
+   "t": "Did convicted CEO lose Nevada millions to 'pig-butchering' crypto scam?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NcXdYVmZnWTNlTTFpSEViV2JneDRsNHNMTmhPSHpmTzZhSEI3LVZaVF83aENCN2hYcWtUb0JFSlluSkpRQnMwV1ZpQUsyeGYxS2FueUF1RklMSTRtdmZnUGE1UHp1ay16?oc=5"
   },
   {
-   "o": "UkrMedia News",
-   "t": "Anthropic restrictions on new Claude Opus spark industry backlash from Nvidia, Hugging Face, and developers",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkM5X1VUZXJDTGJhaXhmRVoyQlZLWUEtdmNUNEo1eTdyMVpSeURsY1Z3LV9COHozdXNwcDF5QzBQZzNiOTVmbjlKRENXQmxNVzRQMDl4V0RROGw2VGI3Uy01VjJGdFJJVVFtYmJ4UGdOb282d2RGQWROdjljcjhPemFwVmwtdFZHbDlsRUJDMXk?oc=5"
+   "o": "Kriptofoni",
+   "t": "BIT's 2027 Bitcoin Forecast: Two Key Conditions for an $80,000 Recovery",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02dXZiOG9DRWpVYkRqeVJqR1VvLW44YXRyaFppTGJsSDMyVUNURW1YdENDX0VJMWs0RzdSMExQdHVwSkhwNHdDZU1ibE9vcjhTcThSYnJOcnN0bEl0SjVqdGczYlVwNElGTWpyeEN5MA?oc=5"
   }
  ],
  "en_espanol": [
-  "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
-  "Reacciones de expertos y analistas a la salida del director ejecutivo de Nvidia, Jensen Huang",
-  "Los accionistas tienen una oportunidad para evitar más escándalos como el de Nvidia"
+  "Bitcoin cae y se encamina a un descenso del 17% en diciembre",
+  "Mt. Gox mueve 1.660 millones de dólares en bitcoin: ¿puede caer el precio?",
+  "Bitcoin sube cerca de los 50.000 dólares, pero la confianza sigue siendo débil",
+  "Bitcoin sube hasta los 49.500 dólares impulsado por el optimismo en torno a la seguridad cuántica",
+  "El cofundador de Zcash advierte que Bitcoin debe adaptarse a la amenaza cuántica"
  ],
  "investing": [
   {
-   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
-   "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909"
-  },
-  {
-   "t": "Reacciones de expertos y analistas a la salida del director ejecutivo de Nvidia, Jensen Huang",
-   "link": "https://es.investing.com/news/technology-news/reacciones-de-expertos-y-analistas-a-la-salida-del-director-ejecutivo-de-nvidia-jensen-huang-3926134"
-  },
-  {
-   "t": "El director ejecutivo de Nvidia, Huang, dimite",
-   "link": "https://es.investing.com/news/technology-news/el-director-ejecutivo-de-nvidia-huang-dimite-3925708"
+   "t": "Bitcoin cae y se encamina a un descenso del 17% en diciembre",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-acerca-a-los-50000-dolares-mientras-el-cripto-extiende-el-rebote-navideno-3974493"
   }
  ]
 }
