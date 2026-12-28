@@ -1,87 +1,89 @@
 {
- "ts": "2026-12-28T13:49:20+01:00",
+ "ts": "2026-12-28T14:10:23+01:00",
  "fichas": [
-  "bitcoin"
+  "micron",
+  "nvidia",
+  "rare",
+  "usa"
  ],
- "medios": 7,
- "normal": 0,
- "red": "investing",
- "titular": "Bitcoin cae y se encamina a un descenso del 17% en diciembre",
+ "medios": 12,
+ "normal": 0.7,
+ "titular": "Movimientos en preapertura: Nvidia y Micron caen; USA Rare Earth se dispara",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-acerca-a-los-50000-dolares-mientras-el-cripto-extiende-el-rebote-navideno-3974493",
+ "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZIcnRVTjJmbDRoWkw2Wi1VLXI1RXloQk5LSFd4LWVuUm15c05HbnlIZGZVN0xTMWtIRFVrS25FUF9RRjJoSlFKNWZKdDFLWDVLVlZBanNWZUhQZGdBdnpWem1aZ3ZJMERyNmFybEM2eTR6N1Q4NE92X09iWElZS0xDWTl5dW5wOFZQWDhzTlc4b0tobjZiSzZ6akhkblJ1VjVtY25OaEpfY1NjT2FIZ09TY1hrWl95c21GSV9MTFFWWkVFdVBNSw?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Bitcoin cae y se encamina a un descenso del 17% en diciembre",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-acerca-a-los-50000-dolares-mientras-el-cripto-extiende-el-rebote-navideno-3974493"
+   "o": "Benzinga",
+   "t": "Why Is Micron Technology Stock Falling Monday?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeGY2ZHdjTkc2RzRrS1lLZGJHMnZxX3ZRQXpGME96YWtmNzBuV2dJZDQzVHZnX0RtMHR1OWFmNklyUldVd0ctOTBxSXdrdWd1blFjU25zRHVKbk9lTmZ4RWJUM05ySVpiZF9UcVZ1NXdmdlIwb2F5VmFfdi1Fa3ZfU3NLSDMyVHhnZXNrWmlPb3FJX1RUcjQzaHpOVHBLdHAxNlE?oc=5"
   },
   {
-   "o": "Rankia",
-   "t": "Mt. Gox mueve 1.660 millones de dólares en bitcoin: ¿puede caer el precio?",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSHVNVjRqY2o0Y2l3Q3VoSUtEdEhKSVY2RzA1ZzhFenRzVkN0NXpFejR1RnNtN3djalRSaFdzbXlzRXBoQ210UGpPNTgxbW0wZ3BGWXVzN29FVmtjQWZpM2tFeXZCNmc0QXlSYXpVN0ZDTFR5SHpoN3hMcFRBX1kzNnJGNnBnRFBYX2dYRWJqRnc?oc=5"
+   "o": "NewsBreak: Local News & Alerts",
+   "t": "Micron Stock Rejected at $781.91 Even With HBM Sold Out for 2027",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSXNyVDhuYk9qN2JzSEFFVGhwVnI0OXJuMTJOeDVnMzR0SFktQ3NZLUduTl9Fa1huVHM3Ullpc2stcUJCdDBiQUFNODZiREsxNnphck9GbE5ZTm1ITmZXMUV0WnF4ZXVray1SY3hrU0xlR3NZNWk4ZC1PYURfNzRMM3ctazRsaEJFN1l0RGc4V1RUb2FnZkNVX0ZhcWJKalM5SjBycGZ0eHI5b2NzMFlqd2dYczN6SUhqVGc5cTRPdWVfQQ?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Bitcoin sube cerca de los 50.000 dólares, pero la confianza sigue siendo débil",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-cerca-de-los-49000-dolares-por-preocupaciones-de-liquidez-3974567"
+   "o": "marketscreener.com",
+   "t": "Social Buzz: Wallstreetbets Stocks Down Pre-Bell Monday; Nvidia, Micron to Decline",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcTZXMVZSazMycXI0TlNtV1ZkZjBETHAwcWpEdXZkdExXdXZvdDNBTWZySEhXR1MzOTJfZzAyOFQ5NlpVMEN6djdIRmdWSk9Eb09yaGZhcWNFVDlEM25FMGNvR21QcndUUTRBaERGN2hlQk5YWHhSbW53WFFGb01ENkR1eG02YmZsRGEteE9rcV9YNlQyMFlINVNfYTM3Zk1Tcms0REpGTEE2YTZMX0Y2MXVqV29QVVpsUjdnSHZlLWJFSkNmRDBsd0FHSWk?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Bitcoin sube hasta los 49.500 dólares impulsado por el optimismo en torno a la seguridad cuántica",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-mantiene-cerca-de-los-47600-dolares-mientras-la-seguridad-cuantica-llega-a-los-bancos-3974160"
+   "o": "TipRanks",
+   "t": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket on December 28. Here’s Why",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHZIRl9QTmg2dHVKUHpsTFdXYUFxdlBLc0hlM09xZ21qUzFxa2VyYzBpX2o5SjRFUDRiMkJfMTlPTzBxZ2g0ZG9FM2V5OVZLWTRZa1BKNWljLTVmRFkwQXJleWUxc2xOMGZMUVA1UllkY01oNUJhZmR2aEVQT3NNQmxtWnN2ZHZxMy1FajFUcDBVLVJqNGc1Q3JSWHh2VWpJZzB0bTZlTXdNalNCSlhjTk9ZTUVseVB0b1pSQXpR?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "El cofundador de Zcash advierte que Bitcoin debe adaptarse a la amenaza cuántica",
-   "link": "https://es.investing.com/news/cryptocurrency-news/el-cofundador-de-zcash-advierte-que-bitcoin-debe-adaptarse-a-la-amenaza-cuantica-3973914"
-  },
-  {
-   "o": "Investing.com España",
-   "t": "Bitcoin extiende ganancias hasta 46.600 dólares gracias a investigación de Anthropic",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-49000-dolares-tras-investigacion-de-anthropic-sobre-amenazas-cuanticas-3973228"
+   "o": "MarketWatch",
+   "t": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2cf991b2-4d18-42b1-87e6-9d9d0d5c4bb0&mod=mw_rss_bulletins"
   },
   {
    "o": "Investing.com España",
-   "t": "Zcash sube un 31% tras investigación de Anthropic sobre criptomonedas resistentes a la computación cuántica",
-   "link": "https://es.investing.com/news/cryptocurrency-news/zcash-sube-un-15-tras-investigacion-de-anthropic-sobre-criptomonedas-resistentes-a-la-computacion-cuantica-3973137"
+   "t": "Movimientos en preapertura: Nvidia y Micron caen; USA Rare Earth se dispara",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZIcnRVTjJmbDRoWkw2Wi1VLXI1RXloQk5LSFd4LWVuUm15c05HbnlIZGZVN0xTMWtIRFVrS25FUF9RRjJoSlFKNWZKdDFLWDVLVlZBanNWZUhQZGdBdnpWem1aZ3ZJMERyNmFybEM2eTR6N1Q4NE92X09iWElZS0xDWTl5dW5wOFZQWDhzTlc4b0tobjZiSzZ6akhkblJ1VjVtY25OaEpfY1NjT2FIZ09TY1hrWl95c21GSV9MTFFWWkVFdVBNSw?oc=5"
   },
   {
-   "o": "Expansión",
-   "t": "El precio del Bitcoin hoy, 21 de diciembre: el Bitcoin se recupera de la caída y vuelve al alza",
-   "link": "https://www.expansion.com/mercados/bitcoin/2026/12/21/precio-bitcoin-hoy-21-diciembre-bitcoin-recupera-caida-vuelve-alza.html"
+   "o": "Investing.com España",
+   "t": "Movimientos en preapertura: Nvidia y Micron caen; USA Rare Earth se dispara",
+   "link": "https://es.investing.com/news/stock-market-news/movimientos-en-preapertura-nvidia-y-micron-caen-usa-rare-earth-se-dispara-3974783"
   },
   {
-   "o": "Cinco Días",
-   "t": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
-   "link": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html"
+   "o": "Investing.com UK",
+   "t": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzI1NjBPeV9MQmFfSTI3aVlOLVVDU0R3U0VKNzNGOG9rSTV2RTlOT1lna2FQWGdJSnl1QVdFV0FzdTc1X2VDemRhVkQ2bXk3VW9SNTdoSVVfY0lHNWRUVm1INjRTZmZIMnNfZ2lGTnVqTUlCMlB0ZFBDR2c4Z3BxSW42YkdybTlZRXpiRWhudFcyaWtyZ0s1bnpKTTV5UWFWQ3R6eVZlUk1FN3dYdG40RzBwdw?oc=5"
   },
   {
-   "o": "Cinco Días",
-   "t": "Renta 4 cierra uno de los dos ‘hedge funds’ españoles de criptomonedas",
-   "link": "https://cincodias.elpais.com/criptoactivos/2026-12-16/renta-4-cierra-uno-de-los-dos-hedge-funds-espanoles-de-criptomonedas.html"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Premercado: Nvidia y Micron caen; USA Rare Earth se dispara - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1Z4dnVpRV9SaVVxZGpJNEJZTUxZemp5YjQ4YU9Gc0N2RDRQNXQxWV9iaktWRWgxcUhvU1FDTWxobE5CT3dOOHpYYmlWdlB1UXpyWlc2UTBtdUROVnBEYzRCMm5Td0hYdnRoVS1Yc0ZXcW1HSU95cnd5cHdPN2NzcTJ0WmZrRTJuX19McHlXWHF0YVNvN0FjZjNqOXlrX0poY3lSblR4ZnFweFBWdVM0N25GOA?oc=5"
   },
   {
-   "o": "Tacoma News Tribune",
-   "t": "Did convicted CEO lose Nevada millions to 'pig-butchering' crypto scam?",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NcXdYVmZnWTNlTTFpSEViV2JneDRsNHNMTmhPSHpmTzZhSEI3LVZaVF83aENCN2hYcWtUb0JFSlluSkpRQnMwV1ZpQUsyeGYxS2FueUF1RklMSTRtdmZnUGE1UHp1ay16?oc=5"
+   "o": "Investing.com",
+   "t": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUdvVjN3RHJDX0VOSEhSUTY3X3ZkV0h6ZXdaTHVhTHllYXNGUjlabC1nQ3BhTGp2bEdTM2dDMVR1QlN4OElZd0xSUHN4WUFfOTBLLU1RelgwSmNfdU1GNzdyZDBCcXEwOXBpRzNsWmJHQ1ltRFE2dmZ3amJqRUkzQk5pNTVtWWc2ZXd1ek1GTGlsanhtbDRRYlVNaXAxRl9vcXVxRXh5eWNzeFluOHBWcDZQdlE?oc=5"
   },
   {
-   "o": "Kriptofoni",
-   "t": "BIT's 2027 Bitcoin Forecast: Two Key Conditions for an $80,000 Recovery",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02dXZiOG9DRWpVYkRqeVJqR1VvLW44YXRyaFppTGJsSDMyVUNURW1YdENDX0VJMWs0RzdSMExQdHVwSkhwNHdDZU1ibE9vcjhTcThSYnJOcnN0bEl0SjVqdGczYlVwNElGTWpyeEN5MA?oc=5"
+   "o": "Investing.com India",
+   "t": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTNyaTZYQzNsdXdLMnFtdF9ROURMMnFRNEZUSG9DQmJZRWg3eVRDVWZjQ2JoeXFveVRXRTF3MEhQRG0xMVc2VjlGRUNqeUR6WVgwRnVzemp0SGMzNXRPRTZ3dS13NkltRHo5OFQtRW1EdTI0QXJ1RkJSRXpBd1JTU3l0RjUxVk5lc2tGZGMxYjN4SzRCUEZyekJ6Y0FuS2RuVElsbEVhbElTNzhtQ0xTbmRzQQ?oc=5"
+  },
+  {
+   "o": "Investing.com South Africa",
+   "t": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPRFVzVkk1TnZMM0lQbWNia0ozUFBLWnJ4UUNKenZldzdFT2Z6WE9tQ0VSY3VjX092UnhUeWN1c1lIajd6VWtVY3p5Y2RFSTVuOG9BSnc4TXBvNjA2WFRUYk9PUWgxaGN2V25mVUZVejRiblJGdXcyb1A1UnlYZjdrWXVzZDBOWG10R1ZkQXhocndEdHFZZF9zMVk0SnNvX3JNMGZEZVJtOVJLOE9XcUJhT1JlWXZSUmZIbk9sSXRzbm02R2FwWnhhamtfeFVIQ0V0UHhpY2lBS1h2b1BRMlUxamdRRmJ3ZkpMbXNLYmI0T0RuN2Q5UThWWU1OLTBHZzBuWUZCdTVSRDFHc2U4YnF6TUFJNA?oc=5"
   }
  ],
  "en_espanol": [
-  "Bitcoin cae y se encamina a un descenso del 17% en diciembre",
-  "Mt. Gox mueve 1.660 millones de dólares en bitcoin: ¿puede caer el precio?",
-  "Bitcoin sube cerca de los 50.000 dólares, pero la confianza sigue siendo débil",
-  "Bitcoin sube hasta los 49.500 dólares impulsado por el optimismo en torno a la seguridad cuántica",
-  "El cofundador de Zcash advierte que Bitcoin debe adaptarse a la amenaza cuántica"
+  "Premercado: Nvidia y Micron caen; USA Rare Earth se dispara - Investing.com México"
  ],
  "investing": [
   {
-   "t": "Bitcoin cae y se encamina a un descenso del 17% en diciembre",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-se-acerca-a-los-50000-dolares-mientras-el-cripto-extiende-el-rebote-navideno-3974493"
+   "t": "Movimientos en preapertura: Nvidia y Micron caen; USA Rare Earth se dispara",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZIcnRVTjJmbDRoWkw2Wi1VLXI1RXloQk5LSFd4LWVuUm15c05HbnlIZGZVN0xTMWtIRFVrS25FUF9RRjJoSlFKNWZKdDFLWDVLVlZBanNWZUhQZGdBdnpWem1aZ3ZJMERyNmFybEM2eTR6N1Q4NE92X09iWElZS0xDWTl5dW5wOFZQWDhzTlc4b0tobjZiSzZ6akhkblJ1VjVtY25OaEpfY1NjT2FIZ09TY1hrWl95c21GSV9MTFFWWkVFdVBNSw?oc=5"
+  },
+  {
+   "t": "Movimientos en preapertura: Nvidia y Micron caen; USA Rare Earth se dispara",
+   "link": "https://es.investing.com/news/stock-market-news/movimientos-en-preapertura-nvidia-y-micron-caen-usa-rare-earth-se-dispara-3974783"
   }
  ]
 }
