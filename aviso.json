@@ -1,71 +1,92 @@
 {
- "ts": "2026-12-28T11:38:58+01:00",
+ "ts": "2026-12-28T13:28:17+01:00",
  "fichas": [
-  "broadcom",
-  "ia",
-  "comprar",
-  "erste"
+  "nvidia"
  ],
- "medios": 7,
- "normal": 0,
- "red": "investing",
- "titular": "Erste Group sube Broadcom a Comprar por el crecimiento en IA",
+ "medios": 9,
+ "normal": 1.6,
+ "titular": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/analyst-ratings/erste-group-sube-broadcom-a-comprar-por-el-crecimiento-en-ia-93CH-3974687",
+ "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909",
  "titulares": [
   {
+   "o": "Cryptonews.net",
+   "t": "Nvidia shares fall 3% premarket after Singapore charges former customer Megaspeed",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45cGNXZ19UNzRYMm1yZHRPYWdXVTFrR0tCeFYzNDJRRm9nQTdHazA5bXZtbTZHTE5zd1lfSVZBVFROLVM4ZlJUOW5QZ25haWRYNHhzbkF3?oc=5"
+  },
+  {
+   "o": "Benzinga",
+   "t": "'Big Short’ Investor Steve Eisman Says He Sold Nvidia: ‘The Easy Money in AI Has Been Made’",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmlaaUlGaFhiOG9TbWVyY3h4WmNJMExmTDh1T3VYc1hKaV9tMDc0S0RfRlN3bGU4VlJqd1U3VHdMX3ZDWUQ1dXVPb0VTTkdRNEtMMFE0R2pMRVNYSktnQ0NlR2VSX1pWUy04QTZJdjdwaEplSDZ5bmhyeVNNMFI2RFdRR2RVdHIxbHZVOTJHSGt5a2ZERFNvN0hzbTVRa2c?oc=5"
+  },
+  {
+   "o": "Crypto Briefing",
+   "t": "‘Big Short’ investor Steve Eisman says he sold his Nvidia shares",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KVkxDQnFUN2tDVzh3ekdRdE1yZGF4OC04ei12VlZiWWp0RUFlWnlzRlpnSW5keWNoM01PeWRPeGNhYTZtS2l5NzBlWnpBSDJBQ29SeHktcUUtc3hjdFp4cURBaTdNT0pRci1jdA?oc=5"
+  },
+  {
+   "o": "MarketWatch",
+   "t": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2cf991b2-4d18-42b1-87e6-9d9d0d5c4bb0&mod=mw_rss_bulletins"
+  },
+  {
    "o": "Investing.com España",
-   "t": "Erste Group sube Broadcom a Comprar por el crecimiento en IA",
-   "link": "https://es.investing.com/news/analyst-ratings/erste-group-sube-broadcom-a-comprar-por-el-crecimiento-en-ia-93CH-3974687"
+   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+   "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909"
   },
   {
-   "o": "Investing.com",
-   "t": "Erste Group upgrades Broadcom stock rating to Buy on AI growth",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRzJ6Vml2UGZjT1REWm1IQjZrd2ZBbmVfbktKSHhLa3dxSHNQX1pqZlZ4UjRPaGxRbG1sWDFtYXNwRHVxbjI0NGVRQU1XV2xWbVFuNGpXSzloNzVtNGNFV1dvU2Y5VlB3cVNtRTFoaGoxUlpvdDRwbHJWajRsSElWYzMwYTUyUi1JRllIeG9yWWRfd0QyU0Rxci16NXhKeWJSY09qT08xblp4ZFk3QzRvWWg3Q1pDMkowTHNwUkZaQQ?oc=5"
+   "o": "Investing.com España",
+   "t": "Reacciones de expertos y analistas a la salida del director ejecutivo de Nvidia, Jensen Huang",
+   "link": "https://es.investing.com/news/technology-news/reacciones-de-expertos-y-analistas-a-la-salida-del-director-ejecutivo-de-nvidia-jensen-huang-3926134"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Erste Group upgrades Broadcom stock rating to Buy on AI growth",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYUY1VHJ6aXg1R2dPQzBYWEJHeE14QkxzbjRIV3NZa3k0T1IxYWs0RFN4QzI5dU43by1GTThsbVJfVm84dFdxNjBvem04MElhaHJSSkl4NGFaUzkzTnVXSy02Z2NsVFhzNVlWcndUcjVNQXJlMmt1LTA2dGFMNFpoZW9qUnBzenp0YVEyclZTSmR1cm9fQlBXVWV1SFpOWjRZN1hqRl80UDUxc2Y0U19wSkdNV2c4Xy1pR0k1WjRJVFI?oc=5"
+   "o": "Investing.com España",
+   "t": "El director ejecutivo de Nvidia, Huang, dimite",
+   "link": "https://es.investing.com/news/technology-news/el-director-ejecutivo-de-nvidia-huang-dimite-3925708"
   },
   {
-   "o": "The Globe and Mail",
-   "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOaXBBMmU5WkxFMVByeHppSGQtckJpdkljdjlXa1p4aWNvaHFzd2pTZldrNDBBdF81a3d6ZVVYOUpuU3NPMjlWVmxnb0p0a3dvdlVQWUJwS3RHRkZyVGNTV2FBMWQ4eHFaT3l2aGItX3lueDBfWmxLSmx5RjNQMU5nYURKaEJHdE50c2RmU21MazJGTHZGVTBydGRRUTdQRkkzRHBVVXcta1RidDNGcDZBUzhjLVdUdkZnZEp2QnJiYy1ibzhzOUJxaDFqVXNNVk9NeVd6TVc3ZUFtWm1JUWZrbGRVVkxUNzdLa1k4YzN6RG5pbmIyUk5Ob2JmVjZodnNYTy1FdFpXNUU5cXRyNXY2cWhMdzhhTTFjblgxRU1yNA?oc=5"
+   "o": "Expansión",
+   "t": "Los accionistas tienen una oportunidad para evitar más escándalos como el de Nvidia",
+   "link": "https://www.expansion.com/economia/financial-times/2026/12/22/accionistas-oportunidad-evitar-escandalos-nvidia.html"
   },
   {
-   "o": "The Globe and Mail",
-   "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPOXliZXVZOWZ4d2QwYkhxV1FlMnBNUnpqcjg2X1pRa0JqNmJsQmpUY3Y3OGZVaWF1TDFQcWd5QTVOVjNYNkdUZGo0VS0tZDItYll1VnEyZlZaaWVzUm9uRmpUR3ZSUU9JT0diYXl4eHNKZVlHLWRYNHl0dDVSMExwYVJHNHJCNmNjTkFWdkNoZmQ5ZXNYZmZfbXE2Xy1Rd2VyUXZQQzZxMS1NcW9yLTM2d0F4N3d0U0tZZU5mWm1xU3RZZ3NvODhJRkx4RzhmazJtencxNm1HMXVyR1Y5UHlfQ3BGbkVqTUhFTHg1WDIxLWhGNTFwVDNlNF9xY016ekxWNkQ2OU5Zb2V5ak1hQTVPX0w0VC0yQjQ3?oc=5"
+   "o": "Emergent",
+   "t": "Epoch AI: Nvidia AI chips use 6-9% of global EUV capacity",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41ODhvQjhMdWhMNVByUkFhQ2hUWlVlZWR5enlkWmZ0T0RkcG9VREhhSF9WUHdoRnRCcEo1dlVuZHFBZDgyLVk1YzU4aTFmb0pqOFEzVlRJYTZ3bFotVXVwZzBJYTB4MEREbEZUZlU2MFM4Z2ZEaUxrOV9Md3Y?oc=5"
   },
   {
-   "o": "The Globe and Mail",
-   "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPRGlFdUU3OUVOcEhGZE5Wd3dnUTJZSnc1a01PTkF4eHdMamxjY0RMV2dVbklmUEV0RVF6YWswME5fY05LanM4Nmt1VWF5RWMzSzdocHk4blhuWUVzU002enJDSUwzOUstd1NjVWxXcHBteHJ0TGpPQXFweU5CcmFlbTBocWxUYzM5YWpKOEZOcUpZejZqSkVVS0lmcUpBMmRHLUVZeUszVUFLSDdlTTYxMVNIRjZfWTBnWHktMEk1ODRyaW9zZjRsbVZyckhrYkNSYWlENG9PSGM5a3VRS01kd0xXWWpHS2ZjV2pqNFRjOGVzdy14VGxJOWktOENWWmF4c2NZdUhNVVBZSEhoUDZTLXVnSGxqSU9CZ3k4ckFDS0JyQQ?oc=5"
+   "o": "CNBC",
+   "t": "Stocks making the biggest moves premarket: Nvidia, CoreWeave, Coinbase & more",
+   "link": "https://www.cnbc.com/2026/12/28/stocks-moving-the-most-today-live-updates.html"
   },
   {
-   "o": "Nasdaq",
-   "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOT19fU3BEQ2xUQTdUWjNIbTlJWkQ4R2pKeTloS2h3VVN0eTRZa2Q1emQxTV8tSTlhOFM2NGhQYldIM0lUQUN0U1NVQmlHblhMZTZwSU1HWmh2Q3dSN1dLN2FJMlcxREh0THhFNG4tS0xEaEF6V2hSaVBuLUl0cWJwdzQ4OTNOYjg3MGhOZTRRaWltTzB5OFNOaUJqUFVpR2g0NV9FVk1RTU52TU1EbHkyZlJkczdNWTRrYVZHN2dB?oc=5"
+   "o": "Cryptonews.net",
+   "t": "Nvidia shares fall 3% premarket after Singapore charges former customer Megaspeed",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrOHRZeXAxRUxPNTRKZEMxQWNlS2JrN0NzOXVkM1g5SGtKWHBZTE84aWVfcF9GYUFFcVpzQ3U3ZmRJX19LOXJWMUx5cVdBR2liNTdkRHFB?oc=5"
   },
   {
-   "o": "AskTraders.com",
-   "t": "Broadcom, Amazon, Synopsys: 3 Top Analyst Tech Picks for 2027",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN2NwQjg3bDVfc2RHUFdNR3dFZnpPZTU1ODVVeDF5aThDQXQyMTVfZF82RURyR214ampVUEY4WEViTnctcDQ4SlgtVkYybENsMklWano2VnNKaUxxbzBrcEVqVHp2czc4ODlLcW85R3VueWl1b0pqZUNPSWlqZkFtcl9ZMkJQQ3FVemFYWUlMREFET0hhVjhPbUVFMA?oc=5"
-  },
-  {
-   "o": "The Motley Fool",
-   "t": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVzhuLXh3TmRYa29NYVNnOGtkOXM0WFhEZ1duX1dPVnZPcU91ekg4SHZSRTlGTDF0YWtVekgxcHNLVGwxbW1URXVIWXgxRGZLZkJZV3I5cEg5MFlaU0lWZTdDb1NPLVgzWUlpbm92M0dXaHdQQ1p1VnZTb2tzTU81OUtlT1hZWkF5WVlrRVhVSk9rZ0VOX2RDaktuS0ZyUDBmSlU5R1Q2VFY1TWZPNDY5aVZ5YU45MmxwNTlKd0h1Nk5SWk1JbXlxNEZMSzJhU2ZBWnVwakU2bkxqZElDYXZ2dWYzQ2hPTzZy?oc=5"
+   "o": "UkrMedia News",
+   "t": "Anthropic restrictions on new Claude Opus spark industry backlash from Nvidia, Hugging Face, and developers",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYkM5X1VUZXJDTGJhaXhmRVoyQlZLWUEtdmNUNEo1eTdyMVpSeURsY1Z3LV9COHozdXNwcDF5QzBQZzNiOTVmbjlKRENXQmxNVzRQMDl4V0RROGw2VGI3Uy01VjJGdFJJVVFtYmJ4UGdOb282d2RGQWROdjljcjhPemFwVmwtdFZHbDlsRUJDMXk?oc=5"
   }
  ],
  "en_espanol": [
-  "Erste Group sube Broadcom a Comprar por el crecimiento en IA"
+  "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+  "Reacciones de expertos y analistas a la salida del director ejecutivo de Nvidia, Jensen Huang",
+  "Los accionistas tienen una oportunidad para evitar más escándalos como el de Nvidia"
  ],
  "investing": [
   {
-   "t": "Erste Group sube Broadcom a Comprar por el crecimiento en IA",
-   "link": "https://es.investing.com/news/analyst-ratings/erste-group-sube-broadcom-a-comprar-por-el-crecimiento-en-ia-93CH-3974687"
+   "t": "Las GPU Blackwell de Nvidia podrían caer otro 48% y seguir siendo rentables",
+   "link": "https://es.investing.com/news/technology-news/las-gpu-blackwell-de-nvidia-podrian-caer-otro-48-y-seguir-siendo-rentables-3970909"
+  },
+  {
+   "t": "Reacciones de expertos y analistas a la salida del director ejecutivo de Nvidia, Jensen Huang",
+   "link": "https://es.investing.com/news/technology-news/reacciones-de-expertos-y-analistas-a-la-salida-del-director-ejecutivo-de-nvidia-jensen-huang-3926134"
+  },
+  {
+   "t": "El director ejecutivo de Nvidia, Huang, dimite",
+   "link": "https://es.investing.com/news/technology-news/el-director-ejecutivo-de-nvidia-huang-dimite-3925708"
   }
  ]
 }
