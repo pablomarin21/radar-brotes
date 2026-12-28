@@ -1,83 +1,87 @@
 {
- "ts": "2026-12-28T09:32:58+01:00",
+ "ts": "2026-12-28T11:17:58+01:00",
  "fichas": [
-  "eeuu",
   "cuba",
-  "ibex"
+  "world"
  ],
- "medios": 12,
- "normal": 2.7,
- "titular": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU A Cuba",
- "medio": "Europa Press",
- "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSG4wU1ZKb3Jpa2E1TFA1LWxKNEktUjZYVl8tVHUtdmtyczhUZ19uX0pKdlE3R05DMDN2Tmx0eXBJVjlTRHRHYTlaZHNqS0htY1lpSUc4anZ6aDY4aEExUUxxSmJIRThBc0JYaHBNYnR2N2E2X3pCaEVUQVZXMWtVeElBbGs1VlR6cFhVVzY3eG4wRXJyMDZKOTFMZzRqd1FmbWJoX2FacF81US1rM3NUYlhTR1BQVVR2OUxSQks4cG9JVFJTLVFCOEFxV19KZw?oc=5",
+ "medios": 50,
+ "normal": 9.3,
+ "titular": "World shares are mixed and US futures slip after US launches strikes on Cuba - News-Press NOW",
+ "medio": "News-Press NOW",
+ "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaHU3QVFjR0pwMDFKdjM1OU5qVlpLNDZVQTVLNks3d0I4bXEwMFprcEdJcnBXdXBsUDF5ckdNSGFNNS1RUExsUl9KSWswdU5vQ1pvVkRNLXlEdlZGZmFYb0wwMFlwWHdyeERxM0RIZDhobEJyT2VNZDlBc0trM2F6RGR1ZU9RZUxpXzVkS0dUZHppRkFJNmJ6R3RCV2dVN1RiVVEtQWV3UUhNTDFmdmVvVHA0M2Q2T0UxWUNtMDZsOHBDQXMzSU5jTUtZR0hqOXBad2M2T1FoaFpzSXB1WkZrVGJRYTh4WmVNclJUbzNMeEh6eHU1LTRUbUczU3lNbmNU?oc=5",
  "titulares": [
-  {
-   "o": "El Economista",
-   "t": "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRXAxdm1iZWVQWnZaNnRadXlmQ1oydGxPMmVrcTJCcmtPVjJPNHBMbXNSS3RzNUhSanpLQkZmTDFTUTVaTGZDTG0zak5Zczk3ejhrNlJoVVNLUmNaNTYtUnY2Q3p4Uy1UUFpabnBIN2tVUjBXYWs4RmMtaDE4SmlaMmFHRldacURVTnV2MFBXMUE3N1JUM1g2MWZ5elJ6RXItTnAtMjdkQ1RLRlJRdzlzWHhVRkxjX0stWUNZb1cyVDN5U2d1RU96ZTR4VkpJTkIxSEMzQnlxSUVTcnJIWHMyT1d2UUdObjBKa2NxWFpRYjBGbDN4b0ZlZXJwcmRueXV6YlBoV0dVTTNURDBXdTRZNEtYa2M4czNPQVdRbNIBhwJBVV95cUxNY3cxR2hyR3lrRWdLeU5PSm9yMFdzWWN1dzZvMXUtVlNLTWdDSWQ0aDBMYWh0U0tuQk1MMG44Y19jbUF5UEhYWTBUbHR5d0ZmUGFvWVJqZ3ZJelZnX1lrM0JpQ3FuNnBCQW9wb25ucVk0RzhiUkJzWmcxTDJKS3JUdjhzdzdhVnRXUTgyZkMzVUlMMW1kc2ZmT1JSNEdBcHNHODUyNEV3SkM1NUxxZTZ4d1hSS0pvSGRfTFc4c0NtaVJ5dEt1V1czQTlIUmFrc0Ywb3gtSW1PTXQ5ekZBN29RSWxuVGNaVFY2Tmg2a25OQ2k3ZXRaaWZFLW1XaExXQmxGeG1kbzBEcw?oc=5"
-  },
-  {
-   "o": "El Economista",
-   "t": "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRXAxdm1iZWVQWnZaNnRadXlmQ1oydGxPMmVrcTJCcmtPVjJPNHBMbXNSS3RzNUhSanpLQkZmTDFTUTVaTGZDTG0zak5Zczk3ejhrNlJoVVNLUmNaNTYtUnY2Q3p4Uy1UUFpabnBIN2tVUjBXYWs4RmMtaDE4SmlaMmFHRldacURVTnV2MFBXMUE3N1JUM1g2MWZ5elJ6RXItTnAtMjdkQ1RLRlJRdzlzWHhVRkxjX0stWUNZb1cyVDN5U2d1RU96ZTR4VkpJTkIxSEMzQnlxSUVTcnJIWHMyT1d2UUdObjBKa2NxWFpRYjBGbDN4b0ZlZXJwcmRueXV6YlBoV0dVTTNURDBXdTRZNEtYa2M4czNPQVdRbA?oc=5"
-  },
-  {
-   "o": "Tenemos Noticias",
-   "t": "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMERySC0yMEtnbGpCSWp3azgtM3hXdVI1VGlWZGdERTRBUE9sbkpFODJJdEdDcHdjbjhtS1NyRFdQOV9ncEVpTjZQWk9KQTgzU1Joa2x0cXpDV0RHTmxSb3h5VEdOUGNOUzNkeUpsMzk0aF9MSTFTb09yQUNWMGJ6Vms4YV90RXhhZGdsSlVjQ0lNMHl5bjRMQlptbWNyWGxwaWVBOXF6b2U3WGJZYWdhTlhOdXRISjZqSndUejR0M0RFOW1YUDZNWFh1RjFLZHdqYTA5S1R1ajhKSm9sVDZxSHhuNThfQXozVUF0X1p4dFhBZkNzM1hUS1E1cnk0cGMzMk1lVmVmTFVJQQ?oc=5"
-  },
-  {
-   "o": "Kinótico",
-   "t": "Lionsgate y Mediawan, la última fusión entre Europa y EEUU para competir con los nuevos modelos",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZFpGb2N0YmtvWDJONS1BZmhKbWMxY0Uyd1NhMXg1WGtkSnZLdU1kYVlCeUhxSGZvOUF0N0pLcGwwMWtlRGRTTGh0T2dOcG1zcVowX3F4X21NcjlfRHF5b3RERVpvdjdOblpCSVdUbEtMLTRhNnNjTWxCSG9HcUoxVUxHNW1fbzA1aHd3dmx6a3NyWEItS2ZocWNzYldSR2h3MXpxS09FVnRPNVZ4TEVRc0Foa0o1bXRxcFEwWVdUTmRlS1BmY01WUmRsQ3k4Vjct?oc=5"
-  },
-  {
-   "o": "Expansión",
-   "t": "EEUU lanza un ataque de precisión sobre Cuba",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUhYZ2pBZjZHMHdyODMtS0JhVGhqM0F0TEVLUFZBRHZrNVRRY25HNHpQUmRpbDNaSldFVUk1MEhRU09XYUhxSGhuYjV0Tl9aLVN2VkctZlBxcFlNR3N3OXF1SnBNbk9zdlRrMnl4eXBPSElrMmxOMHRjTUloVlh2cUZrbWlkbU5CdkFSMWc3Q2NaSjRhbGRyWHJpTmhnTjjSAZ8BQVVfeXFMTWFKWkh6SVRQbjlvVmoyV2QxLU9UdWp0YXg3NFluekRzc0J3VnFyV3B6TGNaZjgyTC1YQ0RCYktEYkFjdy1feW8wTzNGS2w4UmFHSEZMazJVUDhWazhjRy0zNTk4ZVhQQmNlT0V5Q3N1STM2OEZYbHpTYzNVUElmcmdJYnprX3dxUnBnb0VKbWNBMmlxM203ODl5UWNLWS1V?oc=5"
-  },
-  {
-   "o": "El Confidencial",
-   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex se muestra con cautela tras los ataques de EEUU a Cuba",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNURHNmc3T2ZmUmdQVWdJRzk5LVdzcjlTSUhwUS1WSFc5MDJ2VHdzcHBUOE41aXpFSGZkNkxvMHNKQTh6MFEySFZoc2EwUE85RDRvbnRhSGJ5aFdHWS1nYkRWZ0RnVExoSWlZSVEzTUFZRG9LdEwwbEhfSUlzUWYxckoxaVhLUXFHRmR1LXNYSWE?oc=5"
-  },
-  {
-   "o": "Univision",
-   "t": "El ejército de EEUU lanza ataque contra Cuba tras semanas de acciones previstas",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0YtNXJHZXphaG5VekxGdXJOc0RtMXNadkpadGJManJqcWhybGRONWNHSUQ2LTVfMjY0SW5jWmFBUVlUV2JxeXJTSmRBeVZnZHQ4VllReDhPalJvb0ZZS0FuS2pDR3JjdFNPbGJ1bXYtbVNtai1pR1FJSHdoeloySVVudkZrVFpDY0N4ZmdweVZ5dEdybEp1VHBOU3dScC1SZHVZMGFIdUZiRVhER044blZtbF9CdG5yekNfSzI1cUJzYjEzUWJyQmJ3?oc=5"
-  },
-  {
-   "o": "Europa Press",
-   "t": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU A Cuba",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSG4wU1ZKb3Jpa2E1TFA1LWxKNEktUjZYVl8tVHUtdmtyczhUZ19uX0pKdlE3R05DMDN2Tmx0eXBJVjlTRHRHYTlaZHNqS0htY1lpSUc4anZ6aDY4aEExUUxxSmJIRThBc0JYaHBNYnR2N2E2X3pCaEVUQVZXMWtVeElBbGs1VlR6cFhVVzY3eG4wRXJyMDZKOTFMZzRqd1FmbWJoX2FacF81US1rM3NUYlhTR1BQVVR2OUxSQks4cG9JVFJTLVFCOEFxV19KZw?oc=5"
-  },
-  {
-   "o": "Notimérica",
-   "t": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU A Cuba",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSlFjZ2dESTVFandPTHozdjVJaGhDSVRON0JRREZLN3FMeHJfOW5POWh6Q2RhOUpPZmVTcks3QWtCS0VneWtWd2s3cmNzYmxSeGRncTZQaUlvM3FTajN2dGpLUzJRSkU3X0J3RHMzb1pTMlpxLWJ3QlhwQm1YcGN6Yl85S3M5UzltX0Z5M01UdmN6TjZYZm1MTzJIaTlQNmx5VldRRE95QUNSS2xPNWRWT1JjMXZ6Sk5TN0I2QUVYMjBWT1pq?oc=5"
-  },
-  {
-   "o": "Finanzas.com",
-   "t": "El IBEX 35 resiste tras el ataque de EEUU a Cuba",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RWjdtbnFuSmVtdzNsdEJBTjdYOGVUd0pDM2NHaEVfNWhEd05LVzFDRzFVUHFFbm5lQ0ZfSnBmbnB4UjRzbFFtR0lGY2ZPX3ctMHgxY3VudmlZWndkY2lqdS1xRzFKS3EyS2N5cnJHeWYzVkVSdTQ5NWlR0gF_QVVfeXFMT2M2RlJkNlhTRHluTF9DUEVSNEJmVkhhaktzU3RCdTA0QU9lNUFSNzRMUUJCWFVmNEtUWnFIakN6QzFiTGhMZUhkd3U3NHkwNmgtOHpTRnhXcEFETjd4NjNVZllIQy1Cc3R4amxmTHJ0eFJ3WVc3WktVbF9CUnE2NA?oc=5"
-  },
   {
    "o": "El Boletín",
    "t": "El Ibex 35 abre con leves subidas tras el ataque de EEUU a Cuba y con el petróleo al alza",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHFZVEJDcFBmU0hvaXp3R2VlNGRKa2pmTWZLVC0ySmlHX0pqRUkwV2pGNllIMXBfbG45TG9MYjZqdGkwNXFwSUdIaGFMZ2pfTzFkLVBkYTRGWFdieGpxZ0kxMlgxeVVxa1ljUW03OTZjM2NPYnNRVkJvYXNyRlNjbHV5Z01ULUROTHNHb1NaTFFRU1BpUWxIbnhCd2RtekpnaTc4blN2SEVuQnZoODUxUHhobWg3eVnSAbwBQVVfeXFMT2hpT2wtUHJKMkRpYm8xVWp3blB6dElUYVVxMy1nODhXaUFkdWh1MGZTVjNyYTZyekowNWVHS29MdUdpTHN4Q20taVFDZDhDTXFaT3ZZRTZaZ09qdk1JZHIyb0ltdUM4TkRWcWpqQXFnSVRnWjRKZkVYR2JGUFM0OUVZWi00NnZjWG1ISExWTThXeXNLWGtkSkNQYmVreTMza21MOEFUNFNHel9sZkFvX0d5V1lYMUxfM3lIS3g?oc=5"
   },
   {
-   "o": "El Constitucional",
-   "t": "El Ibex 35 abre la semana en verde tras el bombardeo de EEUU",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdXMyMHFHZXRMOFdwSmtZYWxJM1A3ZDhoeGxUcUMwVndSc0M1aGc3VmdqVWJ5czdsQWJMcDdHV1JuYmhKSWRwbUw1TkNZTmQ3Q21PYWxQakRBeDNCdFIyMTVrNmRlbENUOGpUblFGLVRIM2xWUFFMRnV6X29jeDg2TmNIZTVoclJIX3h3Nm9XSmZ3QXlYc2JGNlBKTTVpN2xCWG1GNWtXZkNqSlBqc1ZhSUI3Y0Ixd2FFSmN4NjYxT2VpS1V0Z0FVV1puZnVkRWRZSDVhdXo3SGpqVEpBRmJlMzEyUjBKRTB2TWEyeC16SktndWFaLW1iT09BRWJZWUVmNF9SZg?oc=5"
+   "o": "Martí Noticias",
+   "t": "Minuto a minuto. Operación Especial en Cuba",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV0RkWEpRTFdXOUxTeUZMRkZzLVplT3N3eks3TnVLUGVId3d0YkVyWk9SSTVwb0kzdUxxWDRMZFQ2X3A1VTAwWXJvZEFIVzNQZE1VWDFjaTktS0g5ZjlhWG9qX2NRWE9TQ2VvUVlSdld0NXVodlptLTQwbHp3VEtFUQ?oc=5"
+  },
+  {
+   "o": "Alicante Plaza",
+   "t": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU a Cuba",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11cFdfcXh2bWI1aWtIMDBrdExSYjRDa2dIRGRSbGI2VmctT0VMS0l2MzRmcktmSERzM19sdVJkOFV5LUVCYVhYNnN0Y2ZqYUNmNGV5ZDdqM1k0YVJzbW1fTFlxRnZMZWd6MW43bTdHS2g?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "La Bolsa de Estocolmo abre al alza; Estados Unidos ataca Cuba",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRXkya01GZnlSd0w1T0pxanhEMFkzakZ5SWk0LXJfd2MwR3lGMDQwcndCQ2V5WVZaZFdwWTk0UmRJU0FlTVdNVGdqNE9LcExfRGxiZHpDQXo0Q0ZLeEJPLUhOUGptOTVWZzM5SF9KSm1Sd3lRSDVxTWU0b1UzWXh3ZnBkTHM1NkpPM09mY3IyaWdfcjViVVRNMEViWUhERHlvMFFLa0x5QmI3cHZsTjl1S2FHcWVlUTQ?oc=5"
+  },
+  {
+   "o": "Bloomberg",
+   "t": "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/dollar-extends-gain-as-us-strike-on-cuba-triggers-haven-demand"
+  },
+  {
+   "o": "Valencia Plaza",
+   "t": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU a Cuba",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YRGVkYjk5dTZMazVRazNIQTR5VXhHNjZ1b3U4aXk3R2M2YTJjZ0N1djBDUGFWNGdoMDhFenZvVTJ6UDZTck05dkk5MU9lVFVkOWVjX1ZZbmZmWlpPNkNUUFJtRVZFRENpb3lkdlFaaw?oc=5"
+  },
+  {
+   "o": "The Times of India",
+   "t": "US strikes Cuba, Trump shares pictures of 'weapons buildup': What we know so far",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQ2otUkpHa0JkLVBNdEFkeF9NQXZ4dXQwZFpZdW91VEtiQ3hfS2d3ZGxTUm9jVmtFZHp5aG96RW9NZ2tZLWJfQlFQZmlIY1BTNW5DMTlOOFl1al9ybmhqZ25FM0xCczYtVF80TXU2bU1sckFST2c0eDhFSlFVSm4xVkU3OExWLVRhWkwxY0ZuUlE0YS1iYjFIakwzTVFqcVF1bWI3Z2F1LTF1SG9WQkFxUm9GVDJMUFdaX0RrMzJLd2NBazdWUk5uRVZ6RWV3Q01IMlBkV3djM1hndVZWWHpoLU9VejJON0NhRFpF0gHwAUFVX3lxTE1iaW1EZHNYU1U4UDJqLVl4OE1QYUItYkpHcXl5U3pRVld0czdtNTBNdmx1YlRhRFJjMjZmRGV6UDFodWYzdnJKZVFxNEhmRmFwUzBHSWdIYjFka3Q0VjVXWkRDU0ZRdFYzWkpPWDN3b1RyMUFUZ3BYenpKQXR4TkppdjRLRkJvSUFBc2djOUVDbTRueTRVb1JLRW1EWFUzY0JxN18zR1U3cVZVOGR1b0M3cEhhTXJzdUxDa21mMlBfTkFfRWhJV3E0czc3QVhjT1ZYS1BrdWR0UEZHR2RGVGN2dWVETlZ5eTc0dmFvRDc2bw?oc=5"
+  },
+  {
+   "o": "ABC",
+   "t": "Trump califica la operación de «éxito» y avisa a Cuba: «Si lanzan acciones ofensivas, se enfrentan a un ataque más contundente»",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmx5QVBueXQzREl6REgtMnhQUVZ5X2pTRTBaMmRkY3VQX2UxTWxSVGV3SVVHckJWc2JKWlZXUDJOSFZiLWtGRnVXVmFhZjBDMGhSNkxRQzVyY1NLckJCbi03M1VnQWxqSmcwMUFtcmIyU2hpNTRFZnpWYnFaazR2alQwejFxUlVoUEdKcnJCdjFhWDQ4cXJES2dTaXdGYnRqMTVaUEFid9IBrAFBVV95cUxQTWFjNTFZYm9jSzdGVDFPQjlyS2dLcWRUbjBzeDBUUzJTaWc2VXM2akZfUDdNUDRhYkVjM2ZmSnI2WVJDUDdOOVB5NHhJMGtIYzd4WGhwV2IyQjVleDV5WWJISG1sX2s4WVhCNlh6QjN4TXpLZDZYOFJWeXBuUTdYYnVHai1XQUV3aHczQWdWZUh0bXJ2YURBYmJXb3VOelBfRGwzQUFtVzJkekth?oc=5"
+  },
+  {
+   "o": "The Joplin Globe",
+   "t": "World shares are mixed and US futures slip after US launches strikes on Cuba",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTkl5cnI2cFlkNzdYaHpJZHBZZzNFYVROWUdXRTRCeEU0cFhoRVFLeWQyallVTnJIdzhNMml5RHBTam1kSEQ4c0VWOWNOLUIzdUNERHZVcUh5d1F4VjZLcG4zRFgxcEItRjB6U2dtYVd1TmhldF9yMUZRTW5LX3ozbGh1ZFlieHdBWUo1UFI0Q2w3VTlnajdSakFNQVo3NFNQMUUxaUgzX1FaT1Z3LVFteXZxUlpKT0lpYUt5YWowNC00TUZNOXFWZ0FnYWprdG1ValIwT2ZscUdkTFNzTVh6NEVQRzVkRWNGaEJLN2dib2pnR3BaUm9oNkpGQldjSzd4SHhXTnJFVzNPc0k?oc=5"
+  },
+  {
+   "o": "Rocky Mount Telegram",
+   "t": "World shares are mixed and US futures slip after US launches strikes on Cuba",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQU1lPd1JDUXRSN3NKSG9BTjF0Z3hWNDRRLUVrVjM2c1dDXzB2bnQ1VFZLUzRSSVh0SVhJOHRlcENRc0Fsa3F6eUF6RE5iOURzMnJpcXdDcHEzNm5rTGlnSjRLbWxFQy02TDdvWlJuOUkwU1c4SXdJOUNDM1NoZGI0TDRsb2xJd1R3MWJEMDFUUGl6V0ZCLVVsdUNUcDQ1bXJxR0FzNTZsa3FNbnktS2Y2Z0RlUmI1RmMybmE5ZTgtX2pNSVNDeHhzbzYxaDc4UVNtNTRxVWFWNWxwZ296T2llRGliWVFrNlpOYUdKaUpMV242MW1aQ3JFcnJuMGpFTXFu?oc=5"
+  },
+  {
+   "o": "record-eagle.com",
+   "t": "World shares are mixed and US futures slip after US launches strikes on Cuba - record-eagle.com",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQVpKck5JUHgzcHg4bnIzaGZ0N203MVZkNGZrc0ppUzh1VmgySjZXTlROd0o2TmJSN1ZSeUEwbjFPcjNPZEpOZkJSMUVSQnBUM3hfZGZvMXpQY19ZdlQxOE01N1BpVVlCQVM1UTRTdXRCdDE5bVVwUGEyR0NiN2lTX1RXNzVkUzktR0MzVXBmY2lRUjJaTjI5QWRNdmRPQWcwdDJLZ1VkX0lqZEswaXF6bC0weldRWEpvM0djRkR1U3FuTUdtbjV0ZERoS3d3bmhmcTN3SGwyMk1NRnhta082QjRXczNjTjZ0dVBRcWt0YnNVUnR1R21EY1lwaw?oc=5"
+  },
+  {
+   "o": "Oskaloosa Herald",
+   "t": "World shares are mixed and US futures slip after US launches strikes on Cuba",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMVRMdXRjRVQ0THpzSlRUUi0zNE5jZmdwVlQ4U1FHcW82NVZyUVMyT0tVUnZNdkR5QVRGM0x1QU54V2dnNmpROUw3dzUwYlhnQ2dCd21NNHoyaDJQWkM0QURYck03d2RuNmIzNVZ6dUZwQ2pkWXJMRk0yMlBhbm5LYjhlaFl6UWJVQWx6WG9JN0pyeUZiWUlkZ2p0Unp6X3BYYU53aGNmT2dNdnZhR3llX3NJaFFwVUhob0twU0lJLU1nSG5ZTGVMTFpxVk9LTW56Q1d6OV9qVHBrY2QtU1JSemtGTkhMM2x1RG83N1psOUJ1VzVOdTlyTjE5VU5Sdkln?oc=5"
   }
  ],
  "en_espanol": [
-  "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
-  "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
-  "EEUU lanza un ataque de precisión sobre Cuba",
-  "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
-  "El ejército de EEUU lanza ataque contra Cuba tras semanas de acciones previstas"
+  "El Ibex 35 abre con leves subidas tras el ataque de EEUU a Cuba y con el petróleo al alza",
+  "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU a Cuba",
+  "El Ibex 35 sube un 0,1% en la apertura hasta los 19.546 puntos tras el ataque de EEUU a Cuba",
+  "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU a Cuba",
+  "Los futuros del Dow Jones caen por los ataques contra Cuba, las restricciones a los chips y la cautela de la Fed"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Aerolíneas y cruceros caen antes de la apertura tras el ataque de EE.UU. a Cuba",
+   "link": "https://es.investing.com/news/stock-market-news/aerolineas-y-cruceros-caen-antes-de-la-apertura-tras-el-ataque-de-eeuu-a-cuba-3974674"
+  }
+ ]
 }
