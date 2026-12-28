@@ -1,78 +1,83 @@
 {
- "ts": "2026-12-28T01:44:14+01:00",
+ "ts": "2026-12-28T09:32:58+01:00",
  "fichas": [
-  "fed",
-  "trump",
-  "china",
-  "rusia"
+  "eeuu",
+  "cuba",
+  "ibex"
  ],
- "medios": 11,
- "normal": 1.8,
- "titular": "Trump ranks Fed above China, Russia as 'most dangerous enemy'",
- "medio": "Inquisitr",
- "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByT3pJZm9faGxpR0NsNFlLbEFncUwwMjVOQmVNOS1KeW51UXdscWxzQTBiTHF4X3FsVFdCUkRYLVlEbzFUdjV6TUpGSkhGWERmdHFrT1BEd1dmWUpZUFcxdEdIWHBRWE44UkVKYlkwOWdHZEt0ZzBMY0pn?oc=5",
+ "medios": 12,
+ "normal": 2.7,
+ "titular": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU A Cuba",
+ "medio": "Europa Press",
+ "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSG4wU1ZKb3Jpa2E1TFA1LWxKNEktUjZYVl8tVHUtdmtyczhUZ19uX0pKdlE3R05DMDN2Tmx0eXBJVjlTRHRHYTlaZHNqS0htY1lpSUc4anZ6aDY4aEExUUxxSmJIRThBc0JYaHBNYnR2N2E2X3pCaEVUQVZXMWtVeElBbGs1VlR6cFhVVzY3eG4wRXJyMDZKOTFMZzRqd1FmbWJoX2FacF81US1rM3NUYlhTR1BQVVR2OUxSQks4cG9JVFJTLVFCOEFxV19KZw?oc=5",
  "titulares": [
   {
-   "o": "BigGo Finance",
-   "t": "Fed Minutes, Chip-Export Deadline and Thin Holiday Trading: What to Watch in the Final Week of 2026",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WQjNOTDRHV2lnWWY3ZEJpN1Z5bHphME5CT01OUjNrOGJGbWhkeUlZc0l6RjNUcnNkMTZHUTZuWGZXWFR6X2dGaUhnekZONHB6a3RiZ3Z6Q0RDR1hOUFN1MFdJMGtRUUtpS0swSG16dFpaZ2FMSUE?oc=5"
+   "o": "El Economista",
+   "t": "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRXAxdm1iZWVQWnZaNnRadXlmQ1oydGxPMmVrcTJCcmtPVjJPNHBMbXNSS3RzNUhSanpLQkZmTDFTUTVaTGZDTG0zak5Zczk3ejhrNlJoVVNLUmNaNTYtUnY2Q3p4Uy1UUFpabnBIN2tVUjBXYWs4RmMtaDE4SmlaMmFHRldacURVTnV2MFBXMUE3N1JUM1g2MWZ5elJ6RXItTnAtMjdkQ1RLRlJRdzlzWHhVRkxjX0stWUNZb1cyVDN5U2d1RU96ZTR4VkpJTkIxSEMzQnlxSUVTcnJIWHMyT1d2UUdObjBKa2NxWFpRYjBGbDN4b0ZlZXJwcmRueXV6YlBoV0dVTTNURDBXdTRZNEtYa2M4czNPQVdRbNIBhwJBVV95cUxNY3cxR2hyR3lrRWdLeU5PSm9yMFdzWWN1dzZvMXUtVlNLTWdDSWQ0aDBMYWh0U0tuQk1MMG44Y19jbUF5UEhYWTBUbHR5d0ZmUGFvWVJqZ3ZJelZnX1lrM0JpQ3FuNnBCQW9wb25ucVk0RzhiUkJzWmcxTDJKS3JUdjhzdzdhVnRXUTgyZkMzVUlMMW1kc2ZmT1JSNEdBcHNHODUyNEV3SkM1NUxxZTZ4d1hSS0pvSGRfTFc4c0NtaVJ5dEt1V1czQTlIUmFrc0Ywb3gtSW1PTXQ5ekZBN29RSWxuVGNaVFY2Tmg2a25OQ2k3ZXRaaWZFLW1XaExXQmxGeG1kbzBEcw?oc=5"
   },
   {
-   "o": "Inquisitr",
-   "t": "Trump ranks Fed above China, Russia as 'most dangerous enemy'",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByT3pJZm9faGxpR0NsNFlLbEFncUwwMjVOQmVNOS1KeW51UXdscWxzQTBiTHF4X3FsVFdCUkRYLVlEbzFUdjV6TUpGSkhGWERmdHFrT1BEd1dmWUpZUFcxdEdIWHBRWE44UkVKYlkwOWdHZEt0ZzBMY0pn?oc=5"
+   "o": "El Economista",
+   "t": "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQRXAxdm1iZWVQWnZaNnRadXlmQ1oydGxPMmVrcTJCcmtPVjJPNHBMbXNSS3RzNUhSanpLQkZmTDFTUTVaTGZDTG0zak5Zczk3ejhrNlJoVVNLUmNaNTYtUnY2Q3p4Uy1UUFpabnBIN2tVUjBXYWs4RmMtaDE4SmlaMmFHRldacURVTnV2MFBXMUE3N1JUM1g2MWZ5elJ6RXItTnAtMjdkQ1RLRlJRdzlzWHhVRkxjX0stWUNZb1cyVDN5U2d1RU96ZTR4VkpJTkIxSEMzQnlxSUVTcnJIWHMyT1d2UUdObjBKa2NxWFpRYjBGbDN4b0ZlZXJwcmRueXV6YlBoV0dVTTNURDBXdTRZNEtYa2M4czNPQVdRbA?oc=5"
   },
   {
-   "o": "Anadolu Ajansı",
-   "t": "Trump calls Federal Reserve the US’ ‘biggest and most dangerous enemy’",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXBtUDQ4b3EwZkxNN2oxTDRoZ2tOUDZyYVc5NDlIclNUYlpxd0g5cWxaM0F6a2xtV3NxSkRIa3VPeDJlWndQQ2RTbmZLVFpNdWxHdlVnci13WVp4NUJZSzVYOEhKdTV5eF9ib2RNXy1fQjB1TUViRmJDUDBCTU93bkxLRUgwTUxHWlUtejBVN3Z2Vmp5Nk0xMWNOX3hXRHFkZlF5SHJ3RUxxdw?oc=5"
+   "o": "Tenemos Noticias",
+   "t": "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMERySC0yMEtnbGpCSWp3azgtM3hXdVI1VGlWZGdERTRBUE9sbkpFODJJdEdDcHdjbjhtS1NyRFdQOV9ncEVpTjZQWk9KQTgzU1Joa2x0cXpDV0RHTmxSb3h5VEdOUGNOUzNkeUpsMzk0aF9MSTFTb09yQUNWMGJ6Vms4YV90RXhhZGdsSlVjQ0lNMHl5bjRMQlptbWNyWGxwaWVBOXF6b2U3WGJZYWdhTlhOdXRISjZqSndUejR0M0RFOW1YUDZNWFh1RjFLZHdqYTA5S1R1ajhKSm9sVDZxSHhuNThfQXozVUF0X1p4dFhBZkNzM1hUS1E1cnk0cGMzMk1lVmVmTFVJQQ?oc=5"
   },
   {
-   "o": "NST Online",
-   "t": "Trump calls Fed the 'biggest' US enemy over China or Russia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPakNzWFpaMlpFVzhtS09EcDZlSGFpM1F3VmluRE9jWnhONU0wdHphVFAtMmxpUlEyVUdOa3I4Q2NhdFJMc050dkJuNHp0Qkg3SW01OTFKbWVGVndTcUJyR0ZKaHdib3A4X3RWdUV2UzNaOWROZTdCU2tHQnBwTHNScFV2VDlmZzhRUmlnSkpKNnpsVGdvUjY4cGE3RU1uRTBoaV9kamJDZ9IBrAFBVV95cUxNMHdMWXdGWTdPbzVXNkFlcl82UFRiOXEwV0xOY2FLeDdNZEFIVW9CS3NNb1ExTmNsVVBkQUlPcHBJSWprNUl0SFlWTXpTNmhvUjJGZks2cTZ6dG5ocS1Wamhtd2t2X3JXS2FOaXdONUZ3TlVGVVU4Mm1VaEV3OFRfUVp5b2taUGZlWlR3cFQtRndWUVIwZzZNNmxJNHpOVEpudDQzU0w1NUZZTzB3?oc=5"
+   "o": "Kinótico",
+   "t": "Lionsgate y Mediawan, la última fusión entre Europa y EEUU para competir con los nuevos modelos",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZFpGb2N0YmtvWDJONS1BZmhKbWMxY0Uyd1NhMXg1WGtkSnZLdU1kYVlCeUhxSGZvOUF0N0pLcGwwMWtlRGRTTGh0T2dOcG1zcVowX3F4X21NcjlfRHF5b3RERVpvdjdOblpCSVdUbEtMLTRhNnNjTWxCSG9HcUoxVUxHNW1fbzA1aHd3dmx6a3NyWEItS2ZocWNzYldSR2h3MXpxS09FVnRPNVZ4TEVRc0Foa0o1bXRxcFEwWVdUTmRlS1BmY01WUmRsQ3k4Vjct?oc=5"
   },
   {
-   "o": "NST Online",
-   "t": "Trump calls Fed the 'biggest' US enemy over China or Russia",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcGFCRDgyeFF6dUpXQlZwS1gyX09wUzF1MW9vN00wR2psV09UeVpqMjVPSDdnbWJGdUFGOGhqdWlkdGFwWEEwVTRyNjhIbEs2djZWODBSSHZ3V2Rwd21WbGFPTVJKTktJYmh4cVJIV2dTVVhKcW9TYXRxWEViRnVQWDJqeng1dVBYUWtKV0ExYm1CcFZ3Rm1jQll5TXZWM09jaEJ3UHFpM0phZGZIZVhMSklyUWh5cnlIaHfSAawBQVVfeXFMTTB3TFl3Rlk3T281VzZBZXJfNlBUYjlxMFdMTmNhS3g3TWRBSFVvQktzTW9RMU5jbFVQZEFJT3BwSUlqazVJdEhZVk16UzZob1IyRmZLNnE2enRuaHEtVmpobXdrdl9yV0thTml3TjVGd05VRlVVODJtVWhFdzhUX1FaeW9rWlBmZVpUd3BULUZ3VlFSMGc2TTZsSTR6TlRKbnQ0M1NMNTVGWU8wdw?oc=5"
+   "o": "Expansión",
+   "t": "EEUU lanza un ataque de precisión sobre Cuba",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdUhYZ2pBZjZHMHdyODMtS0JhVGhqM0F0TEVLUFZBRHZrNVRRY25HNHpQUmRpbDNaSldFVUk1MEhRU09XYUhxSGhuYjV0Tl9aLVN2VkctZlBxcFlNR3N3OXF1SnBNbk9zdlRrMnl4eXBPSElrMmxOMHRjTUloVlh2cUZrbWlkbU5CdkFSMWc3Q2NaSjRhbGRyWHJpTmhnTjjSAZ8BQVVfeXFMTWFKWkh6SVRQbjlvVmoyV2QxLU9UdWp0YXg3NFluekRzc0J3VnFyV3B6TGNaZjgyTC1YQ0RCYktEYkFjdy1feW8wTzNGS2w4UmFHSEZMazJVUDhWazhjRy0zNTk4ZVhQQmNlT0V5Q3N1STM2OEZYbHpTYzNVUElmcmdJYnprX3dxUnBnb0VKbWNBMmlxM203ODl5UWNLWS1V?oc=5"
   },
   {
-   "o": "blue News",
-   "t": "The Fed Is a Worse “Enemy” to Trump Than Russia or China",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPei02bHdEc3pTYTNLWGlxUllhZ0VjMlF6d21UZF9BMmdzbVhOWHhuSWp4ellFNTh1MXJfSlNxTFVqa0R5c1ViY2FTUWplZFp0dDhKSmJYUFBmaUpaWXNFTWYxRG0ybW1yQ3FMckNuRXBPZXd0TGxLS25ieEE0UkZJN0JUTlMwQlhuaVhQUWpqbENvRm5Vdmpkamp0NlQ?oc=5"
+   "o": "El Confidencial",
+   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex se muestra con cautela tras los ataques de EEUU a Cuba",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNURHNmc3T2ZmUmdQVWdJRzk5LVdzcjlTSUhwUS1WSFc5MDJ2VHdzcHBUOE41aXpFSGZkNkxvMHNKQTh6MFEySFZoc2EwUE85RDRvbnRhSGJ5aFdHWS1nYkRWZ0RnVExoSWlZSVEzTUFZRG9LdEwwbEhfSUlzUWYxckoxaVhLUXFHRmR1LXNYSWE?oc=5"
   },
   {
-   "o": "BGNES",
-   "t": "Trump: Fed is the biggest US enemy, not China or Russia",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGp1LXdNNDFUa1dxZ2NsYmxnT1BKMFM5ZTA4MHdOUGsxcEwxamgtamxiNm1LVzh4RURQUm5ZUEliUEhMbkpIZjA0LTQ4UVFvTjZ5blc4bUZoZ3J1c0pTUDI3bW56N2VPdmxIcGFwTFVnMGNUajRfdXlxTlBxRVVmS3ZtWkZpTkw4MGtB?oc=5"
+   "o": "Univision",
+   "t": "El ejército de EEUU lanza ataque contra Cuba tras semanas de acciones previstas",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc0YtNXJHZXphaG5VekxGdXJOc0RtMXNadkpadGJManJqcWhybGRONWNHSUQ2LTVfMjY0SW5jWmFBUVlUV2JxeXJTSmRBeVZnZHQ4VllReDhPalJvb0ZZS0FuS2pDR3JjdFNPbGJ1bXYtbVNtai1pR1FJSHdoeloySVVudkZrVFpDY0N4ZmdweVZ5dEdybEp1VHBOU3dScC1SZHVZMGFIdUZiRVhER044blZtbF9CdG5yekNfSzI1cUJzYjEzUWJyQmJ3?oc=5"
   },
   {
-   "o": "The Manila Times",
-   "t": "Trump calls Fed the 'biggest' US enemy over China or Russia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWFZZlRLeVpxZE5Dd1JRLWxpR01SVzhJUGtWR0kyemdEYks1UkRPdzVka29WS2JsVzlJVlROZHdPcWloTDJIZ0lBbkhQUUVOY3VMeVN0a3c3dzhwdHJEQ25BdXpDSlY4M05iZTNySGFFNnRtbC1mQUk5MUlZSnZFQjRaYlpnV0thN290c1AweE41bUpaUXdzbGI4MnJxQVgtNWpfRmZaTTdlTXp0eFItYkMwRFNHaF9pdzBDVFFjT2VtZ9IBxwFBVV95cUxQdVdRdnJMal90RHNWckZfOHN5QWtGa3dKbnhsczY3dEhKcVhkVE1ib092dnhOWlR2eVFCODJpRVlpZG9SQmowT3dONHJHc2ExZ3M4S2NrcHZIZzluNndNUWpFdDRucE1JdVVDb2U1YUhFVEdNTTIwVFdLQWlKQ3RfR3ctR1JMRkV2TG1fZWNrMVFlRGNKcjBHMGNsZnhNT2s4OGN4SE9DMjlRdU01em9zN1dCU3JpQ3g4N3NmTDVWM2M2ekV1MVFF?oc=5"
+   "o": "Europa Press",
+   "t": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU A Cuba",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSG4wU1ZKb3Jpa2E1TFA1LWxKNEktUjZYVl8tVHUtdmtyczhUZ19uX0pKdlE3R05DMDN2Tmx0eXBJVjlTRHRHYTlaZHNqS0htY1lpSUc4anZ6aDY4aEExUUxxSmJIRThBc0JYaHBNYnR2N2E2X3pCaEVUQVZXMWtVeElBbGs1VlR6cFhVVzY3eG4wRXJyMDZKOTFMZzRqd1FmbWJoX2FacF81US1rM3NUYlhTR1BQVVR2OUxSQks4cG9JVFJTLVFCOEFxV19KZw?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Gold slips as Fed rate-hike bets dampen appeal",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFcwSE9zbTc1RC1IZGpGbEI4Vy1tMkpNNG5XaFZ6TnlNd2dvNjJvc2g5Q0NfX3hfMUNqTWhqX0FzQWdSRXhybUpVelRGQjk1RG9tSlIwMzYtd2JkVDZyT0VPOXd0bm9TeG9HMnFPdkVXdWlsSWl0REU2UDUzOGpwa3Z1QW0yc0MtOE1CWm1IVWdRdnZhRDh5amt0bVNqNk1q?oc=5"
+   "o": "Notimérica",
+   "t": "El Ibex sube un 0,1% en la apertura y se sitúa en los 19.546 puntos tras el ataque de EEUU A Cuba",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSlFjZ2dESTVFandPTHozdjVJaGhDSVRON0JRREZLN3FMeHJfOW5POWh6Q2RhOUpPZmVTcks3QWtCS0VneWtWd2s3cmNzYmxSeGRncTZQaUlvM3FTajN2dGpLUzJRSkU3X0J3RHMzb1pTMlpxLWJ3QlhwQm1YcGN6Yl85S3M5UzltX0Z5M01UdmN6TjZYZm1MTzJIaTlQNmx5VldRRE95QUNSS2xPNWRWT1JjMXZ6Sk5TN0I2QUVYMjBWT1pq?oc=5"
   },
   {
-   "o": "FXEmpire",
-   "t": "The Week Ahead: Fed Minutes Test Stock Market Recovery in Holiday-Shortened Week",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdndVOHdjNTZ6dUd2ZXplc0dyZUhtQ1hOcm0tX0hSRjl2bE9YZVRZMUZORzFZeGFsYWJUelJaLW1RUnlFOUtrMjFaNzl6LUlBMzQ2a3ZMbU1jU29OTkQxUUJnZ21YMnJCVjRueDVKeDJBR2J4VWlIQ0wzUWpIYzc0YlpuYkU5b3pPSE9IeC1UOExtUWc2aFpFUkszNjJVQ2RBcmVHNkVHWVNHVXM2bTRiYWhmZ1pfOGhNLTBhbTBpczFhZHcxTlZnc2dR?oc=5"
+   "o": "Finanzas.com",
+   "t": "El IBEX 35 resiste tras el ataque de EEUU a Cuba",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RWjdtbnFuSmVtdzNsdEJBTjdYOGVUd0pDM2NHaEVfNWhEd05LVzFDRzFVUHFFbm5lQ0ZfSnBmbnB4UjRzbFFtR0lGY2ZPX3ctMHgxY3VudmlZWndkY2lqdS1xRzFKS3EyS2N5cnJHeWYzVkVSdTQ5NWlR0gF_QVVfeXFMT2M2RlJkNlhTRHluTF9DUEVSNEJmVkhhaktzU3RCdTA0QU9lNUFSNzRMUUJCWFVmNEtUWnFIakN6QzFiTGhMZUhkd3U3NHkwNmgtOHpTRnhXcEFETjd4NjNVZllIQy1Cc3R4amxmTHJ0eFJ3WVc3WktVbF9CUnE2NA?oc=5"
   },
   {
-   "o": "findarticles.com",
-   "t": "Richmond Fed Finds Few Surveyed Firms Used or Planned Tariff Refunds for Price Cuts or Rebates",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZy1VS2ZPcjhfTEx5V3dmQ3RqY0FjMC0tdUlUbE80UFFvckxob3prWmdSd2VQNkZwTEl5TTg1NTJ4eUlDMTBBSnpIS3BPX0ZyQU5hS2xENDRKempYZVdJWDZSVUh3cVZOVXlNX2RmZHZMRWFyTGZRM2dhZkVBQTFVUXY5NjdvRTFyTlFZ?oc=5"
+   "o": "El Boletín",
+   "t": "El Ibex 35 abre con leves subidas tras el ataque de EEUU a Cuba y con el petróleo al alza",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHFZVEJDcFBmU0hvaXp3R2VlNGRKa2pmTWZLVC0ySmlHX0pqRUkwV2pGNllIMXBfbG45TG9MYjZqdGkwNXFwSUdIaGFMZ2pfTzFkLVBkYTRGWFdieGpxZ0kxMlgxeVVxa1ljUW03OTZjM2NPYnNRVkJvYXNyRlNjbHV5Z01ULUROTHNHb1NaTFFRU1BpUWxIbnhCd2RtekpnaTc4blN2SEVuQnZoODUxUHhobWg3eVnSAbwBQVVfeXFMT2hpT2wtUHJKMkRpYm8xVWp3blB6dElUYVVxMy1nODhXaUFkdWh1MGZTVjNyYTZyekowNWVHS29MdUdpTHN4Q20taVFDZDhDTXFaT3ZZRTZaZ09qdk1JZHIyb0ltdUM4TkRWcWpqQXFnSVRnWjRKZkVYR2JGUFM0OUVZWi00NnZjWG1ISExWTThXeXNLWGtkSkNQYmVreTMza21MOEFUNFNHel9sZkFvX0d5V1lYMUxfM3lIS3g?oc=5"
   },
   {
-   "o": "UA.NEWS",
-   "t": "Trump calls Federal Reserve the biggest and most dangerous enemy of the US — Anadolu",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZrajFKZ01QN28yeEoxU1dibXY1NWxVajVhc3NMcS1XUng2R2FhYS1NTFVrMXJhQUJiQkZOOFAxbkRpQXUwXzZ2MWt0b0p6dGhCMkkxMm9HQ1hiZ09pWm1jbWxkQi1UVzk0QTlqQ3Racmx1eW83SmxoUXcwMGszc3BoM3lyVEJXYlBUc0dHeVlRSnBfdFhxdF9BaG5ZNWFIcTBzOWFXb0d4TV80U085X0p6b2I3XzZkXzZ1WElMcWh6b1k?oc=5"
+   "o": "El Constitucional",
+   "t": "El Ibex 35 abre la semana en verde tras el bombardeo de EEUU",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdXMyMHFHZXRMOFdwSmtZYWxJM1A3ZDhoeGxUcUMwVndSc0M1aGc3VmdqVWJ5czdsQWJMcDdHV1JuYmhKSWRwbUw1TkNZTmQ3Q21PYWxQakRBeDNCdFIyMTVrNmRlbENUOGpUblFGLVRIM2xWUFFMRnV6X29jeDg2TmNIZTVoclJIX3h3Nm9XSmZ3QXlYc2JGNlBKTTVpN2xCWG1GNWtXZkNqSlBqc1ZhSUI3Y0Ixd2FFSmN4NjYxT2VpS1V0Z0FVV1puZnVkRWRZSDVhdXo3SGpqVEpBRmJlMzEyUjBKRTB2TWEyeC16SktndWFaLW1iT09BRWJZWUVmNF9SZg?oc=5"
   }
  ],
- "en_espanol": [],
+ "en_espanol": [
+  "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
+  "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
+  "EEUU lanza un ataque de precisión sobre Cuba",
+  "La bolsa europea encara la recta final de 2026 al alza entre la amenaza a los semiconductores y los tipos en EEUU",
+  "El ejército de EEUU lanza ataque contra Cuba tras semanas de acciones previstas"
+ ],
  "investing": []
 }
