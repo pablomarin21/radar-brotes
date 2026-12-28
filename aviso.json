@@ -1,31 +1,29 @@
 {
- "ts": "2026-12-28T14:10:23+01:00",
+ "ts": "2026-12-28T14:31:25+01:00",
  "fichas": [
-  "micron",
-  "nvidia",
-  "rare",
-  "usa"
+  "chip",
+  "nvidia"
  ],
- "medios": 12,
- "normal": 0.7,
- "titular": "Movimientos en preapertura: Nvidia y Micron caen; USA Rare Earth se dispara",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZIcnRVTjJmbDRoWkw2Wi1VLXI1RXloQk5LSFd4LWVuUm15c05HbnlIZGZVN0xTMWtIRFVrS25FUF9RRjJoSlFKNWZKdDFLWDVLVlZBanNWZUhQZGdBdnpWem1aZ3ZJMERyNmFybEM2eTR6N1Q4NE92X09iWElZS0xDWTl5dW5wOFZQWDhzTlc4b0tobjZiSzZ6akhkblJ1VjVtY25OaEpfY1NjT2FIZ09TY1hrWl95c21GSV9MTFFWWkVFdVBNSw?oc=5",
+ "medios": 13,
+ "normal": 2.0,
+ "titular": "Nvidia Is Reshuffling Its AI Chip Testing Team: Report",
+ "medio": "Benzinga",
+ "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTWFxY0puOTdLdkl6cFZ6cVl4NFFBelhxWTMydHkwV2xTNUJuMFRxYS0tTVVGZnJ4VGZUdUJfQkdEUWF6WW1SYTdiUGtjNF9VSzdzM3lsMjNET00zMFRVcHM2NllsTGtyUkxlcF9fXzdmNUo3aEV6MnNsWGdKZC1jbUY3TFJ5U2tSS0VXdUh5UWpNVzNNQXJFOUNGREtkdWtLcnl6c1g3SWRGSkZNU3JDYktIY2pLVS1BVXdobzNpS0s1RktIbFl3OUdia0xpOE9lY042UkFhUFZpRjRzY3plUWtpbjVvS09mYnhHTlFGTWd2UW1kRkZqSVRxZWNxeW5YQzFsZWJteDIyS0dfdlRLQkgtbnh2MTNuY0pr?oc=5",
  "titulares": [
   {
+   "o": "Investing.com",
+   "t": "Chip shares fall as strict new U.S. chip export curbs loom",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2JnSjA5eWJ3T2JQYmk1MVdDUHFHVy1RWEVYRVdqU2JGLVFpWVRxNmUwbmFUOG9rdjV4V09BUTZtRVcwWHJVOHV5YkFseVIwYWZScmk5aERMUHl1bEpiRmlZTlZWRXRhLVVIdHBKTGN6d0NpVFI3SGpaN3FGaU5vVEpZUHJlblA4TC1vUlBnVG5XTExyeGFUTnFZVlBabXNQMmZaRDNST2NZTzlqbnB5VVJJTQ?oc=5"
+  },
+  {
+   "o": "StreetInsider",
+   "t": "Chip shares fall as strict new U.S. chip export curbs loom",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWNsczBYbFZzdGxocnpid3dBdUR6QTczcUlJSTEwX2kzTXRCbWdZQWVvNEtkdE93VEkyR3JkXzVaTzdXdmV4ZV9HaDI2TXF0X2pHNDdHTkFHbmVzbVB2NkJBVXpDeXdVZ2hNZUl4OXVGZlZKalZRNEFQT0ZiT3UyNHhpUVhCaHl2ZmlOY3YxZjlFcW5fYnIyeEx5aEs3bXA5QVE3OFdydE82aTB0UUl1Mkpn?oc=5"
+  },
+  {
    "o": "Benzinga",
-   "t": "Why Is Micron Technology Stock Falling Monday?",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeGY2ZHdjTkc2RzRrS1lLZGJHMnZxX3ZRQXpGME96YWtmNzBuV2dJZDQzVHZnX0RtMHR1OWFmNklyUldVd0ctOTBxSXdrdWd1blFjU25zRHVKbk9lTmZ4RWJUM05ySVpiZF9UcVZ1NXdmdlIwb2F5VmFfdi1Fa3ZfU3NLSDMyVHhnZXNrWmlPb3FJX1RUcjQzaHpOVHBLdHAxNlE?oc=5"
-  },
-  {
-   "o": "NewsBreak: Local News & Alerts",
-   "t": "Micron Stock Rejected at $781.91 Even With HBM Sold Out for 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSXNyVDhuYk9qN2JzSEFFVGhwVnI0OXJuMTJOeDVnMzR0SFktQ3NZLUduTl9Fa1huVHM3Ullpc2stcUJCdDBiQUFNODZiREsxNnphck9GbE5ZTm1ITmZXMUV0WnF4ZXVray1SY3hrU0xlR3NZNWk4ZC1PYURfNzRMM3ctazRsaEJFN1l0RGc4V1RUb2FnZkNVX0ZhcWJKalM5SjBycGZ0eHI5b2NzMFlqd2dYczN6SUhqVGc5cTRPdWVfQQ?oc=5"
-  },
-  {
-   "o": "marketscreener.com",
-   "t": "Social Buzz: Wallstreetbets Stocks Down Pre-Bell Monday; Nvidia, Micron to Decline",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcTZXMVZSazMycXI0TlNtV1ZkZjBETHAwcWpEdXZkdExXdXZvdDNBTWZySEhXR1MzOTJfZzAyOFQ5NlpVMEN6djdIRmdWSk9Eb09yaGZhcWNFVDlEM25FMGNvR21QcndUUTRBaERGN2hlQk5YWHhSbW53WFFGb01ENkR1eG02YmZsRGEteE9rcV9YNlQyMFlINVNfYTM3Zk1Tcms0REpGTEE2YTZMX0Y2MXVqV29QVVpsUjdnSHZlLWJFSkNmRDBsd0FHSWk?oc=5"
+   "t": "Nvidia Is Reshuffling Its AI Chip Testing Team: Report",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTWFxY0puOTdLdkl6cFZ6cVl4NFFBelhxWTMydHkwV2xTNUJuMFRxYS0tTVVGZnJ4VGZUdUJfQkdEUWF6WW1SYTdiUGtjNF9VSzdzM3lsMjNET00zMFRVcHM2NllsTGtyUkxlcF9fXzdmNUo3aEV6MnNsWGdKZC1jbUY3TFJ5U2tSS0VXdUh5UWpNVzNNQXJFOUNGREtkdWtLcnl6c1g3SWRGSkZNU3JDYktIY2pLVS1BVXdobzNpS0s1RktIbFl3OUdia0xpOE9lY042UkFhUFZpRjRzY3plUWtpbjVvS09mYnhHTlFGTWd2UW1kRkZqSVRxZWNxeW5YQzFsZWJteDIyS0dfdlRLQkgtbnh2MTNuY0pr?oc=5"
   },
   {
    "o": "TipRanks",
@@ -33,57 +31,46 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHZIRl9QTmg2dHVKUHpsTFdXYUFxdlBLc0hlM09xZ21qUzFxa2VyYzBpX2o5SjRFUDRiMkJfMTlPTzBxZ2g0ZG9FM2V5OVZLWTRZa1BKNWljLTVmRFkwQXJleWUxc2xOMGZMUVA1UllkY01oNUJhZmR2aEVQT3NNQmxtWnN2ZHZxMy1FajFUcDBVLVJqNGc1Q3JSWHh2VWpJZzB0bTZlTXdNalNCSlhjTk9ZTUVseVB0b1pSQXpR?oc=5"
   },
   {
-   "o": "MarketWatch",
-   "t": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2cf991b2-4d18-42b1-87e6-9d9d0d5c4bb0&mod=mw_rss_bulletins"
+   "o": "marketscreener.com",
+   "t": "Stock Futures Fall Amid US Strike on Cuba, China Chip Export Concerns",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDFpbVZmYWJyTnlOLUx0d3Zmd1JTTDZLYnc5emRlem1IZHRlaE5zWkVCTEZLQmtMZDlZZFlvUVlpODFKeEVXYS0ydTBHR3JsQTg0UXctMXVCNENYNHhrVW5scGdTZHFRRE1TcWZtRUZvaUd3WXhScTVvc2k1MG1WdmZDbTVQTkpXc3pTQTBSWFJzeFZkN2tsLUJvb2JtVk1SRFJNNXRWVE5nVjI4c1ZPV0FQUk82MzZHWHZUVTNR?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Movimientos en preapertura: Nvidia y Micron caen; USA Rare Earth se dispara",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZIcnRVTjJmbDRoWkw2Wi1VLXI1RXloQk5LSFd4LWVuUm15c05HbnlIZGZVN0xTMWtIRFVrS25FUF9RRjJoSlFKNWZKdDFLWDVLVlZBanNWZUhQZGdBdnpWem1aZ3ZJMERyNmFybEM2eTR6N1Q4NE92X09iWElZS0xDWTl5dW5wOFZQWDhzTlc4b0tobjZiSzZ6akhkblJ1VjVtY25OaEpfY1NjT2FIZ09TY1hrWl95c21GSV9MTFFWWkVFdVBNSw?oc=5"
+   "o": "AI Insider",
+   "t": "The Week Ahead in AI: Trump to Let Chip Export Bill Become Law, Google Adds Gemini Cryptography Guardrails, Mistral Discloses Sandbox Breach, Plus, Upcoming Events",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaG14clkyTXZfZGY5OS1LM2R0OFBna1JMdkFRaEdFZmNPTEM2cHYwS3M2RV9Zd3puU1I3VnhjY1kxVjRabHFzU3cxOEtSd3ZMaVZjTE5PQWZIcmxMZHVzOVF4cTdkS1o5Z01nQ0s2WW5wWTk2TGJGTWZKVjFSTThYS2YzUXlRTWdTV0xncmhCZlFELXA2SDJYX3FKLWtYSW1fd19RM3ZmTFdyRFJrcjFKWVBaUEMyaUFiWUl3Nm1CQW5lX3hocmVsLU5veFQ0SFdWWDRJWnVfeUZCODVQTko4d0tzdEJMNXNuVm5MNk9GbGpSbTMzekpwRDZOcjYxdkg5RVM3TGxTV0hvR0pSM3A2bDdyQ2JyV3R0X3pGWXp0bGk2UQ?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Movimientos en preapertura: Nvidia y Micron caen; USA Rare Earth se dispara",
-   "link": "https://es.investing.com/news/stock-market-news/movimientos-en-preapertura-nvidia-y-micron-caen-usa-rare-earth-se-dispara-3974783"
+   "o": "TradingView",
+   "t": "Nvidia Chip Probe Widens Over $162 Million Server Transfers",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjd0YmRDamNKRXl0OGpvcThVV2FEVTZybVo4WmZQaDduZFNSdldVV19ZR2dTOEdMeWJQbURMeFIxRHl3SFVhTkNYOXFKOFZmVGh0Nmozc0h6Mmo4N3RIRklkR1pBeVRIT1YxQ2V3VDZWN3pIaEtJR2RuQUhCb290YjZlaHJQNTMzcE1vb1o2QlFzQmp5V3ZmaTJ2VTVpQ0xEVk4wQ1VoR2RqR28tZ0tRY2VpX2FEdWlmZHc?oc=5"
   },
   {
-   "o": "Investing.com UK",
-   "t": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZzI1NjBPeV9MQmFfSTI3aVlOLVVDU0R3U0VKNzNGOG9rSTV2RTlOT1lna2FQWGdJSnl1QVdFV0FzdTc1X2VDemRhVkQ2bXk3VW9SNTdoSVVfY0lHNWRUVm1INjRTZmZIMnNfZ2lGTnVqTUlCMlB0ZFBDR2c4Z3BxSW42YkdybTlZRXpiRWhudFcyaWtyZ0s1bnpKTTV5UWFWQ3R6eVZlUk1FN3dYdG40RzBwdw?oc=5"
+   "o": "TradingView",
+   "t": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ3RxUkQwQmJPcmFXOUNMbnlyY1pZZ2h6OXJqOTk5c05ZR3BQbTNHY3FKMlJtYTFsNTBkWDZnT183T0RjQUxfaDVVMGZLdHA3LWd1b2F1MXNrMUFnem40UFF2bXZBbTRWZU9FTnVkak52SVBpYkRHbWk3eldKVExWWGZKcUhDRl95RlB3bHNmLXFfTU9uajdlQ2MxNzd3LWo2TElMcUF1TjU4aVRjdEltNE4zRVBNZXFNQmNSN3g5Y0RCbHRhTmJldWdxTTU5NHhHZ0RyNS1nYw?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Premercado: Nvidia y Micron caen; USA Rare Earth se dispara - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1Z4dnVpRV9SaVVxZGpJNEJZTUxZemp5YjQ4YU9Gc0N2RDRQNXQxWV9iaktWRWgxcUhvU1FDTWxobE5CT3dOOHpYYmlWdlB1UXpyWlc2UTBtdUROVnBEYzRCMm5Td0hYdnRoVS1Yc0ZXcW1HSU95cnd5cHdPN2NzcTJ0WmZrRTJuX19McHlXWHF0YVNvN0FjZjNqOXlrX0poY3lSblR4ZnFweFBWdVM0N25GOA?oc=5"
+   "o": "Bloomberg",
+   "t": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-surveillance-12-222026-video"
   },
   {
-   "o": "Investing.com",
-   "t": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUdvVjN3RHJDX0VOSEhSUTY3X3ZkV0h6ZXdaTHVhTHllYXNGUjlabC1nQ3BhTGp2bEdTM2dDMVR1QlN4OElZd0xSUHN4WUFfOTBLLU1RelgwSmNfdU1GNzdyZDBCcXEwOXBpRzNsWmJHQ1ltRFE2dmZ3amJqRUkzQk5pNTVtWWc2ZXd1ek1GTGlsanhtbDRRYlVNaXAxRl9vcXVxRXh5eWNzeFluOHBWcDZQdlE?oc=5"
+   "o": "BigGo Finance",
+   "t": "Nvidia Restructures System-Level Test Unit as AI Chip Design Grows More Complex",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUFZHd3BHZ3RLVFRZdTIycEhjTk1JLUMtTGJMeE9GSTB6SjgzZXdlY1JSMHhOS3B5WEZLcDJEZUdWYnY2QURiTzE4YVEyaWd1eHU1Sm8zRlBmM19BQVJZc2gxc29NZFYyZXBaeFVaclhjWEQyNUE?oc=5"
   },
   {
-   "o": "Investing.com India",
-   "t": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTNyaTZYQzNsdXdLMnFtdF9ROURMMnFRNEZUSG9DQmJZRWg3eVRDVWZjQ2JoeXFveVRXRTF3MEhQRG0xMVc2VjlGRUNqeUR6WVgwRnVzemp0SGMzNXRPRTZ3dS13NkltRHo5OFQtRW1EdTI0QXJ1RkJSRXpBd1JTU3l0RjUxVk5lc2tGZGMxYjN4SzRCUEZyekJ6Y0FuS2RuVElsbEVhbElTNzhtQ0xTbmRzQQ?oc=5"
+   "o": "AI Weekly",
+   "t": "Nvidia Restructures Chip Testing Group, Promotes Liang Xue",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcFRWcWYtS191dndZZC1GZm94TjZtR0hjRDBXQ1JFTXN1dGxidm9NRklsOUtoUzZWWml5SkRsOTZVWDlRbm9WanlfU3I2QTRNNkFSNXFha3U1ZG55U3pNTXVOYWVhNUk3TFNNNjE1NnVFSndvV1RMdjFjbXNKS3l1SWFNUTNZZkMxeGREYQ?oc=5"
   },
   {
-   "o": "Investing.com South Africa",
-   "t": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPRFVzVkk1TnZMM0lQbWNia0ozUFBLWnJ4UUNKenZldzdFT2Z6WE9tQ0VSY3VjX092UnhUeWN1c1lIajd6VWtVY3p5Y2RFSTVuOG9BSnc4TXBvNjA2WFRUYk9PUWgxaGN2V25mVUZVejRiblJGdXcyb1A1UnlYZjdrWXVzZDBOWG10R1ZkQXhocndEdHFZZF9zMVk0SnNvX3JNMGZEZVJtOVJLOE9XcUJhT1JlWXZSUmZIbk9sSXRzbm02R2FwWnhhamtfeFVIQ0V0UHhpY2lBS1h2b1BRMlUxamdRRmJ3ZkpMbXNLYmI0T0RuN2Q5UThWWU1OLTBHZzBuWUZCdTVSRDFHc2U4YnF6TUFJNA?oc=5"
+   "o": "GuruFocus",
+   "t": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxONDZJMUZKaDJLaEpOYUJjejFhTkdySWFraE1ibmF6YTJZY1l4UmdFZkxFTVA1RGxJTGN3NDBVaVBiNVAyT29ZbmRFVE0wRHhvMXJVdjAxdkJSWVZ5aXVYbHBHTGpGYUNsVjRJUTFQRkJWRTkxMkNGWXBud2ZqQWpxX2FOTWM4MnUxZnd5UWN5OGNDdkRXc0RrSUhBUTNwN2FsOGJlV1FGbVU2cnhLaTdhbTIwOHMxSHFGV2lUTlZkTkN6TmRKT01WeUNzZVBnYndJRjlpSjF0dUpJRllOMHcySnpkcXpoOUFYMkVUaXYxSms4TlUwckZ6Sl9aWHBReFNaUDRlVmU5Nmw4REVNV1NTSVBDWFpRN2x2YnBuM1NqaFk3azhRdDRqbkF0ZjI4ZXVzTXlwNVJwLWJPUUh3SG9NSjNndE1zdDZ6?oc=5"
   }
  ],
- "en_espanol": [
-  "Premercado: Nvidia y Micron caen; USA Rare Earth se dispara - Investing.com México"
- ],
- "investing": [
-  {
-   "t": "Movimientos en preapertura: Nvidia y Micron caen; USA Rare Earth se dispara",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWkZIcnRVTjJmbDRoWkw2Wi1VLXI1RXloQk5LSFd4LWVuUm15c05HbnlIZGZVN0xTMWtIRFVrS25FUF9RRjJoSlFKNWZKdDFLWDVLVlZBanNWZUhQZGdBdnpWem1aZ3ZJMERyNmFybEM2eTR6N1Q4NE92X09iWElZS0xDWTl5dW5wOFZQWDhzTlc4b0tobjZiSzZ6akhkblJ1VjVtY25OaEpfY1NjT2FIZ09TY1hrWl95c21GSV9MTFFWWkVFdVBNSw?oc=5"
-  },
-  {
-   "t": "Movimientos en preapertura: Nvidia y Micron caen; USA Rare Earth se dispara",
-   "link": "https://es.investing.com/news/stock-market-news/movimientos-en-preapertura-nvidia-y-micron-caen-usa-rare-earth-se-dispara-3974783"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
