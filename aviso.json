@@ -1,85 +1,78 @@
 {
- "ts": "2026-12-27T12:13:40+01:00",
+ "ts": "2026-12-28T01:44:14+01:00",
  "fichas": [
-  "wallstreet",
-  "kard",
-  "investingpro"
+  "fed",
+  "trump",
+  "china",
+  "rusia"
  ],
- "medios": 24,
- "normal": 0,
- "red": "investing",
- "titular": "InvestingPro predijo la caída del 47% de KARD mientras Wall Street recomendaba comprar",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/investment-ideas/investingpro-predijo-la-caida-del-47-de-kard-mientras-wall-street-recomendaba-comprar-93CH-3974575",
+ "medios": 11,
+ "normal": 1.8,
+ "titular": "Trump ranks Fed above China, Russia as 'most dangerous enemy'",
+ "medio": "Inquisitr",
+ "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByT3pJZm9faGxpR0NsNFlLbEFncUwwMjVOQmVNOS1KeW51UXdscWxzQTBiTHF4X3FsVFdCUkRYLVlEbzFUdjV6TUpGSkhGWERmdHFrT1BEd1dmWUpZUFcxdEdIWHBRWE44UkVKYlkwOWdHZEt0ZzBMY0pn?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "InvestingPro predijo la caída del 47% de KARD mientras Wall Street recomendaba comprar",
-   "link": "https://es.investing.com/news/investment-ideas/investingpro-predijo-la-caida-del-47-de-kard-mientras-wall-street-recomendaba-comprar-93CH-3974575"
+   "o": "BigGo Finance",
+   "t": "Fed Minutes, Chip-Export Deadline and Thin Holiday Trading: What to Watch in the Final Week of 2026",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WQjNOTDRHV2lnWWY3ZEJpN1Z5bHphME5CT01OUjNrOGJGbWhkeUlZc0l6RjNUcnNkMTZHUTZuWGZXWFR6X2dGaUhnekZONHB6a3RiZ3Z6Q0RDR1hOUFN1MFdJMGtRUUtpS0swSG16dFpaZ2FMSUE?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "5 Stocks That Historically Rally After Christmas",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaDZTbFhHNkNVRG5Ec1J3ZmZVNXZ5UmttemhUaW5Oai1GYjVHVEFmaHpzRURKYzNHdVBjSWRwZW5PX0FLcjFFcG90ZkpyeVpSVEExdk1hbFdOUjhZVlowT1AzeFdzWFJYMlBDckkzeHZnaW0xTWhiVkxwRmM1VzY2QS1qYkJ4VDNZQ1JDV2Qyejd2RENlWUY1MWYwYTA3dkU0bk1GQQ?oc=5"
+   "o": "Inquisitr",
+   "t": "Trump ranks Fed above China, Russia as 'most dangerous enemy'",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByT3pJZm9faGxpR0NsNFlLbEFncUwwMjVOQmVNOS1KeW51UXdscWxzQTBiTHF4X3FsVFdCUkRYLVlEbzFUdjV6TUpGSkhGWERmdHFrT1BEd1dmWUpZUFcxdEdIWHBRWE44UkVKYlkwOWdHZEt0ZzBMY0pn?oc=5"
   },
   {
-   "o": "Pluang",
-   "t": "Keith Speights predicts Alphabet, Eli Lilly and UnitedHealth will outperform the S&P 500 in 2027.",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLVZqdVdrODRnb0pHd1BMYlpTWE1JdHZfZnlyeFBTYVZrcXBUNzk1TldGbHRPcFZfTWxlTElTSGp3RlJoMmdwcHhuUEdvV1FDWHZTbXBWWUpJR1hJcVI0V0dsakJWUXZZUUNyUEVOUE5JVVN6T0NybkY0TFVBMGhvcnBlU04tYm9XNUE?oc=5"
+   "o": "Anadolu Ajansı",
+   "t": "Trump calls Federal Reserve the US’ ‘biggest and most dangerous enemy’",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWXBtUDQ4b3EwZkxNN2oxTDRoZ2tOUDZyYVc5NDlIclNUYlpxd0g5cWxaM0F6a2xtV3NxSkRIa3VPeDJlWndQQ2RTbmZLVFpNdWxHdlVnci13WVp4NUJZSzVYOEhKdTV5eF9ib2RNXy1fQjB1TUViRmJDUDBCTU93bkxLRUgwTUxHWlUtejBVN3Z2Vmp5Nk0xMWNOX3hXRHFkZlF5SHJ3RUxxdw?oc=5"
   },
   {
-   "o": "MarketBeat",
-   "t": "CommVault Systems (NASDAQ:CVLT) Stock Rating Upgraded by Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR2J2ZE5zckpSM05tLTByWUVjQ3FZRG1EZ3EwUUhsRjJoYXhZNUVnc2hvZVUxZy1DZlpNRTlTQ2JYemhMOXdpQjZ6QjNVWE5aSFdtZHlvbDNPQTlUMTR5cDBLeGZiNmVlWUE5dVl6dlhYNWR4dUpoTnJZN1MyZkFtQjkzYzJ3TjVudUIyUFFXSS1BQ1FjcnZIZGtxQzM4amswWF8yeHJ4OXNXb05VSHhKT29aNTJ2alA4NG9CUE9UcVZueXhLWVltVlJ3?oc=5"
+   "o": "NST Online",
+   "t": "Trump calls Fed the 'biggest' US enemy over China or Russia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPakNzWFpaMlpFVzhtS09EcDZlSGFpM1F3VmluRE9jWnhONU0wdHphVFAtMmxpUlEyVUdOa3I4Q2NhdFJMc050dkJuNHp0Qkg3SW01OTFKbWVGVndTcUJyR0ZKaHdib3A4X3RWdUV2UzNaOWROZTdCU2tHQnBwTHNScFV2VDlmZzhRUmlnSkpKNnpsVGdvUjY4cGE3RU1uRTBoaV9kamJDZ9IBrAFBVV95cUxNMHdMWXdGWTdPbzVXNkFlcl82UFRiOXEwV0xOY2FLeDdNZEFIVW9CS3NNb1ExTmNsVVBkQUlPcHBJSWprNUl0SFlWTXpTNmhvUjJGZks2cTZ6dG5ocS1Wamhtd2t2X3JXS2FOaXdONUZ3TlVGVVU4Mm1VaEV3OFRfUVp5b2taUGZlWlR3cFQtRndWUVIwZzZNNmxJNHpOVEpudDQzU0w1NUZZTzB3?oc=5"
   },
   {
-   "o": "MarketBeat",
-   "t": "JAKKS Pacific (NASDAQ:JAKK) Stock Rating Cut to \"Hold (C+)\" at Weiss Ratings",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWjN3azNNSklfQURucE1uczQ2NWEtZlV2MkxJZmMxaGRaRGVsTmVwN3phVGF6QmZhQ1dYOGRIUUxGalJVY1BDRW9UWFlXc2dNNk9QdzRXVkFlWFVBTFlHaXZHekxsX1VvNXpOYTljRk5xczdlWEtWZFdsajVHbmxfNFRzc1dWMlVPSnN3Qjk5ZW5iUFM2UkpTSTkyR1l6Y3Y0YVJPc1B3N2tzaGItX2Y3ejhWZi1URGhOWTVGSDVBa2JabHMyWl9aaGJFRQ?oc=5"
+   "o": "NST Online",
+   "t": "Trump calls Fed the 'biggest' US enemy over China or Russia",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcGFCRDgyeFF6dUpXQlZwS1gyX09wUzF1MW9vN00wR2psV09UeVpqMjVPSDdnbWJGdUFGOGhqdWlkdGFwWEEwVTRyNjhIbEs2djZWODBSSHZ3V2Rwd21WbGFPTVJKTktJYmh4cVJIV2dTVVhKcW9TYXRxWEViRnVQWDJqeng1dVBYUWtKV0ExYm1CcFZ3Rm1jQll5TXZWM09jaEJ3UHFpM0phZGZIZVhMSklyUWh5cnlIaHfSAawBQVVfeXFMTTB3TFl3Rlk3T281VzZBZXJfNlBUYjlxMFdMTmNhS3g3TWRBSFVvQktzTW9RMU5jbFVQZEFJT3BwSUlqazVJdEhZVk16UzZob1IyRmZLNnE2enRuaHEtVmpobXdrdl9yV0thTml3TjVGd05VRlVVODJtVWhFdzhUX1FaeW9rWlBmZVpUd3BULUZ3VlFSMGc2TTZsSTR6TlRKbnQ0M1NMNTVGWU8wdw?oc=5"
   },
   {
-   "o": "Investing.com Nigeria",
-   "t": "InvestingPro called KARD’s 47% fall while Wall Street said buy By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1M5dTJ6SDJWOVBFeGxxQmI2TWNxMTFyYlFLNE1Ob2k4eWlzUUhGU3dQcDhvc0Z2Z185TDhtUUxsVm5oZWtPdC1zVVlhQlZrZVBRSEwwMzdkSm1jODdMNHlSWGZhdlZ5cTg3WVZfWDdpLWJoTlZod0RxZGF4RUhkcXdEY0pQa3pHRWFDQ3VBRVdMNFY4c1huYjZ6ZXJ5REFzUDNrM1ZueU9kSlJkRWRaNkJSamJkSHFubWc5UFFn?oc=5"
+   "o": "blue News",
+   "t": "The Fed Is a Worse “Enemy” to Trump Than Russia or China",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPei02bHdEc3pTYTNLWGlxUllhZ0VjMlF6d21UZF9BMmdzbVhOWHhuSWp4ellFNTh1MXJfSlNxTFVqa0R5c1ViY2FTUWplZFp0dDhKSmJYUFBmaUpaWXNFTWYxRG0ybW1yQ3FMckNuRXBPZXd0TGxLS25ieEE0UkZJN0JUTlMwQlhuaVhQUWpqbENvRm5Vdmpkamp0NlQ?oc=5"
   },
   {
-   "o": "Investing.com Canada",
-   "t": "InvestingPro called KARD’s 47% fall while Wall Street said buy By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWxQNTVVSjNRNE5ETlJlM1U4U0NGeHo5NERKLXFDMFhwSzN2VWlpT0d1VUdUSkt4anFFSWp5NjdWeVJNc2FrV3BleXV4bjlHaFl3YWVxNUtYVk1XWlhDUWxkOGpzZlRyanpSTFR6cGw1VTZzR09VemVKdjRHTFVQdHAxWVdGNmF1LU1RMGdST04xTFplajBiOWJYekVpRHNEa1dPdF9ZalFQWU95WGhiNHN0S1M1Q3JfWFI4cGln?oc=5"
+   "o": "BGNES",
+   "t": "Trump: Fed is the biggest US enemy, not China or Russia",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOGp1LXdNNDFUa1dxZ2NsYmxnT1BKMFM5ZTA4MHdOUGsxcEwxamgtamxiNm1LVzh4RURQUm5ZUEliUEhMbkpIZjA0LTQ4UVFvTjZ5blc4bUZoZ3J1c0pTUDI3bW56N2VPdmxIcGFwTFVnMGNUajRfdXlxTlBxRVVmS3ZtWkZpTkw4MGtB?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "Weekly Economic Roundup: AI, Trump Accounts, Global Debt and Fed Rate Forecasts - SpaceX (NASDAQ:SPCX)",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTDV2V2oyQUFZZURFWUhDU3ZpcU1wRVZyZ0YzWVozZWhqWEdFR3hReGNCZW5KdG9FNlo2dVFZUnlSR0NGVTNzUS1xUUZFc0tZdW1wTndrV0Ztd0QzWHZvUGFtNUpxTVlvVWhXMzdXNF95VWFkWVd3Nml5Y2RwZ3djcTNmUko2ZHlWNW1KYThDVmJmYVdyODlLLVMyYjQ0WVVvVWhnYVdUUHdQcG1BaV93Wm1yaGlYczVMN0tTSHpNU1Biay1nU3A2WXl3?oc=5"
+   "o": "The Manila Times",
+   "t": "Trump calls Fed the 'biggest' US enemy over China or Russia",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWFZZlRLeVpxZE5Dd1JRLWxpR01SVzhJUGtWR0kyemdEYks1UkRPdzVka29WS2JsVzlJVlROZHdPcWloTDJIZ0lBbkhQUUVOY3VMeVN0a3c3dzhwdHJEQ25BdXpDSlY4M05iZTNySGFFNnRtbC1mQUk5MUlZSnZFQjRaYlpnV0thN290c1AweE41bUpaUXdzbGI4MnJxQVgtNWpfRmZaTTdlTXp0eFItYkMwRFNHaF9pdzBDVFFjT2VtZ9IBxwFBVV95cUxQdVdRdnJMal90RHNWckZfOHN5QWtGa3dKbnhsczY3dEhKcVhkVE1ib092dnhOWlR2eVFCODJpRVlpZG9SQmowT3dONHJHc2ExZ3M4S2NrcHZIZzluNndNUWpFdDRucE1JdVVDb2U1YUhFVEdNTTIwVFdLQWlKQ3RfR3ctR1JMRkV2TG1fZWNrMVFlRGNKcjBHMGNsZnhNT2s4OGN4SE9DMjlRdU01em9zN1dCU3JpQ3g4N3NmTDVWM2M2ekV1MVFF?oc=5"
   },
   {
-   "o": "Fortune",
-   "t": "‘We almost went out of business’: Iconic Wall Street steakhouse Harry’s has a new lease on life in Florida after barely surviving the pandemic",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQURHMk9vbkw0LUxZS2pCMDBVMUsySElUNlJUWmd1QzgyVkQteHVWV3hIcUF6dHIwUGxLTHZrV3dRTmNZZVBCTmFTV3BVbm1GX0hUZWNLTWN2UkI1RzRIYlB2a2FFV2lpSlNRYTNXMncteDdQV0M2SG5nQzV0S3Q0aVQ5ZHZCVlB6UGJNcTlTQ1pEMDBTMzM5S21WN1BqUQ?oc=5"
+   "o": "marketscreener.com",
+   "t": "Gold slips as Fed rate-hike bets dampen appeal",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFcwSE9zbTc1RC1IZGpGbEI4Vy1tMkpNNG5XaFZ6TnlNd2dvNjJvc2g5Q0NfX3hfMUNqTWhqX0FzQWdSRXhybUpVelRGQjk1RG9tSlIwMzYtd2JkVDZyT0VPOXd0bm9TeG9HMnFPdkVXdWlsSWl0REU2UDUzOGpwa3Z1QW0yc0MtOE1CWm1IVWdRdnZhRDh5amt0bVNqNk1q?oc=5"
   },
   {
-   "o": "The Globe and Mail",
-   "t": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkV0TndqaDhUTlBtdTAxckpxbUhDVFlrc3Bra29TMUROYXcwZEFqY1VuSVE3Qi1ESTVlQmNUOGpLeXY2cjFUVkVNZ3VBQnZCYmlxRkxuUzZkUVJta0RNTzFEMU5vQUxzLWNOMkNVV0hzWHNodDg0Zk1rNmE3YlJ6OHphRlBZMGtFN2d4ekcwazhTXy0zOURjXzVMSllMaEFvTHZLcGdDU0F5bkdEZnBzeW14NjN6djNRZ2RzQ0wxSV9nZUhsNmxFZVJ2S3dNQQ?oc=5"
+   "o": "FXEmpire",
+   "t": "The Week Ahead: Fed Minutes Test Stock Market Recovery in Holiday-Shortened Week",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdndVOHdjNTZ6dUd2ZXplc0dyZUhtQ1hOcm0tX0hSRjl2bE9YZVRZMUZORzFZeGFsYWJUelJaLW1RUnlFOUtrMjFaNzl6LUlBMzQ2a3ZMbU1jU29OTkQxUUJnZ21YMnJCVjRueDVKeDJBR2J4VWlIQ0wzUWpIYzc0YlpuYkU5b3pPSE9IeC1UOExtUWc2aFpFUkszNjJVQ2RBcmVHNkVHWVNHVXM2bTRiYWhmZ1pfOGhNLTBhbTBpczFhZHcxTlZnc2dR?oc=5"
   },
   {
-   "o": "The Globe and Mail",
-   "t": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNekR0SVo0WlNNcGtzelNwMkdJWnRNRWhCR0lfU0ZQREk2LWlZdFpydFZlTEZpdkRCMlFqNVh3RmRQWm85NktsZTFTZ0FTWmo2X2J4WHMxSUVZdDloVlhHVkt1b2F6ZUt1bGgybXp6X2ZkV3FMTlYwR3BrSzZtNnZJSXBVUGY0MTVuS1FEOUJnNmFyZlhiUm5iODVEZ2VjNmNTVlVjSmhtSFpXVlNWbklqR0doQzBEX0JjdlhoWmFnSDg5anc2MTRrdTFDYWNiNko0emViUmFpTFk?oc=5"
+   "o": "findarticles.com",
+   "t": "Richmond Fed Finds Few Surveyed Firms Used or Planned Tariff Refunds for Price Cuts or Rebates",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZy1VS2ZPcjhfTEx5V3dmQ3RqY0FjMC0tdUlUbE80UFFvckxob3prWmdSd2VQNkZwTEl5TTg1NTJ4eUlDMTBBSnpIS3BPX0ZyQU5hS2xENDRKempYZVdJWDZSVUh3cVZOVXlNX2RmZHZMRWFyTGZRM2dhZkVBQTFVUXY5NjdvRTFyTlFZ?oc=5"
   },
   {
-   "o": "The Globe and Mail",
-   "t": "Prediction: These 3 Stocks Will Beat the S&P 500 in 2027",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeWNfOFRrVVUzVDhaYlZ1U2RuYlVEQTFqc3VaNXVTQ2NSaHJGX3BGcXRxM3k0cFdiQ1ZNcUt2V3F0WGNZVW0zVmJZdmVtaWcwVGpvenhlRXFZNEZDYUVkLUo3TzIxRVRKS0JMLVNOcjB4YWtoN2hXSU8tZ0podXVQY1hqak56TllvVlFWWXRWY0gycUhBTW9GYnN6YUIycml5SkFQUWhfT2E3WmpPdWZEaDNreExPVThoMXRTWVZTY1paUDctc241bXlRLXpaUENJWGFCdmtCcnA?oc=5"
+   "o": "UA.NEWS",
+   "t": "Trump calls Federal Reserve the biggest and most dangerous enemy of the US — Anadolu",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOXZrajFKZ01QN28yeEoxU1dibXY1NWxVajVhc3NMcS1XUng2R2FhYS1NTFVrMXJhQUJiQkZOOFAxbkRpQXUwXzZ2MWt0b0p6dGhCMkkxMm9HQ1hiZ09pWm1jbWxkQi1UVzk0QTlqQ3Racmx1eW83SmxoUXcwMGszc3BoM3lyVEJXYlBUc0dHeVlRSnBfdFhxdF9BaG5ZNWFIcTBzOWFXb0d4TV80U085X0p6b2I3XzZkXzZ1WElMcWh6b1k?oc=5"
   }
  ],
- "en_espanol": [
-  "InvestingPro predijo la caída del 47% de KARD mientras Wall Street recomendaba comprar"
- ],
- "investing": [
-  {
-   "t": "InvestingPro predijo la caída del 47% de KARD mientras Wall Street recomendaba comprar",
-   "link": "https://es.investing.com/news/investment-ideas/investingpro-predijo-la-caida-del-47-de-kard-mientras-wall-street-recomendaba-comprar-93CH-3974575"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
