@@ -1,88 +1,87 @@
 {
- "ts": "2026-12-29T19:04:42+01:00",
+ "ts": "2026-12-29T19:34:38+01:00",
  "fichas": [
-  "spacex",
-  "lunarlink",
-  "fcc"
+  "coinbase",
+  "kalshi"
  ],
- "medios": 53,
- "normal": 0,
- "red": "investing",
- "titular": "Las acciones de SpaceX suben tras solicitar a la FCC la red Lunarlink de 605 satélites",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSGR1cU1WUFNWWVhtMWtBYTFZZ1VPQ1hJOExrRGktMXVfalNRTDItMWRCWnJjN1JPOUFBQkM4SGd2SktOYzZFUTlwcFc0bFVmUHVvdHdMQ1I1U2pQb1RXbzNFRzFyRmtqRnNsRVhtbHFGbXYwUUh2WmQtOEpNaGFOLURzMEVLbl84b0xKRnB5S0lsT052V2c2MlVZWF9XX0o3bFRha2t3eVdFVldrODU1aWpSZGZ1OV9fSW9yVlhNanJLV0ZqbmJkMGlIVDRlMnc2aUxuNmNqZGVCdw?oc=5",
+ "medios": 12,
+ "normal": 4.0,
+ "titular": "Jueza frena los perpetuos de acciones de Kalshi, Bitnomial y Coinbase",
+ "medio": "DiarioBitcoin",
+ "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE9XWUpMM2I3cFd4dDhaWFgtU0JiOUJ1TGtQOV81ZG1ENm1MZ2lwTEtPdE1fMG9qbEd2RVpCeDlrbzluRHM5T0MtV2dtTkxQVWJxVGU2VmVoRXY5aWJQTzlkOVY5dm9DMFl4ZHpxdkgtTUttUUk2WDI3YlJzMTVZMmVKME9nZlBrMVBlbmgwMDUwYU83aTRDUU1SbDhDMWF6MGdraWF0TUQzeElqdmRr?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de SpaceX suben tras solicitar a la FCC la red Lunarlink de 605 satélites",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSGR1cU1WUFNWWVhtMWtBYTFZZ1VPQ1hJOExrRGktMXVfalNRTDItMWRCWnJjN1JPOUFBQkM4SGd2SktOYzZFUTlwcFc0bFVmUHVvdHdMQ1I1U2pQb1RXbzNFRzFyRmtqRnNsRVhtbHFGbXYwUUh2WmQtOEpNaGFOLURzMEVLbl84b0xKRnB5S0lsT052V2c2MlVZWF9XX0o3bFRha2t3eVdFVldrODU1aWpSZGZ1OV9fSW9yVlhNanJLV0ZqbmJkMGlIVDRlMnc2aUxuNmNqZGVCdw?oc=5"
+   "o": "Oninvest",
+   "t": "BTIG lowered its price target for Coinbase shares by nearly a third following the crypto exchange's hack",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1JrMkNwdFdQdE52c1Q3QUFNMTV5Y2lrUEFQQzhrRjE4S0RzLTRYOEI1X3pPeDQ0WXJhdzJzbzNOU0xSbUNuUzBuanRhN2o3a3ZURXVzMjZ6Uk90SUF0eTZyMUtWVjV5bEdlcWZrVnFPR1VOLTFRMTZEMHk4MzlUOEJzNWdtQUlNdF8tTXlqUGFLWWNhZ2ZiSUM4eU95ZkF4VDZKb2xzd0JJa3RPRHo0Y0VIYy12QWNWNlZkSFdLMHNWZEt0UVFhNGhSMUFvUEhtR0E?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "SpaceX shares climb after filing FCC bid for 605-satellite Lunarlink network",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGVyMV9UMTRFVEplak1GemZWOGs3dFpnRTFsX01ZYzhISGVtRjdITGVTMVhhZldNQ0gwMldCaTFDaHBGMHd5aTFxNXBvVWFILWdzbnlQZmY1MUxZVlMzQmlHZmtTbWlLSXhIN1pEMV91bzg3NHhuQWU2czd4VFY2SGFnRk1YZmstYjFHOXlNYzR6N1NqYUFza1Z0blhoUUpKTDIxRmFUejBNbjB4R3JYVklNS2x3YWxaV01EU3htT3REc3hCUGc0ZmQyZlQ?oc=5"
+   "o": "BeInCrypto",
+   "t": "Juez de EE.UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLVFsNlZYYUxlVlpTckFQY0RDMnlRMmJoUDRzNWFrMGxEckpuc193aW01TWF2NWVPOTI1MGUzSllMTV9xUTVtdkhCYkg2YS1mb1RnR0RpeTVFd3NYQ0VRZzBLTFdaVzUwN2NMMEFCRldZV3dXVGZ1OVlOTTNKQnNvZEx2WQ?oc=5"
   },
   {
-   "o": "Spaceflight Now",
-   "t": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZV82TmhSbVljY1B0WlFYU2p2T1BkVGdEX0tXN3NpSmlpMU5aX21oVG00REs3VzhwcnREMTVaTlRUVnVoaWh0Y09JdXREdnozQ1JIMXV3YmZrc1EwWkYwMXo0LTR5LXk4S0JLNXA2ZUp3LTFBM2dwRjUyTUhTQ1VabjhRekRiXzZ3R200ZGFXTFU2djl4NDZiVERJaGUyZWJJdVZ3UWRLQzBLNUtvVktWOWJ3Yw?oc=5"
-  },
-  {
-   "o": "Reforma",
-   "t": "Busca SpaceX lanzar satélites para comunicaciones en la Luna",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdW1QVkFJZHItQXpaN1VaR2ZTQUJ2VUZ4OGwwS1YwNmYybkR3dzVpSFJHSFVnVk5GQm1wcW1jR3RRU1dQak4yRWdiZkNDQUZSQTdpSndNZUVnbWxIai1pcVdTbkR2S1hXZWg5U09kQnR5QkhfckFpNFRYVkozRzFhdzVCTWxtWVZIMWRZSVF2ejc3aDdIMTctMnBn?oc=5"
-  },
-  {
-   "o": "Investing.com",
-   "t": "SpaceX seeks US approval for Lunarlink satellite network around moon By Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdHVzcUJlbEJHTHFoOXc5YXFXZW1XaTEyR1JvZHV3UmlLallhUGxrSlBTVTVkOXo2dF9sQm9yNTA1bGk2dWkzYjFvZHBUVjFRaFRHM2pQVm5DbG5qRWxINUx6MURQcGNHMVRhS0gtcUc2bXp1OXQ3T2pTclgzYUo4dVBKWG9lbDUzOUdkOXRzU05yZlN6NS1oODcyMEZEcjNZS1VNTGhOUk8yY1o3Qk5fUHE5eERwcmhiMzRHNGZSZmVGQkE?oc=5"
-  },
-  {
-   "o": "AstroAventura",
-   "t": "¿Es viable Lunarlink, el plan de SpaceX para conectar la Luna con hasta 605 satélites?",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQlhod2xnaWJvdjgyVVJEbVFXcXBva3h0NzVRQ2N4UEpQeGVnTUJyNVlreTRQcnRRUFhQSUx2NzRyUkxHb1p3anRNOE1TcVNSU0pXWTlaQl80V2hRdWtSQTdzRXZNVGt0cVNwR21ycnRTWk51WnF1QTRqVHFJOE1lS3NUel81cTFqcHQ2M3RpczNzMVpsRDJyUg?oc=5"
-  },
-  {
-   "o": "Yahoo! Finance Canada",
-   "t": "SpaceX seeks US approval for Lunarlink satellite network around moon",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSVoxRE1veDV1NHZkeTF1OUZwMVdBclM2R2h3Wk1Sc3VPQ0tUSHlaUF9TUXl0V1A3RS1ibl9KOERqWlVtaXZiTjN2dmhseF9WZUt3S19FNml0UFFWeFRXcHBuVmpBZDktTllQQ3ZNWlZrWUxhY0hYVm1xRzBpbjBZSUwyck83bEVOQzRB?oc=5"
-  },
-  {
-   "o": "MarketScreener España",
-   "t": "SpaceX solicita autorización en Estados Unidos para desplegar la red de satélites Lunarlink alrededor de la Luna",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaVN1VHFSdk5oVUpkSHV2eG9HODFHRTN1NkIwVEVCdkFucUlfRXI1dmROTGU5ZnE3NUhXWW8wblNWM1JPbkFSX1B1eURtbmZSSnpPWktpLXRWZERQNWR6bkFaQ0lEMWZfWXdDMEZqZzlhNUYtNUZhcnJqa0pMejZOWE1NX0xDWm4tODFkN3dkdDZGcWRlSUQ1UW1rd2tLWUJFelRVVWtteXdiYjl6bjR1NTFRbUxUU1RFWFRISTkxZ2lFX19PTG9TeF9GMnQwdGMwVnhfWEdDZmhwbENPM1llclZkeDJaNklNbjdKQQ?oc=5"
-  },
-  {
-   "o": "SpaceNews",
-   "t": "SpaceX planning 605-satellite lunar network",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByazBOeU5iQ2ZRU001S2pIalNrRHduUkR0dS02WmQ4Y2hzejltYjh1LXBRa0xaVEs4TDVYaUJRYWNlMVBvSGRiNTJEdWtDMFpSR2NxTy0wNEVxX2Q1TThhNGw3OHFqdkg3QmQ1Ty14WDRvMGdK?oc=5"
-  },
-  {
-   "o": "WSJ",
-   "t": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3E1ODI4UTdCSWtNYUdrSDN1OUdPQ290bElSa2hYTUFqVVBSbnplMnFJS1FiSk9EVHZlemJQYWtuU25aUXptbkpaMVIySkxVQThpblgyQWhvdVdtVjZRSW5jbmFMdHM2UFoxNFZWRHdwUUxLY2MwVFZSYmY3MTRTVEdOZlplY2k0cGdRRmJnclRvWWdRaTRsQTln?oc=5"
+   "o": "Yahoo Finance",
+   "t": "US Judge Blocks Coinbase and Kalshi Stock Perpetuals Weeks After Launch",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVXdiald0T2lLX0xqLVBPMXRYNkUxUXNNYlE2LVhnM3dvVzloYVB2dS0wWDBDOTdPSjlmSjVSYVA4N0RhV1lJYkVyRFdfSTI5NlRVaDA4X2M0Y1c4NnVkS1ppRHZXV001Y3JUZHFFb3kxOWtyNEJzbVNDcEpiemtTYmh5X0ktdzEzcS02ZjVjT2QtUlo5b3drQW94bFRBQQ?oc=5"
   },
   {
    "o": "Yahoo",
-   "t": "SpaceX sued by men who say Starbase security barrier struck their vehicle, injuring them",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM3dEbU9kM2RoRDl6SjlJSHZ3NXMzeEJVWE5zZVBta09RVWQwSEtISkgxZEVUYUFQaFhsWTB3XzRtTHRKRElIalRyTWl1SEpfaHpUN2tZN2tFcTVkTVNBcHNtNjd6VjNMVjR5NHRHN1JXbmkwZXNrZWQ2ZllYWGRzOEQ4dExtVHJveWZETFR4YWg?oc=5"
+   "t": "Juez de EE. UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0tHVl9ySU1hMkJHZkRFcXdYUHFPQU04Wkd1cE90TzhJNnhIZVhIMkRORkZLTzZ1NHNVY3Q2Ny00WUhWYWpHY1hnVU5YU3pPblRjRElNbWlYWDQybzJBUTJ6UVV1c2xjQWVyWUNHYnhaZm55SjlMNUxydjRtM2VKMFQzaHFOX1c1?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "SpaceX-Tesla Merger Math: $573 Billion Valuation Gap May Not Be Enough to Revive Talks",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYd0NQbV9nNUZOUXVlYnU3MEd4Q1UxM1JISjBlbnlYNkM2RkI3SkFSemRtUXZQNXJ3VHNCLVc1Ui12b1lSRUlXWHNlZGNnMThjSDJCSWtPdGRkRkppNXhSRlROSzcyYUE1Ti0yVU9MZmpQa0pLSFE?oc=5"
+   "o": "DiarioBitcoin",
+   "t": "Jueza frena los perpetuos de acciones de Kalshi, Bitnomial y Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE9XWUpMM2I3cFd4dDhaWFgtU0JiOUJ1TGtQOV81ZG1ENm1MZ2lwTEtPdE1fMG9qbEd2RVpCeDlrbzluRHM5T0MtV2dtTkxQVWJxVGU2VmVoRXY5aWJQTzlkOVY5dm9DMFl4ZHpxdkgtTUttUUk2WDI3YlJzMTVZMmVKME9nZlBrMVBlbmgwMDUwYU83aTRDUU1SbDhDMWF6MGdraWF0TUQzeElqdmRr?oc=5"
+  },
+  {
+   "o": "Bloomberg.com",
+   "t": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5"
+  },
+  {
+   "o": "Bloomberg",
+   "t": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase"
+  },
+  {
+   "o": "Cryptonews.net",
+   "t": "Coinbase Shares Trail Bitcoin ETF After 57% Drop",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLYS03ZkRWV1VFQ2tQeXY2WENHLWVJY1FmQmY2YlNMSS1XckhVWW5PSWRDM2oyN1hqbnFvSVZfVHBROUZsUkFvM2doN3cwNzBLWDcyUDNHWXI?oc=5"
+  },
+  {
+   "o": "Cryptonews.net",
+   "t": "BTIG issues a cautious note on Coinbase stock",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMXJ3V2t2NHJDazVOa1h4ZUlFN3BQcnFKdjNnUjkyMFRLVjV3MFpBSzhQc2xmakYxTUE1VzdSR05qMXRpLTN3dGpoRmN5Z3Bsd1pFc3dsS0o?oc=5"
+  },
+  {
+   "o": "marketscreener.com",
+   "t": "Single-Stock Perpetual Trading on Coinbase, Kalshi Halted by Federal Judge",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaHRhcmgzVkRoRXRKV3hIRXlPNi1fU3pHdDRvbEZsdEtEVDl3U1ctNXZLN3dWTEp5TWF0Nlh6RHRrZHBuT25Cc0FXeU9BVGtNMjViN2wxYkZvMVRnWTNYOFBHaHVmNG1hLVRoMEZFSkY4ak5NaC1vZEJFSmI0WGQ0OGNqc3NQdkRDY3ZOZVBWNHY0Z1hCUXB4ZEVSUnNzeHBnLXFaSEctSUtaZUV3TWRBSUNpV0xCOVJLb1REclJpY2FNV0Ft?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "Un juez federal suspende la negociación de contratos perpetuos sobre acciones individuales en Coinbase y Kalshi",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYVJSZEdQZFZCNm81SG0tc2hBVU9PR19TV1c1Q0hsX0E4ZThiRk41aGtJZGQxcnY0WWdES3hDSi1uZkZnV0JTSTBQVWlZdUNnUWFSanpMd19VOXRuMHlhemZOSkJ3cktwdnhnNGVBVzc1LXdqQk1EMnZQQ2txaHdLM0lWendSYUt6RzRPN0UzSDJLTF9mVjQxYUlzLW11akJtMGFxMm1qLXZFVk9pNXc1bUNTOF8xcm1yMmN6bVlhdTI1WnE2R3RYX19Ha0hBcmxyMDJ4bGNkQVY1VmZpTXJnWWVjaE9OdERacXhYcQ?oc=5"
+  },
+  {
+   "o": "Investing.com España",
+   "t": "Las acciones de Coinbase caen antes de apertura tras ciberataque en Navidad",
+   "link": "https://es.investing.com/news/cryptocurrency-news/coinbase-sufre-un-hackeo-en-navidad-a-traves-de-un-fallo-en-los-depositos-3974560"
   }
  ],
  "en_espanol": [
-  "Las acciones de SpaceX suben tras solicitar a la FCC la red Lunarlink de 605 satélites",
-  "Busca SpaceX lanzar satélites para comunicaciones en la Luna",
-  "¿Es viable Lunarlink, el plan de SpaceX para conectar la Luna con hasta 605 satélites?",
-  "SpaceX solicita autorización en Estados Unidos para desplegar la red de satélites Lunarlink alrededor de la Luna"
+  "Jueza frena los perpetuos de acciones de Kalshi, Bitnomial y Coinbase",
+  "Juez de EE.UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
+  "Juez de EE. UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
+  "Las acciones de Coinbase caen antes de apertura tras ciberataque en Navidad",
+  "Un juez federal suspende la negociación de contratos perpetuos sobre acciones individuales en Coinbase y Kalshi"
  ],
  "investing": [
   {
-   "t": "Las acciones de SpaceX suben tras solicitar a la FCC la red Lunarlink de 605 satélites",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSGR1cU1WUFNWWVhtMWtBYTFZZ1VPQ1hJOExrRGktMXVfalNRTDItMWRCWnJjN1JPOUFBQkM4SGd2SktOYzZFUTlwcFc0bFVmUHVvdHdMQ1I1U2pQb1RXbzNFRzFyRmtqRnNsRVhtbHFGbXYwUUh2WmQtOEpNaGFOLURzMEVLbl84b0xKRnB5S0lsT052V2c2MlVZWF9XX0o3bFRha2t3eVdFVldrODU1aWpSZGZ1OV9fSW9yVlhNanJLV0ZqbmJkMGlIVDRlMnc2aUxuNmNqZGVCdw?oc=5"
+   "t": "Las acciones de Coinbase caen antes de apertura tras ciberataque en Navidad",
+   "link": "https://es.investing.com/news/cryptocurrency-news/coinbase-sufre-un-hackeo-en-navidad-a-traves-de-un-fallo-en-los-depositos-3974560"
   }
  ]
 }
