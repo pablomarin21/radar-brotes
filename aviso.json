@@ -1,87 +1,86 @@
 {
- "ts": "2026-12-29T19:34:38+01:00",
+ "ts": "2026-12-29T21:07:42+01:00",
  "fichas": [
-  "coinbase",
-  "kalshi"
+  "fed",
+  "indicador",
+  "inflacion"
  ],
- "medios": 12,
- "normal": 4.0,
- "titular": "Jueza frena los perpetuos de acciones de Kalshi, Bitnomial y Coinbase",
- "medio": "DiarioBitcoin",
- "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE9XWUpMM2I3cFd4dDhaWFgtU0JiOUJ1TGtQOV81ZG1ENm1MZ2lwTEtPdE1fMG9qbEd2RVpCeDlrbzluRHM5T0MtV2dtTkxQVWJxVGU2VmVoRXY5aWJQTzlkOVY5dm9DMFl4ZHpxdkgtTUttUUk2WDI3YlJzMTVZMmVKME9nZlBrMVBlbmgwMDUwYU83aTRDUU1SbDhDMWF6MGdraWF0TUQzeElqdmRr?oc=5",
+ "medios": 19,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Indicador de inflación vigilado por la Fed sube un 3,4% interanual en noviembre",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/economic-indicators/el-indicador-de-inflacion-favorito-de-la-fed-sube-un-34-interanual-en-noviembre-3973643",
  "titulares": [
   {
-   "o": "Oninvest",
-   "t": "BTIG lowered its price target for Coinbase shares by nearly a third following the crypto exchange's hack",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOX1JrMkNwdFdQdE52c1Q3QUFNMTV5Y2lrUEFQQzhrRjE4S0RzLTRYOEI1X3pPeDQ0WXJhdzJzbzNOU0xSbUNuUzBuanRhN2o3a3ZURXVzMjZ6Uk90SUF0eTZyMUtWVjV5bEdlcWZrVnFPR1VOLTFRMTZEMHk4MzlUOEJzNWdtQUlNdF8tTXlqUGFLWWNhZ2ZiSUM4eU95ZkF4VDZKb2xzd0JJa3RPRHo0Y0VIYy12QWNWNlZkSFdLMHNWZEt0UVFhNGhSMUFvUEhtR0E?oc=5"
-  },
-  {
-   "o": "BeInCrypto",
-   "t": "Juez de EE.UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLVFsNlZYYUxlVlpTckFQY0RDMnlRMmJoUDRzNWFrMGxEckpuc193aW01TWF2NWVPOTI1MGUzSllMTV9xUTVtdkhCYkg2YS1mb1RnR0RpeTVFd3NYQ0VRZzBLTFdaVzUwN2NMMEFCRldZV3dXVGZ1OVlOTTNKQnNvZEx2WQ?oc=5"
-  },
-  {
-   "o": "Yahoo Finance",
-   "t": "US Judge Blocks Coinbase and Kalshi Stock Perpetuals Weeks After Launch",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVXdiald0T2lLX0xqLVBPMXRYNkUxUXNNYlE2LVhnM3dvVzloYVB2dS0wWDBDOTdPSjlmSjVSYVA4N0RhV1lJYkVyRFdfSTI5NlRVaDA4X2M0Y1c4NnVkS1ppRHZXV001Y3JUZHFFb3kxOWtyNEJzbVNDcEpiemtTYmh5X0ktdzEzcS02ZjVjT2QtUlo5b3drQW94bFRBQQ?oc=5"
-  },
-  {
-   "o": "Yahoo",
-   "t": "Juez de EE. UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc0tHVl9ySU1hMkJHZkRFcXdYUHFPQU04Wkd1cE90TzhJNnhIZVhIMkRORkZLTzZ1NHNVY3Q2Ny00WUhWYWpHY1hnVU5YU3pPblRjRElNbWlYWDQybzJBUTJ6UVV1c2xjQWVyWUNHYnhaZm55SjlMNUxydjRtM2VKMFQzaHFOX1c1?oc=5"
-  },
-  {
-   "o": "DiarioBitcoin",
-   "t": "Jueza frena los perpetuos de acciones de Kalshi, Bitnomial y Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeE9XWUpMM2I3cFd4dDhaWFgtU0JiOUJ1TGtQOV81ZG1ENm1MZ2lwTEtPdE1fMG9qbEd2RVpCeDlrbzluRHM5T0MtV2dtTkxQVWJxVGU2VmVoRXY5aWJQTzlkOVY5dm9DMFl4ZHpxdkgtTUttUUk2WDI3YlJzMTVZMmVKME9nZlBrMVBlbmgwMDUwYU83aTRDUU1SbDhDMWF6MGdraWF0TUQzeElqdmRr?oc=5"
-  },
-  {
-   "o": "Bloomberg.com",
-   "t": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYmJpTmZxQ1RnVV9YN0N1SW5ZaGY0Q0EtUDZueFBocjIzbmoxTHN6YTdfLXVYSDRqVVFKSGw3VUtGNUdqYlJhaEtKZ21oTzlGVTFLa28wWFJQWTNIdWF1SDhhNUlSYlpSTENEMzdSaloxYmtsZnVaT1Q5clBDVXpSZlN0dDNfNFVuMVdLZmRDaUtrN2N3TlJTUHdYZnVKeGZFNi00VVM5WGFkMVk?oc=5"
-  },
-  {
-   "o": "Bloomberg",
-   "t": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase"
-  },
-  {
-   "o": "Cryptonews.net",
-   "t": "Coinbase Shares Trail Bitcoin ETF After 57% Drop",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLYS03ZkRWV1VFQ2tQeXY2WENHLWVJY1FmQmY2YlNMSS1XckhVWW5PSWRDM2oyN1hqbnFvSVZfVHBROUZsUkFvM2doN3cwNzBLWDcyUDNHWXI?oc=5"
-  },
-  {
-   "o": "Cryptonews.net",
-   "t": "BTIG issues a cautious note on Coinbase stock",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMXJ3V2t2NHJDazVOa1h4ZUlFN3BQcnFKdjNnUjkyMFRLVjV3MFpBSzhQc2xmakYxTUE1VzdSR05qMXRpLTN3dGpoRmN5Z3Bsd1pFc3dsS0o?oc=5"
-  },
-  {
-   "o": "marketscreener.com",
-   "t": "Single-Stock Perpetual Trading on Coinbase, Kalshi Halted by Federal Judge",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaHRhcmgzVkRoRXRKV3hIRXlPNi1fU3pHdDRvbEZsdEtEVDl3U1ctNXZLN3dWTEp5TWF0Nlh6RHRrZHBuT25Cc0FXeU9BVGtNMjViN2wxYkZvMVRnWTNYOFBHaHVmNG1hLVRoMEZFSkY4ak5NaC1vZEJFSmI0WGQ0OGNqc3NQdkRDY3ZOZVBWNHY0Z1hCUXB4ZEVSUnNzeHBnLXFaSEctSUtaZUV3TWRBSUNpV0xCOVJLb1REclJpY2FNV0Ft?oc=5"
-  },
-  {
-   "o": "MarketScreener España",
-   "t": "Un juez federal suspende la negociación de contratos perpetuos sobre acciones individuales en Coinbase y Kalshi",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYVJSZEdQZFZCNm81SG0tc2hBVU9PR19TV1c1Q0hsX0E4ZThiRk41aGtJZGQxcnY0WWdES3hDSi1uZkZnV0JTSTBQVWlZdUNnUWFSanpMd19VOXRuMHlhemZOSkJ3cktwdnhnNGVBVzc1LXdqQk1EMnZQQ2txaHdLM0lWendSYUt6RzRPN0UzSDJLTF9mVjQxYUlzLW11akJtMGFxMm1qLXZFVk9pNXc1bUNTOF8xcm1yMmN6bVlhdTI1WnE2R3RYX19Ha0hBcmxyMDJ4bGNkQVY1VmZpTXJnWWVjaE9OdERacXhYcQ?oc=5"
-  },
-  {
    "o": "Investing.com España",
-   "t": "Las acciones de Coinbase caen antes de apertura tras ciberataque en Navidad",
-   "link": "https://es.investing.com/news/cryptocurrency-news/coinbase-sufre-un-hackeo-en-navidad-a-traves-de-un-fallo-en-los-depositos-3974560"
+   "t": "Indicador de inflación vigilado por la Fed sube un 3,4% interanual en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/el-indicador-de-inflacion-favorito-de-la-fed-sube-un-34-interanual-en-noviembre-3973643"
+  },
+  {
+   "o": "NewsBytes",
+   "t": "Dollar reaches 2-year high against euro ahead of Fed minutes",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTy01OGZtcU9XZUQxSVRTRGoxRG5kSlJPWEVxcVdvU1c3UkQtcWw3MWNsMUNXcVp5b19LWmYyeTZrc3ZGNmxKYmRkV1ZQSXpUMk0wdnFkUEpYS0pDM1RsQVVueVdZVGNuLW1Pc2ZmUHhENzhzQmdZb3ZBeF95RXEzV3pZcmpKOVlIYUxVXzhNV0xIRS1TaHd5aWdzUks2TVFycVRib1M3VVhRWkNy?oc=5"
+  },
+  {
+   "o": "CEO Magazyn",
+   "t": "Dallas Fed Survey Shows Rising Loan Repayment Problems at US Regional Banks",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFVkTlQ5UmQ5YkNGMmNBUVAtaGhmakZyaUl3NEtzQk9LOVRoeDBLWWVVcTdIbDdNNmpyNFR2TmZ0eEp3d3ZuYlViWUxvSjFVYXpseE44X0FwM1BVWEtiV1hRZU9tcU9lWXVHdDZnVHlhWUJURWJ2eEwzWHdwZHhIdXA0ZVlqM3Zt?oc=5"
+  },
+  {
+   "o": "Moneycontrol.com",
+   "t": "US stocks slide as AI regulation fears, Google Gemini code breach and Fed rate hike bets weigh on tech...",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM1lidWxxcXFlTzJZcjVqR1NVZkdrQXhyUlk1dWhrT1N3elB4SDBhbWtfdFptTnBheXNYaWVlNHVuNHpGd2t3dWtUNk9HVWl0Wl9TLWozaHB2UXhOb1dVWTJ1VUIyTHlWYnNVNkdHbFZmMXhPWkNuNUZkQnBJUXhqZFNpY1JsemxSMUxnclB1RTBWLWJXc0ZyTS1WaG9odkhBQ1B0S05EOVQ3RVliR3RtRXJYbTFXUTJQYWJ6ek5lRVM3bFFQTEJ2NG5Ma2NwcTBaLXFyY0pDSmo0ZXQ5UHlpSmU3cnJjVFk5eVBIb25RdmVMdU11QXpHMdIB_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxidw?oc=5"
+  },
+  {
+   "o": "Barron's",
+   "t": "Fed Minutes Will Offer Clues on Possible January Rate Hike",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5"
+  },
+  {
+   "o": "Livemint",
+   "t": "Dollar reaches 22-month high as Fed minutes loom",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRlanpsVzU5RC1UVDQ4TUNmMnM2VkFnVmMyc0dBV05jQkVGUENaNEdmOEVhMWJUejltcm5jb0RSbUhWcVlRTll0T2JtcmxhQWZZbnRkMzBBVVJZY2Q5NXpZb0N1dXN0QTFxV0tjaV9JRUtweW1lR3J0Yll4UWNLQkVFdW1xX0xKV3JrVnREWXRoZzZQS3EtX19mUVQ4UGtsNXfSAacBQVVfeXFMUFRJMHJrNmNUcFdPelMyX3RGYVY5Q2ZidTBJaGV5bWNsNE5pYnRjb1p6Uzd0MzBPazA3bTJqRWNPYkc3QkRycTNsd214dW53RGNpQTZaVkswdE9rTzdRMllKYWZvMTRwQTliZk0weTBVTWIzdVRUQVRCMmxXRmM5cnR1U2Vzb0xvOFN1YVpfWmFXRWJNdU1DSzhlall5bFgwV0d2RkZvb0U?oc=5"
+  },
+  {
+   "o": "The Lufkin Daily News",
+   "t": "Dollar reaches 22-month high as Fed minutes loom",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdWFsZThldy02b0hmbE9zQ1pTYmNpVkJLOE1EYms5eDI4dFBhbTRUczlILXY3X0FUWnAwaFIwdE1hX3RDREpaNXZkMUxOQ19OeFV6dkg3MUx5QVFfMzZGT0lzT1c4TlppckpfbktsQUc5Z0pnZjFKU1I4UDVPSEx6WmwwNFVhUktDWElXeWFVWVZjTzItZmlQcjVLZ2NCN2FsYUtiQVl5MU5mZHNuLTJXTXotcXF4b1FvVEFOUldhZU1pV2Nja2VDUnBORVNnV2pZZFBlUXNXbVdQLUlqUE41ejRn?oc=5"
+  },
+  {
+   "o": "Federal Reserve Economic Data | FRED | St. Louis Fed",
+   "t": "FRED Adds Data from Kalshi.com - Federal Reserve Economic Data | FRED | St. Louis Fed",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1djdId1laYTN6YmU5MlU2OHUzcnFqd2FHVllTTmRaMnhIT2dkNXJoSkJIZUZCYndWMUxEN3NXX0t3WjFRZUhhQXRjaFBUUTgzckJfQmNuVmNDQVh0QjdhX1d5N21mRjFVU2xsUTY3M0NTUDF6OVdybEU0cw?oc=5"
+  },
+  {
+   "o": "CBS News",
+   "t": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5"
+  },
+  {
+   "o": "TOKENPOST",
+   "t": "Fed and FDIC Set $1.707 Billion Small-Bank Threshold for 2027",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSGJZODJnQzJBc1piaUFCdGVMTEJHOFpSUzlIYWhqWWl2RnVEV1BXLVk0bFdYRE5WbWxXSk4xME5pQ1BOcjltOEtCLXdRVmgxbXlhbFpPX3BsMGs?oc=5"
+  },
+  {
+   "o": "The Cryptonomist",
+   "t": "Ripple trust bank is listed active; Fed access unconfirmed",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaZEhRZWhlbXBpZDE3ZnViODlCR3pldzY4R0R3bDQ5S1R6X1FyNVZtdmRhM19PZVFuWTgwSG42VkRrazhYV3lCWG1wV2hsXzZIdUl3VXhrcWV3OGZqQU5Dd2NMX2czVDd6MmlaZWhybllWcHc?oc=5"
+  },
+  {
+   "o": "Criptoinforme",
+   "t": "Actas de la Fed 30 de diciembre: hora por país y qué mirar",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPckozZElKOEhTSFBzd0Vta09mXzJFY2dFOFJBMEFsZ3UwcGFOOGZwbHdhekw4RnhTWTNSaS1ub1JZZTVjZ1JDdW04Y25uYnYtUXo0Yk5HcWJqUDBnZk9BUGpfX18zZlQ0ejNCWXk5U0w1Qy1RQm9faWV2R0d4Slp5c1hOOGJ1Wnc?oc=5"
   }
  ],
  "en_espanol": [
-  "Jueza frena los perpetuos de acciones de Kalshi, Bitnomial y Coinbase",
-  "Juez de EE.UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
-  "Juez de EE. UU. bloquea los perpetuos de acciones de Coinbase y Kalshi semanas después de su lanzamiento",
-  "Las acciones de Coinbase caen antes de apertura tras ciberataque en Navidad",
-  "Un juez federal suspende la negociación de contratos perpetuos sobre acciones individuales en Coinbase y Kalshi"
+  "Indicador de inflación vigilado por la Fed sube un 3,4% interanual en noviembre",
+  "Actas de la Fed 30 de diciembre: hora por país y qué mirar"
  ],
  "investing": [
   {
-   "t": "Las acciones de Coinbase caen antes de apertura tras ciberataque en Navidad",
-   "link": "https://es.investing.com/news/cryptocurrency-news/coinbase-sufre-un-hackeo-en-navidad-a-traves-de-un-fallo-en-los-depositos-3974560"
+   "t": "Indicador de inflación vigilado por la Fed sube un 3,4% interanual en noviembre",
+   "link": "https://es.investing.com/news/economic-indicators/el-indicador-de-inflacion-favorito-de-la-fed-sube-un-34-interanual-en-noviembre-3973643"
   }
  ]
 }
