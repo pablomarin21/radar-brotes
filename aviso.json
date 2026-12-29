@@ -1,82 +1,88 @@
 {
- "ts": "2026-12-29T14:45:05+01:00",
+ "ts": "2026-12-29T19:04:42+01:00",
  "fichas": [
-  "meta",
-  "uber"
+  "spacex",
+  "lunarlink",
+  "fcc"
  ],
- "medios": 20,
- "normal": 4.0,
- "titular": "La saudí Kingdom Holding vende casi 2.000 millones en acciones de Telefónica, Uber, Meta y otras nueve firmas",
- "medio": "Europa Press",
- "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLXZRYzJsbUNUcTlQaTRIZVNiYUZrUWtMX2VGdzRkYS1vbnF3WXdJS3FaRkFpa3o5Nzk4ZDRQbm84eEVDNklkVWJNYnhWc0FwRHVQQVdsTnBxNC1QR3o1V0tUV3ZuVUxScF9TaGlTWVNWWjB0Mm9UdFpZTkRPalVTcnJjU1k0X3FHNmo5WlU1RVlCRWk4YTdBZkRfd0p0Y2U1T0hRQm5hYTZDZlJ6TkI5cWQ3QWoxUUlVY3k1NDZRQUNMbVZndjVCbThLSnlLeXZZa3RXVjhlSjBFbEJkdjZ6WHFvWnVsa3NmV0NybWsxc1A?oc=5",
+ "medios": 53,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las acciones de SpaceX suben tras solicitar a la FCC la red Lunarlink de 605 satélites",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSGR1cU1WUFNWWVhtMWtBYTFZZ1VPQ1hJOExrRGktMXVfalNRTDItMWRCWnJjN1JPOUFBQkM4SGd2SktOYzZFUTlwcFc0bFVmUHVvdHdMQ1I1U2pQb1RXbzNFRzFyRmtqRnNsRVhtbHFGbXYwUUh2WmQtOEpNaGFOLURzMEVLbl84b0xKRnB5S0lsT052V2c2MlVZWF9XX0o3bFRha2t3eVdFVldrODU1aWpSZGZ1OV9fSW9yVlhNanJLV0ZqbmJkMGlIVDRlMnc2aUxuNmNqZGVCdw?oc=5",
  "titulares": [
   {
-   "o": "ABC",
-   "t": "Un tribunal de Países Bajos prohíbe la venta de las gafas inteligentes de Meta, ¿afecta a España?",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSGZoTHphME56UXZEQXVTakRXUUhKcGpfNWRzbm91aW5kdVRXdEVxNzF0YjU0N0hOcnJkNHlSbEw1SHpFNXNuemJNSjVIMjRGZmI3d1AtQXlqcXNyR3EzcGcxWDRmbkFFcDNqMjZfMF9OQjFUczJ6S1JoRHJGMEdlZEpHZlpiSTFVV25OOE0wNVJxaTkxd2ttMXRqa3BTSjZGNFpiVHFWLXFHZ0XSAbABQVVfeXFMUEw2NkQ2TVkyMnNRRF8wdDNwTXBPZ2xkZ1NneUNaM1FRNGpoUm9ZZXRKdnFQbzJIZUZWdHQyMjk5S1dzZlBnM2lsNlNiNkpfOEJBRkNxcFEyWG1vTmVYN2V5SV9iWmV3Y3N0WHdXZ2Zjb0hrY2NSdzdLMUxZRk1RTDBNSUNIRWhCaDlxRzN6Z0piYmRpVTk1ekg1Q3lXMU0zNGJWQllkd1dPc2ZzcjlveU8?oc=5"
+   "o": "Investing.com España",
+   "t": "Las acciones de SpaceX suben tras solicitar a la FCC la red Lunarlink de 605 satélites",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSGR1cU1WUFNWWVhtMWtBYTFZZ1VPQ1hJOExrRGktMXVfalNRTDItMWRCWnJjN1JPOUFBQkM4SGd2SktOYzZFUTlwcFc0bFVmUHVvdHdMQ1I1U2pQb1RXbzNFRzFyRmtqRnNsRVhtbHFGbXYwUUh2WmQtOEpNaGFOLURzMEVLbl84b0xKRnB5S0lsT052V2c2MlVZWF9XX0o3bFRha2t3eVdFVldrODU1aWpSZGZ1OV9fSW9yVlhNanJLV0ZqbmJkMGlIVDRlMnc2aUxuNmNqZGVCdw?oc=5"
   },
   {
-   "o": "XTB.com",
-   "t": "Las acciones de Meta caen ligeramente en este fin de año. ¿Qué podemos esperar en 2027?",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUDNTcWJJNjVTb3hlcUp6WERaSWh4dTBJMDBEVFpabjJPZm40VEYtWEx1Q05KVDZRNGR4UGJGUjR6a3lSWUl1YUhaajVoUTlHVVAwRGZqdzB1SFVuaFk2bDkzSWRlQTNLRmx1aDlyQ0dQZmFxNjNEcmxUY0ZpMkhPa3Q3ZUwta1JXT2thN0xFdTN4Nnl0NU04US13VlgwSEEtcjQ2YzNVdnQ1b2NiRmRFcTRxMklnYmFqX1ZuanhCUzIyVVRWbVE?oc=5"
+   "o": "Investing.com",
+   "t": "SpaceX shares climb after filing FCC bid for 605-satellite Lunarlink network",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVGVyMV9UMTRFVEplak1GemZWOGs3dFpnRTFsX01ZYzhISGVtRjdITGVTMVhhZldNQ0gwMldCaTFDaHBGMHd5aTFxNXBvVWFILWdzbnlQZmY1MUxZVlMzQmlHZmtTbWlLSXhIN1pEMV91bzg3NHhuQWU2czd4VFY2SGFnRk1YZmstYjFHOXlNYzR6N1NqYUFza1Z0blhoUUpKTDIxRmFUejBNbjB4R3JYVklNS2x3YWxaV01EU3htT3REc3hCUGc0ZmQyZlQ?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Meta to Appeal Smart Glasses Ruling on a Unit With Under 1% of Revenue",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZGxLNUh1Q1ZZRFRraEtaczlDd0EtRmZ6eHJVZlNjYWxGYW1jZzQ4dmk1WHROeWRrQUFWd2RIUDhZMGRybHMxNDB6QjNHVTlSNEs4UHVLeFUwY3ZwRmhqUkdvQmNEd2R4bTVQcE9pSUlfWGZRY3lDQUdqbW1MOUcwMlpHMUlBVlE5X0RyLVM2dXMyc2lpTUpMd1h5MEFYTHAyZ2NMRHlkWDZmWHhiY2ZwcDhBczdZT1JxZDZtUzRSOXV3SzFfUjZRdg?oc=5"
+   "o": "Spaceflight Now",
+   "t": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZV82TmhSbVljY1B0WlFYU2p2T1BkVGdEX0tXN3NpSmlpMU5aX21oVG00REs3VzhwcnREMTVaTlRUVnVoaWh0Y09JdXREdnozQ1JIMXV3YmZrc1EwWkYwMXo0LTR5LXk4S0JLNXA2ZUp3LTFBM2dwRjUyTUhTQ1VabjhRekRiXzZ3R200ZGFXTFU2djl4NDZiVERJaGUyZWJJdVZ3UWRLQzBLNUtvVktWOWJ3Yw?oc=5"
   },
   {
-   "o": "TorrentFreak - News",
-   "t": "‘I’m a Pirate!’ Unredacted Filing Details Meta’s Torrenting of Millions of Books - TorrentFreak",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbl9WcXhJTE9GWUVETFpEdXdSMUhTOHdpYW1UUEZRc1ZXQVhWSVJ2UWpxRllyRDhWcTFjM3RBUkhXSVp6ZXh1TThGWloyX25hbHZCbEI4bF8wTEpRTEhWX29QWXdZV3MyUWxkM1dNYldNMENkX3FpYUZNdmM3dnZpUXpsQ2dhLVZZaEVrQW9GQkFGQ1o3eTAxZTNvTWVWV09aaEpR?oc=5"
+   "o": "Reforma",
+   "t": "Busca SpaceX lanzar satélites para comunicaciones en la Luna",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdW1QVkFJZHItQXpaN1VaR2ZTQUJ2VUZ4OGwwS1YwNmYybkR3dzVpSFJHSFVnVk5GQm1wcW1jR3RRU1dQak4yRWdiZkNDQUZSQTdpSndNZUVnbWxIai1pcVdTbkR2S1hXZWg5U09kQnR5QkhfckFpNFRYVkozRzFhdzVCTWxtWVZIMWRZSVF2ejc3aDdIMTctMnBn?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "Meta Or Alphabet? Media Fund XLC's Biggest Stock Changed 15 Times Since 2019",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNnk2MzFteF9SQkVkWWJZVld3aGlfUnF0ZDBhcVEyR3pEemlxY21RczlUUGhkVk8tcGU1N19xaUpNVjhEMVlNTmhmSWFwT3V6aWdSQXY3TFdXSHlnWWdldFlueXE5T3k5Wnc2WHh2U0tEdkZQM1Y4S0hfTkJIVW1lOFdUb2RPTmlGUlJTNC0ySUhOZjlhemtCQTV3?oc=5"
+   "o": "Investing.com",
+   "t": "SpaceX seeks US approval for Lunarlink satellite network around moon By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdHVzcUJlbEJHTHFoOXc5YXFXZW1XaTEyR1JvZHV3UmlLallhUGxrSlBTVTVkOXo2dF9sQm9yNTA1bGk2dWkzYjFvZHBUVjFRaFRHM2pQVm5DbG5qRWxINUx6MURQcGNHMVRhS0gtcUc2bXp1OXQ3T2pTclgzYUo4dVBKWG9lbDUzOUdkOXRzU05yZlN6NS1oODcyMEZEcjNZS1VNTGhOUk8yY1o3Qk5fUHE5eERwcmhiMzRHNGZSZmVGQkE?oc=5"
   },
   {
-   "o": "Quartz",
-   "t": "Kingdom Holding sells $2 billion of stakes in Citigroup, Meta, Uber",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYzRIZmt1S0xPTF8xZTc5V3VUNG9ETFZxblRaUVg2cDJFVWIyZS1oWEtyR1dMdVlqUTYxdUQ4YVJtZEpXVkQ1VXEzc3BrMjRYNXJBSUQ4bTB4c2xWZ2pBd0t2Z0g4VG9DYjI4czFtTW8wdWVOYmtuNlBtOXhJU2dFeC1JaXhWZw?oc=5"
+   "o": "AstroAventura",
+   "t": "¿Es viable Lunarlink, el plan de SpaceX para conectar la Luna con hasta 605 satélites?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQlhod2xnaWJvdjgyVVJEbVFXcXBva3h0NzVRQ2N4UEpQeGVnTUJyNVlreTRQcnRRUFhQSUx2NzRyUkxHb1p3anRNOE1TcVNSU0pXWTlaQl80V2hRdWtSQTdzRXZNVGt0cVNwR21ycnRTWk51WnF1QTRqVHFJOE1lS3NUel81cTFqcHQ2M3RpczNzMVpsRDJyUg?oc=5"
   },
   {
-   "o": "TIKR.com",
-   "t": "Here’s What Happens to Meta and Amazon’s Earnings When Depreciation Catches Up With AI Capex",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZG9ydEJfOEVseTVyZHJYMHFRT3dpdmp5MnZoN3FiM0lhQWRqSVdUUjg3amxxajFMbUtYQldpejd2OFRFMWNoT2Z3aUVCX3JGdFZMUG9YXy1uWndkNTZMdndfWmhpbEVkMmdNQ19qa2JnczZwNmh3SzdDSERBVkNFZDZPcUw3Sms1Q0l0SWdOQmZRelRCWklJaVoxbUdOeTZWS1g1ZlNkMzRSS1BUNmlMeC16dTNDZ2Y4Qi1oOQ?oc=5"
+   "o": "Yahoo! Finance Canada",
+   "t": "SpaceX seeks US approval for Lunarlink satellite network around moon",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSVoxRE1veDV1NHZkeTF1OUZwMVdBclM2R2h3Wk1Sc3VPQ0tUSHlaUF9TUXl0V1A3RS1ibl9KOERqWlVtaXZiTjN2dmhseF9WZUt3S19FNml0UFFWeFRXcHBuVmpBZDktTllQQ3ZNWlZrWUxhY0hYVm1xRzBpbjBZSUwyck83bEVOQzRB?oc=5"
   },
   {
-   "o": "ecommerce-news.es",
-   "t": "Meta usará Muse para personalizar anuncios - ecommerce-news.es",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqLS1GV2lEaHZTandORVI4b0NVZEVEeEctNzlXU3RwVFpsMzFJMkpzbkIwdVRkamRBVGFkX3hnS0w3R0tkSEJzZVF4WklJVmtHQkVjWkZsNzV1ZldCSmE0bEJUeUM1b3R2aDJ3SERPSWY0NUxmVU5lWg?oc=5"
+   "o": "MarketScreener España",
+   "t": "SpaceX solicita autorización en Estados Unidos para desplegar la red de satélites Lunarlink alrededor de la Luna",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaVN1VHFSdk5oVUpkSHV2eG9HODFHRTN1NkIwVEVCdkFucUlfRXI1dmROTGU5ZnE3NUhXWW8wblNWM1JPbkFSX1B1eURtbmZSSnpPWktpLXRWZERQNWR6bkFaQ0lEMWZfWXdDMEZqZzlhNUYtNUZhcnJqa0pMejZOWE1NX0xDWm4tODFkN3dkdDZGcWRlSUQ1UW1rd2tLWUJFelRVVWtteXdiYjl6bjR1NTFRbUxUU1RFWFRISTkxZ2lFX19PTG9TeF9GMnQwdGMwVnhfWEdDZmhwbENPM1llclZkeDJaNklNbjdKQQ?oc=5"
   },
   {
-   "o": "CoinCodex",
-   "t": "OpenAI, Anthropic, and Meta Face Court Bid to Suspend Advanced AI Models",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1RUUzFjcVg4XzNfSXhhZUswdUFFWkltbGkwVnp6UkZGSWR3blBFbWFYT2UzRUhYOXRsUW4xZlZzS3ZzQTUzY2F6ZUJTWmUxd1R4c2tFLXhqTnNHSUhEVEhaWlJ5TnhGRWk4TVZYMWI3RDZTTkliOTIxbjRobGxyamVvTEVTTHdwcHRtZjBUMXJwdmtpZ25NYm9WSHdyMU1VMUhXeGpvMzVnalk?oc=5"
+   "o": "SpaceNews",
+   "t": "SpaceX planning 605-satellite lunar network",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByazBOeU5iQ2ZRU001S2pIalNrRHduUkR0dS02WmQ4Y2hzejltYjh1LXBRa0xaVEs4TDVYaUJRYWNlMVBvSGRiNTJEdWtDMFpSR2NxTy0wNEVxX2Q1TThhNGw3OHFqdkg3QmQ1Ty14WDRvMGdK?oc=5"
   },
   {
-   "o": "GuruFocus",
-   "t": "Meta to Appeal Smart Glasses Ruling on a Unit With Under 1% of Revenue",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWW1yVVp4TGdYaHdIZzQ0VFNoTmNkUkhuNF9rX3RqN0F2NzhBUkFmbUROTXpsSkIweXFJcXBFOElFQmJKclB4bTdYTzNsY2FFN3NzMHlFbmw3N0lDajg0NGtrdHRKT0tpT0NfUkRsRHdWSnFsUkxtVDd1ejZ3LVVneG9SbWJuMUhCNUJXWXRacFlTeDI2U0o2Nnh5YldNTDB6Qmo0b2Z6UFZmRWNG?oc=5"
+   "o": "WSJ",
+   "t": "SpaceX Applies to Launch Moon Connectivity Service Lunarlink",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3E1ODI4UTdCSWtNYUdrSDN1OUdPQ290bElSa2hYTUFqVVBSbnplMnFJS1FiSk9EVHZlemJQYWtuU25aUXptbkpaMVIySkxVQThpblgyQWhvdVdtVjZRSW5jbmFMdHM2UFoxNFZWRHdwUUxLY2MwVFZSYmY3MTRTVEdOZlplY2k0cGdRRmJnclRvWWdRaTRsQTln?oc=5"
   },
   {
-   "o": "es.qz.com",
-   "t": "Kingdom Holding vende participaciones por $2 mil millones en Citigroup, Meta y Uber",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQamxVd3BCTDZUeTRvbVhOYnJWWGQ0M0NRa19xSFIyakRQT2FrYi01eWZTYUxaLWRjT2hrc0IxRDRMaUtnc2I3ZlRodFBBVko4UzJKVVJyZUlySE9jTXpjNF9abV9oZjRubVlYT3p6dEQ2R0gxa2NyeXAtWGZDMW1nOGZuNzUxTTJpZWc?oc=5"
+   "o": "Yahoo",
+   "t": "SpaceX sued by men who say Starbase security barrier struck their vehicle, injuring them",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM3dEbU9kM2RoRDl6SjlJSHZ3NXMzeEJVWE5zZVBta09RVWQwSEtISkgxZEVUYUFQaFhsWTB3XzRtTHRKRElIalRyTWl1SEpfaHpUN2tZN2tFcTVkTVNBcHNtNjd6VjNMVjR5NHRHN1JXbmkwZXNrZWQ2ZllYWGRzOEQ4dExtVHJveWZETFR4YWg?oc=5"
   },
   {
-   "o": "MLex",
-   "t": "Meta’s ECJ defeat confirms broad EU powers — but AI may change the game",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTElmRGh3WWc2bVEtZXVrOGZxUWJYaGdFQlN1Qmg1QmtvUGlnVDhmQWkweENnSjRXa1Nzd1F5LUFtVDBlNU5QZW54OWxsTXlld1dWRGZXdGJabW1vSk5JbHEwQUJUZ0F6eVpDbzV0RnhwTXdjcHVwanZwdU5BczUweFYtZXRNbEg3MHREdmVWc05zZEJWeWpJRlo2SHFRcGF0N3doQnpZMEtjdmFhSnJ5bnpBMjlJZ0g2R0pSemtfa9IBWkFVX3lxTE5NM25ZSi1pWkY5c1VUWDMwNXBQdTY4Ymhyd3p3Z2NuZGo3RmdianJmdDRxYWg1OFNtem1WMUJXUVpndDI4VDVJWG5yUng5VmlnRV9Pc0twdXR6dw?oc=5"
+   "o": "BigGo Finance",
+   "t": "SpaceX-Tesla Merger Math: $573 Billion Valuation Gap May Not Be Enough to Revive Talks",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYd0NQbV9nNUZOUXVlYnU3MEd4Q1UxM1JISjBlbnlYNkM2RkI3SkFSemRtUXZQNXJ3VHNCLVc1Ui12b1lSRUlXWHNlZGNnMThjSDJCSWtPdGRkRkppNXhSRlROSzcyYUE1Ti0yVU9MZmpQa0pLSFE?oc=5"
   }
  ],
  "en_espanol": [
-  "Las acciones de Meta caen ligeramente en este fin de año. ¿Qué podemos esperar en 2027?",
-  "Un tribunal de Países Bajos prohíbe la venta de las gafas inteligentes de Meta, ¿afecta a España?",
-  "Meta usará Muse para personalizar anuncios - ecommerce-news.es",
-  "La saudí Kingdom Holding vende casi 2.000 millones en acciones de Telefónica, Uber, Meta y otras nueve firmas",
-  "Kingdom Holding vende participaciones en Telefónica, Meta y Uber por 1.940 millones"
+  "Las acciones de SpaceX suben tras solicitar a la FCC la red Lunarlink de 605 satélites",
+  "Busca SpaceX lanzar satélites para comunicaciones en la Luna",
+  "¿Es viable Lunarlink, el plan de SpaceX para conectar la Luna con hasta 605 satélites?",
+  "SpaceX solicita autorización en Estados Unidos para desplegar la red de satélites Lunarlink alrededor de la Luna"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "Las acciones de SpaceX suben tras solicitar a la FCC la red Lunarlink de 605 satélites",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSGR1cU1WUFNWWVhtMWtBYTFZZ1VPQ1hJOExrRGktMXVfalNRTDItMWRCWnJjN1JPOUFBQkM4SGd2SktOYzZFUTlwcFc0bFVmUHVvdHdMQ1I1U2pQb1RXbzNFRzFyRmtqRnNsRVhtbHFGbXYwUUh2WmQtOEpNaGFOLURzMEVLbl84b0xKRnB5S0lsT052V2c2MlVZWF9XX0o3bFRha2t3eVdFVldrODU1aWpSZGZ1OV9fSW9yVlhNanJLV0ZqbmJkMGlIVDRlMnc2aUxuNmNqZGVCdw?oc=5"
+  }
+ ]
 }
