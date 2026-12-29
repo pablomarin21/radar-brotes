@@ -1,76 +1,80 @@
 {
- "ts": "2026-12-28T14:31:25+01:00",
+ "ts": "2026-12-29T02:14:38+01:00",
  "fichas": [
-  "chip",
-  "nvidia"
+  "fed",
+  "oro"
  ],
- "medios": 13,
- "normal": 2.0,
- "titular": "Nvidia Is Reshuffling Its AI Chip Testing Team: Report",
- "medio": "Benzinga",
- "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTWFxY0puOTdLdkl6cFZ6cVl4NFFBelhxWTMydHkwV2xTNUJuMFRxYS0tTVVGZnJ4VGZUdUJfQkdEUWF6WW1SYTdiUGtjNF9VSzdzM3lsMjNET00zMFRVcHM2NllsTGtyUkxlcF9fXzdmNUo3aEV6MnNsWGdKZC1jbUY3TFJ5U2tSS0VXdUh5UWpNVzNNQXJFOUNGREtkdWtLcnl6c1g3SWRGSkZNU3JDYktIY2pLVS1BVXdobzNpS0s1RktIbFl3OUdia0xpOE9lY042UkFhUFZpRjRzY3plUWtpbjVvS09mYnhHTlFGTWd2UW1kRkZqSVRxZWNxeW5YQzFsZWJteDIyS0dfdlRLQkgtbnh2MTNuY0pr?oc=5",
+ "medios": 24,
+ "normal": 8.0,
+ "titular": "Gold Falls as Fed Hikes, Strong Dollar Bite",
+ "medio": "Briefs Finance",
+ "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNUVOTkFmRmo4RW8ycG53YWJXUGdycjUzS1hnRHRyTDBkNXdTOHRkNklEeHBVelZRYnd1V09sNGlXYWhFeHdQRnJfQXRQLWdtMkROdlNKM0RlaUJUZnRFb0hZUVdQdV80LXROTHptbXpWU3k1ODk1S1FKQk5yZ1FkWEcwZ2JHUC1VcnkyTFlrRnE4QQ?oc=5",
  "titulares": [
   {
-   "o": "Investing.com",
-   "t": "Chip shares fall as strict new U.S. chip export curbs loom",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2JnSjA5eWJ3T2JQYmk1MVdDUHFHVy1RWEVYRVdqU2JGLVFpWVRxNmUwbmFUOG9rdjV4V09BUTZtRVcwWHJVOHV5YkFseVIwYWZScmk5aERMUHl1bEpiRmlZTlZWRXRhLVVIdHBKTGN6d0NpVFI3SGpaN3FGaU5vVEpZUHJlblA4TC1vUlBnVG5XTExyeGFUTnFZVlBabXNQMmZaRDNST2NZTzlqbnB5VVJJTQ?oc=5"
+   "o": "Briefs Finance",
+   "t": "Gold Falls as Fed Hikes, Strong Dollar Bite",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNUVOTkFmRmo4RW8ycG53YWJXUGdycjUzS1hnRHRyTDBkNXdTOHRkNklEeHBVelZRYnd1V09sNGlXYWhFeHdQRnJfQXRQLWdtMkROdlNKM0RlaUJUZnRFb0hZUVdQdV80LXROTHptbXpWU3k1ODk1S1FKQk5yZ1FkWEcwZ2JHUC1VcnkyTFlrRnE4QQ?oc=5"
   },
   {
-   "o": "StreetInsider",
-   "t": "Chip shares fall as strict new U.S. chip export curbs loom",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWNsczBYbFZzdGxocnpid3dBdUR6QTczcUlJSTEwX2kzTXRCbWdZQWVvNEtkdE93VEkyR3JkXzVaTzdXdmV4ZV9HaDI2TXF0X2pHNDdHTkFHbmVzbVB2NkJBVXpDeXdVZ2hNZUl4OXVGZlZKalZRNEFQT0ZiT3UyNHhpUVhCaHl2ZmlOY3YxZjlFcW5fYnIyeEx5aEs3bXA5QVE3OFdydE82aTB0UUl1Mkpn?oc=5"
+   "o": "Maine Public",
+   "t": "Thousands of Maine's vulnerable residents fed over the holiday weekend",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObFR0emV5VVVHM1hDNlNKbEV3Y2RTU0RKNVM3WWhWWkVCMFdYQVVsVVZ5QWViSm5WMmdtal9rYnhrTldPVXY3RmN2Y3ZkMzhoVTF3VEljZnVLLS11Z19QaXhIYmNnX2tyZGhmZ0ZzYW5HTWNnSm03UGxndFZxeDAzQURjYzRBNXdLUUsxRWpFbkZBYTZZTHJKY05sVEJxZmJabnlfenVBb2lwdmF1bmhOa3pUN1k?oc=5"
   },
   {
-   "o": "Benzinga",
-   "t": "Nvidia Is Reshuffling Its AI Chip Testing Team: Report",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNTWFxY0puOTdLdkl6cFZ6cVl4NFFBelhxWTMydHkwV2xTNUJuMFRxYS0tTVVGZnJ4VGZUdUJfQkdEUWF6WW1SYTdiUGtjNF9VSzdzM3lsMjNET00zMFRVcHM2NllsTGtyUkxlcF9fXzdmNUo3aEV6MnNsWGdKZC1jbUY3TFJ5U2tSS0VXdUh5UWpNVzNNQXJFOUNGREtkdWtLcnl6c1g3SWRGSkZNU3JDYktIY2pLVS1BVXdobzNpS0s1RktIbFl3OUdia0xpOE9lY042UkFhUFZpRjRzY3plUWtpbjVvS09mYnhHTlFGTWd2UW1kRkZqSVRxZWNxeW5YQzFsZWJteDIyS0dfdlRLQkgtbnh2MTNuY0pr?oc=5"
+   "o": "ABC News - Breaking News, Latest News and Videos",
+   "t": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5"
   },
   {
-   "o": "TipRanks",
-   "t": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket on December 28. Here’s Why",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRHZIRl9QTmg2dHVKUHpsTFdXYUFxdlBLc0hlM09xZ21qUzFxa2VyYzBpX2o5SjRFUDRiMkJfMTlPTzBxZ2g0ZG9FM2V5OVZLWTRZa1BKNWljLTVmRFkwQXJleWUxc2xOMGZMUVA1UllkY01oNUJhZmR2aEVQT3NNQmxtWnN2ZHZxMy1FajFUcDBVLVJqNGc1Q3JSWHh2VWpJZzB0bTZlTXdNalNCSlhjTk9ZTUVseVB0b1pSQXpR?oc=5"
+   "o": "Diario Estrategia",
+   "t": "​Trump señala a la Fed como el mayor enemigo de EEUU",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMkxqTlYxMkQ2RWZHUHZfRm5KYVFxVmlWNjRjSHFQd2FjMVQxSWlUalRpUmk2b1VqcG91SGl6Sjhrdno4WGxiMjdUTEVlVmhqTTFUQnB1RWpWSkxUanBVckg1LU43bXBnZkwyaVpZSFBOc2NnYTJOWk14OXdDWW1yMGs2c3hLcE95ZVlsaVhmZXl2eFoyUmo3aEIwcUI1dEpGbVNv?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Stock Futures Fall Amid US Strike on Cuba, China Chip Export Concerns",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDFpbVZmYWJyTnlOLUx0d3Zmd1JTTDZLYnc5emRlem1IZHRlaE5zWkVCTEZLQmtMZDlZZFlvUVlpODFKeEVXYS0ydTBHR3JsQTg0UXctMXVCNENYNHhrVW5scGdTZHFRRE1TcWZtRUZvaUd3WXhScTVvc2k1MG1WdmZDbTVQTkpXc3pTQTBSWFJzeFZkN2tsLUJvb2JtVk1SRFJNNXRWVE5nVjI4c1ZPV0FQUk82MzZHWHZUVTNR?oc=5"
+   "o": "Hoodline",
+   "t": "Orlando Housing Market Slows as Fed Signals 2027 Rate Hikes",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT09iak5tQTZIWE5pZmUxN3pQZ3hnbG5JNl9zdG5MX0xoZGV0UjZtWlpnU2R5R0laMGF0dHByVVRZbFBLSUpqNGdURlJqVDhGbzFLUkNZX3FUZFFIQ09PS0JGN2hFNzNaU3dxbHI3aFFjT2paR0ZSX3FhZm9ORWJvYnlmNkpEaFQ1aXVnQlZrU21KOGJZWldRNi1B?oc=5"
   },
   {
-   "o": "AI Insider",
-   "t": "The Week Ahead in AI: Trump to Let Chip Export Bill Become Law, Google Adds Gemini Cryptography Guardrails, Mistral Discloses Sandbox Breach, Plus, Upcoming Events",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaG14clkyTXZfZGY5OS1LM2R0OFBna1JMdkFRaEdFZmNPTEM2cHYwS3M2RV9Zd3puU1I3VnhjY1kxVjRabHFzU3cxOEtSd3ZMaVZjTE5PQWZIcmxMZHVzOVF4cTdkS1o5Z01nQ0s2WW5wWTk2TGJGTWZKVjFSTThYS2YzUXlRTWdTV0xncmhCZlFELXA2SDJYX3FKLWtYSW1fd19RM3ZmTFdyRFJrcjFKWVBaUEMyaUFiWUl3Nm1CQW5lX3hocmVsLU5veFQ0SFdWWDRJWnVfeUZCODVQTko4d0tzdEJMNXNuVm5MNk9GbGpSbTMzekpwRDZOcjYxdkg5RVM3TGxTV0hvR0pSM3A2bDdyQ2JyV3R0X3pGWXp0bGk2UQ?oc=5"
+   "o": "KVNU News Talk",
+   "t": "Trump says Federal Reserve is the ‘biggest and most dangerous enemy’ of the US",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ2RyMDFQY3BQdU1vMF9FZmJUMXFnSXpackdaTkJWWnJQclB3dkJVNGx5NTAyR2hCNmVUTVpFRjV4OUI5WHRTZ1VodFRVZ0sxM3k1eGFBb3l3QkJhOHB4UENQQU9LY2FhUVAtMkhiMlJ5QnVHM2Nta2JSSUZUcUNzU0dpdHhiTmxsYzFycFJuRlRfNmdJYWVvQ3RKbGZpeVE?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Nvidia Chip Probe Widens Over $162 Million Server Transfers",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMjd0YmRDamNKRXl0OGpvcThVV2FEVTZybVo4WmZQaDduZFNSdldVV19ZR2dTOEdMeWJQbURMeFIxRHl3SFVhTkNYOXFKOFZmVGh0Nmozc0h6Mmo4N3RIRklkR1pBeVRIT1YxQ2V3VDZWN3pIaEtJR2RuQUhCb290YjZlaHJQNTMzcE1vb1o2QlFzQmp5V3ZmaTJ2VTVpQ0xEVk4wQ1VoR2RqR28tZ0tRY2VpX2FEdWlmZHc?oc=5"
+   "o": "bloomingbit",
+   "t": "Today’s Key Economic and Crypto Events: Fed Balance Sheet, S&P/Case-Shiller Home Price Index",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IMVQwN1FoeDkxN0lUMDdNX2VoWjNCak5QbUdJckVBNWlLTUZLTUxmdjNnYnpDanVFZkpYbkJVdGktZWhaMzRLb3IyV21vdnpWVjZWUw?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ3RxUkQwQmJPcmFXOUNMbnlyY1pZZ2h6OXJqOTk5c05ZR3BQbTNHY3FKMlJtYTFsNTBkWDZnT183T0RjQUxfaDVVMGZLdHA3LWd1b2F1MXNrMUFnem40UFF2bXZBbTRWZU9FTnVkak52SVBpYkRHbWk3eldKVExWWGZKcUhDRl95RlB3bHNmLXFfTU9uajdlQ2MxNzd3LWo2TElMcUF1TjU4aVRjdEltNE4zRVBNZXFNQmNSN3g5Y0RCbHRhTmJldWdxTTU5NHhHZ0RyNS1nYw?oc=5"
+   "o": "Raw Story",
+   "t": "Fed-up voter torches Trump in furious C-SPAN rant: 'Want to feel like macho men'",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5kSGpOUHJHMjVaRWFUSndxUDd1SV90dFpISXpZY25nSURQV3NldXBoOWU5NUJZdm85YWJkeS1SQ2FiYklQaU5CdmtzOVp3MUZJMWNXQtIBZ0FVX3lxTE4zRzZkcXhJc2Y5cDdOX1VORFRjSnpmWlhrbTRIb2VxRmh5NTJtMEo4VkpLZGZ6bHoyd3F4ODFiOW44dmJ5YUxid2pfamtrNXhneTRwUklTRXMzblhIVE1wXzZ1aFdnWE0?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Bloomberg Surveillance | Stocks Decline as AI Chip Crackdown Halts Rally",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-surveillance-12-222026-video"
+   "o": "Better Retailing",
+   "t": "Fed launches campaign to tackle crime in local communities",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV0tHUUNoVlN2MW1ZaWRxU0lfb3hSUGNUTDVTWFJpTUxlODluU2loaEM0bzVyd0FSWnA2R3dQM0J2cmFSS1UtVXdnZ2VEaTJVczBya096TnhkdFByWU1KZzJNNVJ3V0dyWE5KbnlUMWUxQ3FuNXBfeEV6RlFvVzhCZHQxRG54dW1ZWWMySEZMdXQxTUtkaEE?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Nvidia Restructures System-Level Test Unit as AI Chip Design Grows More Complex",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tUFZHd3BHZ3RLVFRZdTIycEhjTk1JLUMtTGJMeE9GSTB6SjgzZXdlY1JSMHhOS3B5WEZLcDJEZUdWYnY2QURiTzE4YVEyaWd1eHU1Sm8zRlBmM19BQVJZc2gxc29NZFYyZXBaeFVaclhjWEQyNUE?oc=5"
+   "o": "Business Recorder",
+   "t": "Trump calls Fed the ‘biggest’ US enemy over China or Russia",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNXZMc0RzUTU4Sk9GTXE2TDJ2LWRqQ2M3ck1jWE9wNDVjaFBYM0JMMzMtTzNvRGtHZVZlUm5RTzF2bFVvYmpHRF82eGNLbVdPVG1LQm40Q25MT3F3clBOd0FHVVp5cHVTdHlYUnNvdmp5b2hQNzhRd0IzYTlhd0FQUGZpUklsUVJoYWtOQ2Q0ZHNZS2pOTE84X3Q2dzRiZ9IBVkFVX3lxTE5OUlp5ZDJ2aHl3WWlESEhObW1wVkdEamQzUnd4TUhBZk1fMGNBYzR0T2xnanRRaXRHTHVFRTN2TVZZTjJZc0t4cmxaN3BsVHJUQkF1eVFB?oc=5"
   },
   {
-   "o": "AI Weekly",
-   "t": "Nvidia Restructures Chip Testing Group, Promotes Liang Xue",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcFRWcWYtS191dndZZC1GZm94TjZtR0hjRDBXQ1JFTXN1dGxidm9NRklsOUtoUzZWWml5SkRsOTZVWDlRbm9WanlfU3I2QTRNNkFSNXFha3U1ZG55U3pNTXVOYWVhNUk3TFNNNjE1NnVFSndvV1RMdjFjbXNKS3l1SWFNUTNZZkMxeGREYQ?oc=5"
+   "o": "Business Recorder",
+   "t": "Gold slides as strong dollar, Fed hike bets weigh",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdVRQNkNkTkxzUW5IdmdBYzBMc3FwUWlyemNod3p3dU5rd0VRa2wyMHhZTGVXOVd5cm01dGF5TjZybHppYWVIV3FTYUFTUnVsR1VueGRoN2Z0N05HZGppYTU3N0lHQndPcXJrUDZaRUdnWW5xRldVaVEtUU4xT3lHNk1wQXg0SlFmck1SczRuaDNkd9IBVkFVX3lxTFBEQjg5WFFCRWo0aUQ5UnZPWkdRTk9QeTBRVFZTc1d6Y2hacW54ZF9DWTBIOEpUM2JCYlNTcTk1dzNBQVVHWU5GYW5BZW1ubkF3TjdvSXpR?oc=5"
   },
   {
-   "o": "GuruFocus",
-   "t": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case",
-   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxONDZJMUZKaDJLaEpOYUJjejFhTkdySWFraE1ibmF6YTJZY1l4UmdFZkxFTVA1RGxJTGN3NDBVaVBiNVAyT29ZbmRFVE0wRHhvMXJVdjAxdkJSWVZ5aXVYbHBHTGpGYUNsVjRJUTFQRkJWRTkxMkNGWXBud2ZqQWpxX2FOTWM4MnUxZnd5UWN5OGNDdkRXc0RrSUhBUTNwN2FsOGJlV1FGbVU2cnhLaTdhbTIwOHMxSHFGV2lUTlZkTkN6TmRKT01WeUNzZVBnYndJRjlpSjF0dUpJRllOMHcySnpkcXpoOUFYMkVUaXYxSms4TlUwckZ6Sl9aWHBReFNaUDRlVmU5Nmw4REVNV1NTSVBDWFpRN2x2YnBuM1NqaFk3azhRdDRqbkF0ZjI4ZXVzTXlwNVJwLWJPUUh3SG9NSjNndE1zdDZ6?oc=5"
+   "o": "Business Recorder",
+   "t": "Trump calls Fed the ‘biggest’ US enemy over China or Russia",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OUlp5ZDJ2aHl3WWlESEhObW1wVkdEamQzUnd4TUhBZk1fMGNBYzR0T2xnanRRaXRHTHVFRTN2TVZZTjJZc0t4cmxaN3BsVHJUQkF1eVFB0gFWQVVfeXFMTk5SWnlkMnZoeXdZaURISE5tbXBWR0RqZDNSd3hNSEFmTV8wY0FjNHRPbGdqdFFpdEdMdUVFM3ZNVllOMllzS3hybFo3cGxUclRCQXV5UUE?oc=5"
   }
  ],
- "en_espanol": [],
+ "en_espanol": [
+  "​Trump señala a la Fed como el mayor enemigo de EEUU",
+  "Goldman prevé un alza más de la Fed, luego un recorte en noviembre, desafiando las apuestas del mercado de bonos para 2027",
+  "El oro cede ante alza de tasas de la Fed y fortaleza del dólar"
+ ],
  "investing": []
 }
