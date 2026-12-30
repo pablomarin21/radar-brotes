@@ -1,77 +1,87 @@
 {
- "ts": "2026-12-30T15:08:10+01:00",
+ "ts": "2026-12-30T16:57:49+01:00",
  "fichas": [
-  "minutes",
-  "fed",
-  "futures"
+  "anthropic",
+  "ia",
+  "spacex"
  ],
- "medios": 18,
- "normal": 0.5,
- "titular": "Stock Futures Steady as Investors Look to Fed Minutes",
- "medio": "WSJ",
- "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
+ "medios": 30,
+ "normal": 0,
+ "red": "investing",
+ "titular": "Las acciones de SpaceX caen tras informe sobre uso de IA de Anthropic",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHFOR3BNSC1lcXd3VWE5dlg2aEFHZ19NOXJKVVQ0dVpiX0hHZWZ6alJtMTdtT3lnWkdKMmI5TkxkUEpyQUt1RUtkYTlLa0c0RlBfR3ltZmNYWXhMT1hiUkdnN1JBTVdLZjFWWlBXTFRYZEZGSmxweEVaQWtLMmJNTk5JT3lqNDBoT0FDY1lyQ1BIMjdPdWlqMzVlM21iVUVwX0VLTDQzQVA1aTkyWDVSSjFzLXk1SkI2STV6WE9qZGQxSTA?oc=5",
  "titulares": [
   {
+   "o": "Investing.com España",
+   "t": "Las acciones de SpaceX caen tras informe sobre uso de IA de Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHFOR3BNSC1lcXd3VWE5dlg2aEFHZ19NOXJKVVQ0dVpiX0hHZWZ6alJtMTdtT3lnWkdKMmI5TkxkUEpyQUt1RUtkYTlLa0c0RlBfR3ltZmNYWXhMT1hiUkdnN1JBTVdLZjFWWlBXTFRYZEZGSmxweEVaQWtLMmJNTk5JT3lqNDBoT0FDY1lyQ1BIMjdPdWlqMzVlM21iVUVwX0VLTDQzQVA1aTkyWDVSSjFzLXk1SkI2STV6WE9qZGQxSTA?oc=5"
+  },
+  {
+   "o": "Investing.com",
+   "t": "SpaceX shares fall after report it used Anthropic’s AI to train Grok",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVC1xNVNkOFRJbTVEUU1mcUs5QUd2U3dKQUFEWDMwNU5TeUFTWHNnRVRYNGVva3RkYzZCNEU1X2NETDZXcmZIRElUczVLWW1lTTZRbm96MENmYW5IeWtTUDgwTm9qVUFQcW9XYm9ZVWdjOEJUYnQ1MzI1QS1EOUk4M3lzT3RIbkRsVTZfYlQxYTJ3VXhEQUJfUlhaa2VqeWJ5aWFmVVpKZjBjaHZ6ZGxpSmVKaFRMUEIyXzZlMDl4TVlmZw?oc=5"
+  },
+  {
+   "o": "Seeking Alpha",
+   "t": "Anthropic cuts off SpaceX, Tesla access to AI models over alleged misuse: report (ANT)",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc1ZXVlBPSU04VGxkXzVILWZKSTFjMVpBd0xMbndITEpfWVdnZjg1cU0wRjFsVFY0aktoeHFXNTZJcnphQTMyank5SUxERFl6Si00YXQwak1CUlNOSFZMWk1Cc3hPYWhJLTRabUxnN1VhdFN1Vl9ZSWZUdVNDZ0x3VVpMQVVlM212b2JHRUhZNmhaSk1qR2dqd2NuOGNsejF6S2IycHBMa0JjdEpYSFBfZkpoRy05ajA?oc=5"
+  },
+  {
+   "o": "oodaloop.com",
+   "t": "SpaceX Covertly Used Anthropic’s AI to Train Grok and Got Caught",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEJfN3B2LVp4eHZRWDNvbm1BUEo4QkZNTTlybW0xeXVPa2s2ZVJGZ3dtVlM0ZmxwSldGYXFoaGh2QzkyWk5qMmd1SV9VTTFSdTh2Zi0wS2hsTjZLcFk0Q1VQeG4tb3padl82QjlVb1llak5palNVYTd5MFNmRm9paFRXQVpkNl92ZVdqMHhHdWFYRnZyWXYwbnZQSkNGQXdHOWgtX2ZR?oc=5"
+  },
+  {
+   "o": "Prensa Libre.CR",
+   "t": "Anthropic vs OpenAI: ¿cuál es la mejor inteligencia artificial en 2026?",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYnltZWlEalFIQVEzUkJLVlVMd1FVM29UNnZIaWU5Vk01eXN6QzRRSC0wZHFTMU5Lb0lGakR4aGxnTFY4N0dYTXVXZFVONzBWUlhLY3BPSUhtbVNMQlJaTzVpeTRqVkRVNzFfRWwzRW94RXdndExpdkR1NmpfVXY5UHNJSTRsX2J5bm13cXRYYXFzVmwzVUdWcmJUMEdPYmM?oc=5"
+  },
+  {
    "o": "marketscreener.com",
-   "t": "Markets Extend Uptrend, Fed Minutes in Focus",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZnFGLVhvTm9uVnMtaTZBU3dvR0Z2MW5aSjVBRXNvaHZnV3F1TV90aW5xa3VoY01fcXJWdmdEZjZ5TnhDVW9RNTh1UFNOWC1yenFoWEM0SFR3WWVjSWRYX3VGdjVIMDY1RDJ0VE5VNkQ4OHdaZFh6NlRKRTNRQnFxVkdfVlBJV0EtRWEzaEItQlBHY2pBOHdSYjRTR2c?oc=5"
+   "t": "SpaceX Covertly Used Anthropic AI Models to Train Grok, The NYT Reports",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVXlMdnV2NEZjeHhobWxhMmN6bngwdHhzSzY5WG9lOW1uZXlmLWd2MzQteWRMc0h3bk1nTlQyTXRiTWZVUXpSV09LVWZWemRYRHdsbHBKLWFRR3ZJRDJ6QlRLdFljUTVhQm91Y0t5MVVWUmUzSmtrZ21iak5kVUVFN3ZJOVNwbjlVa3JWSExZWllrbjBoYk1LZzdKc0lTUnBNUzJHcGVLMDBMa2poREdMVFh3SHBrODRYc0FRbk5jc2g?oc=5"
   },
   {
-   "o": "KuCoin",
-   "t": "Fed Minutes to Detail Inflation Debate and Economic Outlook for 2027",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnVNcGx4d294bG9DTGVtWl9OLUhhZUtVcUxQWVd5S3dOMXdvWi1BNEJCeC1UczgxQnk1WWUxRGZCcDV1bWtralIzdU5raGx0OTlYbXhGMVRidXM2dWN3NS1TaWVWVWUzN29ZdUQ5Z2IwbHVGUFRvNzdLSmxOZHNWbkdtV3FsaXg3UXNSZXdMMWlhamZuMDZXdGE3VGdnTnFVNWsyVg?oc=5"
+   "o": "MarketScreener España",
+   "t": "SpaceX utilizó en secreto modelos de inteligencia artificial de Anthropic para entrenar a Grok, según The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUWZWTW05MUt3LS1SaUFJRGMyMXFGU1dhVy14ZGdSOUEzd2ZXS2ZKazdtOGxyaURURUNBTGQzN25ySUFIOFJBb09LcW5FV09zYWx4MnNPNkt1SmN1Mk02eFlSenJxYnhWWEFlLVlCVExIdUZSVzRKeFhxS1hpVDdOckhubF9sVzczM3hReHRBVUxNRlJoQVU2aVZLTERlQU0xYjFOUWRhcHQ1eXRNQXNXamhIc0dVLWV2bjFPUUFDdmFmVzhYVkg2OXpqVjhOZFlkWVRLQmppZThoRXMtNjdzcjNURzlUMEh4?oc=5"
   },
   {
-   "o": "WSJ",
-   "t": "Stock Futures Steady as Investors Look to Fed Minutes",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5"
+   "o": "HiTech.Expert",
+   "t": "Licencia MITNC: 18 mil repositorios de GitHub contra Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51WHQyVUlnLV9HMFp5MXRKNjU0NE1naUxWRmt4OFNzMG9Qa2c5WG5WQUYxVkRqLXA1XzQ2TG5sWl9aekZWaUxaLTFULWZTc3ozZHY2UXh2MmRwU3V5cmNHTkx6Z09iZ29MUjBvZjlRUkJWVW1VeHFFZzZR?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Stock Futures Steady as Investors Look to Fed Minutes -- Update",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNckt5eVl2WjNvcjFiVjAxbnd2WDl4bzdzelZ3dEdsOW54SklobmNMNHNNajVFTmVEbGVwdGhZNVF5RU5XekEyc0VzNW5UVkRTalpDSVdKVlljb3hfdDdCMWkteG1BcUluanJGT2laUFpDRjJJTHZJdVBHcFJxa0R4M2o4c1dwVnBIZGxuS0g5MUQ1X1lTX0phdE0yVktDd1NqMWtyU0M0WEgteUxOSzR2Sld3aw?oc=5"
+   "o": "Clearance Jobs",
+   "t": "Workforce Predictions and Insights From Anthropic and National Security Leaders",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZVhEZENzTFh0Z3FLZXJkdWdNVG9uSEVHNTNuQlJ4MHJiaGF5YzZwUFZUMkhYdW52Q0h2TTM0eWhhMlU5WkpzSzI0MzN1THg4QUJWYjc1NDAzUXBKeFZiVkF6TEp6blFudjlKc2V4XzlxWHpCbGRTczkzc20zZzBEd1lyVkVqeEdQckZ2bUt6QzJlN0VlUDJDWmpfQ1ZnY253TzZmYmlkaW1qU0dBV0NfQXZjdzYwQmVOYklOaEFDOA?oc=5"
   },
   {
-   "o": "Zacks Investment Research",
-   "t": "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcWxZY29jT0dFdkVyU3FwcUx5eDhkSUxSV2FRSmk5dlU5cTJLbTdIZDFrMVpaNktJRGtlSzdkM3FhYjNsbG1Jc2lLbGlVd3ZwOW9OQVkxLV9UazVhakNYdTFWcWxTTUF3NzRPNXVNR3NWQUR6QWNKbWtxeUpDZUp3X281ZUxQdmNLdnNMdk1ZTUMzQV9lY2FHUzdITFgyNTdL?oc=5"
+   "o": "The New York Times",
+   "t": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "Stock Futures Rise Ahead of Fed Meeting Minutes",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1RscDFab0JSZnpkTU83UWZYbTZzYm5zenBFbERoMVFhTlF3OFdfOEpwY0wybWhEVEVrc01XOS0yT19aa2txdVRFRV9Rb1VLcG9CUkVQNmVVZDZGZXhPOVRhNU5MbmpHbW5BQmdvdjZUSnhtdkFiVEp0eWFJZVF5dkpaaGUwaUVIY2JzTGg0N29MYlY0UUpOWDZyRXhseFozc0E?oc=5"
+   "o": "24/7 Wall St.",
+   "t": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History - and It Still Wants to Go Public.",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXBuWjFWdEswdUt3czM1RXVQTWVLdEhIQlJEWFpuaXhrSENZOGFfTjVWWHBiUGNLTHNjM3ZtakhOei1ydFBic0lHRUh1RkRSS1Nzb29ybFpXWHRnV09lTUxTTnBSQlkzckpXcUlCdmVSbFp3M3luWUx5Q0NYZlBYU0dKUnBDZE02NkNBYk5hTFhjZjdmY1l6ZkdWU3BfdXhiemQ5Z25UaG9BUXJ2LTBNQ1dtRl9ZRnAwQWszMEZPWFZaUXVYZjIydFZTSDhsRGlZVzVZdkpHMTFIYUgwNUJ1eXFWanFiZw?oc=5"
   },
   {
-   "o": "NewsBreak: Local News & Alerts",
-   "t": "US Stock Futures Edge Higher as Markets Await Fed Minutes for Guidance",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcXE1LTJwMVVBTnhrZHd4bmQtcmhTS25FdHhXQWNfZ0pKUC11NndjZzJLTDJNMF9VQ0pBVENkZW1DcHZEbHo3a2VfaGdpZVBzMkxvOUkwajdveVlTY3dDcS01N3VpYjI0MFFYZlZ2Qkk4dk9hbG1qUVNteHd5V2w4ZV9NTFpyUTAxZ3ZOUkFZNU1pdy1TdlZNNmNFa3E1cVRZSVJ4VmFzdEsyU3BMRjV6d2l6aERPa2Zka1I2TGNPdWNNLWxJaDVoRDMyWQ?oc=5"
-  },
-  {
-   "o": "TradingKey",
-   "t": "US Stock Futures Edge Higher as Markets Await Fed Minutes for Guidance",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS1V0TEQ5YTVFWDR4bUpKTXItbXBLVnJWZEZSUjU4U2NsY1dXYWhhcmlXRmpFLWhvaTZ0MUdXQlpyM1lWRWRPa0d6Wm9RWnRnQW83Y2V2R2lDVWJabElMN21nUjg3Y2RweDlHc2xBejdINjJDYThWZUlNM1o0VTRITGQtNkg4aUpJeUdUSHRObldLYjBJRWVOOGZCZkxDRllWbWw2UEg5YjU3cUZSaXp6OVZTQlBQV1BkT0xaUjlRT3ZuVWRGOXc?oc=5"
-  },
-  {
-   "o": "Action Forex",
-   "t": "Yen Jumps on Intervention Nerves, Oil Slides and Dollar Holds Firm Ahead of Fed Minutes",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTUV3TEJQZzg0R2ozQlF4QlhpdnZOZl8xSnltTUM4ZFBvZzBNWGVDLURzaG56aGxNTC1VS01kbnNOOXc5emtGR1F1U2ZrZUd3LUdlLXVVTC15dEtjRHhCLWJMZGw4Q0txVUtOUFhQSWpfZHNlc1RoQmNQelJUZlo4a3ZiTXZIV1czSXFHZEFGX1FjdUtQdEpUTF9VTVUzMmRMTVNwdzdCTXYxYmJJTnQ2ODFDMUZ1T2NIQTVwMHNlLUtyUzRZNlltWkdjMXgxQjBpVE5VT1l4ZVdENFJwdFNuOV9SSXlkRVct?oc=5"
-  },
-  {
-   "o": "www.ig.com",
-   "t": "Treasury Yield Holds Above 5% as Fed Minutes Loom",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUlpZaGMxSmNQQ0RaUl9MaFk5OXVOY0pJcnp0eVh4bk1fdDNPcGd1NzJKVW04LVJzdzI4ZWZNTmNHZGNKVFZjbzNHNFM0SDJvdjJCZzFmTzJ1T2ppTjBxOUpDZk5lMHFTV2pPTkdoWjJJTW1nbTlBYVlHMk15UHo0TUlR?oc=5"
-  },
-  {
-   "o": "GuruFocus",
-   "t": "First Look: Google Gemini Code Theft, Fed Minutes, Tesla Cybercab",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDI2MkFNbWRJczFmNkRQZHREX1A4YXJ6ZjNNTlpfOGRRaklMdXJ4UWh0cDBoMUFJN040b3pRMDhTUW5VRWJkbHNCR3dHWjUza2F6cVZrOE5vdC1sSTdDWXJCbXVaYUdtR1VvZFBjUGJUZkY3RGNnbXY0WFgtZGpQSHlVNk1rWXFyOC02dWZfaEdaMWF1VUM3UHlNTmFhTTBaeTJr?oc=5"
-  },
-  {
-   "o": "CryptoDaily",
-   "t": "Bitcoin Dips as $225M in Crypto Positions Are Liquidated Ahead of Fed Minutes",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU1ZENWFFZHZzbjRrQmVKRXZpMFFhMUJUY3Z3ZlVvbVllVkRCdks0ZGN1MFpPcGNUS0NSaVBxQVpNS1FDUm5SWTdlb0EtVDY5YUw5bzg2WVp5ZkptNlloamRqckRpYV8xRnp1WTBNUWcxMnl5c0Jzb0U2R2pYb2w0cjdOYzJfYWMtQmpHVk5vSTRIVk8wck1lUXRCRUlJbXBOMGNOWElFM1dOcDZ5bDVz?oc=5"
+   "o": "24/7 Wall St.",
+   "t": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage.",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "Las acciones de SpaceX caen tras informe sobre uso de IA de Anthropic",
+  "Anthropic vs OpenAI: ¿cuál es la mejor inteligencia artificial en 2026?",
+  "SpaceX utilizó en secreto modelos de inteligencia artificial de Anthropic para entrenar a Grok, según The New York Times"
+ ],
+ "investing": [
+  {
+   "t": "Las acciones de SpaceX caen tras informe sobre uso de IA de Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHFOR3BNSC1lcXd3VWE5dlg2aEFHZ19NOXJKVVQ0dVpiX0hHZWZ6alJtMTdtT3lnWkdKMmI5TkxkUEpyQUt1RUtkYTlLa0c0RlBfR3ltZmNYWXhMT1hiUkdnN1JBTVdLZjFWWlBXTFRYZEZGSmxweEVaQWtLMmJNTk5JT3lqNDBoT0FDY1lyQ1BIMjdPdWlqMzVlM21iVUVwX0VLTDQzQVA1aTkyWDVSSjFzLXk1SkI2STV6WE9qZGQxSTA?oc=5"
+  }
+ ]
 }
