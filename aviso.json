@@ -1,65 +1,82 @@
 {
- "ts": "2026-12-30T12:35:33+01:00",
+ "ts": "2026-12-30T14:47:33+01:00",
  "fichas": [
-  "amazon",
-  "cramer",
-  "jim",
-  "than"
+  "gucci",
+  "kering"
  ],
- "medios": 9,
- "normal": 2.2,
- "titular": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
- "medio": "24/7 Wall St.",
- "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakxKblkzOE5sT2RwV0l5WUVXTEdYZUx6MTRwVW1ocjFnczYzbjg5Zlk5SmZTSC1oallWMnFkbDNhRk5kUnY5VUxUME1DMUN4NjVESy16MHpyUndvSEdOVmx4ZTd1QTZWWlA0bmpad2hwdHpDVkJCMzVTSzdubGlZOVA1UWxQWjBOTkxPQ0dmQVlBMlRacjV5bndzanZ2XzltcWJ1VGF2YzNoekZUUVZHSVpSTXZNMmplbVVyR3lqZFRsb3VJLVAwYVhmdw?oc=5",
+ "medios": 25,
+ "normal": 8.3,
+ "titular": "Kering (Gucci) se hunde en Bolsa a niveles de 2016 por las descalificaciones del CEO a sus mejores clientes",
+ "medio": "Europa Press",
+ "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUVdCRWFwNmVmYTRseVJnMkJ0cm1yci1PTU43ekZtVjlrUnVuSkdZTFl0bkhWUEZ6eHRkT2UwS1ZJUjFEWElCaWFrOGFuQ3M2UW1aajZNd0N4MU1nLVBWM29TS29CRzRrNlpRWUdPcmtUaWxiZTdxVGkxc2lFM3NMc1ZtSkhTdzNDekYzdUVoS1ZQYjAwWldDY29mVi1vd1VZc3p0VXlkSmFRdzd5dGs4U3E2T0ZKQmRuQm1zNGxBb3NzYXZmQURNbHFTeVB4REw4aTFsbzYySUxIcHg5cFBBOVdTeEx5LXF2Z1A0?oc=5",
  "titulares": [
   {
-   "o": "24/7 Wall St.",
-   "t": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakxKblkzOE5sT2RwV0l5WUVXTEdYZUx6MTRwVW1ocjFnczYzbjg5Zlk5SmZTSC1oallWMnFkbDNhRk5kUnY5VUxUME1DMUN4NjVESy16MHpyUndvSEdOVmx4ZTd1QTZWWlA0bmpad2hwdHpDVkJCMzVTSzdubGlZOVA1UWxQWjBOTkxPQ0dmQVlBMlRacjV5bndzanZ2XzltcWJ1VGF2YzNoekZUUVZHSVpSTXZNMmplbVVyR3lqZFRsb3VJLVAwYVhmdw?oc=5"
+   "o": "DiarioBitcoin",
+   "t": "Gucci enfrenta críticas tras comentarios del CEO comparando a clientes con vacas",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZl9XMVBFSGtVT0ZBSm0weXRjN1RIbUJsZ2dhT0E0aXNqR1YwVkY3RHJXNjA5MldaLWc1SlRqTDJvRXgtOWpkQVFBRGlDVzVpY3U2VkhjVEEySzdlYTRUWW1zcWI2VElVSDluSXFXM2tIRWZiTVRWd1FOakZDZFRqRjNvZDVUWHJTX3FTczVaaXMtWmtVZXBUTTk2S3A0RmxpQ2Q5R09UMnVERFZiQzV2VXlrQQ?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmg0bGZKdG1TVXhPeGMyd2E3WGZlR1JFbmVuLVhiNkdtSDFtRVpneXdkRGMwVDYwSFE0U0NES3UtTzdkM2tGM3FpS1R4blFBMnVtaXhxUUsyZ0pZU0ROaEpKTk5KZU1MRjhvVFdPVW1hNmt4a0oyRjhVS1A0RVJ5N2tOZXRmcm5vZlM1dlhmMW8zZ0I3MnY1Wjk2cFAwLWkwYnZj?oc=5"
+   "o": "ABC News - Breaking News, Latest News and Videos",
+   "t": "Gucci faces backlash after executives say customers were ‘ripped off’ and milked 'like cows' - ABC News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2FkczJFUXVSbjFSbVAtTEdzS3ExWFJZQ3pkRFdBSzBJZ0REWk1vbWNsRlRmME1yV2laVktmcEpUMlpqQjBpLVk0NzViOFBrMXgxS0FFRENxd09pOE5LRllMbTl6U2NmQVpidzBTQXJ3SlN5VVgwYUg2cmYyTkRXRldaR3AyOVVZbnpXbmdIb1ZnNGR6a1lXR3pzemh1bDFuaGRwcWZ0SzdDSFHSAbABQVVfeXFMTmtWVUpsQk9lQURFV3NyMTZCZGw0N0lXbTRJcWRnSjVlcXJxR0NCNXVWREVJdEk3d2FkM0FnalpSU2tLUjFEeHgwZlFZN2Y5N3FwYjFMLTFDb3FZSTR4R1M5RTJXLXVjeWZSb0VJaWZrcmlnbGRmbndiR1dhRUZqTWgwaTR0eFgtNjFNYm1VWlczTGRZN0ROU2ZIb1VZMGZ4eUdSMTF0SlJaRjkxQndEYUU?oc=5"
   },
   {
-   "o": "AOL.com",
-   "t": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVndVcmhrd25JRHdIU1VCcVh2M1NsenEwWV9UY1MzbHYtYm9GZVJQNDVocnNIZVZPbWZ5ZVcwcUJzWDdsc3AzVG5OUWZPdEpRVFh2ci1VSkE4OG5jVE9aUGpZQUF0Q3RrcTNWcDRYWGN6RFp3SXlnblhoNURMTkM2bTY4MmRfVTg?oc=5"
+   "o": "XTB.com",
+   "t": "Las acciones de Kering caen a mínimos de una década tras filtrarse críticas internas a clientes de Gucci",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUs4UGRDMlBCbmo3NmNfS2duc3FtOHJ0cS1RZTdVWkdHQVBSZWYxQUtLNC01S3FPTVFycUtodW9MdTkza0RiVkNvZWhPWjgtLUQyTkx5TjF0RGVwbzBUcDhHcDZ3NXZTZGlHWk4wcFdhbUk1TTl5NVV4VWphSVpRVHB2WWM1LUNGVkplR3ZwTjVKdmpuUjdDY2JqY3RSYTA4Ri13bG1YdnNPT3YyME5ueGQ2OFRFc3lpcmp2SE4wb3ZnUVNNT0lvcTBJM0xja1pTN2xzRS02RGQ1b0FFSXdvYw?oc=5"
   },
   {
-   "o": "FourWeekMBA",
-   "t": "Amazon May Buy 9M Plug Power (PLUG) Shares at $22.98 Each",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbEs5c01WSzJiN3k3RFQ3R19yYXM3VTNQbFhDY2RtU29SdFNRXzdweTN6RGpDZ3lNTmpMUXRtMjZMWEVmcVE4Wi0wbm50M2xRTzlQdmpYekw0ekZINWMxa2NmRzA5ZFFPX3VBT2ZPN1F0SlQ3aGtRUDN5NU9rOHM5a2I5WDZTbkFh?oc=5"
+   "o": "Yahoo Finance UK",
+   "t": "‘Milk them like cows’ – Gucci owner’s shares drop after remarks by top boss",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVno0NDRBYmdDZndQbUpGak5mUkpNdDE0b3ZFbk1za3NXWEY1UVZwVjFGQmoxR2xGbGVCTElxNDNSbmd3NDRSSFZKOXMzWVpGUV91ZmpVQmZSRlZIUGZHcXJpeUVJTlBRN0JrMmtpbW04dHdxWmdhLUdYX0UyeDlyYg?oc=5"
   },
   {
-   "o": "Yahoo",
-   "t": "The Amazon Winter Sale has major deals on brands like Apple, Ninja, Shark and more with up to 60% off",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbERLclhqU1NXLTRkdDMtRXRwbWtOT2gyNDBUQ3JZam5mOFRVTmdkMmpFei04Z29oa1RNUXFwR1J0dVpPeEFSWVE1RlEyQmI1VlVsMmprY0dsRC1VX3dySlBJU0pqd0JBQkVyU0RNTkZDMzRKZzNEN0RUVnlDR0RmUjNPQVpPSE9qb3AtX3VaNnNKTFUyTTBYdkNWS0FfVWZ3SV80R3VZSEhrcGJmeHA2OUZheVJpNHZVTkVqWmhVbzREcGVBTDQ4bGJMSVVvR09qY1VBQ2R4N25nYW5peEFpTHQ4ZVpSQ0RhVzNGYUdQdVhoUGVvaHJqMnB6QUc?oc=5"
+   "o": "The Guardian",
+   "t": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb2tIdnBnZm5pcGN6N0MyeWFKNEZjdHVKQVZCUGdkM1d1RVJ2UjRtRkZKYzRwb3hPQ2V4QVY2VTZTWGMweVNOZURaeVBLZDFQdHJrQTdnQU5mdDdDRng4SEtZR0Q3dzBXQmFid0RDSjlLamhGSGgtU1JQZ2J4M1VSTzhrOE50aWF2RmtjTWZHOG9WcWZiVlU4V2d4bW5vOEotbFBDa2RHNWdaN3VuNzZtcFV1cWprdkIwdl9NYg?oc=5"
   },
   {
-   "o": "Hoy Aragón",
-   "t": "San Mateo de Gállego se reúne con expertos ante los centros de datos de Amazon",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDNOR1FnVzFDT1paNDBTT2kxMVR0V19sazBtbXRQY19kQ0p4RHVOQ3lnaVFQTG85dHpocXlDcVhUWk1qbGtCZW9xZXNzblF1UDVWTjl2UjhCWDE3Q3N5LTh4NkVkMHFpeHAtcVkyNUl2SVBIenRyRlNpdW5kWW1JTUd0LXdtSWpQVmJKOEx1Q0kyQi1PaG5LZHNzQk5aWXdpV0x2Tk4xb00tal9HMDhkVzJuM3JZUXo2ZU1JcnBVbGloT1VIX1l2Y1BycTE?oc=5"
+   "o": "Europa Press",
+   "t": "Kering (Gucci) se hunde en Bolsa a niveles de 2016 por las descalificaciones del CEO a sus mejores clientes",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUVdCRWFwNmVmYTRseVJnMkJ0cm1yci1PTU43ekZtVjlrUnVuSkdZTFl0bkhWUEZ6eHRkT2UwS1ZJUjFEWElCaWFrOGFuQ3M2UW1aajZNd0N4MU1nLVBWM29TS29CRzRrNlpRWUdPcmtUaWxiZTdxVGkxc2lFM3NMc1ZtSkhTdzNDekYzdUVoS1ZQYjAwWldDY29mVi1vd1VZc3p0VXlkSmFRdzd5dGs4U3E2T0ZKQmRuQm1zNGxBb3NzYXZmQURNbHFTeVB4REw4aTFsbzYySUxIcHg5cFBBOVdTeEx5LXF2Z1A0?oc=5"
   },
   {
-   "o": "Travel + Leisure",
-   "t": "Amazon Has a Modern, Cabin-style Tiny Home With Floor-to-ceiling Windows and a Massive Living Room—Under $22K",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHRNSTBKLXQ1T09fRk9IRWVzTHF4T3FHQnRNci1COFF6dTZUNktlb2plb2RTb0NzNjFBb2U4a3l4LVI2WjMwRkNrcFZNcEphQklZX094dExWNkg3VWhZenBMWHh1eGZvcjBwM1MyRUJhbnhUc2RRYXVNUEVoTjZuSzFIcktzWW1UMXlTbTVUcDUwclJuTGh0cGpiSHJSUTdVNUln?oc=5"
+   "o": "Forbes España",
+   "t": "Kering (Gucci) se hunde en Bolsa a niveles de 2016 por las descalificaciones del CEO a sus mejores clientes",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnFYb1ZnbjAyZnJBNS1DWXFDNEMzczJfVFRMRG9mZlBtOHg1OXVEWlg5UHFaX0I0TzI4UEtzMVdSaV9TdHRSYVNqbWtUZ2xER2RZX1BMLWZWR2dnUjk1SzJ4NHBFdURxaUpueE5PNEFRMTFLd3oyOWlIdnNjeGh3TkJqajMwc3F1RWMwUkt4OTdWWGJCNHpfVEZiRm9aYzdXQWRucGN2Y25DTUJxOFZPQU8zaTBva1phQ2FMNUc5MDRHdEZ3cW55ZVA0T2ZEc1pNOEpkLUhlQlAzQVYx?oc=5"
   },
   {
-   "o": "Bloomberg.com",
-   "t": "How New York City Could Drive Innovation at Amazon",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON1RabFR0d1VQblRYTHljMHQzTjN6Z1A0V3hSMDA0X3BIaGpoa1J5cFU0ODBlLVBRZFRkam5QcHQ3cllINVhuS2V1RHR5bVdwU0tUZ3BCUWhMNk5EbVJDeG5QQllvdk5ZREJMUHZtMEM5Qy1jTEVOcm5iVHFaQjdKUVQ2MEdJMkQ3dlhDZ1JaXzV4YlM3Z3p2aXhHd3BhVUJRZlF2Vmk2NmF0UVZQbkR4aXAycw?oc=5"
+   "o": "Nacionale",
+   "t": "What did Kering CEO Luca de Meo say about Gucci's top clients? Why the 'cows' remark sent shares to a 2016 low",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWF4T2U4MzVGMXNVQWp5OF8tM19KTWF0WFJyNldBc1N1TmlGV0hJOVFieXk3cTA4bXZTejNmb20tMzRJNVRGLXhpamZsbE8zLTdDSU4yMVVxZ256UFV1dmp4SUQySVJ0QnJXbkZIVkM1NDZzQmJ6bGRNTU5yOUVCX3lsNTM1dVY0YnNWZHdfYjQyRXYzZURkTnh4aFFwY3I5dFlfZTNzSldGMXREXzFCR09R?oc=5"
   },
   {
-   "o": "GuruFocus",
-   "t": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxORmlZMUFTaThEUzJMVXM2eHRIcDE4NzV0UzVhdDlScFdjUzczelVmbjAzdm16ZzhIUVc2MGZROExYZXRJa3hHenB6ZE1MYmsxMGIxNEVRRFZyc0ZjWXBUSW5wcEdXUm9tN0NKV3dYb0NjTDlacTdtc0VpOHNKcGdmSUpKMk9ZNEpubFN0UGVLT1NxSDQtNVBNcFFGYlNsQTdMOHJoOURVbWp0QmxRTVgyVlVMSzZic2k3dkRVYmlleDZjdG1uYkR1aEpWOHd1NzRnWUhyQ0lOSnpUc1FfR2M3QkhUakNtRWJsRDd0czFRSlJHNjdlVGo1ZUtoWk5oY21EM0d5LTdIOGkzSmZIR0J6SWI2dEpfS01GcW1sT0JnQnFsQjk3U1hqaXNqbnBTNVd1?oc=5"
+   "o": "Investing.com",
+   "t": "Kering shares hit as Gucci owner seeks to stem damage after CEO calls clients ’crazies’ By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTDBmdkc0RGdFaExiNWRhVHFMNVNIT3piQjVxcTRFb2t3R1FreWR3ZnZFOUt1ZUVkeWdfdTdKeG4zZE1uSzFqSHVlR2kzWTYyNVVobG1vcUxxaFAyUU1uWnNRWTV6YW9JZnliYThrRVduaF9rUUZQc2xwMnNKQTdYVFZqaHVrLXNaUGVlSWdMd3pQTWtORnFRakZyNEozTmN0QzB0SklBV2NSWVpnakh1V0p3SDY2OW9pWVZreXFaVE96ckJpNFIweHF0ekdNemZMVFNjV0pxTQ?oc=5"
+  },
+  {
+   "o": "The Lufkin Daily News",
+   "t": "Kering shares hit after Gucci owner's CEO calls clients 'crazies' to 'milk like cows'",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSU1GNE5zQWNkRk8xNzNTbThlc3dwSjJ5LTNHUHVFOGt4d1RfTzJfb0U2VVNmblYycmtVcGtna1VMdUl1U3cxS0dlejZYajh1R0M0Ujl6aDNYemFMWjdUVmtvdjcySzNYdnh1VHVNd1cxdEVMdU1NTjhNLWlKSnV0bjMyVk9wVU42MUJsSDE3bWxzUUUteF94UDQyaWhKdFFyUThmMW8ySndzZjNtSzI3ZHNaai13WndzaDc3MXBqOUVkaTIwUG91dnR2VTduR010U1Z0bWVFZkxTSk1xYVM1a0g0SHNZSUVGcC1ubXN1Z0k3a3l2WmJZbUlwaEQzcWlCcEFyVnltb1FYV1Rx?oc=5"
+  },
+  {
+   "o": "www.marketscreener.com",
+   "t": "Kering shares hit after Gucci owner's CEO calls clients 'crazies' to 'milk like cows'",
+   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOS01BdHJDVEZZcnpmX3E5TldnMmUxVG5xSHFVbUpoQ0pKQTFHUjZESC1SOHJUNFV3enRVZlE1ZWtaZjUxRWRvM1EyZ05IM1NkcXJ4YmUzamtTY3lZR0Z6UUZGNDgyMHl4TGRhMko5alotU0hyOVAycTNVNHpENG0zY2x0SVJ5ZGJuYjd3VmQzQ3NtVHJXdXIxRzRJNkdBYzJLV3hOakxQbldvRjV2ZGI5MzFCdk9GdkN5TFJ2R2ZTb3BINzBVQ1pwdEFxZXV4eVg0eDQzaVJIcWJYdGVPbzVjV0JSOXQycUw3Z01oekc0bDFOYks2ZUtiVnlPcnh6eWVIZzhGWndyLWF0aHpScTRwUlh0bTdSeDBXQU9INVhGa2MwVVc0UDRrYzJUdW1ZYUJLTGo4?oc=5"
+  },
+  {
+   "o": "MarketScreener España",
+   "t": "Kering se resiente en Bolsa después de que el consejero delegado de la matriz de Gucci tilde a los clientes de 'locos' a los que 'ordeñar como vacas'",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORi1McVFIWHI1SEh1MWtEUUFfVFowN0JDbnVyMHRrdzdzckp3VzVKVnhkbHdoU1VsX0VFZ2txakNrRklqUHozdzU3QmFzXzJCNVVjVVFGTkFtbUJYQkgwbEIzUnlsVURFMlBfNzg5dFFZRmNQN3A1N2Q2Nk1iRmpVVlhIUXB1c3psbmo2MVlteXJQRjdHUVJaUVVUeHdobTB3cGItckNtMXlMbG11cGN0ZmlZSUpHRXB3R3VqRjYyNlBXNUdFQkhKSFdYVF9YUkVPc01iYkVqaGVBaW5pbFhFRmpxRHlsOFphZjJkbQ?oc=5"
   }
  ],
  "en_espanol": [
-  "San Mateo de Gállego se reúne con expertos ante los centros de datos de Amazon"
+  "Gucci enfrenta críticas tras comentarios del CEO comparando a clientes con vacas",
+  "Las acciones de Kering caen a mínimos de una década tras filtrarse críticas internas a clientes de Gucci",
+  "Kering (Gucci) se hunde en Bolsa a niveles de 2016 por las descalificaciones del CEO a sus mejores clientes",
+  "Kering se resiente en Bolsa después de que el consejero delegado de la matriz de Gucci tilde a los clientes de 'locos' a los que 'ordeñar como vacas'",
+  "Gucci agrava su crisis: su matriz Kering cae en Bolsa tras las polémicas declaraciones de su CEO"
  ],
  "investing": []
 }
