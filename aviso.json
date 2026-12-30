@@ -1,87 +1,85 @@
 {
- "ts": "2026-12-30T16:57:49+01:00",
+ "ts": "2026-12-30T17:27:35+01:00",
  "fichas": [
-  "anthropic",
-  "ia",
-  "spacex"
+  "amazon",
+  "nvidia"
  ],
- "medios": 30,
+ "medios": 23,
  "normal": 0,
  "red": "investing",
- "titular": "Las acciones de SpaceX caen tras informe sobre uso de IA de Anthropic",
+ "titular": "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
  "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHFOR3BNSC1lcXd3VWE5dlg2aEFHZ19NOXJKVVQ0dVpiX0hHZWZ6alJtMTdtT3lnWkdKMmI5TkxkUEpyQUt1RUtkYTlLa0c0RlBfR3ltZmNYWXhMT1hiUkdnN1JBTVdLZjFWWlBXTFRYZEZGSmxweEVaQWtLMmJNTk5JT3lqNDBoT0FDY1lyQ1BIMjdPdWlqMzVlM21iVUVwX0VLTDQzQVA1aTkyWDVSSjFzLXk1SkI2STV6WE9qZGQxSTA?oc=5",
+ "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHpqRmNzeEJnVDBqT0hydjVWazJhMENjMEJZZzZTZGRpY1kyREhSVXE3WXhLU3NrcDVySG8zSXl3aUI4S2syX0xkYlp4dlZhN1JDeGhxdkx5OFpDUTUyZFQ1eE1wSTJDNHBTUkFIalg2MzFfS1Rzdm80N1VzZUhUSVZJcWpMdU5mUUlXWlZ6V0x5bXdwd1RrZTQxcjV4cXF2azdVRFJkQ2JFbV9YSzFqb3pOcmRwbGtWU3FoUnhhZjJmUQ?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Las acciones de SpaceX caen tras informe sobre uso de IA de Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHFOR3BNSC1lcXd3VWE5dlg2aEFHZ19NOXJKVVQ0dVpiX0hHZWZ6alJtMTdtT3lnWkdKMmI5TkxkUEpyQUt1RUtkYTlLa0c0RlBfR3ltZmNYWXhMT1hiUkdnN1JBTVdLZjFWWlBXTFRYZEZGSmxweEVaQWtLMmJNTk5JT3lqNDBoT0FDY1lyQ1BIMjdPdWlqMzVlM21iVUVwX0VLTDQzQVA1aTkyWDVSSjFzLXk1SkI2STV6WE9qZGQxSTA?oc=5"
+   "t": "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHpqRmNzeEJnVDBqT0hydjVWazJhMENjMEJZZzZTZGRpY1kyREhSVXE3WXhLU3NrcDVySG8zSXl3aUI4S2syX0xkYlp4dlZhN1JDeGhxdkx5OFpDUTUyZFQ1eE1wSTJDNHBTUkFIalg2MzFfS1Rzdm80N1VzZUhUSVZJcWpMdU5mUUlXWlZ6V0x5bXdwd1RrZTQxcjV4cXF2azdVRFJkQ2JFbV9YSzFqb3pOcmRwbGtWU3FoUnhhZjJmUQ?oc=5"
+  },
+  {
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Amazon sube el precio de chips Nvidia, pero no el de los propios - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMUhmeEUtaTFuSDcwd1RlR2dlbkRuS1FyenJaVkw0Vnk3V1FndE1UcDNOSHNFR2FzZVZwYS1OQ0pEVF9RMlZLQTNpc01pWEVZaWZlVWRNTUFITmlSZjVVelNJUzhLdWJOcVgydU9XMzd2cE52UDVsQWRFTEtFX1ljMV90eWYwOE1GYjlCV1BzX2FYNDF6YjNpUUwwcVlTRkVqZFpleTFNeHdwWDJtcENpYTlYaFBOQzN5d29n?oc=5"
   },
   {
    "o": "Investing.com",
-   "t": "SpaceX shares fall after report it used Anthropic’s AI to train Grok",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVC1xNVNkOFRJbTVEUU1mcUs5QUd2U3dKQUFEWDMwNU5TeUFTWHNnRVRYNGVva3RkYzZCNEU1X2NETDZXcmZIRElUczVLWW1lTTZRbm96MENmYW5IeWtTUDgwTm9qVUFQcW9XYm9ZVWdjOEJUYnQ1MzI1QS1EOUk4M3lzT3RIbkRsVTZfYlQxYTJ3VXhEQUJfUlhaa2VqeWJ5aWFmVVpKZjBjaHZ6ZGxpSmVKaFRMUEIyXzZlMDl4TVlmZw?oc=5"
+   "t": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHktbXRWZVRhU1FYN0tOWFQ3SlFUaFJSUkhzenlhcTlURTlTeVF6ZjhObUU2YkJMcVRiZTdpUUtZYS01UmRWc00zdnBqQXJmdGptS3FyMUpnMFZHTFJ4UmpDRl9mZWdYRC1qYVFWa2E0T1NqUFBXWkdwbXdEOUtTZnc3d0VLZ0VUOEVWVE9RcGQyUUQ4RVVJRmZXMHV0TkI1SEJsQm1URXE0VXl4UFdQcmd6RlhjZkF1TXZteEkzbw?oc=5"
   },
   {
-   "o": "Seeking Alpha",
-   "t": "Anthropic cuts off SpaceX, Tesla access to AI models over alleged misuse: report (ANT)",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc1ZXVlBPSU04VGxkXzVILWZKSTFjMVpBd0xMbndITEpfWVdnZjg1cU0wRjFsVFY0aktoeHFXNTZJcnphQTMyank5SUxERFl6Si00YXQwak1CUlNOSFZMWk1Cc3hPYWhJLTRabUxnN1VhdFN1Vl9ZSWZUdVNDZ0x3VVpMQVVlM212b2JHRUhZNmhaSk1qR2dqd2NuOGNsejF6S2IycHBMa0JjdEpYSFBfZkpoRy05ajA?oc=5"
+   "o": "Mashable",
+   "t": "Amazon Echo Show 16 deal: $125 off at Amazon",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HTVhQSENjdWpnanIySmpNQkVTLW1nZ3hUYnJZZk1RU0NIR2VNbnZjc3NwUkxNc3B4RXp3cVhPZGRxWW5wX3JTcDNYTThVSkJIRjJEVW0xbG0tYlhfMFlF?oc=5"
   },
   {
-   "o": "oodaloop.com",
-   "t": "SpaceX Covertly Used Anthropic’s AI to Train Grok and Got Caught",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbEJfN3B2LVp4eHZRWDNvbm1BUEo4QkZNTTlybW0xeXVPa2s2ZVJGZ3dtVlM0ZmxwSldGYXFoaGh2QzkyWk5qMmd1SV9VTTFSdTh2Zi0wS2hsTjZLcFk0Q1VQeG4tb3padl82QjlVb1llak5palNVYTd5MFNmRm9paFRXQVpkNl92ZVdqMHhHdWFYRnZyWXYwbnZQSkNGQXdHOWgtX2ZR?oc=5"
+   "o": "Philomath News",
+   "t": "States look to fine Walmart, Amazon for low-wage workers on Medicaid",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZlAxUURzMlpLVUZEQmZULU8xSkp1aHptYUtTdjZUVHptamc2WktLY3U4R2hPV2ZlVG9kejdxdlFvV2hVVU9VX0Z3ektFX1dGd1h6V1NxQjliNlMtenhHcEhCcnNmNTRvRnZSS0NXUzVaQjNuY3Q2ZGhRNWFWZ1kwUmYtZ2VvckxueThpbFZieWZTZFBoNHZSdGJ3?oc=5"
   },
   {
-   "o": "Prensa Libre.CR",
-   "t": "Anthropic vs OpenAI: ¿cuál es la mejor inteligencia artificial en 2026?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYnltZWlEalFIQVEzUkJLVlVMd1FVM29UNnZIaWU5Vk01eXN6QzRRSC0wZHFTMU5Lb0lGakR4aGxnTFY4N0dYTXVXZFVONzBWUlhLY3BPSUhtbVNMQlJaTzVpeTRqVkRVNzFfRWwzRW94RXdndExpdkR1NmpfVXY5UHNJSTRsX2J5bm13cXRYYXFzVmwzVUdWcmJUMEdPYmM?oc=5"
+   "o": "Barron's",
+   "t": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBXaTNmTVF5S3l5dXZOUjVPdmVQTmoxSnFHSHR3d2lEVmxjd3VtUlRGYUJXdkdTTWJxTEJLRms1bWFERzNNMHpyMlp2TjZiUktBcTc5bDRra1FJbXhYS0hOUk5BajM1bDBpUmRBRWNhUVVKUWtTMFl5NlJFODBYdkFDaEZ5VU0?oc=5"
   },
   {
-   "o": "marketscreener.com",
-   "t": "SpaceX Covertly Used Anthropic AI Models to Train Grok, The NYT Reports",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVXlMdnV2NEZjeHhobWxhMmN6bngwdHhzSzY5WG9lOW1uZXlmLWd2MzQteWRMc0h3bk1nTlQyTXRiTWZVUXpSV09LVWZWemRYRHdsbHBKLWFRR3ZJRDJ6QlRLdFljUTVhQm91Y0t5MVVWUmUzSmtrZ21iak5kVUVFN3ZJOVNwbjlVa3JWSExZWllrbjBoYk1LZzdKc0lTUnBNUzJHcGVLMDBMa2poREdMVFh3SHBrODRYc0FRbk5jc2g?oc=5"
+   "o": "The Motley Fool",
+   "t": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWF8yN3g5dlZ1N0ZTUHVfc0Vydm8zTXhIRVYxdzFJMjJFNUE4SlVQV0lGT2NzTjRVTWFNLWpLa3BnRzZQbzlOcExPcTlhZVJHcnJDWl9wbUkxMDhQZ3Y3Tng4cHhCVDNkLUtqNGxsSFVrZ2dESEFOM2Z4aVhhV0dNSXBhSlQ2eDJHYVpGbDFQUVpWSTJ5T2dPeW12ekEwX3RISUZMZjFjdDRCSEYtMWc?oc=5"
+  },
+  {
+   "o": "Cinco Radio",
+   "t": "Conductor de Amazon acusada de abuso a menor en Idaho y amenazas con denunciar a su madre al ICE",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzBiN1ZJRzlUSlFIT2dOemstYVVfcUxsSEdvd2J0M3hXaVhoRWZhc05hcldWb2htbC1OaXkzQ2t6X0pMMl84WVkwS1FwSDlsWHU2QVpfX3hqV2pMZXhNVkhKRWFlZHFscVBQdnpTMlR2MnRTUDU3NDZuTTJEZnE1ZjhQTjIwNnlBczRBRFpaY2VFejd0cmZLeXF6NXotTC04NHQ2YXpTVlEyUFNWel9LdU5Mc3FnLWx6WmRGbFFwc1U?oc=5"
+  },
+  {
+   "o": "BNamericas",
+   "t": "Claro to test LEO satellites in the Colombian Amazon",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU3BCbkRfV1lTTVFNbm1RWTY2MFE0SWgwN0lsYlA5Qkg1WUFPSldGN2twcnFDWXEtTzhsU2RiTEVpT2JvcnczLUxKTG9pTlZjTWxBakxUZ05XbEdmN0o1VGh0dHBWQV9xZVZRME41T2ZjYXRENFdsYkZFdzlYOU9NbEMzOTFoNUc1ODRzVXNUWUU?oc=5"
   },
   {
    "o": "MarketScreener España",
-   "t": "SpaceX utilizó en secreto modelos de inteligencia artificial de Anthropic para entrenar a Grok, según The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUWZWTW05MUt3LS1SaUFJRGMyMXFGU1dhVy14ZGdSOUEzd2ZXS2ZKazdtOGxyaURURUNBTGQzN25ySUFIOFJBb09LcW5FV09zYWx4MnNPNkt1SmN1Mk02eFlSenJxYnhWWEFlLVlCVExIdUZSVzRKeFhxS1hpVDdOckhubF9sVzczM3hReHRBVUxNRlJoQVU2aVZLTERlQU0xYjFOUWRhcHQ1eXRNQXNXamhIc0dVLWV2bjFPUUFDdmFmVzhYVkg2OXpqVjhOZFlkWVRLQmppZThoRXMtNjdzcjNURzlUMEh4?oc=5"
+   "t": "Amazon no estaba tan barata desde 2008…",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUNwTVJHUGhiaUt5YWZubm5WQUhMMzk1X1lHVnNSSFJZNWQ4OXFzWS1BTFVURF9RNWE0WURselN0cVp1UkVCMVFYX2p0bWlscEN0YlozQmpTRUZVb21mOW5zUTg2YUJWYWZCbjAwdF9YRzlidlNaeG9iVXM3ZXhfSzhzMDNmeHhHWmQ1OWpOLWJZc3R0TFRid2ZyUW4?oc=5"
   },
   {
-   "o": "HiTech.Expert",
-   "t": "Licencia MITNC: 18 mil repositorios de GitHub contra Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51WHQyVUlnLV9HMFp5MXRKNjU0NE1naUxWRmt4OFNzMG9Qa2c5WG5WQUYxVkRqLXA1XzQ2TG5sWl9aekZWaUxaLTFULWZTc3ozZHY2UXh2MmRwU3V5cmNHTkx6Z09iZ29MUjBvZjlRUkJWVW1VeHFFZzZR?oc=5"
+   "o": "PC Guide",
+   "t": "AMD Ryzen 7 9700X back close to Black Friday price in latest Amazon deal",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFR5S3pCeGhqRlhBXzZBQXVCUUg2T0x0MVJRa18wVmFRYzk1cXBUbE1oUTdDcERxSVVaNHB3c093TlVmNzd5aTg5WURpQmpXMVVsdWx4WEVGbzJ6Ym1SLVJFdF9LQm5QTlQ0YUN6cmx1T2lzaXN2NFRqYkVyUE82MzZYa3E1aHJ6SUpaSTdnWk9LZkNMWjVRNUUwMlAzZGd3RmFsQlRR?oc=5"
   },
   {
-   "o": "Clearance Jobs",
-   "t": "Workforce Predictions and Insights From Anthropic and National Security Leaders",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZVhEZENzTFh0Z3FLZXJkdWdNVG9uSEVHNTNuQlJ4MHJiaGF5YzZwUFZUMkhYdW52Q0h2TTM0eWhhMlU5WkpzSzI0MzN1THg4QUJWYjc1NDAzUXBKeFZiVkF6TEp6blFudjlKc2V4XzlxWHpCbGRTczkzc20zZzBEd1lyVkVqeEdQckZ2bUt6QzJlN0VlUDJDWmpfQ1ZnY253TzZmYmlkaW1qU0dBV0NfQXZjdzYwQmVOYklOaEFDOA?oc=5"
-  },
-  {
-   "o": "The New York Times",
-   "t": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5"
-  },
-  {
-   "o": "24/7 Wall St.",
-   "t": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its Entire History - and It Still Wants to Go Public.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONXBuWjFWdEswdUt3czM1RXVQTWVLdEhIQlJEWFpuaXhrSENZOGFfTjVWWHBiUGNLTHNjM3ZtakhOei1ydFBic0lHRUh1RkRSS1Nzb29ybFpXWHRnV09lTUxTTnBSQlkzckpXcUlCdmVSbFp3M3luWUx5Q0NYZlBYU0dKUnBDZE02NkNBYk5hTFhjZjdmY1l6ZkdWU3BfdXhiemQ5Z25UaG9BUXJ2LTBNQ1dtRl9ZRnAwQWszMEZPWFZaUXVYZjIydFZTSDhsRGlZVzVZdkpHMTFIYUgwNUJ1eXFWanFiZw?oc=5"
-  },
-  {
-   "o": "24/7 Wall St.",
-   "t": "CrowdStrike CEO Says Anthropic Is Losing Trust \"in Buckets.\" That Was Supposed to Be Its Competitive Advantage.",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUEpKNTVtMXUtaUlsRXh5ZGJwTjdwU2FPa0R2Y1lsdmF2ZFZzZHRWLTRKZ0t0anNLS3ZpbWZTbWZsbks3ZElLVUdFbzVWamt4UGNSR2hqZ2hDY3JPYnJicndzQjFWTldHbk55ZjlfbGlxYjFvMC11NTMta2RuWTNKbEJ0d3F0YlphVG9nOG95UzB5N1hzOUZITlB6RVBTeFRhU2pXWlE5QkVSZk5rNXc5T1FJUjkxbkQ1SnJsOWV2WEgtNm8ySFR6eTVfUVYxS2NQazVuUjVCXzZKcUoxcFh1Mm5leGZZQQ?oc=5"
+   "o": "KTEN",
+   "t": "Amazon awards $2 million grant to Northeast Texas water district",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRDltdzYxUWlOUE51aVNrclRFd0Z2OEllR0ZUUHNBRkJOSlNhZllQLVJvN1JwVjR6SExCbVZIaDE0SExqcFFsQTJFcFAtVnJzWnVCWGFIeUgyNDFfbEdzOG5JWFlXcmJhTGhZQ2pXUm9id2pRTmdrRUd4clNyLW91YjJJcDgtcldVQ0psd1lEZkxSWkltblprb2dqVlAxQnlucFhKV3FvdWFWNV9qVlNIWThIanFRbGJkYkZaeUZiX0RQSzUwV3lJT0ZYOFFVejh4a2VoTXpKb1NaU2Y3MkE?oc=5"
   }
  ],
  "en_espanol": [
-  "Las acciones de SpaceX caen tras informe sobre uso de IA de Anthropic",
-  "Anthropic vs OpenAI: ¿cuál es la mejor inteligencia artificial en 2026?",
-  "SpaceX utilizó en secreto modelos de inteligencia artificial de Anthropic para entrenar a Grok, según The New York Times"
+  "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
+  "Amazon sube el precio de chips Nvidia, pero no el de los propios - Investing.com México"
  ],
  "investing": [
   {
-   "t": "Las acciones de SpaceX caen tras informe sobre uso de IA de Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSHFOR3BNSC1lcXd3VWE5dlg2aEFHZ19NOXJKVVQ0dVpiX0hHZWZ6alJtMTdtT3lnWkdKMmI5TkxkUEpyQUt1RUtkYTlLa0c0RlBfR3ltZmNYWXhMT1hiUkdnN1JBTVdLZjFWWlBXTFRYZEZGSmxweEVaQWtLMmJNTk5JT3lqNDBoT0FDY1lyQ1BIMjdPdWlqMzVlM21iVUVwX0VLTDQzQVA1aTkyWDVSSjFzLXk1SkI2STV6WE9qZGQxSTA?oc=5"
+   "t": "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHpqRmNzeEJnVDBqT0hydjVWazJhMENjMEJZZzZTZGRpY1kyREhSVXE3WXhLU3NrcDVySG8zSXl3aUI4S2syX0xkYlp4dlZhN1JDeGhxdkx5OFpDUTUyZFQ1eE1wSTJDNHBTUkFIalg2MzFfS1Rzdm80N1VzZUhUSVZJcWpMdU5mUUlXWlZ6V0x5bXdwd1RrZTQxcjV4cXF2azdVRFJkQ2JFbV9YSzFqb3pOcmRwbGtWU3FoUnhhZjJmUQ?oc=5"
   }
  ]
 }
