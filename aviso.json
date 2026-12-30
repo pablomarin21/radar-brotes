@@ -1,81 +1,90 @@
 {
- "ts": "2026-12-30T04:36:08+01:00",
+ "ts": "2026-12-30T09:35:15+01:00",
  "fichas": [
-  "fed"
+  "ibex"
  ],
- "medios": 56,
- "normal": 14.3,
- "titular": "Other voices: Credit Fed Chair Warsh for defying Trump’s interest-rate bluster",
- "medio": "Pioneer Press",
- "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmJVMXlEMVVjR2U5b2NYZENSRDVMQ2ZzZmNaV1c5RXR3cWVpelJyNktvdzN4U1ZRNlVaR1NWNURmeW1WZlVsa0pHRW1WR3pld1F3a0lwY2NlY0hJbHRxNHdTcmlsRFVEV3E1dk9vMHh5NW14b01wR25LOE1vbWlIdEIwWm0zZjhDLUp0TXFRMU05T1ZJUE5HbUMyOEV6WVZRU0VSd2l3Z19GUUE0UUNxRDlBdGc5UQ?oc=5",
+ "medios": 12,
+ "normal": 1.7,
+ "titular": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y Bonos de EEUU",
+ "medio": "Investing.com España",
+ "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFBTMXJkc1h3YnhyOENGVS1qVGNWakl6dDBINzRHRU5Fam9yNFBId0ZOdGgyem9Uc2lGbmJXdHJJVEZXbl9BNHk3cG1zOVY3cWtvekFNa2tnMUJTV3R2ODBPZm9ackctZExNLWVnUGdBNy1Qampud2xNdlJzelhNdGZKV0RGQUlNUllONlJFMDd5WEJFMzV0UUdHa19od29iazgxelRXUzlPZFZuQUVOX1p1UXM3eFNScThNQ3duSDM?oc=5",
  "titulares": [
   {
-   "o": "bloomingbit",
-   "t": "US Dollar Rises More Than 5% This Year; Fed Tightening, AI Boom Seen Extending Strength",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GMTFGVzZya0p5SkJsbThfMTA0OFlXN2FNajk1dVlveE5aTU9ITVdaN3lwdG13bGgtbUdfNjZneFM4akpiQlRCTDgxWjN5bHZSUW15MA?oc=5"
+   "o": "Expansión",
+   "t": "El Ibex abre la puerta a su novena subida seguida",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcHRwLWNXME9TbTZIU2dVMWlPdGlaMG8zNWlJTmYtaVo2WDdJaFE2MG1oRmFwS3RURzYxLVlaWlRoNU5jaWVQejhzMF9Tc05qbTc3WE1HT2xTbkdIY3NTVEt2NEpIcW1fMl9PcjhEelFZY0J1WHV0dUZYTFVOUHZMUm14WE9uOXkyUk80a1l2RUtYOXpSelQwTTJJa2hza3lpSEphM1Rn0gGmAUFVX3lxTFB0ckZ2Um56UVpkNlhESTJZY1RxTVluQzJQTDQtTXJ5RjVVLXZWNnVpZmcxLVdRX0FwdjhWRGtTbTlHbWpVU3pJeXQ1SFFWZW5fZjFYd0tmS3dtRURjN2hib0NXbGZBNlN5bDVmQmc4WHZPSndHel9hOVJKenA4OHpQb202b18ydkRoZFBVUjBCbWd2LVF1MzkzSW5DUEZsN2RuMnhIdnc?oc=5"
   },
   {
-   "o": "Global Banking & Finance Review",
-   "t": "Asian Shares Slip as Investors Await Federal Reserve Minutes",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmU5NWFVdHlQX1lsUUw1T3BnaWVESzNGaDJJNEJzZnRES0RaUVljZURrNHo3WmFQaS1BM3ZIekRfdHM2YnBHejZnWEhMSk85Vm1UcWEzaVNPSWxNYzJ5LXhUNzdOeUNrOVNqa19pVkR0aFEzUWlUcDlMd1htV21JQTBMQWZ6S1RKS0lJd25mdGZSSHAyREs4?oc=5"
+   "o": "Estrategias de Inversión",
+   "t": "El Ibex 35 busca su noveno día seguido en positivo; futuros al alza en Europa",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdjhBM1o0MXBNUU5aX0JtczZOSGtOWFlxZ0d2WkI3OTlUUGR5RUpqSXhhdjJsRWNuYnl5U0xPd1Qyb0R5WFVvUHJxNk41X1RGck1lZ2tzcUVZd0lWZ3kzTlVPUXZVX1JIWnFLVGdYX2FyQUJVYkF6YWhodGtZVGJaU1JLTjVkbzMydlNRb1RTeUJKYVRMMExzV1RUWmtuUFlzNzNHQ09vR0Uyb1Q4T0JFS0lQbWNEbTQ2MEE3Yzd3V1Q3WEE3LTlnWTZfM2MtUdIBpAFBVV95cUxQTXBJemwxTHFIR0V6a3ZJdGdfaThCTTZqQ2wzenh6NFFzLU11Z0g4SW9wbUhnQV9UeGMtTnE5WXVrc1prblVXcF83Nm0zeDNJRk9tN1lCbUlaeVFlOVN5ZEZMYWdIenNicnl4aUo3MXhza2Z3QnNIRTR5bWFmalNGNlp4Z3BhX3p3ZkxfQWs4TS1xVzhwWXR0T1AtQkI2ODJIYjdPcA?oc=5"
   },
   {
-   "o": "Moomoo",
-   "t": "$33M in NVDA Puts Sold to Open as SPX Eyes 7,400 Ahead of Fed Minutes | Options Income Daily",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0tBMzV5ZWFCVzg4YXoyb2xwcmhXYmFMTW1mY3BGMXZmakdPRHFITEZ4Tm5tRzhLUFdZUWI2UVVXN3hiNkhIckVQNXhSZDNkMG1xV3V6YlphYjB6d0IyWHlOWEpCODUyRUM5dm9FUmJmSENoX05NcldydGZDVEhGbjBTRkE2ZHFqeHRMS1M4aU1OZmtvMWlQQzJ6QQ?oc=5"
+   "o": "Expansión",
+   "t": "Cuáles son los valores 'más españoles' de la Bolsa que baten a las multinacionales del Ibex",
+   "link": "https://www.expansion.com/mercados/2026/12/24/son-valores-espanoles-bolsa-baten-multinacionales-ibex.html"
   },
   {
-   "o": "FXStreet",
-   "t": "Australian Dollar declines below 0.6500 ahead of Fed Minutes",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmxocHk1YXhpcDU5emJRc2tpQzdGT1FLa2RZRE93YTlCVDdSWnJjZURjblVJN25BTV9Pc1djNTdNSUQ3bmpHcFl3dWs1N2dvYi0xTG1HMEUxaF9Ed1BZSjNlN0VWV3N3UVVRT2ZZTDdYWkdxb3c0cl9xcjFiejNUc0FDWi1qLUN2Q3dySVM3Skh0REJLakduU1NUVEo0dVB1ekZiMA?oc=5"
+   "o": "EL PAÍS",
+   "t": "La Bolsa y el Ibex 35",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FX3I0SVhHc2VIczFJOWFBbE80TUVQMDJTT2xRZjZWRTdHWVZ4TkM4bGViZ0hETnNrTS1OX1lFNkNBOWhqSkFuWG1pYnFITUEwaXF1N0lXVW1EQ2otQXBSUVFyQW11MHlTdjh0ckxnakdSbzjSAaQBQVVfeXFMTUpEV09relpZRWJDNEhiclM1TEpYTFd3dF9WTTBxNllLQThNYk9VMllXNnF0SzhBWXpMS3FnYXdHMEVXSTNSd0J3REN0YVQ0NUl0anpmeldoc2pXWUUtZjBVNnhWNmRuQzZHVGlhdDc4V2NGRFdHVVpzX1Y3a1ZLUU1BQUFFYWtOVVRlSnU5aEt3dXNZWEdKRHFZNWhmR1hnTWJPRDE?oc=5"
   },
   {
-   "o": "FXStreet",
-   "t": "El Dólar australiano cae por debajo de 0.6500 antes de las Minutas de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeU9IcV9pNVlOek52cG5pM1hXYTB0NWR5X1N0VUtua3BXRkxoRDBZbmN1NmJqOElBdnJPNVJJeGsyYm5HSU1BblZCR250YmV0QTFXUHZCbDB6TjktZ1NEVVVha085SF9yLUZ6b29fNWZkWDFpaTlkTWMwQzljdU1fWlY5cGhGV3NuTG1GSFpHVk9EME5TcjhUREpoTGRwTUlxMXV6dWF5ZXJYdE5tZEdfd2lJeE1YMEpq?oc=5"
+   "o": "El Confidencial",
+   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex ignora la tensión EEUU-Cuba y suma ya nueve jornadas consecutivas al alza",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdU9QSGZKMlJpcjdXQTMzSjFPdUJFX2FEc1c2M0tWbm9LYjRzMzg4aGpLQkFfX2lBOVFzOFdOdS1iMG5YWDlOSmJqWUduNlMxbEdYek9IY2lfclNiYV9UckxzWTRFdVhsUVhDNFh4N3kyWEtBZUNDTzBHX1RXZUxuWXVRVGxNYUtGUWc?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "Australian Dollar declines below 0.6500 ahead of Fed Minutes",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUk9BUkh1NmtkQVlZSVI0blIwdzZiZ0RXWnhhN1JRcUlpeXpmOFJyQ3V0UXBTVWNRUzQwQUt2UzZmYjRkcDhWbkFaMlNpN3RnZThQYWh0UTNJemdwdV9FdHNpNGRkYU5EQTVwTXQ1RTZ2Q29vclBTQ3RkMzM0NGdiQ25xdVJCRzMzQ3J0Sy1TM0tMaGJOVS1HV1AtOTJZbkZpSVZzeVktVTZHZ282ZXdENzYtdkVRQkpneVJ5U2djcFd3cnVjeGpZ?oc=5"
+   "o": "Investing.com España",
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y Bonos de EEUU",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFBTMXJkc1h3YnhyOENGVS1qVGNWakl6dDBINzRHRU5Fam9yNFBId0ZOdGgyem9Uc2lGbmJXdHJJVEZXbl9BNHk3cG1zOVY3cWtvekFNa2tnMUJTV3R2ODBPZm9ackctZExNLWVnUGdBNy1Qampud2xNdlJzelhNdGZKV0RGQUlNUllONlJFMDd5WEJFMzV0UUdHa19od29iazgxelRXUzlPZFZuQUVOX1p1UXM3eFNScThNQ3duSDM?oc=5"
   },
   {
-   "o": "The Spokesman-Review",
-   "t": "Dollar reaches 22-month high as Fed minutes loom - The Spokesman-Review",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWhSSHhidjRlUWRUWjFCSmlYdUpheWxTNHNvV3JMRGx0OGlvMnlZTDBkUmlqaVA5Wjhpa3VGNGdHSDZGMFU4S0V0aDhTY2phM2d4dFlWWDhISnFFUnJVQnBVOE1tSmluSENuOHF2cXdQR3FVSGVpeWppZE9CWmc5N0FQS0M3VWpIb2ItU2hJQTVnTGFtLTk3eUd6MA?oc=5"
+   "o": "Investing.com España",
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y  Bonos de EEUU",
+   "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-actas-del-fomc-cuba-y--bonos-de-eeuu-3975823"
   },
   {
-   "o": "BBN Times",
-   "t": "S&P 500 Futures Rise 0.3% to 7,254 as Chip Stocks Steady After a Two-Day Rout: What to Expect Before the Fed Decision",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaEJGMWc1clcwdnJHdW9xTnBBZDFGZkRvZGxXd2NqN3FxNTdrNklqNlRrLW9vZk1PNE5IaTNJYmItRkdxWWFEMlRiSzlYMnkzZGc0cm9Vai1XYm4tRkRzWEZHU01qTFY1elN0YWI3VzdUb1Z0Y3NsZ01GNXFwcGRLN2ctZUExdmppSWtsNjdKNVNhUVN6Q1hQTWI1NGhfUElrSHFBT3FONkU0SmhlZm8xUm1MMkdUM3FaUWlaVmdsZVpJdzlDUjNrQVpNWkp5ZUxoY1BUaDk3QVJ0bndyNzlfQkw0amw?oc=5"
+   "o": "Merca2.es",
+   "t": "Barclays ve las caídas del Ibex como una oportunidad de compra en la bolsa española",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkswWS1hVWlpOHpLM21wbEdKeGhqZi1CZWUxeVpnWEZNVTlEWERISHBhdWhWakJ5eng2OHZ1VEgyVVY1LTljaE83QlRLN1IzRDZJVFhaZkFxeVFOTXpkT1pYTzdtbm1ZemNjeWVUUGhNRkZmc29qYXd0UnRldVJwV2t2TUZPUjlNeXc?oc=5"
   },
   {
-   "o": "www.tmgm.com",
-   "t": "0.6500 gives way as Australian Dollar falls ahead of Fed Minutes",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1FzamFJaWQwV3hDMEk4bEpuNmU5aW1nRGZLSURGMjR2bGxGcXdiVVVkMHdrQ0VWMlFxLVZMS29JV2JhVW4xUGp6a1Z5NXZFaUtldjMyQUxvWDZGWFVibEVHTE1TODRyN29lUDlBV3VSOVJFQ2xEQzR0NklHbXpKdlp6WjcxdVZmeEZ5T2VhVWtZRkJsNWthMm9EZnhlZ0oyLXYtYjlWSEotN1JFNGJOQ2stWjBaaE1oeFpUYjFhdnRxLU9B?oc=5"
+   "o": "Merca2.es",
+   "t": "El Ibex 35 encadena su octava sesión de subidas y defiende los 19.500 puntos con Grifols y Solaria al frente",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzbElfeXIxVW5Xc1hyakstaHdqMUZyTTI0S0xTQV9ibzdrUDRzdDVMSWt1aExhVmNYVzFpS3VSRklTN2N1alYxTTdvTmpCY2xsanFQSllqd1lKb2p5S2p0OUNneDZVcENwRGREaEhmT0JIVkxKMTJoQmVLYw?oc=5"
   },
   {
-   "o": "tmgm.com",
-   "t": "Australian Dollar declines below 0.6500 ahead of Fed Minutes",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckpBTWNTbXN6TFh2UE9Dcmw3NnRqSkJQYjJNMm5abGhoQkYxNGRQZ2lfVFBsRkFkSXJpS0hBMVFSanExcmxEOF9WN0VzdTVDTTNxazNIdkxlVDFqS3VqblFzZUZRbllzNnNtQnFuWVU1WFc3RDdOTmFvc1VhaEEzN2E4dl9RVG50ZDhiVEhvRkZ6UEE2NHBfQ0xVUUJWLWNXTzYxTEUtR2tsY1pETG5TcHdxSVRoN3l2ZlhqT3RZd2JiSkk?oc=5"
+   "o": "MarketScreener España",
+   "t": "El IBEX 35 aspira a su novena sesión consecutiva al alza con la Fed en el radar",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORER2UUVaMVNaVnFrc0JwbzhMWkU4ZXhpcmJhSFZnSmhGdlpuRmNYV2NyNlVEWGc3YW42MS1ZbDJBWlZPeVlpaThuYkM1WE5wOHEwXzF0UUpPTk5aVGU3bFJhMEpZeXV1ZUxVcDZycGJSWmd5Z3dZMVhSR1IwS0ctQzBvS2VXUG1feHhqUUJVaXJnSC1JQjk0WWFvdWhCeEJfZ3pnWGc4UklCYkFjSGNjOUtJcktsbHFMdUNxYnU1bmRiclJJS2Jnd1RsNERNaWlC?oc=5"
   },
   {
-   "o": "The Japan Times",
-   "t": "Even as policy challenges mount, the Fed is retreating from transparency",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObGpoWXROSGVsS3FDM3A1bEpKajhycmFTaTFDZjlPOC0tYXlhZzR5bmdxVVpWMUVBOWZMbVlOdXd0UlpObWJ2MjlhQ1RUWFFybWxDQW10Nkg1b2ZheERMV3VUaXVDNzlYNHd3eXhUQkVyZ3RfZTRhZVNHdVlzRlp4b0h5ZUF5cEJmeVE?oc=5"
+   "o": "Estrategias de Inversión",
+   "t": "El Ibex 35 sube por noveno día gracias a Grifols y ArcelorMittal, pero sigue anclado en los 19.500",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX01DbUowbWdZdUVSU285RlAtS0xrbzdUblhrMWVjcENNZ1k4UlBFUk54VUtxNjB2eWQ4R3dvb3Body1YcHJ5OFZXU3hFal9NWmQtX1Nndk4tZmtFanVBeHpNQlRXbWVCTlJPX2N6cFlJV2RlU1ZialhBM0RSQUdZeXhJdmFuX19OMVNLcENCYUVqeWlmY0tFNWFCVXhTSW9MaXZkTTZMbzJqUjd1cE9JdjkwRzJzQUJVSVk3Y2FXVUU2M2sxczJsbtIBogFBVV95cUxPd05IZWxaSlVSd1ZhZDlyck5ySEVfQ01KRldUd043X2xjT3QwWTN3eVNBelp0cXBnRE92OWJKb1BGUHRiZmd4UnRQeUx0dUJQdmRmc2NjRkQ5bTZKS1Q2Wk40VUp5UTdhRElyRy11QTNybGszWEwtcXF5X3NydkwxOEY1SXQ0RW1RZTRvRW02Y3dwekNVeEthNjgwNks4VEdjaWc?oc=5"
   },
   {
-   "o": "The Mighty 790 KFGO",
-   "t": "Asia shares stumble, dollar steady ahead of Fed minutes",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDdRdjlOb0JmNlJxLVAyaEg4ZEFBNjhpMGZHQWZuX3pFN3hwanBPSU9weFVINU9EMTdfSVdqSENTblJPOGNsQXJQQTFxcXYycFlNOGkxTHdhVW1rSmc1eXBxTHluY0VYbWZEdUF1US0yUE53TmMzUnhsa2hTc2h6MkFiVTZrVWpmcWtV?oc=5"
+   "o": "Estrategias de Inversión",
+   "t": "El Ibex 35 sube por noveno día gracias a Grifols y ArcelorMittal, pero sigue anclado en los 19.500",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX01DbUowbWdZdUVSU285RlAtS0xrbzdUblhrMWVjcENNZ1k4UlBFUk54VUtxNjB2eWQ4R3dvb3Body1YcHJ5OFZXU3hFal9NWmQtX1Nndk4tZmtFanVBeHpNQlRXbWVCTlJPX2N6cFlJV2RlU1ZialhBM0RSQUdZeXhJdmFuX19OMVNLcENCYUVqeWlmY0tFNWFCVXhTSW9MaXZkTTZMbzJqUjd1cE9JdjkwRzJzQUJVSVk3Y2FXVUU2M2sxczJsbg?oc=5"
   }
  ],
  "en_espanol": [
-  "El Dólar australiano cae por debajo de 0.6500 antes de las Minutas de la Fed",
-  "La bolsa de Hong Kong abre con ligeras caídas a la espera de las actas de la Reserva Federal",
-  "El Índice del Dólar de Estados Unidos se debilita por debajo de 107.00, foco en las Minutas de la Fed",
-  "Previsión del Precio de la Plata: El XAG/USD ronda los 41.00$ ante las apuestas de línea dura de la Fed"
+  "El Ibex abre la puerta a su novena subida seguida",
+  "Cuáles son los valores 'más españoles' de la Bolsa que baten a las multinacionales del Ibex",
+  "El Ibex 35 busca su noveno día seguido en positivo; futuros al alza en Europa",
+  "La Bolsa y el Ibex 35",
+  "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y Bonos de EEUU"
  ],
- "investing": [],
- "escalada": true
+ "investing": [
+  {
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y Bonos de EEUU",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFBTMXJkc1h3YnhyOENGVS1qVGNWakl6dDBINzRHRU5Fam9yNFBId0ZOdGgyem9Uc2lGbmJXdHJJVEZXbl9BNHk3cG1zOVY3cWtvekFNa2tnMUJTV3R2ODBPZm9ackctZExNLWVnUGdBNy1Qampud2xNdlJzelhNdGZKV0RGQUlNUllONlJFMDd5WEJFMzV0UUdHa19od29iazgxelRXUzlPZFZuQUVOX1p1UXM3eFNScThNQ3duSDM?oc=5"
+  },
+  {
+   "t": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y  Bonos de EEUU",
+   "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-actas-del-fomc-cuba-y--bonos-de-eeuu-3975823"
+  }
+ ]
 }
