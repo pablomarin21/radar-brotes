@@ -1,82 +1,77 @@
 {
- "ts": "2026-12-30T14:47:33+01:00",
+ "ts": "2026-12-30T15:08:10+01:00",
  "fichas": [
-  "gucci",
-  "kering"
+  "minutes",
+  "fed",
+  "futures"
  ],
- "medios": 25,
- "normal": 8.3,
- "titular": "Kering (Gucci) se hunde en Bolsa a niveles de 2016 por las descalificaciones del CEO a sus mejores clientes",
- "medio": "Europa Press",
- "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUVdCRWFwNmVmYTRseVJnMkJ0cm1yci1PTU43ekZtVjlrUnVuSkdZTFl0bkhWUEZ6eHRkT2UwS1ZJUjFEWElCaWFrOGFuQ3M2UW1aajZNd0N4MU1nLVBWM29TS29CRzRrNlpRWUdPcmtUaWxiZTdxVGkxc2lFM3NMc1ZtSkhTdzNDekYzdUVoS1ZQYjAwWldDY29mVi1vd1VZc3p0VXlkSmFRdzd5dGs4U3E2T0ZKQmRuQm1zNGxBb3NzYXZmQURNbHFTeVB4REw4aTFsbzYySUxIcHg5cFBBOVdTeEx5LXF2Z1A0?oc=5",
+ "medios": 18,
+ "normal": 0.5,
+ "titular": "Stock Futures Steady as Investors Look to Fed Minutes",
+ "medio": "WSJ",
+ "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
  "titulares": [
   {
-   "o": "DiarioBitcoin",
-   "t": "Gucci enfrenta críticas tras comentarios del CEO comparando a clientes con vacas",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZl9XMVBFSGtVT0ZBSm0weXRjN1RIbUJsZ2dhT0E0aXNqR1YwVkY3RHJXNjA5MldaLWc1SlRqTDJvRXgtOWpkQVFBRGlDVzVpY3U2VkhjVEEySzdlYTRUWW1zcWI2VElVSDluSXFXM2tIRWZiTVRWd1FOakZDZFRqRjNvZDVUWHJTX3FTczVaaXMtWmtVZXBUTTk2S3A0RmxpQ2Q5R09UMnVERFZiQzV2VXlrQQ?oc=5"
+   "o": "marketscreener.com",
+   "t": "Markets Extend Uptrend, Fed Minutes in Focus",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZnFGLVhvTm9uVnMtaTZBU3dvR0Z2MW5aSjVBRXNvaHZnV3F1TV90aW5xa3VoY01fcXJWdmdEZjZ5TnhDVW9RNTh1UFNOWC1yenFoWEM0SFR3WWVjSWRYX3VGdjVIMDY1RDJ0VE5VNkQ4OHdaZFh6NlRKRTNRQnFxVkdfVlBJV0EtRWEzaEItQlBHY2pBOHdSYjRTR2c?oc=5"
   },
   {
-   "o": "ABC News - Breaking News, Latest News and Videos",
-   "t": "Gucci faces backlash after executives say customers were ‘ripped off’ and milked 'like cows' - ABC News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2FkczJFUXVSbjFSbVAtTEdzS3ExWFJZQ3pkRFdBSzBJZ0REWk1vbWNsRlRmME1yV2laVktmcEpUMlpqQjBpLVk0NzViOFBrMXgxS0FFRENxd09pOE5LRllMbTl6U2NmQVpidzBTQXJ3SlN5VVgwYUg2cmYyTkRXRldaR3AyOVVZbnpXbmdIb1ZnNGR6a1lXR3pzemh1bDFuaGRwcWZ0SzdDSFHSAbABQVVfeXFMTmtWVUpsQk9lQURFV3NyMTZCZGw0N0lXbTRJcWRnSjVlcXJxR0NCNXVWREVJdEk3d2FkM0FnalpSU2tLUjFEeHgwZlFZN2Y5N3FwYjFMLTFDb3FZSTR4R1M5RTJXLXVjeWZSb0VJaWZrcmlnbGRmbndiR1dhRUZqTWgwaTR0eFgtNjFNYm1VWlczTGRZN0ROU2ZIb1VZMGZ4eUdSMTF0SlJaRjkxQndEYUU?oc=5"
+   "o": "KuCoin",
+   "t": "Fed Minutes to Detail Inflation Debate and Economic Outlook for 2027",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYnVNcGx4d294bG9DTGVtWl9OLUhhZUtVcUxQWVd5S3dOMXdvWi1BNEJCeC1UczgxQnk1WWUxRGZCcDV1bWtralIzdU5raGx0OTlYbXhGMVRidXM2dWN3NS1TaWVWVWUzN29ZdUQ5Z2IwbHVGUFRvNzdLSmxOZHNWbkdtV3FsaXg3UXNSZXdMMWlhamZuMDZXdGE3VGdnTnFVNWsyVg?oc=5"
   },
   {
-   "o": "XTB.com",
-   "t": "Las acciones de Kering caen a mínimos de una década tras filtrarse críticas internas a clientes de Gucci",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeUs4UGRDMlBCbmo3NmNfS2duc3FtOHJ0cS1RZTdVWkdHQVBSZWYxQUtLNC01S3FPTVFycUtodW9MdTkza0RiVkNvZWhPWjgtLUQyTkx5TjF0RGVwbzBUcDhHcDZ3NXZTZGlHWk4wcFdhbUk1TTl5NVV4VWphSVpRVHB2WWM1LUNGVkplR3ZwTjVKdmpuUjdDY2JqY3RSYTA4Ri13bG1YdnNPT3YyME5ueGQ2OFRFc3lpcmp2SE4wb3ZnUVNNT0lvcTBJM0xja1pTN2xzRS02RGQ1b0FFSXdvYw?oc=5"
+   "o": "WSJ",
+   "t": "Stock Futures Steady as Investors Look to Fed Minutes",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5"
   },
   {
-   "o": "Yahoo Finance UK",
-   "t": "‘Milk them like cows’ – Gucci owner’s shares drop after remarks by top boss",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVno0NDRBYmdDZndQbUpGak5mUkpNdDE0b3ZFbk1za3NXWEY1UVZwVjFGQmoxR2xGbGVCTElxNDNSbmd3NDRSSFZKOXMzWVpGUV91ZmpVQmZSRlZIUGZHcXJpeUVJTlBRN0JrMmtpbW04dHdxWmdhLUdYX0UyeDlyYg?oc=5"
+   "o": "marketscreener.com",
+   "t": "Stock Futures Steady as Investors Look to Fed Minutes -- Update",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNckt5eVl2WjNvcjFiVjAxbnd2WDl4bzdzelZ3dEdsOW54SklobmNMNHNNajVFTmVEbGVwdGhZNVF5RU5XekEyc0VzNW5UVkRTalpDSVdKVlljb3hfdDdCMWkteG1BcUluanJGT2laUFpDRjJJTHZJdVBHcFJxa0R4M2o4c1dwVnBIZGxuS0g5MUQ1X1lTX0phdE0yVktDd1NqMWtyU0M0WEgteUxOSzR2Sld3aw?oc=5"
   },
   {
-   "o": "The Guardian",
-   "t": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb2tIdnBnZm5pcGN6N0MyeWFKNEZjdHVKQVZCUGdkM1d1RVJ2UjRtRkZKYzRwb3hPQ2V4QVY2VTZTWGMweVNOZURaeVBLZDFQdHJrQTdnQU5mdDdDRng4SEtZR0Q3dzBXQmFid0RDSjlLamhGSGgtU1JQZ2J4M1VSTzhrOE50aWF2RmtjTWZHOG9WcWZiVlU4V2d4bW5vOEotbFBDa2RHNWdaN3VuNzZtcFV1cWprdkIwdl9NYg?oc=5"
+   "o": "Zacks Investment Research",
+   "t": "ETF Areas in Focus Due to Hawkish Fed Minutes Anticipation",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcWxZY29jT0dFdkVyU3FwcUx5eDhkSUxSV2FRSmk5dlU5cTJLbTdIZDFrMVpaNktJRGtlSzdkM3FhYjNsbG1Jc2lLbGlVd3ZwOW9OQVkxLV9UazVhakNYdTFWcWxTTUF3NzRPNXVNR3NWQUR6QWNKbWtxeUpDZUp3X281ZUxQdmNLdnNMdk1ZTUMzQV9lY2FHUzdITFgyNTdL?oc=5"
   },
   {
-   "o": "Europa Press",
-   "t": "Kering (Gucci) se hunde en Bolsa a niveles de 2016 por las descalificaciones del CEO a sus mejores clientes",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUVdCRWFwNmVmYTRseVJnMkJ0cm1yci1PTU43ekZtVjlrUnVuSkdZTFl0bkhWUEZ6eHRkT2UwS1ZJUjFEWElCaWFrOGFuQ3M2UW1aajZNd0N4MU1nLVBWM29TS29CRzRrNlpRWUdPcmtUaWxiZTdxVGkxc2lFM3NMc1ZtSkhTdzNDekYzdUVoS1ZQYjAwWldDY29mVi1vd1VZc3p0VXlkSmFRdzd5dGs4U3E2T0ZKQmRuQm1zNGxBb3NzYXZmQURNbHFTeVB4REw4aTFsbzYySUxIcHg5cFBBOVdTeEx5LXF2Z1A0?oc=5"
+   "o": "marketscreener.com",
+   "t": "Stock Futures Rise Ahead of Fed Meeting Minutes",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa1RscDFab0JSZnpkTU83UWZYbTZzYm5zenBFbERoMVFhTlF3OFdfOEpwY0wybWhEVEVrc01XOS0yT19aa2txdVRFRV9Rb1VLcG9CUkVQNmVVZDZGZXhPOVRhNU5MbmpHbW5BQmdvdjZUSnhtdkFiVEp0eWFJZVF5dkpaaGUwaUVIY2JzTGg0N29MYlY0UUpOWDZyRXhseFozc0E?oc=5"
   },
   {
-   "o": "Forbes España",
-   "t": "Kering (Gucci) se hunde en Bolsa a niveles de 2016 por las descalificaciones del CEO a sus mejores clientes",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYnFYb1ZnbjAyZnJBNS1DWXFDNEMzczJfVFRMRG9mZlBtOHg1OXVEWlg5UHFaX0I0TzI4UEtzMVdSaV9TdHRSYVNqbWtUZ2xER2RZX1BMLWZWR2dnUjk1SzJ4NHBFdURxaUpueE5PNEFRMTFLd3oyOWlIdnNjeGh3TkJqajMwc3F1RWMwUkt4OTdWWGJCNHpfVEZiRm9aYzdXQWRucGN2Y25DTUJxOFZPQU8zaTBva1phQ2FMNUc5MDRHdEZ3cW55ZVA0T2ZEc1pNOEpkLUhlQlAzQVYx?oc=5"
+   "o": "NewsBreak: Local News & Alerts",
+   "t": "US Stock Futures Edge Higher as Markets Await Fed Minutes for Guidance",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcXE1LTJwMVVBTnhrZHd4bmQtcmhTS25FdHhXQWNfZ0pKUC11NndjZzJLTDJNMF9VQ0pBVENkZW1DcHZEbHo3a2VfaGdpZVBzMkxvOUkwajdveVlTY3dDcS01N3VpYjI0MFFYZlZ2Qkk4dk9hbG1qUVNteHd5V2w4ZV9NTFpyUTAxZ3ZOUkFZNU1pdy1TdlZNNmNFa3E1cVRZSVJ4VmFzdEsyU3BMRjV6d2l6aERPa2Zka1I2TGNPdWNNLWxJaDVoRDMyWQ?oc=5"
   },
   {
-   "o": "Nacionale",
-   "t": "What did Kering CEO Luca de Meo say about Gucci's top clients? Why the 'cows' remark sent shares to a 2016 low",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWF4T2U4MzVGMXNVQWp5OF8tM19KTWF0WFJyNldBc1N1TmlGV0hJOVFieXk3cTA4bXZTejNmb20tMzRJNVRGLXhpamZsbE8zLTdDSU4yMVVxZ256UFV1dmp4SUQySVJ0QnJXbkZIVkM1NDZzQmJ6bGRNTU5yOUVCX3lsNTM1dVY0YnNWZHdfYjQyRXYzZURkTnh4aFFwY3I5dFlfZTNzSldGMXREXzFCR09R?oc=5"
+   "o": "TradingKey",
+   "t": "US Stock Futures Edge Higher as Markets Await Fed Minutes for Guidance",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS1V0TEQ5YTVFWDR4bUpKTXItbXBLVnJWZEZSUjU4U2NsY1dXYWhhcmlXRmpFLWhvaTZ0MUdXQlpyM1lWRWRPa0d6Wm9RWnRnQW83Y2V2R2lDVWJabElMN21nUjg3Y2RweDlHc2xBejdINjJDYThWZUlNM1o0VTRITGQtNkg4aUpJeUdUSHRObldLYjBJRWVOOGZCZkxDRllWbWw2UEg5YjU3cUZSaXp6OVZTQlBQV1BkT0xaUjlRT3ZuVWRGOXc?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Kering shares hit as Gucci owner seeks to stem damage after CEO calls clients ’crazies’ By Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTDBmdkc0RGdFaExiNWRhVHFMNVNIT3piQjVxcTRFb2t3R1FreWR3ZnZFOUt1ZUVkeWdfdTdKeG4zZE1uSzFqSHVlR2kzWTYyNVVobG1vcUxxaFAyUU1uWnNRWTV6YW9JZnliYThrRVduaF9rUUZQc2xwMnNKQTdYVFZqaHVrLXNaUGVlSWdMd3pQTWtORnFRakZyNEozTmN0QzB0SklBV2NSWVpnakh1V0p3SDY2OW9pWVZreXFaVE96ckJpNFIweHF0ekdNemZMVFNjV0pxTQ?oc=5"
+   "o": "Action Forex",
+   "t": "Yen Jumps on Intervention Nerves, Oil Slides and Dollar Holds Firm Ahead of Fed Minutes",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTUV3TEJQZzg0R2ozQlF4QlhpdnZOZl8xSnltTUM4ZFBvZzBNWGVDLURzaG56aGxNTC1VS01kbnNOOXc5emtGR1F1U2ZrZUd3LUdlLXVVTC15dEtjRHhCLWJMZGw4Q0txVUtOUFhQSWpfZHNlc1RoQmNQelJUZlo4a3ZiTXZIV1czSXFHZEFGX1FjdUtQdEpUTF9VTVUzMmRMTVNwdzdCTXYxYmJJTnQ2ODFDMUZ1T2NIQTVwMHNlLUtyUzRZNlltWkdjMXgxQjBpVE5VT1l4ZVdENFJwdFNuOV9SSXlkRVct?oc=5"
   },
   {
-   "o": "The Lufkin Daily News",
-   "t": "Kering shares hit after Gucci owner's CEO calls clients 'crazies' to 'milk like cows'",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPSU1GNE5zQWNkRk8xNzNTbThlc3dwSjJ5LTNHUHVFOGt4d1RfTzJfb0U2VVNmblYycmtVcGtna1VMdUl1U3cxS0dlejZYajh1R0M0Ujl6aDNYemFMWjdUVmtvdjcySzNYdnh1VHVNd1cxdEVMdU1NTjhNLWlKSnV0bjMyVk9wVU42MUJsSDE3bWxzUUUteF94UDQyaWhKdFFyUThmMW8ySndzZjNtSzI3ZHNaai13WndzaDc3MXBqOUVkaTIwUG91dnR2VTduR010U1Z0bWVFZkxTSk1xYVM1a0g0SHNZSUVGcC1ubXN1Z0k3a3l2WmJZbUlwaEQzcWlCcEFyVnltb1FYV1Rx?oc=5"
+   "o": "www.ig.com",
+   "t": "Treasury Yield Holds Above 5% as Fed Minutes Loom",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUlpZaGMxSmNQQ0RaUl9MaFk5OXVOY0pJcnp0eVh4bk1fdDNPcGd1NzJKVW04LVJzdzI4ZWZNTmNHZGNKVFZjbzNHNFM0SDJvdjJCZzFmTzJ1T2ppTjBxOUpDZk5lMHFTV2pPTkdoWjJJTW1nbTlBYVlHMk15UHo0TUlR?oc=5"
   },
   {
-   "o": "www.marketscreener.com",
-   "t": "Kering shares hit after Gucci owner's CEO calls clients 'crazies' to 'milk like cows'",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOS01BdHJDVEZZcnpmX3E5TldnMmUxVG5xSHFVbUpoQ0pKQTFHUjZESC1SOHJUNFV3enRVZlE1ZWtaZjUxRWRvM1EyZ05IM1NkcXJ4YmUzamtTY3lZR0Z6UUZGNDgyMHl4TGRhMko5alotU0hyOVAycTNVNHpENG0zY2x0SVJ5ZGJuYjd3VmQzQ3NtVHJXdXIxRzRJNkdBYzJLV3hOakxQbldvRjV2ZGI5MzFCdk9GdkN5TFJ2R2ZTb3BINzBVQ1pwdEFxZXV4eVg0eDQzaVJIcWJYdGVPbzVjV0JSOXQycUw3Z01oekc0bDFOYks2ZUtiVnlPcnh6eWVIZzhGWndyLWF0aHpScTRwUlh0bTdSeDBXQU9INVhGa2MwVVc0UDRrYzJUdW1ZYUJLTGo4?oc=5"
+   "o": "GuruFocus",
+   "t": "First Look: Google Gemini Code Theft, Fed Minutes, Tesla Cybercab",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDI2MkFNbWRJczFmNkRQZHREX1A4YXJ6ZjNNTlpfOGRRaklMdXJ4UWh0cDBoMUFJN040b3pRMDhTUW5VRWJkbHNCR3dHWjUza2F6cVZrOE5vdC1sSTdDWXJCbXVaYUdtR1VvZFBjUGJUZkY3RGNnbXY0WFgtZGpQSHlVNk1rWXFyOC02dWZfaEdaMWF1VUM3UHlNTmFhTTBaeTJr?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Kering se resiente en Bolsa después de que el consejero delegado de la matriz de Gucci tilde a los clientes de 'locos' a los que 'ordeñar como vacas'",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORi1McVFIWHI1SEh1MWtEUUFfVFowN0JDbnVyMHRrdzdzckp3VzVKVnhkbHdoU1VsX0VFZ2txakNrRklqUHozdzU3QmFzXzJCNVVjVVFGTkFtbUJYQkgwbEIzUnlsVURFMlBfNzg5dFFZRmNQN3A1N2Q2Nk1iRmpVVlhIUXB1c3psbmo2MVlteXJQRjdHUVJaUVVUeHdobTB3cGItckNtMXlMbG11cGN0ZmlZSUpHRXB3R3VqRjYyNlBXNUdFQkhKSFdYVF9YUkVPc01iYkVqaGVBaW5pbFhFRmpxRHlsOFphZjJkbQ?oc=5"
+   "o": "CryptoDaily",
+   "t": "Bitcoin Dips as $225M in Crypto Positions Are Liquidated Ahead of Fed Minutes",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU1ZENWFFZHZzbjRrQmVKRXZpMFFhMUJUY3Z3ZlVvbVllVkRCdks0ZGN1MFpPcGNUS0NSaVBxQVpNS1FDUm5SWTdlb0EtVDY5YUw5bzg2WVp5ZkptNlloamRqckRpYV8xRnp1WTBNUWcxMnl5c0Jzb0U2R2pYb2w0cjdOYzJfYWMtQmpHVk5vSTRIVk8wck1lUXRCRUlJbXBOMGNOWElFM1dOcDZ5bDVz?oc=5"
   }
  ],
- "en_espanol": [
-  "Gucci enfrenta críticas tras comentarios del CEO comparando a clientes con vacas",
-  "Las acciones de Kering caen a mínimos de una década tras filtrarse críticas internas a clientes de Gucci",
-  "Kering (Gucci) se hunde en Bolsa a niveles de 2016 por las descalificaciones del CEO a sus mejores clientes",
-  "Kering se resiente en Bolsa después de que el consejero delegado de la matriz de Gucci tilde a los clientes de 'locos' a los que 'ordeñar como vacas'",
-  "Gucci agrava su crisis: su matriz Kering cae en Bolsa tras las polémicas declaraciones de su CEO"
- ],
+ "en_espanol": [],
  "investing": []
 }
