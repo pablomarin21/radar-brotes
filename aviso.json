@@ -1,84 +1,84 @@
 {
- "ts": "2026-12-31T00:02:35+01:00",
+ "ts": "2026-12-31T00:25:58+01:00",
  "fichas": [
-  "data",
+  "dow",
+  "wallstreet",
   "fed",
-  "inflacion"
+  "jones"
  ],
- "medios": 17,
- "normal": 2.3,
- "titular": "Data center buildout fuels Fed’s inflation worries, minutes show",
- "medio": "KVII",
- "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNVlhVmhIUnJPcG5LTGZ4QThpYW5STEVTaHB3ckVvNEU4T1RHLW1ncXktSThEY3ByUEpjNU90aG5rV3VEWl9URnM0R2VjVW5QeFBFQURiVEVKT25MUldCU1RkdVhXY3hBNHpGeWZyc0NjM0kzbFpxeXk2M1NIX1RKaW54aHZUWXVEYm9vSTB0UUVmNm9iR2JBTmh6UkVkUjVILUg2bmRsTHJkYzdLZ3dxYldCVktMMEpRUENtamtnel81ZTBFTDFsV2RSUFVldw?oc=5",
+ "medios": 16,
+ "normal": 4.0,
+ "titular": "Dow Jones pierde 494 puntos y cae debajo de 50,000; S&P 500 (-0.84%) y Nasdaq (-0.83%) retroceden tras las minutas de la Fed",
+ "medio": "El Tiempo Latino",
+ "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON2VZRzVXbDZkeGNPZGlHZmdJMXJ5MjVzLXJsSkh6Rm5ZQ0ZNRG1nenB3NEZKem1QbG1aVFpuS1U3aFFMMGprdmpGSDRuek9TdFU1VjRJMS1MX2d0Um5XU0RoZ1lBZlBIUGNRT1V3NFFDcDdMZHlZX3N5SF9kM1RLeTIyUkVoS01keDBYNnlkMU1nMGlPQ3VPS0h6dmJlcURVMFpCZ29oTGhyMXVvX2Fza2YyWGZ5U0hzQ3dkdWFaMTNfcnA0dlBfNjAybE5iYXBCNnd5VlRodUJ1eWIxWWNSVER1S20yVUJYNVQ1RWhBNUZPTFNsQmc?oc=5",
  "titulares": [
   {
-   "o": "Barchart.com",
-   "t": "The Highest-Rated Data Center Stock for 2027 Might Surprise You",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcG1DTWhmQ0JMX09qelRpb0QyRW1PbDVSTzhQeTA0M1FaOHM1YWRoS0hDUExzWXR0MGRHU3c2V2FIbEJIOHRDWXZxSmx5SV9EYXpmRnkxaDFfRjAtaWdrbkQ2Y0RXZlZpYXFTcm9EWEx3TTc2MXBmS29WbzF6a0d1WS1saVBLLWMxdXh1cElUZHM3d0h1dzZUTm5ERzF4VXR4WWk0Y0FZWFRBbm8?oc=5"
+   "o": "Yahoo Finanzas",
+   "t": "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTR3SWgzMDJYZlJQQXB4YTJBWXFjWXg4RUtCVGRaeXlrWDVTSWdJc05qWG5yMnJPMU9PR3RadzI2bXgySFFSbE85eWUyOFVpdkJkZEN5aF9zT0tDLXNYOVUwb1RvN3VUcmNrQVlzUmdXWXhqTVVPcGR1T1gxMjFiQzVNUWwtc3NzZHc?oc=5"
   },
   {
-   "o": "Business Insider",
-   "t": "Korro Bio, Inc. Common Stock (KRRO) Stock Price and Data",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUdUdQMEg0SlQ1Q3JfdFVZcks3YU1BV21EalBEMW9ZZ0sxVWozTHVQSG9QRUdlNGJ6MEdDWWpVZm85UkVRWFFMLXBEVnVlS2JOR2Z6RFBrMWl4REM5MVNSLTBUcTN1cm9Z?oc=5"
+   "o": "Comercio TV",
+   "t": "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZThNWW14ak1rLTlheWF4Y1NLbXdCcFQxWHF2V2NUb1BVLUFLXzVFRzhRbW12RGdYa1k0ZUJ5eHV5Nl9rb1AtWDA2OGt5dUpTSk1tcV9ITV9kU0JwdDBIbFJFb1ZfN2dtbXhSaEVFcGloNW5MUWFITFczeDV1S2Rtbk93?oc=5"
   },
   {
-   "o": "Business Insider",
-   "t": "FutureCrest Acquisition Corp. (FCRS) Stock Price and Data",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ldk14MzlhMmQyTVA5RTAzZDBDZ3Z3UVNYUExVR192eWx6VGhNRndnRDU0UnRvczhnOW9TalpCY1htU1UyMVFOVFRyaUNNRkNJTjByMGZGdTdmZ1oxR1VYRkN1TnlzOHNh?oc=5"
+   "o": "MLQ.ai",
+   "t": "S&P 500 falls 0.8% as Dow slips below 50,000 and cyber stocks rally",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDZXRTJ6MXZzY253ME5YcEpfd0lFXzZMRUthSGRNTG1QQU15NXZmQWdyaXBKd2hfYkZHMnNpTm04c2JCZkNxc3RKVGZwcmI3SllkM3N2LUEwODJXdFdlRWI1aXZ3LU53UmpjY3owUGpGS3ZHYUxZNGlDcEp3Q0NtMU1EbEkzc0IwQ3drTg?oc=5"
   },
   {
-   "o": "Barchart.com",
-   "t": "Zscaler Stock Just Hit a New 52-Week High. Here’s What Barchart’s Options Data Says Could Come Next",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMlR6cHBwck5vem1hNFNia215a3dDYTF5dFlKdTRIQ2lMMUlnWVBZOVRhaWs0Mk9YQjN4WTNsN0FWME15RDcwaWxuamtXTlh0RU1vLUtFT1FJQ0N0cUVzbWV2NU9GMmdTdFRGSzJzUFNDa3MzSjBHMWR0cG1KU081S21QbzR1bGF5LUQ1VXhXTTJwUTNfZmxxNlhGU3lad1pjN3NlZlBzSzRjWFNYNy1aSTNOZGJpYTJ1WktSaFZsak1iRHlSMVpvWi0zdlRjQWROeWVyLVAyOA?oc=5"
+   "o": "El Tiempo Latino",
+   "t": "Dow Jones pierde 494 puntos y cae debajo de 50,000; S&P 500 (-0.84%) y Nasdaq (-0.83%) retroceden tras las minutas de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON2VZRzVXbDZkeGNPZGlHZmdJMXJ5MjVzLXJsSkh6Rm5ZQ0ZNRG1nenB3NEZKem1QbG1aVFpuS1U3aFFMMGprdmpGSDRuek9TdFU1VjRJMS1MX2d0Um5XU0RoZ1lBZlBIUGNRT1V3NFFDcDdMZHlZX3N5SF9kM1RLeTIyUkVoS01keDBYNnlkMU1nMGlPQ3VPS0h6dmJlcURVMFpCZ29oTGhyMXVvX2Fza2YyWGZ5U0hzQ3dkdWFaMTNfcnA0dlBfNjAybE5iYXBCNnd5VlRodUJ1eWIxWWNSVER1S20yVUJYNVQ1RWhBNUZPTFNsQmc?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Hyperscale Data elimina la designación de acciones preferentes Serie I",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVm5UMGVTdGZNSjZPbjB0bllhUGEzaDNyQVZhTXRkR0s1T0xVYlRFS2JubW1aUDh2aWtaWlgtVTZXVEFHTEE5eU9ReEoxN1NUMEJ4YXNZaEVHS1cxbmJuYXJNNWUzUGV5VHdlWUx1djZ1N194Yl9xVFVjRmpyY1laNGlPRGZVNTFUZFhwOVA3WmNJQ1RERUJGOGFqRUJPMDY4bVJKbzhrSlpwbklXTHd5OGtnSTRNRHF3MXliS3FHamxwM0U?oc=5"
+   "o": "Business Insider España",
+   "t": "Dow Jones pierde casi 500 puntos tras las actas de la Fed y Wall Street encadena tres jornadas de caídas",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc044N1F0SGx4cF8xTGRvN1N5Zl9TeGdxSUpWcFl2Y1NoZEs1SVRUQ2QxVWw3QW9FT0MxcHBKdXBPLVJKLXFMRjMxdVR5RllTOG5fbzdIWWxaUF9icS10U1dlMDd3OFI3QVJhN0l5Y2JHT0NUYXpmall4LUN2WjVRRXJXM21mbUtmQUVSLXl1YVNqTFhZWHBaSkRjbDkyMHB1VzUwbkp6S1NVal9mYUF4a09YNDc1UUdZNnJMRzVMb2stcktibTJ2d2s4NERfUjFsSTJMdmQwcTdlLTdRbEFxLWNmOGlqS1BRN3Z3X29VUQ?oc=5"
   },
   {
-   "o": "The National Desk",
-   "t": "Data center buildout fuels Fed’s inflation worries, minutes show",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3ZWZzRKRXdnMDYyd1VnMlJTUXpVTVU0dVlueXFKQ0JTRG9HLUQ1UHctNDE4TUpGNkJJTGh3NHRaQ25BOTNrTFgybU1nN09MTFNhRFVDWVlacmdnRXpCeFZJYnRzeVJrZkJxeTNwUF9YWk50UzRkYy1udVRFdzltczNqYkhjZjFaZUY4TEJYTjFsRzJtY3o1NHhKODJrWTF3Ym1YcVA3XzBnUXRFaDd2RkpDR0lYSTlSRGUzS0lneFVpUUpPMHFRVw?oc=5"
+   "o": "Borsatek",
+   "t": "Dow Jones ve New York borsası günü düşüşle kapattı",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lelJ0Mjl2eUtpYWVtdkpLZ1ZQRVA0WjYxeFh2SlZxVkxiYmx0eW9DUXdCaGpMRFkxbkp2TzZwVWRkYVI0cWlrWnRIaS10b3NwdGtQUEdERGkxUFVmNmZZSGxiZ20xVG5nV3lUM2x3?oc=5"
   },
   {
-   "o": "WOAI",
-   "t": "Data center buildout fuels Fed’s inflation worries, minutes show",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT25ndXZfeTNhSzFCNHdDRDVqV1l4Ym9CUHM1c1N5ZGktRjJHTGZJbWNCdWxuYXo5Sl9UNXRQVjRBTEkxTk1IV1U1c3ljc1JEc0ZYLTA5RE9EOUxHb19xTXU1Vk8waC0wZVRJRlo2R2RFdEFZcEtxX3NXaWNNNm5jMGw5aEV6MmtYekx6UHlvVjF0OGpTVngwMGx3QTFvR0lLSTE0YTNreVZtT2t6MFIzbUFIQV9EX2V3TDdkYkw0d3IxZ1BYVFJrcmhKM01xNEFxX3c?oc=5"
+   "o": "Seoul Economic Daily",
+   "t": "Dow Falls Below 50,000 as Fed Weighs 'Big Step' Rate Hike",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWlDRHBOV29XMmE3SjQ0NkRPYjBNYnQ2MTlsQ1NHRVBYMzJqd0gzQkhhRDNDQ3E5UmxJaDRrSzdtWFNOajJHQkQtaWNSMnJwaXRtOU8tamdnWnpEd1FwSVA1OEwtSWFyWVZGQ2ozaVJzcjlqTmZJLThwVm9Bb3pjaVJ1U0FtaVRJS1pCSjdRNjBxa05SWGxjdlN3?oc=5"
   },
   {
-   "o": "KVII",
-   "t": "Data center buildout fuels Fed’s inflation worries, minutes show",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNVlhVmhIUnJPcG5LTGZ4QThpYW5STEVTaHB3ckVvNEU4T1RHLW1ncXktSThEY3ByUEpjNU90aG5rV3VEWl9URnM0R2VjVW5QeFBFQURiVEVKT25MUldCU1RkdVhXY3hBNHpGeWZyc0NjM0kzbFpxeXk2M1NIX1RKaW54aHZUWXVEYm9vSTB0UUVmNm9iR2JBTmh6UkVkUjVILUg2bmRsTHJkYzdLZ3dxYldCVktMMEpRUENtamtnel81ZTBFTDFsV2RSUFVldw?oc=5"
+   "o": "finance.biggo.com",
+   "t": "New York Stocks Fall for Third Straight Day, Dow Plunges 493 Points… Nvidia Drops 2.5% as AI Chip Competition Fears Spread",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbDJ0cFYwOVBIWHdfTGJGNFhMRHcyZlp2VEh2eFM4T1ZYLVRzZVVHbnJ6LVZhUE5oUzB1UHBoaVJ5cHotcUg4QzhlMG5sS0NHeUxTTTR4WGNvNTVDb1JsV2VDZkJGaEpkWmxzVTNndnhkUUV6U3c?oc=5"
   },
   {
-   "o": "WTVC",
-   "t": "Data center buildout fuels Fed’s inflation worries, minutes show",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRlR0VWdjbC1zdWE1UTFFT0lTai1odkwxQVBBVEROUWtfTjBiNHk1bEZlbUhiZE0tN2kxczJDNVYteHVnT09vVmpHZTl1ZkY5ejhBRmV6TzI1SEVBcElkUGp5SmxkaGp3cV8zMDR5d0dPNmQxY05mUV95VjB0RnJYQnROZnR0ZFV5YksxUVhSS1dhMk1kQVRHTmJDYWxhYTd4eEhXaURZUGJUZXFWbXBPb0FwVFdOQ3RCY0F4UnBUa0RhT0NzZVNzTVB4RXR6QQ?oc=5"
+   "o": "Investor's Business Daily",
+   "t": "Dow Jones Futures: Market Rally At Critical Stage; SpaceX Falls On Anthropic Report, Palantir Breaks Out",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTBWYXNNV1dPak03QzlWR25xc0hvMTE2OHNfVDFjR0RxMDhyWFk1ZGJXLUt4SzFnbzhVQ0tRWm5Gd3ByU281eTJKczdOcUI3cWFUNnNxUV9HMFNGSGdlRGhGT1pyVkpvS1Y5dGgtUmJTT0JST2RMU2xwemFOTDZlT2U2UjJSRXBmNXJxaTJ0Tjg4VW9Gcl9WbnVtSHA1VHdmZ2djeG1qMURKc0tMczdib0xlS1JHczRlN29iWDhPVzd5THEyeEU3bEhn?oc=5"
   },
   {
-   "o": "WJLA",
-   "t": "Data center buildout fuels Fed’s inflation worries, minutes show",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSHhINzlQRlJFTk9hVEt3MXdjRHVLVVUyWnJ4Z0t1MjNrVmRyVnQ0UTdDZnlRMlBnZzgybGRZaWpETVFBLVl0dFZEVGtRR2NpV1VQX1NfR2xKUVBlQ0FVTzN1WUNxRGVyUkJ5LWIxUG5DTEFPNEhONW5sNm53UWx6QzFISm82Q3NaLWRmczJQcEVJQ3F5QWc5dlNQR1hHNlhnOUN1V1pLNUFqWkJpbE95VlJfczNlT2RQc3AwY0VCNVh1dGlwbWdHdkxRcUM4Zw?oc=5"
+   "o": "FXEmpire",
+   "t": "Dow Jones y S&P 500: Se intensifican las ventas de tecnológicas antes de las actas de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUzVJQUhtUzRETHRLMDFwZ093VTE0V1VXMGxLN2lLZnpYSHVPUW9DNkxpaTFzY1RXYkVqZlJRVm9va1ZYQktwbklOWjNTb0xmdGdqZ3dHdWZPT1hnbXhXenVYV2k2UFBfVkNoQjJTRkdCb3VVOG1IcmxJZU5HclJONFMzeXdNb3lCdjlhekZCUE5HNkFUX1hETmN4bHRvcDdkVWNlaWpPbXlvQ2l2ZDhDcTZvUkdMR2xTc3ZRd3BPNjhxbjVDcHRQeWNyOUFvMHNZXzQ4aThn?oc=5"
   },
   {
-   "o": "KFDM",
-   "t": "Data center buildout fuels Fed’s inflation worries, minutes show",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSEJkNE9NMFQxYkhtWTdEYTJrcVR0N2hlZmdoUmZISG1KSTJjQmgwNU43YU5PU0NHSFZ0ckpmWTdfc1FuV2FBTktEa2dydFhZNFNwQm13UjQ4ZXExclVTZzRnY3lKUlcxRUFSTUlsYVJuU0NfSUx0ZG5Ja3FMQldVRU9rNVNZSnd6WFNBQnRPRnZkMlB1VVNSb21zRE5mOW5pRnhwWHlWRnVTNzlTSVZ1OXoyODhSbkdwUTVaRGRoWHE3ZDQ?oc=5"
+   "o": "cwibc.co.id",
+   "t": "Dow Falls Nearly 500 Points as Fed Signals 2027 Rate Hikes",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ucEJ0elVoSktTQ09adnJ4VXBMa244aVRRSTJtVWwxcXgzb3M2NVNmWVprMHczTHY5X0RQdWlOY1pBdFhydFVTQ0pERlJmTldpNzZRY0pRdE0zU1k?oc=5"
   },
   {
-   "o": "WPEC",
-   "t": "Data center buildout fuels Fed’s inflation worries, minutes show",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSXlWSWtpSXhYbHoxREFKY05MbGZqa0k1dG5kLWdYakw5RGtfZ25fUmRlQVFMNENINF96SDlDdUFxLWJZRzBmMDg0QVZnSUVyRUlFWTFPcnc0bnFHS01IdkJUWHcwM1pLTVhkYmpfX2k4RHU2VlZaTDgxV0ktczREUGRNdENJRHNBZ2J3dUNDa19vZHFySnRRdkNFbXIwWlctbWVuMWp3SDVKVWcwdXl6OV9uTVRvMVpWRnYzaFR6LWllckhh?oc=5"
+   "o": "FXEmpire",
+   "t": "Dow Jones and S&P 500: Tech Selling Deepens Ahead of Fed Minutes",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0s2Q1ZHMmFRVmNaZGdEMld4QnhMUElSZ0pDT0xSZ1lhMlZlTzFRbFVpOE5vN2VuSm5PbWFabmE1dnU4dGxMb1N3andZNTJWZU1ycnd1WkM0SVBCOVNPMjBQd0p6azRQRTFXZ0xycC0zNkNHX2haOHBXZGFBUGladXdKSVNtbF9HaGZ1bWhpakJvMXhrLWdqQUoxdUREbTIyZlNabDUtRklvd2xRWW1EY2QxQQ?oc=5"
   }
  ],
  "en_espanol": [
-  "Hyperscale Data elimina la designación de acciones preferentes Serie I"
+  "Dow Jones pierde 494 puntos y cae debajo de 50,000; S&P 500 (-0.84%) y Nasdaq (-0.83%) retroceden tras las minutas de la Fed",
+  "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
+  "Dow Jones pierde casi 500 puntos tras las actas de la Fed y Wall Street encadena tres jornadas de caídas",
+  "Dow Jones y S&P 500: Se intensifican las ventas de tecnológicas antes de las actas de la Fed",
+  "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%"
  ],
- "investing": [
-  {
-   "t": "Hyperscale Data elimina la designación de acciones preferentes Serie I",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVm5UMGVTdGZNSjZPbjB0bllhUGEzaDNyQVZhTXRkR0s1T0xVYlRFS2JubW1aUDh2aWtaWlgtVTZXVEFHTEE5eU9ReEoxN1NUMEJ4YXNZaEVHS1cxbmJuYXJNNWUzUGV5VHdlWUx1djZ1N194Yl9xVFVjRmpyY1laNGlPRGZVNTFUZFhwOVA3WmNJQ1RERUJGOGFqRUJPMDY4bVJKbzhrSlpwbklXTHd5OGtnSTRNRHF3MXliS3FHamxwM0U?oc=5"
-  }
- ]
+ "investing": []
 }
