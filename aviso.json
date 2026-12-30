@@ -1,90 +1,65 @@
 {
- "ts": "2026-12-30T09:35:15+01:00",
+ "ts": "2026-12-30T12:35:33+01:00",
  "fichas": [
-  "ibex"
+  "amazon",
+  "cramer",
+  "jim",
+  "than"
  ],
- "medios": 12,
- "normal": 1.7,
- "titular": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y Bonos de EEUU",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFBTMXJkc1h3YnhyOENGVS1qVGNWakl6dDBINzRHRU5Fam9yNFBId0ZOdGgyem9Uc2lGbmJXdHJJVEZXbl9BNHk3cG1zOVY3cWtvekFNa2tnMUJTV3R2ODBPZm9ackctZExNLWVnUGdBNy1Qampud2xNdlJzelhNdGZKV0RGQUlNUllONlJFMDd5WEJFMzV0UUdHa19od29iazgxelRXUzlPZFZuQUVOX1p1UXM3eFNScThNQ3duSDM?oc=5",
+ "medios": 9,
+ "normal": 2.2,
+ "titular": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
+ "medio": "24/7 Wall St.",
+ "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakxKblkzOE5sT2RwV0l5WUVXTEdYZUx6MTRwVW1ocjFnczYzbjg5Zlk5SmZTSC1oallWMnFkbDNhRk5kUnY5VUxUME1DMUN4NjVESy16MHpyUndvSEdOVmx4ZTd1QTZWWlA0bmpad2hwdHpDVkJCMzVTSzdubGlZOVA1UWxQWjBOTkxPQ0dmQVlBMlRacjV5bndzanZ2XzltcWJ1VGF2YzNoekZUUVZHSVpSTXZNMmplbVVyR3lqZFRsb3VJLVAwYVhmdw?oc=5",
  "titulares": [
   {
-   "o": "Expansión",
-   "t": "El Ibex abre la puerta a su novena subida seguida",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcHRwLWNXME9TbTZIU2dVMWlPdGlaMG8zNWlJTmYtaVo2WDdJaFE2MG1oRmFwS3RURzYxLVlaWlRoNU5jaWVQejhzMF9Tc05qbTc3WE1HT2xTbkdIY3NTVEt2NEpIcW1fMl9PcjhEelFZY0J1WHV0dUZYTFVOUHZMUm14WE9uOXkyUk80a1l2RUtYOXpSelQwTTJJa2hza3lpSEphM1Rn0gGmAUFVX3lxTFB0ckZ2Um56UVpkNlhESTJZY1RxTVluQzJQTDQtTXJ5RjVVLXZWNnVpZmcxLVdRX0FwdjhWRGtTbTlHbWpVU3pJeXQ1SFFWZW5fZjFYd0tmS3dtRURjN2hib0NXbGZBNlN5bDVmQmc4WHZPSndHel9hOVJKenA4OHpQb202b18ydkRoZFBVUjBCbWd2LVF1MzkzSW5DUEZsN2RuMnhIdnc?oc=5"
+   "o": "24/7 Wall St.",
+   "t": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakxKblkzOE5sT2RwV0l5WUVXTEdYZUx6MTRwVW1ocjFnczYzbjg5Zlk5SmZTSC1oallWMnFkbDNhRk5kUnY5VUxUME1DMUN4NjVESy16MHpyUndvSEdOVmx4ZTd1QTZWWlA0bmpad2hwdHpDVkJCMzVTSzdubGlZOVA1UWxQWjBOTkxPQ0dmQVlBMlRacjV5bndzanZ2XzltcWJ1VGF2YzNoekZUUVZHSVpSTXZNMmplbVVyR3lqZFRsb3VJLVAwYVhmdw?oc=5"
   },
   {
-   "o": "Estrategias de Inversión",
-   "t": "El Ibex 35 busca su noveno día seguido en positivo; futuros al alza en Europa",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdjhBM1o0MXBNUU5aX0JtczZOSGtOWFlxZ0d2WkI3OTlUUGR5RUpqSXhhdjJsRWNuYnl5U0xPd1Qyb0R5WFVvUHJxNk41X1RGck1lZ2tzcUVZd0lWZ3kzTlVPUXZVX1JIWnFLVGdYX2FyQUJVYkF6YWhodGtZVGJaU1JLTjVkbzMydlNRb1RTeUJKYVRMMExzV1RUWmtuUFlzNzNHQ09vR0Uyb1Q4T0JFS0lQbWNEbTQ2MEE3Yzd3V1Q3WEE3LTlnWTZfM2MtUdIBpAFBVV95cUxQTXBJemwxTHFIR0V6a3ZJdGdfaThCTTZqQ2wzenh6NFFzLU11Z0g4SW9wbUhnQV9UeGMtTnE5WXVrc1prblVXcF83Nm0zeDNJRk9tN1lCbUlaeVFlOVN5ZEZMYWdIenNicnl4aUo3MXhza2Z3QnNIRTR5bWFmalNGNlp4Z3BhX3p3ZkxfQWs4TS1xVzhwWXR0T1AtQkI2ODJIYjdPcA?oc=5"
+   "o": "Yahoo Finance",
+   "t": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdmg0bGZKdG1TVXhPeGMyd2E3WGZlR1JFbmVuLVhiNkdtSDFtRVpneXdkRGMwVDYwSFE0U0NES3UtTzdkM2tGM3FpS1R4blFBMnVtaXhxUUsyZ0pZU0ROaEpKTk5KZU1MRjhvVFdPVW1hNmt4a0oyRjhVS1A0RVJ5N2tOZXRmcm5vZlM1dlhmMW8zZ0I3MnY1Wjk2cFAwLWkwYnZj?oc=5"
   },
   {
-   "o": "Expansión",
-   "t": "Cuáles son los valores 'más españoles' de la Bolsa que baten a las multinacionales del Ibex",
-   "link": "https://www.expansion.com/mercados/2026/12/24/son-valores-espanoles-bolsa-baten-multinacionales-ibex.html"
+   "o": "AOL.com",
+   "t": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVndVcmhrd25JRHdIU1VCcVh2M1NsenEwWV9UY1MzbHYtYm9GZVJQNDVocnNIZVZPbWZ5ZVcwcUJzWDdsc3AzVG5OUWZPdEpRVFh2ci1VSkE4OG5jVE9aUGpZQUF0Q3RrcTNWcDRYWGN6RFp3SXlnblhoNURMTkM2bTY4MmRfVTg?oc=5"
   },
   {
-   "o": "EL PAÍS",
-   "t": "La Bolsa y el Ibex 35",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5FX3I0SVhHc2VIczFJOWFBbE80TUVQMDJTT2xRZjZWRTdHWVZ4TkM4bGViZ0hETnNrTS1OX1lFNkNBOWhqSkFuWG1pYnFITUEwaXF1N0lXVW1EQ2otQXBSUVFyQW11MHlTdjh0ckxnakdSbzjSAaQBQVVfeXFMTUpEV09relpZRWJDNEhiclM1TEpYTFd3dF9WTTBxNllLQThNYk9VMllXNnF0SzhBWXpMS3FnYXdHMEVXSTNSd0J3REN0YVQ0NUl0anpmeldoc2pXWUUtZjBVNnhWNmRuQzZHVGlhdDc4V2NGRFdHVVpzX1Y3a1ZLUU1BQUFFYWtOVVRlSnU5aEt3dXNZWEdKRHFZNWhmR1hnTWJPRDE?oc=5"
+   "o": "FourWeekMBA",
+   "t": "Amazon May Buy 9M Plug Power (PLUG) Shares at $22.98 Each",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbEs5c01WSzJiN3k3RFQ3R19yYXM3VTNQbFhDY2RtU29SdFNRXzdweTN6RGpDZ3lNTmpMUXRtMjZMWEVmcVE4Wi0wbm50M2xRTzlQdmpYekw0ekZINWMxa2NmRzA5ZFFPX3VBT2ZPN1F0SlQ3aGtRUDN5NU9rOHM5a2I5WDZTbkFh?oc=5"
   },
   {
-   "o": "El Confidencial",
-   "t": "Bolsa e Ibex 35 hoy, en directo | El Ibex ignora la tensión EEUU-Cuba y suma ya nueve jornadas consecutivas al alza",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdU9QSGZKMlJpcjdXQTMzSjFPdUJFX2FEc1c2M0tWbm9LYjRzMzg4aGpLQkFfX2lBOVFzOFdOdS1iMG5YWDlOSmJqWUduNlMxbEdYek9IY2lfclNiYV9UckxzWTRFdVhsUVhDNFh4N3kyWEtBZUNDTzBHX1RXZUxuWXVRVGxNYUtGUWc?oc=5"
+   "o": "Yahoo",
+   "t": "The Amazon Winter Sale has major deals on brands like Apple, Ninja, Shark and more with up to 60% off",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbERLclhqU1NXLTRkdDMtRXRwbWtOT2gyNDBUQ3JZam5mOFRVTmdkMmpFei04Z29oa1RNUXFwR1J0dVpPeEFSWVE1RlEyQmI1VlVsMmprY0dsRC1VX3dySlBJU0pqd0JBQkVyU0RNTkZDMzRKZzNEN0RUVnlDR0RmUjNPQVpPSE9qb3AtX3VaNnNKTFUyTTBYdkNWS0FfVWZ3SV80R3VZSEhrcGJmeHA2OUZheVJpNHZVTkVqWmhVbzREcGVBTDQ4bGJMSVVvR09qY1VBQ2R4N25nYW5peEFpTHQ4ZVpSQ0RhVzNGYUdQdVhoUGVvaHJqMnB6QUc?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y Bonos de EEUU",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFBTMXJkc1h3YnhyOENGVS1qVGNWakl6dDBINzRHRU5Fam9yNFBId0ZOdGgyem9Uc2lGbmJXdHJJVEZXbl9BNHk3cG1zOVY3cWtvekFNa2tnMUJTV3R2ODBPZm9ackctZExNLWVnUGdBNy1Qampud2xNdlJzelhNdGZKV0RGQUlNUllONlJFMDd5WEJFMzV0UUdHa19od29iazgxelRXUzlPZFZuQUVOX1p1UXM3eFNScThNQ3duSDM?oc=5"
+   "o": "Hoy Aragón",
+   "t": "San Mateo de Gállego se reúne con expertos ante los centros de datos de Amazon",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZDNOR1FnVzFDT1paNDBTT2kxMVR0V19sazBtbXRQY19kQ0p4RHVOQ3lnaVFQTG85dHpocXlDcVhUWk1qbGtCZW9xZXNzblF1UDVWTjl2UjhCWDE3Q3N5LTh4NkVkMHFpeHAtcVkyNUl2SVBIenRyRlNpdW5kWW1JTUd0LXdtSWpQVmJKOEx1Q0kyQi1PaG5LZHNzQk5aWXdpV0x2Tk4xb00tal9HMDhkVzJuM3JZUXo2ZU1JcnBVbGloT1VIX1l2Y1BycTE?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y  Bonos de EEUU",
-   "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-actas-del-fomc-cuba-y--bonos-de-eeuu-3975823"
+   "o": "Travel + Leisure",
+   "t": "Amazon Has a Modern, Cabin-style Tiny Home With Floor-to-ceiling Windows and a Massive Living Room—Under $22K",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHRNSTBKLXQ1T09fRk9IRWVzTHF4T3FHQnRNci1COFF6dTZUNktlb2plb2RTb0NzNjFBb2U4a3l4LVI2WjMwRkNrcFZNcEphQklZX094dExWNkg3VWhZenBMWHh1eGZvcjBwM1MyRUJhbnhUc2RRYXVNUEVoTjZuSzFIcktzWW1UMXlTbTVUcDUwclJuTGh0cGpiSHJSUTdVNUln?oc=5"
   },
   {
-   "o": "Merca2.es",
-   "t": "Barclays ve las caídas del Ibex como una oportunidad de compra en la bolsa española",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdkswWS1hVWlpOHpLM21wbEdKeGhqZi1CZWUxeVpnWEZNVTlEWERISHBhdWhWakJ5eng2OHZ1VEgyVVY1LTljaE83QlRLN1IzRDZJVFhaZkFxeVFOTXpkT1pYTzdtbm1ZemNjeWVUUGhNRkZmc29qYXd0UnRldVJwV2t2TUZPUjlNeXc?oc=5"
+   "o": "Bloomberg.com",
+   "t": "How New York City Could Drive Innovation at Amazon",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON1RabFR0d1VQblRYTHljMHQzTjN6Z1A0V3hSMDA0X3BIaGpoa1J5cFU0ODBlLVBRZFRkam5QcHQ3cllINVhuS2V1RHR5bVdwU0tUZ3BCUWhMNk5EbVJDeG5QQllvdk5ZREJMUHZtMEM5Qy1jTEVOcm5iVHFaQjdKUVQ2MEdJMkQ3dlhDZ1JaXzV4YlM3Z3p2aXhHd3BhVUJRZlF2Vmk2NmF0UVZQbkR4aXAycw?oc=5"
   },
   {
-   "o": "Merca2.es",
-   "t": "El Ibex 35 encadena su octava sesión de subidas y defiende los 19.500 puntos con Grifols y Solaria al frente",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzbElfeXIxVW5Xc1hyakstaHdqMUZyTTI0S0xTQV9ibzdrUDRzdDVMSWt1aExhVmNYVzFpS3VSRklTN2N1alYxTTdvTmpCY2xsanFQSllqd1lKb2p5S2p0OUNneDZVcENwRGREaEhmT0JIVkxKMTJoQmVLYw?oc=5"
-  },
-  {
-   "o": "MarketScreener España",
-   "t": "El IBEX 35 aspira a su novena sesión consecutiva al alza con la Fed en el radar",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORER2UUVaMVNaVnFrc0JwbzhMWkU4ZXhpcmJhSFZnSmhGdlpuRmNYV2NyNlVEWGc3YW42MS1ZbDJBWlZPeVlpaThuYkM1WE5wOHEwXzF0UUpPTk5aVGU3bFJhMEpZeXV1ZUxVcDZycGJSWmd5Z3dZMVhSR1IwS0ctQzBvS2VXUG1feHhqUUJVaXJnSC1JQjk0WWFvdWhCeEJfZ3pnWGc4UklCYkFjSGNjOUtJcktsbHFMdUNxYnU1bmRiclJJS2Jnd1RsNERNaWlC?oc=5"
-  },
-  {
-   "o": "Estrategias de Inversión",
-   "t": "El Ibex 35 sube por noveno día gracias a Grifols y ArcelorMittal, pero sigue anclado en los 19.500",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX01DbUowbWdZdUVSU285RlAtS0xrbzdUblhrMWVjcENNZ1k4UlBFUk54VUtxNjB2eWQ4R3dvb3Body1YcHJ5OFZXU3hFal9NWmQtX1Nndk4tZmtFanVBeHpNQlRXbWVCTlJPX2N6cFlJV2RlU1ZialhBM0RSQUdZeXhJdmFuX19OMVNLcENCYUVqeWlmY0tFNWFCVXhTSW9MaXZkTTZMbzJqUjd1cE9JdjkwRzJzQUJVSVk3Y2FXVUU2M2sxczJsbtIBogFBVV95cUxPd05IZWxaSlVSd1ZhZDlyck5ySEVfQ01KRldUd043X2xjT3QwWTN3eVNBelp0cXBnRE92OWJKb1BGUHRiZmd4UnRQeUx0dUJQdmRmc2NjRkQ5bTZKS1Q2Wk40VUp5UTdhRElyRy11QTNybGszWEwtcXF5X3NydkwxOEY1SXQ0RW1RZTRvRW02Y3dwekNVeEthNjgwNks4VEdjaWc?oc=5"
-  },
-  {
-   "o": "Estrategias de Inversión",
-   "t": "El Ibex 35 sube por noveno día gracias a Grifols y ArcelorMittal, pero sigue anclado en los 19.500",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX01DbUowbWdZdUVSU285RlAtS0xrbzdUblhrMWVjcENNZ1k4UlBFUk54VUtxNjB2eWQ4R3dvb3Body1YcHJ5OFZXU3hFal9NWmQtX1Nndk4tZmtFanVBeHpNQlRXbWVCTlJPX2N6cFlJV2RlU1ZialhBM0RSQUdZeXhJdmFuX19OMVNLcENCYUVqeWlmY0tFNWFCVXhTSW9MaXZkTTZMbzJqUjd1cE9JdjkwRzJzQUJVSVk3Y2FXVUU2M2sxczJsbg?oc=5"
+   "o": "GuruFocus",
+   "t": "Jim Cramer Calls Amazon Stock Cheap at 21 Times Earnings. Is It?",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxORmlZMUFTaThEUzJMVXM2eHRIcDE4NzV0UzVhdDlScFdjUzczelVmbjAzdm16ZzhIUVc2MGZROExYZXRJa3hHenB6ZE1MYmsxMGIxNEVRRFZyc0ZjWXBUSW5wcEdXUm9tN0NKV3dYb0NjTDlacTdtc0VpOHNKcGdmSUpKMk9ZNEpubFN0UGVLT1NxSDQtNVBNcFFGYlNsQTdMOHJoOURVbWp0QmxRTVgyVlVMSzZic2k3dkRVYmlleDZjdG1uYkR1aEpWOHd1NzRnWUhyQ0lOSnpUc1FfR2M3QkhUakNtRWJsRDd0czFRSlJHNjdlVGo1ZUtoWk5oY21EM0d5LTdIOGkzSmZIR0J6SWI2dEpfS01GcW1sT0JnQnFsQjk3U1hqaXNqbnBTNVd1?oc=5"
   }
  ],
  "en_espanol": [
-  "El Ibex abre la puerta a su novena subida seguida",
-  "Cuáles son los valores 'más españoles' de la Bolsa que baten a las multinacionales del Ibex",
-  "El Ibex 35 busca su noveno día seguido en positivo; futuros al alza en Europa",
-  "La Bolsa y el Ibex 35",
-  "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y Bonos de EEUU"
+  "San Mateo de Gállego se reúne con expertos ante los centros de datos de Amazon"
  ],
- "investing": [
-  {
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y Bonos de EEUU",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFBTMXJkc1h3YnhyOENGVS1qVGNWakl6dDBINzRHRU5Fam9yNFBId0ZOdGgyem9Uc2lGbmJXdHJJVEZXbl9BNHk3cG1zOVY3cWtvekFNa2tnMUJTV3R2ODBPZm9ackctZExNLWVnUGdBNy1Qampud2xNdlJzelhNdGZKV0RGQUlNUllONlJFMDd5WEJFMzV0UUdHa19od29iazgxelRXUzlPZFZuQUVOX1p1UXM3eFNScThNQ3duSDM?oc=5"
-  },
-  {
-   "t": "La bolsa hoy: IBEX 35, Euro Dólar, IPC, Actas del FOMC, Cuba y  Bonos de EEUU",
-   "link": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-actas-del-fomc-cuba-y--bonos-de-eeuu-3975823"
-  }
- ]
+ "investing": []
 }
