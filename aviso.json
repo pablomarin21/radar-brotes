@@ -1,85 +1,78 @@
 {
- "ts": "2026-12-30T17:27:35+01:00",
+ "ts": "2026-12-30T22:32:21+01:00",
  "fichas": [
-  "amazon",
-  "nvidia"
+  "more",
+  "fed",
+  "hikes",
+  "rate"
  ],
- "medios": 23,
- "normal": 0,
- "red": "investing",
- "titular": "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHpqRmNzeEJnVDBqT0hydjVWazJhMENjMEJZZzZTZGRpY1kyREhSVXE3WXhLU3NrcDVySG8zSXl3aUI4S2syX0xkYlp4dlZhN1JDeGhxdkx5OFpDUTUyZFQ1eE1wSTJDNHBTUkFIalg2MzFfS1Rzdm80N1VzZUhUSVZJcWpMdU5mUUlXWlZ6V0x5bXdwd1RrZTQxcjV4cXF2azdVRFJkQ2JFbV9YSzFqb3pOcmRwbGtWU3FoUnhhZjJmUQ?oc=5",
+ "medios": 12,
+ "normal": 4.0,
+ "titular": "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
+ "medio": "U.S. News & World Report",
+ "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcWt1cVZha0JFNHpZd1RRQzlNRFBjX2xobTEyajVYNV9vRW8wQkEzeThDaDl4M0lMaVlpYmNVTVBfTkptOEhZVTNFRTA1X0dibkJyaGkwMVpuOUJYWXI1djJRQlctYWZkaHIyaXJIdThTWnB2MFJadnlfNlhsUmVIYUpka1kxS1dOUWlEV1Q4TDVIXzdHbjViMW9ndmRDSWNvb2VWand2QzB1UGFOTVNmZkRPT0UwTVNkMnFnRE9pUHpMWmEySHQyNzFOenJneWg5QXI2RXNzbEo3ZmZLT0FzTFh5enIxa2QxX1Mw?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHpqRmNzeEJnVDBqT0hydjVWazJhMENjMEJZZzZTZGRpY1kyREhSVXE3WXhLU3NrcDVySG8zSXl3aUI4S2syX0xkYlp4dlZhN1JDeGhxdkx5OFpDUTUyZFQ1eE1wSTJDNHBTUkFIalg2MzFfS1Rzdm80N1VzZUhUSVZJcWpMdU5mUUlXWlZ6V0x5bXdwd1RrZTQxcjV4cXF2azdVRFJkQ2JFbV9YSzFqb3pOcmRwbGtWU3FoUnhhZjJmUQ?oc=5"
+   "o": "Bloomberg",
+   "t": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Amazon sube el precio de chips Nvidia, pero no el de los propios - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMUhmeEUtaTFuSDcwd1RlR2dlbkRuS1FyenJaVkw0Vnk3V1FndE1UcDNOSHNFR2FzZVZwYS1OQ0pEVF9RMlZLQTNpc01pWEVZaWZlVWRNTUFITmlSZjVVelNJUzhLdWJOcVgydU9XMzd2cE52UDVsQWRFTEtFX1ljMV90eWYwOE1GYjlCV1BzX2FYNDF6YjNpUUwwcVlTRkVqZFpleTFNeHdwWDJtcENpYTlYaFBOQzN5d29n?oc=5"
+   "o": "marketscreener.com",
+   "t": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRUdKbzlBbDBhNTh2WlE1d091XzBkWGtiWl9sRXFxbDRYZ1hONV84RmR2Vmd3Q09fXzhJSk8wU1JZc1d0Zm5qdHl0d2pybDdWNTZYMzc4MFNUbDlCVWRXSXptNU8wbHpwVnNrMjZ0WDhPUndTVEZJZERaT1ZjaVNWVVdrVkNqQVYzclY1U1lCSHFLR2xZTzdaLTlNTVBBZnBQbV9nUTM1T0hfLTZXVm0tMEVualNDS1pK?oc=5"
   },
   {
-   "o": "Investing.com",
-   "t": "Amazon keeps raising the rent on Nvidia’s chips, but not on its own",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHktbXRWZVRhU1FYN0tOWFQ3SlFUaFJSUkhzenlhcTlURTlTeVF6ZjhObUU2YkJMcVRiZTdpUUtZYS01UmRWc00zdnBqQXJmdGptS3FyMUpnMFZHTFJ4UmpDRl9mZWdYRC1qYVFWa2E0T1NqUFBXWkdwbXdEOUtTZnc3d0VLZ0VUOEVWVE9RcGQyUUQ4RVVJRmZXMHV0TkI1SEJsQm1URXE0VXl4UFdQcmd6RlhjZkF1TXZteEkzbw?oc=5"
+   "o": "Livemint",
+   "t": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYmJPbzlyZC12ak9IMU1PaE5LMk5FanJVNFFqdXQ5Nm13Znc2YXdibHkxcldFazA2dkMtWTRNRGhiX2p2ZllDekhTU2xibk5zd2JPWlhwb3B5TEl4bUJKWWIteDBnTFd1RTFCRDd3b0NFWUhiSHJRMTFhYnhnSHFaazlvdm92UjF3WU9kdEZoSklXU2pTb19NUFc5Q05Kbjd4bEVzdW91ajdjQWxBcDJlQnRRdzNvVHfSAbwBQVVfeXFMTzQxSGJPXzhhTUFXV3puOUxuT2pqb3FRUm9hRFZPbEgzajRWekhCWXVWalBjYmd0LXlXRHI3ZHBoRTZ5Wkd4d2ozU1pwWWVNNGtJQUNiTUhPYkUtWEM2ajZuMzBUY2xoVlBUWkRuWWtvMHo4NnpoVWNYUDliZGJrYlBhVklTWmQ3VFBPQVBnMVgxQ2g2RVRERTBCWmpkRVF1MGVHOTRISFZja3RIbEUtYUE2UC0wNWQ3T0VTRHk?oc=5"
   },
   {
-   "o": "Mashable",
-   "t": "Amazon Echo Show 16 deal: $125 off at Amazon",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HTVhQSENjdWpnanIySmpNQkVTLW1nZ3hUYnJZZk1RU0NIR2VNbnZjc3NwUkxNc3B4RXp3cVhPZGRxWW5wX3JTcDNYTThVSkJIRjJEVW0xbG0tYlhfMFlF?oc=5"
+   "o": "U.S. News & World Report",
+   "t": "Fed Sees Potential for More Interest Rate Hikes in 2027, With Some Supporting Larger Increases",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcWt1cVZha0JFNHpZd1RRQzlNRFBjX2xobTEyajVYNV9vRW8wQkEzeThDaDl4M0lMaVlpYmNVTVBfTkptOEhZVTNFRTA1X0dibkJyaGkwMVpuOUJYWXI1djJRQlctYWZkaHIyaXJIdThTWnB2MFJadnlfNlhsUmVIYUpka1kxS1dOUWlEV1Q4TDVIXzdHbjViMW9ndmRDSWNvb2VWand2QzB1UGFOTVNmZkRPT0UwTVNkMnFnRE9pUHpMWmEySHQyNzFOenJneWg5QXI2RXNzbEo3ZmZLT0FzTFh5enIxa2QxX1Mw?oc=5"
   },
   {
-   "o": "Philomath News",
-   "t": "States look to fine Walmart, Amazon for low-wage workers on Medicaid",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZlAxUURzMlpLVUZEQmZULU8xSkp1aHptYUtTdjZUVHptamc2WktLY3U4R2hPV2ZlVG9kejdxdlFvV2hVVU9VX0Z3ektFX1dGd1h6V1NxQjliNlMtenhHcEhCcnNmNTRvRnZSS0NXUzVaQjNuY3Q2ZGhRNWFWZ1kwUmYtZ2VvckxueThpbFZieWZTZFBoNHZSdGJ3?oc=5"
+   "o": "Yahoo Finance",
+   "t": "Mondelez Has Delivered Bigger Stock Gains but Hershey Has More Cash Behind Its Dividend",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnFTNnh2YTRnSWtVR3pmODd0VHVDWWJjTkdHeU1wMHdzRGdFaUtRak5kdEViT2ZwZzRkV3prVFRjcUZkdXpCdmFNWXkzSUR3S1A4V3Qyd1g2ZHljdE00TWtucTRmMkNDd1RPM1FwSGtadjZaeWVrWTN2cW5DSTF6U2tod1JrN1dyRkFBd0htQmVxRDRQR1p6ZWJuajJadkdTZ1F6VA?oc=5"
   },
   {
-   "o": "Barron's",
-   "t": "Amazon Stock Looks Set to Soar in 2027. How Anthropic’s Earnings Could Be an Issue.",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOVBXaTNmTVF5S3l5dXZOUjVPdmVQTmoxSnFHSHR3d2lEVmxjd3VtUlRGYUJXdkdTTWJxTEJLRms1bWFERzNNMHpyMlp2TjZiUktBcTc5bDRra1FJbXhYS0hOUk5BajM1bDBpUmRBRWNhUVVKUWtTMFl5NlJFODBYdkFDaEZ5VU0?oc=5"
+   "o": "24/7 Wall St.",
+   "t": "Mondelez Has Delivered Bigger Stock Gains but Hershey Has More Cash Behind Its Dividend",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZlFwcDdJWUR0cTlEZXRreUNycmMzNVEzUVFsSjY2VU9hY2lyZWR6Tl9vVHRoUVMwenZ0YlhFOHU1elp0cmJ0MTk5c1RwaVFrcXBFU01qRkZjN0MtSDNfREtZYkNZSUlQdVlqZVA1VlhncHdfX0V2azVSYVBJZC1uTFNOVlpqNDRDUnlsbmxDY0hmVXY3RTlVcl9IRmZNVDBaakMxdFU2Qkw5enpXVnkySFFWbm12T1pMOGVrMmdzNkZjMmd6UnZfVzFiWQ?oc=5"
   },
   {
-   "o": "The Motley Fool",
-   "t": "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWF8yN3g5dlZ1N0ZTUHVfc0Vydm8zTXhIRVYxdzFJMjJFNUE4SlVQV0lGT2NzTjRVTWFNLWpLa3BnRzZQbzlOcExPcTlhZVJHcnJDWl9wbUkxMDhQZ3Y3Tng4cHhCVDNkLUtqNGxsSFVrZ2dESEFOM2Z4aVhhV0dNSXBhSlQ2eDJHYVpGbDFQUVpWSTJ5T2dPeW12ekEwX3RISUZMZjFjdDRCSEYtMWc?oc=5"
+   "o": "Around Prague",
+   "t": "Fed Minutes: Almost All Officials See More Rate Hikes Likely, a Couple Weighed a Half Point",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQzlJc254YmZteU1lOUNzQU9jSE9BWDVIM1M1cU9Oa2RaNFFuMUE2Nll6NDNMdUlpTklRZXppN0NJeXU0cTdVN20yRHhHcnRoS1FiN09hMHRMLTRjMXJIVHdQcDJFV3NxNjZGSEVucVVUUFQ2dEVfZ0FicmhLSEItR0NkVXI3ZVE2TTMwMjBGVDBLcnk2d3FDcTBJRloxd2RIbVJYcTJUZXNNNUkzeWhhYUUzQQ?oc=5"
   },
   {
-   "o": "Cinco Radio",
-   "t": "Conductor de Amazon acusada de abuso a menor en Idaho y amenazas con denunciar a su madre al ICE",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzBiN1ZJRzlUSlFIT2dOemstYVVfcUxsSEdvd2J0M3hXaVhoRWZhc05hcldWb2htbC1OaXkzQ2t6X0pMMl84WVkwS1FwSDlsWHU2QVpfX3hqV2pMZXhNVkhKRWFlZHFscVBQdnpTMlR2MnRTUDU3NDZuTTJEZnE1ZjhQTjIwNnlBczRBRFpaY2VFejd0cmZLeXF6NXotTC04NHQ2YXpTVlEyUFNWel9LdU5Mc3FnLWx6WmRGbFFwc1U?oc=5"
+   "o": "Seoul Economic Daily",
+   "t": "Fed Officials Back More Rate Hikes in 2027, Float Half-Point Move",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFJNV0NKTUVvV0t5Wm82dE1SWUp4MTk4RlRYcDljVkw4bTJVWDF0M1JfakRtckFNc2t4STBvZ1F2VXlLaGt2eW9WbThhV1d1VUVxUVNMRWdkeG1YQVVrQlBTTlZFcWt3N2RBNkZxa2NodEJJbGkwcmNUT1NmU1F3clZjc0czbTItN0NkbUc5VFV3THNjYi1EOE9sSFFOSTZM?oc=5"
   },
   {
-   "o": "BNamericas",
-   "t": "Claro to test LEO satellites in the Colombian Amazon",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU3BCbkRfV1lTTVFNbm1RWTY2MFE0SWgwN0lsYlA5Qkg1WUFPSldGN2twcnFDWXEtTzhsU2RiTEVpT2JvcnczLUxKTG9pTlZjTWxBakxUZ05XbEdmN0o1VGh0dHBWQV9xZVZRME41T2ZjYXRENFdsYkZFdzlYOU9NbEMzOTFoNUc1ODRzVXNUWUU?oc=5"
+   "o": "Newser",
+   "t": "Fed Minutes Point to More, Possibly Faster Rate Hikes",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeWFSMmFyS1Z1bU9VNFZYenFDX3B1TDBtRmdPeFJ3ekl0cGlXZ0haUHVUd05Kb1QtOGZWSWRNa1ZZamYxVXhhNDBvY1E5V2xDclBKZ09YQ3hLSVNYRTdWazFYTWxSb1V1dXRVTWFERzBIeTBsT3QzZndUa1BBS1UzTk0tcmVHMkV0QWIxc0s5a25UU2FvYVVLVA?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "Amazon no estaba tan barata desde 2008…",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdUNwTVJHUGhiaUt5YWZubm5WQUhMMzk1X1lHVnNSSFJZNWQ4OXFzWS1BTFVURF9RNWE0WURselN0cVp1UkVCMVFYX2p0bWlscEN0YlozQmpTRUZVb21mOW5zUTg2YUJWYWZCbjAwdF9YRzlidlNaeG9iVXM3ZXhfSzhzMDNmeHhHWmQ1OWpOLWJZc3R0TFRid2ZyUW4?oc=5"
+   "o": "13WHAM-TV",
+   "t": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation - 13WHAM-TV",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcXcwUU02VVg5WDhPYktIam03cERJM3FyRVNxLWpTTFBkMjdZTThsVS13UDBQNFUtQ1BLSlhRQ1VOOUJzZ0RSdnJBV2ZaSGlNSjZvMnFValhmRHRQa1BvdjFjS1FXQWhLTFNPeW9HWnFQZWlXVVFfbDFyNlJXNnVhRWIzaU5zR1hmdzU3Zzliel82RlhGZ2NDN3BqUk5IdmVUS0tOYWptQ3VFLWljREJGaUx5TWNmTU9zUnc?oc=5"
   },
   {
-   "o": "PC Guide",
-   "t": "AMD Ryzen 7 9700X back close to Black Friday price in latest Amazon deal",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFR5S3pCeGhqRlhBXzZBQXVCUUg2T0x0MVJRa18wVmFRYzk1cXBUbE1oUTdDcERxSVVaNHB3c093TlVmNzd5aTg5WURpQmpXMVVsdWx4WEVGbzJ6Ym1SLVJFdF9LQm5QTlQ0YUN6cmx1T2lzaXN2NFRqYkVyUE82MzZYa3E1aHJ6SUpaSTdnWk9LZkNMWjVRNUUwMlAzZGd3RmFsQlRR?oc=5"
+   "o": "KEYE",
+   "t": "Fed minutes: More rate increases likely ahead in 2027 to tackle stubborn inflation",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbXpnTzhRSW1WLUJTZDdiT093S2wyTXdjVnEtMDRGWVlwRkZUV0pSYmRnQkFOQWxZcEZ3OExGcmRPY1pJcklPU1ZDQWgzZElVclVwZGpaRHZNOWpTUkVRaVZiRU5QM3BVb1cxcWNuellHRi1VbjBWRlJ0Nms1NHdBZG5SUmg0SWNrUWg3N1FFY2x6NWZKVzR4RXVvTVB6TXQtYzNtcjI0LTdNZ1gtcU82UkRrVExJQnlzUmZPbFZ3?oc=5"
   },
   {
-   "o": "KTEN",
-   "t": "Amazon awards $2 million grant to Northeast Texas water district",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPRDltdzYxUWlOUE51aVNrclRFd0Z2OEllR0ZUUHNBRkJOSlNhZllQLVJvN1JwVjR6SExCbVZIaDE0SExqcFFsQTJFcFAtVnJzWnVCWGFIeUgyNDFfbEdzOG5JWFlXcmJhTGhZQ2pXUm9id2pRTmdrRUd4clNyLW91YjJJcDgtcldVQ0psd1lEZkxSWkltblprb2dqVlAxQnlucFhKV3FvdWFWNV9qVlNIWThIanFRbGJkYkZaeUZiX0RQSzUwV3lJT0ZYOFFVejh4a2VoTXpKb1NaU2Y3MkE?oc=5"
+   "o": "tippinsights",
+   "t": "Fed Officials Signal More Interest Rate Hikes Ahead, Minutes Show",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcFRNcXpVS2pCeW43VmtfVy1aWVBuTlNzcG1mbEU1Y1g0VW9MYmEwcVJjbElUOUJ2clVNVkxPV2lZRGpnRTd6NHlLQmh4aTVoRXZIWjR4QlJLbW4wbVJzUEZJWlgtNGxuUE1tb0tSVHFaYXpzWldTX0pkOFBOcG52dF9sNm14Mlh4WE9Rb0NHdzVSZ3ct?oc=5"
   }
  ],
- "en_espanol": [
-  "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
-  "Amazon sube el precio de chips Nvidia, pero no el de los propios - Investing.com México"
- ],
- "investing": [
-  {
-   "t": "Amazon sube el precio de los chips de Nvidia, pero no el de los suyos",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUHpqRmNzeEJnVDBqT0hydjVWazJhMENjMEJZZzZTZGRpY1kyREhSVXE3WXhLU3NrcDVySG8zSXl3aUI4S2syX0xkYlp4dlZhN1JDeGhxdkx5OFpDUTUyZFQ1eE1wSTJDNHBTUkFIalg2MzFfS1Rzdm80N1VzZUhUSVZJcWpMdU5mUUlXWlZ6V0x5bXdwd1RrZTQxcjV4cXF2azdVRFJkQ2JFbV9YSzFqb3pOcmRwbGtWU3FoUnhhZjJmUQ?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
