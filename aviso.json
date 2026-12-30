@@ -1,86 +1,81 @@
 {
- "ts": "2026-12-29T21:07:42+01:00",
+ "ts": "2026-12-30T04:36:08+01:00",
  "fichas": [
-  "fed",
-  "indicador",
-  "inflacion"
+  "fed"
  ],
- "medios": 19,
- "normal": 0,
- "red": "investing",
- "titular": "Indicador de inflación vigilado por la Fed sube un 3,4% interanual en noviembre",
- "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economic-indicators/el-indicador-de-inflacion-favorito-de-la-fed-sube-un-34-interanual-en-noviembre-3973643",
+ "medios": 56,
+ "normal": 14.3,
+ "titular": "Other voices: Credit Fed Chair Warsh for defying Trump’s interest-rate bluster",
+ "medio": "Pioneer Press",
+ "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYmJVMXlEMVVjR2U5b2NYZENSRDVMQ2ZzZmNaV1c5RXR3cWVpelJyNktvdzN4U1ZRNlVaR1NWNURmeW1WZlVsa0pHRW1WR3pld1F3a0lwY2NlY0hJbHRxNHdTcmlsRFVEV3E1dk9vMHh5NW14b01wR25LOE1vbWlIdEIwWm0zZjhDLUp0TXFRMU05T1ZJUE5HbUMyOEV6WVZRU0VSd2l3Z19GUUE0UUNxRDlBdGc5UQ?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Indicador de inflación vigilado por la Fed sube un 3,4% interanual en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/el-indicador-de-inflacion-favorito-de-la-fed-sube-un-34-interanual-en-noviembre-3973643"
+   "o": "bloomingbit",
+   "t": "US Dollar Rises More Than 5% This Year; Fed Tightening, AI Boom Seen Extending Strength",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GMTFGVzZya0p5SkJsbThfMTA0OFlXN2FNajk1dVlveE5aTU9ITVdaN3lwdG13bGgtbUdfNjZneFM4akpiQlRCTDgxWjN5bHZSUW15MA?oc=5"
   },
   {
-   "o": "NewsBytes",
-   "t": "Dollar reaches 2-year high against euro ahead of Fed minutes",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTy01OGZtcU9XZUQxSVRTRGoxRG5kSlJPWEVxcVdvU1c3UkQtcWw3MWNsMUNXcVp5b19LWmYyeTZrc3ZGNmxKYmRkV1ZQSXpUMk0wdnFkUEpYS0pDM1RsQVVueVdZVGNuLW1Pc2ZmUHhENzhzQmdZb3ZBeF95RXEzV3pZcmpKOVlIYUxVXzhNV0xIRS1TaHd5aWdzUks2TVFycVRib1M3VVhRWkNy?oc=5"
+   "o": "Global Banking & Finance Review",
+   "t": "Asian Shares Slip as Investors Await Federal Reserve Minutes",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZmU5NWFVdHlQX1lsUUw1T3BnaWVESzNGaDJJNEJzZnRES0RaUVljZURrNHo3WmFQaS1BM3ZIekRfdHM2YnBHejZnWEhMSk85Vm1UcWEzaVNPSWxNYzJ5LXhUNzdOeUNrOVNqa19pVkR0aFEzUWlUcDlMd1htV21JQTBMQWZ6S1RKS0lJd25mdGZSSHAyREs4?oc=5"
   },
   {
-   "o": "CEO Magazyn",
-   "t": "Dallas Fed Survey Shows Rising Loan Repayment Problems at US Regional Banks",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUFVkTlQ5UmQ5YkNGMmNBUVAtaGhmakZyaUl3NEtzQk9LOVRoeDBLWWVVcTdIbDdNNmpyNFR2TmZ0eEp3d3ZuYlViWUxvSjFVYXpseE44X0FwM1BVWEtiV1hRZU9tcU9lWXVHdDZnVHlhWUJURWJ2eEwzWHdwZHhIdXA0ZVlqM3Zt?oc=5"
+   "o": "Moomoo",
+   "t": "$33M in NVDA Puts Sold to Open as SPX Eyes 7,400 Ahead of Fed Minutes | Options Income Daily",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0tBMzV5ZWFCVzg4YXoyb2xwcmhXYmFMTW1mY3BGMXZmakdPRHFITEZ4Tm5tRzhLUFdZUWI2UVVXN3hiNkhIckVQNXhSZDNkMG1xV3V6YlphYjB6d0IyWHlOWEpCODUyRUM5dm9FUmJmSENoX05NcldydGZDVEhGbjBTRkE2ZHFqeHRMS1M4aU1OZmtvMWlQQzJ6QQ?oc=5"
   },
   {
-   "o": "Moneycontrol.com",
-   "t": "US stocks slide as AI regulation fears, Google Gemini code breach and Fed rate hike bets weigh on tech...",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPM1lidWxxcXFlTzJZcjVqR1NVZkdrQXhyUlk1dWhrT1N3elB4SDBhbWtfdFptTnBheXNYaWVlNHVuNHpGd2t3dWtUNk9HVWl0Wl9TLWozaHB2UXhOb1dVWTJ1VUIyTHlWYnNVNkdHbFZmMXhPWkNuNUZkQnBJUXhqZFNpY1JsemxSMUxnclB1RTBWLWJXc0ZyTS1WaG9odkhBQ1B0S05EOVQ3RVliR3RtRXJYbTFXUTJQYWJ6ek5lRVM3bFFQTEJ2NG5Ma2NwcTBaLXFyY0pDSmo0ZXQ5UHlpSmU3cnJjVFk5eVBIb25RdmVMdU11QXpHMdIB_gFBVV95cUxPZ1JpT0wxWU5zaHB1S1BKOWxpLTZ4S3UydXU0bWVzdHVNMFR0ajJORlBJaVNCWjRyV1N2NVdWWDZqaFZ2WnpTd1hTbjFOaE92WkluSXMtYW5VbkppMUVaTVZNTWxSLWZYRThxeXNBTDZaZlJZM3pEZkZhTUtjSC11Sy0xUU1sd1FNYjExVl9hRTZ6SDV5RFpEeFczVHVoOG1jdDVxVjBqQUE0VjVFREVIUGktaDA2bVYwNFFjSEl0aWUydEtyc3hGUGdIN1ZCRVZhdk5JYU5xV2JtS0k2a0o2bWxVOXNiZUJISzZOVFFJR1pkZXdHZ2FVRkxxdkxidw?oc=5"
+   "o": "FXStreet",
+   "t": "Australian Dollar declines below 0.6500 ahead of Fed Minutes",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdmxocHk1YXhpcDU5emJRc2tpQzdGT1FLa2RZRE93YTlCVDdSWnJjZURjblVJN25BTV9Pc1djNTdNSUQ3bmpHcFl3dWs1N2dvYi0xTG1HMEUxaF9Ed1BZSjNlN0VWV3N3UVVRT2ZZTDdYWkdxb3c0cl9xcjFiejNUc0FDWi1qLUN2Q3dySVM3Skh0REJLakduU1NUVEo0dVB1ekZiMA?oc=5"
   },
   {
-   "o": "Barron's",
-   "t": "Fed Minutes Will Offer Clues on Possible January Rate Hike",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5"
+   "o": "FXStreet",
+   "t": "El Dólar australiano cae por debajo de 0.6500 antes de las Minutas de la Fed",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeU9IcV9pNVlOek52cG5pM1hXYTB0NWR5X1N0VUtua3BXRkxoRDBZbmN1NmJqOElBdnJPNVJJeGsyYm5HSU1BblZCR250YmV0QTFXUHZCbDB6TjktZ1NEVVVha085SF9yLUZ6b29fNWZkWDFpaTlkTWMwQzljdU1fWlY5cGhGV3NuTG1GSFpHVk9EME5TcjhUREpoTGRwTUlxMXV6dWF5ZXJYdE5tZEdfd2lJeE1YMEpq?oc=5"
   },
   {
-   "o": "Livemint",
-   "t": "Dollar reaches 22-month high as Fed minutes loom",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQzRlanpsVzU5RC1UVDQ4TUNmMnM2VkFnVmMyc0dBV05jQkVGUENaNEdmOEVhMWJUejltcm5jb0RSbUhWcVlRTll0T2JtcmxhQWZZbnRkMzBBVVJZY2Q5NXpZb0N1dXN0QTFxV0tjaV9JRUtweW1lR3J0Yll4UWNLQkVFdW1xX0xKV3JrVnREWXRoZzZQS3EtX19mUVQ4UGtsNXfSAacBQVVfeXFMUFRJMHJrNmNUcFdPelMyX3RGYVY5Q2ZidTBJaGV5bWNsNE5pYnRjb1p6Uzd0MzBPazA3bTJqRWNPYkc3QkRycTNsd214dW53RGNpQTZaVkswdE9rTzdRMllKYWZvMTRwQTliZk0weTBVTWIzdVRUQVRCMmxXRmM5cnR1U2Vzb0xvOFN1YVpfWmFXRWJNdU1DSzhlall5bFgwV0d2RkZvb0U?oc=5"
+   "o": "www.tmgm.com",
+   "t": "Australian Dollar declines below 0.6500 ahead of Fed Minutes",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUk9BUkh1NmtkQVlZSVI0blIwdzZiZ0RXWnhhN1JRcUlpeXpmOFJyQ3V0UXBTVWNRUzQwQUt2UzZmYjRkcDhWbkFaMlNpN3RnZThQYWh0UTNJemdwdV9FdHNpNGRkYU5EQTVwTXQ1RTZ2Q29vclBTQ3RkMzM0NGdiQ25xdVJCRzMzQ3J0Sy1TM0tMaGJOVS1HV1AtOTJZbkZpSVZzeVktVTZHZ282ZXdENzYtdkVRQkpneVJ5U2djcFd3cnVjeGpZ?oc=5"
   },
   {
-   "o": "The Lufkin Daily News",
-   "t": "Dollar reaches 22-month high as Fed minutes loom",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdWFsZThldy02b0hmbE9zQ1pTYmNpVkJLOE1EYms5eDI4dFBhbTRUczlILXY3X0FUWnAwaFIwdE1hX3RDREpaNXZkMUxOQ19OeFV6dkg3MUx5QVFfMzZGT0lzT1c4TlppckpfbktsQUc5Z0pnZjFKU1I4UDVPSEx6WmwwNFVhUktDWElXeWFVWVZjTzItZmlQcjVLZ2NCN2FsYUtiQVl5MU5mZHNuLTJXTXotcXF4b1FvVEFOUldhZU1pV2Nja2VDUnBORVNnV2pZZFBlUXNXbVdQLUlqUE41ejRn?oc=5"
+   "o": "The Spokesman-Review",
+   "t": "Dollar reaches 22-month high as Fed minutes loom - The Spokesman-Review",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWhSSHhidjRlUWRUWjFCSmlYdUpheWxTNHNvV3JMRGx0OGlvMnlZTDBkUmlqaVA5Wjhpa3VGNGdHSDZGMFU4S0V0aDhTY2phM2d4dFlWWDhISnFFUnJVQnBVOE1tSmluSENuOHF2cXdQR3FVSGVpeWppZE9CWmc5N0FQS0M3VWpIb2ItU2hJQTVnTGFtLTk3eUd6MA?oc=5"
   },
   {
-   "o": "Federal Reserve Economic Data | FRED | St. Louis Fed",
-   "t": "FRED Adds Data from Kalshi.com - Federal Reserve Economic Data | FRED | St. Louis Fed",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1djdId1laYTN6YmU5MlU2OHUzcnFqd2FHVllTTmRaMnhIT2dkNXJoSkJIZUZCYndWMUxEN3NXX0t3WjFRZUhhQXRjaFBUUTgzckJfQmNuVmNDQVh0QjdhX1d5N21mRjFVU2xsUTY3M0NTUDF6OVdybEU0cw?oc=5"
+   "o": "BBN Times",
+   "t": "S&P 500 Futures Rise 0.3% to 7,254 as Chip Stocks Steady After a Two-Day Rout: What to Expect Before the Fed Decision",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNaEJGMWc1clcwdnJHdW9xTnBBZDFGZkRvZGxXd2NqN3FxNTdrNklqNlRrLW9vZk1PNE5IaTNJYmItRkdxWWFEMlRiSzlYMnkzZGc0cm9Vai1XYm4tRkRzWEZHU01qTFY1elN0YWI3VzdUb1Z0Y3NsZ01GNXFwcGRLN2ctZUExdmppSWtsNjdKNVNhUVN6Q1hQTWI1NGhfUElrSHFBT3FONkU0SmhlZm8xUm1MMkdUM3FaUWlaVmdsZVpJdzlDUjNrQVpNWkp5ZUxoY1BUaDk3QVJ0bndyNzlfQkw0amw?oc=5"
   },
   {
-   "o": "CBS News",
-   "t": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5"
+   "o": "www.tmgm.com",
+   "t": "0.6500 gives way as Australian Dollar falls ahead of Fed Minutes",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1FzamFJaWQwV3hDMEk4bEpuNmU5aW1nRGZLSURGMjR2bGxGcXdiVVVkMHdrQ0VWMlFxLVZMS29JV2JhVW4xUGp6a1Z5NXZFaUtldjMyQUxvWDZGWFVibEVHTE1TODRyN29lUDlBV3VSOVJFQ2xEQzR0NklHbXpKdlp6WjcxdVZmeEZ5T2VhVWtZRkJsNWthMm9EZnhlZ0oyLXYtYjlWSEotN1JFNGJOQ2stWjBaaE1oeFpUYjFhdnRxLU9B?oc=5"
   },
   {
-   "o": "TOKENPOST",
-   "t": "Fed and FDIC Set $1.707 Billion Small-Bank Threshold for 2027",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSGJZODJnQzJBc1piaUFCdGVMTEJHOFpSUzlIYWhqWWl2RnVEV1BXLVk0bFdYRE5WbWxXSk4xME5pQ1BOcjltOEtCLXdRVmgxbXlhbFpPX3BsMGs?oc=5"
+   "o": "tmgm.com",
+   "t": "Australian Dollar declines below 0.6500 ahead of Fed Minutes",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckpBTWNTbXN6TFh2UE9Dcmw3NnRqSkJQYjJNMm5abGhoQkYxNGRQZ2lfVFBsRkFkSXJpS0hBMVFSanExcmxEOF9WN0VzdTVDTTNxazNIdkxlVDFqS3VqblFzZUZRbllzNnNtQnFuWVU1WFc3RDdOTmFvc1VhaEEzN2E4dl9RVG50ZDhiVEhvRkZ6UEE2NHBfQ0xVUUJWLWNXTzYxTEUtR2tsY1pETG5TcHdxSVRoN3l2ZlhqT3RZd2JiSkk?oc=5"
   },
   {
-   "o": "The Cryptonomist",
-   "t": "Ripple trust bank is listed active; Fed access unconfirmed",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaZEhRZWhlbXBpZDE3ZnViODlCR3pldzY4R0R3bDQ5S1R6X1FyNVZtdmRhM19PZVFuWTgwSG42VkRrazhYV3lCWG1wV2hsXzZIdUl3VXhrcWV3OGZqQU5Dd2NMX2czVDd6MmlaZWhybllWcHc?oc=5"
+   "o": "The Japan Times",
+   "t": "Even as policy challenges mount, the Fed is retreating from transparency",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObGpoWXROSGVsS3FDM3A1bEpKajhycmFTaTFDZjlPOC0tYXlhZzR5bmdxVVpWMUVBOWZMbVlOdXd0UlpObWJ2MjlhQ1RUWFFybWxDQW10Nkg1b2ZheERMV3VUaXVDNzlYNHd3eXhUQkVyZ3RfZTRhZVNHdVlzRlp4b0h5ZUF5cEJmeVE?oc=5"
   },
   {
-   "o": "Criptoinforme",
-   "t": "Actas de la Fed 30 de diciembre: hora por país y qué mirar",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPckozZElKOEhTSFBzd0Vta09mXzJFY2dFOFJBMEFsZ3UwcGFOOGZwbHdhekw4RnhTWTNSaS1ub1JZZTVjZ1JDdW04Y25uYnYtUXo0Yk5HcWJqUDBnZk9BUGpfX18zZlQ0ejNCWXk5U0w1Qy1RQm9faWV2R0d4Slp5c1hOOGJ1Wnc?oc=5"
+   "o": "The Mighty 790 KFGO",
+   "t": "Asia shares stumble, dollar steady ahead of Fed minutes",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeDdRdjlOb0JmNlJxLVAyaEg4ZEFBNjhpMGZHQWZuX3pFN3hwanBPSU9weFVINU9EMTdfSVdqSENTblJPOGNsQXJQQTFxcXYycFlNOGkxTHdhVW1rSmc1eXBxTHluY0VYbWZEdUF1US0yUE53TmMzUnhsa2hTc2h6MkFiVTZrVWpmcWtV?oc=5"
   }
  ],
  "en_espanol": [
-  "Indicador de inflación vigilado por la Fed sube un 3,4% interanual en noviembre",
-  "Actas de la Fed 30 de diciembre: hora por país y qué mirar"
+  "El Dólar australiano cae por debajo de 0.6500 antes de las Minutas de la Fed",
+  "La bolsa de Hong Kong abre con ligeras caídas a la espera de las actas de la Reserva Federal",
+  "El Índice del Dólar de Estados Unidos se debilita por debajo de 107.00, foco en las Minutas de la Fed",
+  "Previsión del Precio de la Plata: El XAG/USD ronda los 41.00$ ante las apuestas de línea dura de la Fed"
  ],
- "investing": [
-  {
-   "t": "Indicador de inflación vigilado por la Fed sube un 3,4% interanual en noviembre",
-   "link": "https://es.investing.com/news/economic-indicators/el-indicador-de-inflacion-favorito-de-la-fed-sube-un-34-interanual-en-noviembre-3973643"
-  }
- ]
+ "investing": [],
+ "escalada": true
 }
