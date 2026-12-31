@@ -1,77 +1,90 @@
 {
- "ts": "2026-12-31T11:19:41+01:00",
+ "ts": "2026-12-31T13:07:41+01:00",
  "fichas": [
-  "martin",
-  "amazon",
-  "lewis"
+  "aranceles",
+  "capital",
+  "bmo",
+  "trump"
  ],
- "medios": 13,
- "normal": 0.5,
- "titular": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
- "medio": "Wales Online",
- "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGlQN3lvSlpxUVcyY05RVUhRMWh0QmowYmV3OWhVRTNGMXY4LUU1TmZKaEcyOFVVNHI5bXFMUmJnRmhjMUM3T3l4Zy1UMDh6VGZCcFNxZXZUY1BJZS1SRE1pRWFXeWxQRUM2Z1BHWmRvaHlhWmJMWloxOWd6OUNRMVh4VGNMc240WF9hT0cyZw?oc=5",
+ "medios": 40,
+ "normal": 0,
+ "red": "investing",
+ "titular": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/stock-market-news/bmo-capital-analiza-los-aranceles-de-la-administracion-trump-al-cobre-y-el-alza-de-precios-93CH-3976566",
  "titulares": [
   {
-   "o": "Seeking Alpha",
-   "t": "Lockheed Martin's Sikorsky lands $293.2M U.S. Air Force modification for six combat rescue helicopters",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOSXhkMUt3aktTV0ZyNEVYc1poalc1RUZrc0xzcFpKY0VKdFJrVVNTLUU4V2t4NExUOWV2Ri1FdmEzYThsRXZhd2dISXNudnFpWmc5NDBYbkg3N3FheERzc3FZdUdvRmhzWXZRWDZYWFMyNjFQV1VvSVF3TlNlRWhmT0RSMmZ1THBCOUZBM0doWkFQTWZVUG54NGZqS25OLWZhd09nX1AtY0t6QmtRX0M3LU9ud1dUbWttakxTU2NmV2VLLVZaejd1Qy0wWGJIanJIajIwTHdoQ2VtaHJFckR6bjRyTUNMMjREYlhwcUw0azFxSXBvOUMtTlBNRm5TaWdhVjJwc2FzUXk0bE1Hd2NoQUloSW9SalpFWmdva2pKeGgyanBtMHE0?oc=5"
+   "o": "Investing.com España",
+   "t": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
+   "link": "https://es.investing.com/news/stock-market-news/bmo-capital-analiza-los-aranceles-de-la-administracion-trump-al-cobre-y-el-alza-de-precios-93CH-3976566"
   },
   {
-   "o": "Wales Online",
-   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGlQN3lvSlpxUVcyY05RVUhRMWh0QmowYmV3OWhVRTNGMXY4LUU1TmZKaEcyOFVVNHI5bXFMUmJnRmhjMUM3T3l4Zy1UMDh6VGZCcFNxZXZUY1BJZS1SRE1pRWFXeWxQRUM2Z1BHWmRvaHlhWmJMWloxOWd6OUNRMVh4VGNMc240WF9hT0cyZw?oc=5"
+   "o": "24/7 Wall St.",
+   "t": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTW03d0ZJNTNPV01ZVzUyZnJuRnNtcWJiSTVBVTlYb2czUFcyTU9PNlRnaDZVUWYxNDBNLXRic1hGb21lTWNZdEp0aXBPVDhzQ1Y0Smh5Zm4tVzdfaDJJV2NWd1F3TGlBVGNjdjIwYnJVWEpLU3Zfb3N2RWk2bFUxbTl5LUdmZnhVTjYteDRGZGdoc2xGWU1sSFlBMHM0YnhXcFVqRVNGbTRjU1NleG44?oc=5"
   },
   {
-   "o": "Surrey Live",
-   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFVzXzBMODYtR3k3eXdNVWI3cUliNWxNRklNTVYtQ3p2Ti12c0JuVzlvYm9sb250TFFlVHB4bDdhNWtXYml2ZEI4dldqb1VEdWVxekg2SGlTNnJIaF8yeW56ZllRbnlUMXNaZ2N1T1hzcHh4VkRjX1ZoMVp5Z2NMcERaa1BwTkJHdEhTVQ?oc=5"
+   "o": "Middle East Online",
+   "t": "Oil and copper jump as Trump's Iran warnings and new tariffs jolt markets",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWt1Unh3T1B6dTNhTjJxcTVMZnlwLXJrZVJxWHJaOWhDNmNiZWJud3l6MlhtcXlrZXhDcVY4Z2FkVVdQeEdhZ2xOS0p4NXMxYWVtMGlaMTYyMFlBdXREN2FiclV3NTFKRi0wdEdtRGJ0S2dVWlRLSEdpdmJ1LWpPRDFzSUJaNWtzNkpuMFk2a3kxdkIzUlJqSzlMSWFidlBIVjFVUTVB?oc=5"
   },
   {
-   "o": "Cheshire Live",
-   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0JUX2RjTnRSamFMaWNoZE9LRk5Ia0M1Ym54WTlFZ0ZPaE9tTUtuLTIxZDBXSnozdWdaYVFTaFktVExwNmc4SFhtdWRoOExZa1ZqT0lUQm1LR0c1V21ia2tEdm1zRWRyU3JrY2ZRbXRhV1dndXVYdGd1SkNKU2hnb0stLVJaLUN0dkFGd2NlR1F6UQ?oc=5"
+   "o": "Benzinga",
+   "t": "Freeport-McMoran Soars — What Makes It a Potential Winner From Trump’s Tariffs?",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeXRaOXdGZDBxTzYyakVoNnBNRmcxZDdhcWpnS05reldoM0hDN0VhM3RQZEx6cHhYMlNIZWFHM3hSZ2d3Y0hjZ3kyZWhpMm9RbkhrVlV5S3NmUTAwN1JRUjhya0pNdU5kNERGeFc0VWp2MC1nYnc4QmVXZ1c1dW1JLUkwQjNwVFRfczVETC1WWjJjQmM3VFhCZWR4TFB5QmVnSHdIdjROOVlhc0VqR1dDblE5a2lqb3VKRXNMMUtaTE5hVjR1WlJ5U3RRN1B2bFp6?oc=5"
   },
   {
-   "o": "Liverpool Echo",
-   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEpNdTRpLWwtYmNqOHB2Xzg5OXhyZE82XzA4R1ZQMFJibDVjeDRVRWQtQ1dWbzFzZS1lQ09Cdk1sRS13Wm51ajE2b1IxUmNaNUhCQ3lRYTI2UjktZWlmMGpjSnNHLXVrMzJlX0pjMHhrdVhrS0V3SklsZWtuV3pvMTMwMU1rdXpKY1RzczVYNEMyUdIBlwFBVV95cUxQRnBwMjRYS096MmQzdnhPWDVCYlhFRl9QNEpNRktlNEJHbG5pdWNob2dzVjkzTmZhMzhzcmNnd3BIV1YyNzhIN0JhcXUxZ2xFSUMxQmJrUFMtamd0OElrTGJ6UU5XUGh6ZXE5RzJYU1l6SzhIOXRNWDl4SkowZ1dENVhpeWNLZFctMWVNZjNkWVZyUmlBbDhB?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Aranceles al cobre de Trump: BMO Capital analiza el alza de precios - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcG5ZdjQ5WGtHSV9nMFB4M1I5RVIxMVRWUHhtZHJSWll4aVpibzRBeC0ySUYwaWIyWVFESElQeTlCVjJjUWVObWJUV0JVUHpkeExlaWFHTU8wVk56ZmlkWGpMZ1otd2xQNEtIVUVQVmUwVXJPaHRxNGh0RXM3SmhLWUpNZkxMTVRoNWlLUGRMbTRWWU1CZE1NWXlEZ3NhemFDSzF0X0hDUjI0eEw1Yi1ULUtOa3hMWlpkX0hUVVhRdnhUOG9DMGc?oc=5"
   },
   {
-   "o": "Cambridge News",
-   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTHVnZUd0X3hoYlpKLW9JdWRYU25TVUdZWlc5Z3AwbjU3ME9XbEZmUF9qc3ZmWThRdzJYQ2ZOeEdxaUVYWUE1WWZmSU9GOG9nX09yY2xRXzhmYl9IWENhQUtvckg5eUlqTUt2bWtJXzI4eVRROGxtMzNqcldjYjlmLWwyUmZMUnQxVHNHemc0VmRGbjA?oc=5"
+   "o": "Investing.com",
+   "t": "BMO Capital comments on Trump administration copper tariffs and price surge",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWW5rQldtYVZ4eVdVNWViZWhpWk5KR296WS1mclZBU2lPcXBrS2ZWS3Q1V1hQRVJMVXNfQnpRNFJhdEt4ZWpBLXc2cjMwX29jampWMWpvWVdYWV9aSFRLRVpLa04xb0ltMm9tOFhIa25QWnY5SjU5UzJna0g3QUxHcmNxeXBPR0FEcFNXR2lMSGFrMlBudEx1S0NnMW9rOFY3SzQ1VVo4dnlTZHBPd0Q2YVRxd1M5a1I0emRfRHoxZ1cwQmxOdDd6d0hvZ1oyTmVFMExR?oc=5"
   },
   {
-   "o": "North Wales Live",
-   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRV9rNUNZYk96TjRseXhfUGltazh1d05ReExKOVJ2TnBLdXJwSGl6bzAtUGtCWEVzenRDZUYzNjBGQUtveGNtSWR5M0NZNWZFeFl6eVJtZEMyeVBVU2VZXzNxSHpwZ0I1WFBac20xSnMxaGYxUGotcWJnVURLS1QzWEpfUWpEOVdXS3Q5Tw?oc=5"
+   "o": "Investing.com España",
+   "t": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUDAtRXlFQjdBb2dpdEo1OTJuNXgxTjBSQ3ZpRU1ZazN2M3FWZjJsR0hlNkQxLW5TSF9FdjViYVRQMkU1R2lWOV9HXzFWLWRFanEtMUFHWnJMQ2JpT3h4by01Y242M3J6OEVwN3lzMk1hRzhWOXA5Smw2ME5waEpvNDJGcmtZZHJKUXVDaG41S08wcVVhQWVCZjJOTDZ0NU9QSVg3dmlQdHVYNGRMTXRqSFc1c094XzNSTDRRZXh0cGI1WHdXM1BGRXllRV8zMXUyd0FvSE41RXZyNW1td2lOX3dLSlg1UQ?oc=5"
   },
   {
-   "o": "My London",
-   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1pqaGt5Z013aWpleUFJYko1eGktdFRfS25GVDZ3bVRleGlnMFBDb1FHalJDMG9md29YSHljbDdhMnZub2tlTmVsWVVwVzZvbElDMU53Sjc3RGZiRlFodkFLaVpKVHVRZFY0TlRmVGdTbldsWWdoREtfRlNhNzZ5dFRjT0pMVnk5bnc?oc=5"
+   "o": "Stocktwits",
+   "t": "FCX Stock Tracks Best Session In Over 20 Months After Trump’s Copper Tariff, But This Analyst Warns Of Severe Supply Imbalance",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSktqQVdZdVlqMFBIeC00MVIwXzB1X3pPQkZLQXNqTE9EUDFyVEFMazFxZVdfNlhEX0trekFNeE9GTVFUVk13Y0dKd0FCaWxFYUJmazVQeVVJWDhlVVcxWkxPRGlBa2FqeHoxeWlEZURLWGtvM2EtY3VvLWhtOWpheVNtN1p3V1p4ZGNsdGVDeWFKUkh2aFVzbUVKNXl1ZDFoREl2ai1JMGNWLURPeUJENGNma1hBWFJpdGRvWjlLa1JtWnJZelpnTlJ5MnRkZVRnYWM0SHZvQ2NHdjM4QTBRVHMtZWhtZjBwYkFqUmVnZnA4VlFNVm9BQjVMU0RBSktOaFJWTHNiYnM2Q2NzbWxEemswX1BneGRV?oc=5"
   },
   {
-   "o": "Lancs Live",
-   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVldZTUt0NXNUdU52T0h0dmx1eTlZMWVKZndIUTRYNkp1N0puS0NkdmtITGtmMTlIcE1hZUQ4U2d1THBzWmxIa1pNVzdCOUFGM3plVTN6ZUUyVnFsRElDbVQzNjBDdzBpR25mZGNCZTNHVy1jc3JfemxCd293X3diLVV5cmxWdw?oc=5"
+   "o": "Mnews diario digital",
+   "t": "Trump impuso aranceles al cobre refinado: cómo impacta en Los Azules y Vicuña en San Juan",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaGh3V25ZeGlPUGNDb1Z3ZEE2VVZoanR0WC1sX2h1QWJIaVltWlNxX0pZenZ0ZndvekloSFVCTmdzX1ZVeWpUM3VkcV9oNjMwZm1iN3pCc09sQkdBb2RGMndYWnZtTjR3QUVINHlrZ1loZjZLTW02YlhOeUJXVXdaX3JZdzdJX19BcjFSVHdCamJnSVVXSk1yNkNDRExIN2ZXNURUTENoOFpOaGhMOHRNeTNLQ2ZweGJ3aldJbHdINlJSeUtiV2hMelhiS2xzMjY5?oc=5"
   },
   {
-   "o": "Yahoo Finance Singapore",
-   "t": "Lockheed Martin (LMT) Stock Could Be A Bargain After Its 102% Run",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTFIRjlFVGRMTFQ1OUdRbUpucVNvbUNkZW5wazBvYXBmd0hsS2laaGE0Q1pWbFRtT215Q2NuY2Z5QkJZdzU1TGJ2MXJKQjBxeVhMRE0zM294RkN6eDYtSGViTkUycDRFRDFfLXE1bEtQSXhMMXpnWmRkWUZjWDVzNXZtWk0weXM?oc=5"
+   "o": "marketscreener.com",
+   "t": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNai0tZ05rMXRteHNoOGJpOUkwUEEzWlF4NjB2TFJwYzFvc3pMbE5GbW5qSGhHTVEtN1RWVGJtMHRIbWF4NlZKWjBoSHltS25vMkJrTUdZYWZzMUtYdzI1aFZqLTBQVEl3WU5xYnhsN3JBQWE0ZFRzLS1QQkxUeVlmOHhVVEE5Mmw2ZW1INlljeFRJWjhLQmduV3UwNV9pQ216cWVwbW4yTXZiZFhlSElHNFoxRmROcVVjLVUtcUtxRGx2TDJtQVFEZHNSTEVaQQ?oc=5"
   },
   {
-   "o": "Essex Live",
-   "t": "How to buy unwanted Amazon Christmas gifts for up to 50% off using Martin Lewis tip",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejF2bXNKNlhuVkNvaUl2Q1BWbzBZaVpXdXJWWnJsYVNUS24tNmt6Y1gta3dPcW13V1FxN0U3ZVBXUlZ5QkxFczhUM3Y4eERWMkZRZHprLUcxMlV3UlU5Sk8xWDJzYmJMcmU2VElTdHdTM1htMFB3YjkxVzdJV0toclhnSlhLd1JpdzFMeDlOQ2hmVzA?oc=5"
+   "o": "MarketScreener España",
+   "t": "El petróleo y el cobre se disparan tras los nuevos aranceles de Trump y las especulaciones sobre Irán",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWnVldTdCNHdJb21VTm9veG5fM1ZpNmNsSWlEYXpIYndNRkZ1MXNpYVU1aWUzNzFVTXZ4OWc5NnNKbkRlUmMyRk5ac3JuZU9oRG9iUV9ZOVFTYXZtWFV2OXRWTE9XN180UllYemZWd2pmTE1UZk1ISFlsUzJyNFBDbmloMVh2dUttZHoyR0g0SkowdFVDZnZtRDlLWGtVazNGbHp3N3VZNFVSZWJfOTNhYkUzaTdGWUVRUzlEZHNPSlljU2VBbHZYZnZGbmlPdXNQMzd3VnVBeWluQ3NwZ0M5ckFFeVpaRmtuNjJj?oc=5"
   },
   {
-   "o": "Devon Live",
-   "t": "How to buy unwanted Amazon Christmas gifts for up to 50% off using Martin Lewis tip",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYUlzREVMWmxTUFk4a0I2M0xaRWlpY0hKSFlmN2lyVm5rWFloempqdHNFZ1RCM203czd1XzJCRDRxVzZLdnozYUJocjRSWEs5WDVPMTdXRnpkY3JaZ2R4ZEFmamFJbWFXcFBvZlNsYjc5SXA4dDdmek1MU1JNVEM5ZFViSi1MTVRMazZmUk5Jb2tyZ9IBlwFBVV95cUxQUHdFdERBRjJjU2N3Z09wZmhac0FEUkFrVVVJY1RQNHZTc1Q4UG90cE9YUXhLa1V1NEtCRlBBLWtNWWpRbXpMMjE0QmxCcl9qOWRvMGdETXN6QU5HR1RsaXBhOEZEUVZ1RmdDcWFxLWVhWjNHV29uSlJ2SkRNSS1SWDgydXJsaXVxTnhjT0NPLUk2V1puR240?oc=5"
+   "o": "Euronext Markets: Real-time Stock Market Data | live",
+   "t": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUtZX1RtVDRxNTZMODcyek1LaVh0el9nTGNnTGtadDFyQXNSVEdKa043REhsY2treVIybjJEY3BpRXl6RllneDduSEh2aEdGSExJNHFESG1fQTR3RU95RW1aUVBZYzFqampicllnaThYRVIzSzF4UXdpUUlEU2ZRajRPdUZpTkdmSXo0clFtX2Y5TFNGRU92NFRqcEJKanBKUXQ5WVFpOTJsRm9XQTA5OWZxSzlFT2pSSzZzTlp3?oc=5"
   }
  ],
- "en_espanol": [],
- "investing": []
+ "en_espanol": [
+  "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
+  "Aranceles al cobre de Trump: BMO Capital analiza el alza de precios - Investing.com México",
+  "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
+  "Trump impuso aranceles al cobre refinado: cómo impacta en Los Azules y Vicuña en San Juan",
+  "El petróleo y el cobre se disparan tras los nuevos aranceles de Trump y las especulaciones sobre Irán"
+ ],
+ "investing": [
+  {
+   "t": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
+   "link": "https://es.investing.com/news/stock-market-news/bmo-capital-analiza-los-aranceles-de-la-administracion-trump-al-cobre-y-el-alza-de-precios-93CH-3976566"
+  }
+ ]
 }
