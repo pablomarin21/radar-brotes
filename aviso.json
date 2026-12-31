@@ -1,87 +1,86 @@
 {
- "ts": "2026-12-31T05:16:26+01:00",
+ "ts": "2026-12-31T10:52:41+01:00",
  "fichas": [
-  "aranceles"
+  "alphabet",
+  "anthropic"
  ],
- "medios": 15,
+ "medios": 60,
  "normal": 0,
  "red": "investing",
- "titular": "EE.UU. impondrá un arancel del 15% al cobre refinado importado",
+ "titular": "Las acciones de ciberseguridad amplían su rally tras incidentes en Google y Anthropic",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economy-news/eeuu-impondra-un-arancel-del-15-al-cobre-refinado-importado-3976409",
+ "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUXM0aUE0Q1NSc21pQUJ2R0JzbjZoZUkxaGd5bXRzQ3gwLXBxcVBlZ3pzal82bm9vVkdOclVkT0gxbUFCVWZHVmM3c1BZS3BjUG04Uzc3WkNfM1dIODZnMWd0YWFTQWEtOWN3TUFzZHhmYi1WMmw1UUZjNWhLTlllQ2wxQVNPNDIxM0RwM0tMZTU5bE0wdWtRTzh5Tl9fMl9qUUN5YUtaUkxFUXhWR1kzRFNlcTRrUjNNWGFyRHVndExFSGdMLW9XUnVYMGs2RkYxQ2hZSWJBU04?oc=5",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "EE.UU. impondrá un arancel del 15% al cobre refinado importado",
-   "link": "https://es.investing.com/news/economy-news/eeuu-impondra-un-arancel-del-15-al-cobre-refinado-importado-3976409"
+   "t": "Las acciones de ciberseguridad amplían su rally tras incidentes en Google y Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUXM0aUE0Q1NSc21pQUJ2R0JzbjZoZUkxaGd5bXRzQ3gwLXBxcVBlZ3pzal82bm9vVkdOclVkT0gxbUFCVWZHVmM3c1BZS3BjUG04Uzc3WkNfM1dIODZnMWd0YWFTQWEtOWN3TUFzZHhmYi1WMmw1UUZjNWhLTlllQ2wxQVNPNDIxM0RwM0tMZTU5bE0wdWtRTzh5Tl9fMl9qUUN5YUtaUkxFUXhWR1kzRFNlcTRrUjNNWGFyRHVndExFSGdMLW9XUnVYMGs2RkYxQ2hZSWJBU04?oc=5"
   },
   {
-   "o": "Finimize",
-   "t": "Australian Dollar Rises As US Copper Tariffs Lift Metals Prices",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZWI0V29Pb0tRSjdwTGMtZm56a25QeDlYRDJCUDQ2Yk5jTG90Uk5zWGxlc3pWYXg0c2ZOM2FJMnc0SzY3WXVSLVJCMUV1dEhtdGtlU2wzMVJWbk8tczRGb1BsWlJsS25KY056b0pGcVV3RUxGQWI3QVFwREc3QVBvNUY0RmV2ZDBwdGZvdGhzb3dWRDU2czB3?oc=5"
+   "o": "Investing.com South Africa",
+   "t": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOV0t2MmxVcncwZy1Fd3pDaFpSZUhCY1RSU3d5VDZtTlRVVVNlS1d5SUxzTHZ6SlNHRXA3VWZKT3dwakozalNzR01Mb2YxY0lPSzZybXE2bTd1dUxUZVVnU3Q5OEVoRVJDaUNQZHNJVEpZaFVhamFyVlNUaDlxcHBrMGdFYktPc0FHVXkyTUlMRkRicDJMUlJWYTRmb3Nzd2NRT2xwWUM5bEExanR6aWZ4QzFManIwTWNnZi1UZ29Ca0I0MkVUMmRxVGhWdHl3bGVzVTBlM3ptYWhvYTF2bGZydzhHSUhpQW1OZzViRjkwU3VoS09TSEpFWWZqd1dHS3NhM0Z5bThIUnpDVVl6NUlxV2xFbjFKRzMtWjgwT3B0SFhLUzUwamVzNEx6SQ?oc=5"
   },
   {
-   "o": "LatinUS",
-   "t": "Trump impone arancel del 15% a las importaciones de cobre refinado desde enero de 2027",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNajhQWFNPNE9id09vQ2g1YTEtcXd2NFFlZnljUDFhRkJLUkRyaV94dXg1S2NMbEdjMGdURVVBQk1mVjE2Zlh0TUw4V1ByNXdUcHdBdWFqcGdyLS1yS1UtZjBack5iRC1nLTRYRC1MSGtxR0lYdktKYUxOOVFsUHpUWDExMUs3YTlDdWpGM0NLS1FpMHZWREVYZjJKVFJ3ekhQSktFc2s1S1lWdW94bzVMczB2V2RscjlWTUlXak9tcnkwZl9LNzFTQTFPTFZrZUo4cXc?oc=5"
+   "o": "Taunton Daily Gazette",
+   "t": "Massachusetts AI regulations draw lobbying from Google, Microsoft",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUTZkZHJpU0Z6T2xQclBPQ2hjNE1KVm5Beml6dWJiNUY1YlplRFNCa3JSVE1VM1JKYVJEangzdEt3UzdULXdiVnY0RWVJa3Y1VHUtVWQ0MlhhdUhodzduWGJIajlMOWc0UzNzbkdwZHhjWVZ0a1JnUU03UGd3LTNsaTdLc01oTnRjMU5IcE9zY21kSWZobV9Rbmo4Rk5lZU1mYnNUQ0pYX1BiRmVPRGRUOVBmelJJSUpPaHI1cFhYRWhRbnBrZWFWRjFLUlhHUUZCV2poVWFXeHk3bXJTSmI0cnRIbUc0VnNyTzBydQ?oc=5"
   },
   {
-   "o": "El Financiero",
-   "t": "Trump impondrá aranceles de 15% al cobre refinado en 2027 y los duplicará en 2028",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3ZsSmw0QTlCZnJBdWlsNHR6eHd0NnlRM0dKN0VhVG1SUFV4WWZRQlF2M1RsazBBbXpYeHVkWVFXS2U3ZXFUam1qN0pWaWxLNjhOZlVWSVF5SDFuNTQ4QXFyeEh6T2xvNkhwaDFEeXRsUC1FeHhzaEFBbHJQWC1ia3JIT0ZfREgzaENhdFhLaDR5cldCSnpWNzRRSUNKb1pfNEVtSElTU2o2MWxxYmowWUNYMnR4ME92bFNRa1lMc1JwNUNobkhTT01n?oc=5"
+   "o": "The Motley Fool",
+   "t": "AI Was Supposed to Shrink Google Search. Instead, Query Growth Hit a 5-Year High.",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWWZxNlhWNW1CaENMcHBMaHI5TUEzUWE3NUlYV3FqdU5zeWp5b0RwdmJNNHI5c0pmdHRnaVZwOVAwVldkamJrbEZUNm5Zalo1dHpkaUFlcVNqR2ozTk05bFRfWkhtVmlqMGg2eURPU1lLODFWZWdKX2huRlNuLXF2a3NRdnRpRzRCZmhibTlaR3N2YS1RaTNlWk9PQVU2aERfRkdwelVZZVlYTmxjb1JhZFBjQlVpVE1nbkg2b1VR?oc=5"
   },
   {
-   "o": "联合早报",
-   "t": "China expands exemptions from additional tariffs on Canadian agricultural products",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFpLUTVRd3R5V1dfckh3VmtMOFJTZlpTUnh4Tk8yZGhCSUUzRkZfeUstaEdlNENYdUFiTnFMU3UtOUFCOU5NaEhBSmZqLVkwNDVlOXNOOFN1QWw0b0U5WDl3TGUtR0tlV0tsYloxN1lFOWVLNDk2VzlDNDQ5ZVJMS1J6VWNja3hfWWtTMGZQOWNpR3YyLU5Vc1RWOUFkUVFFWHhXcU5Ua3RYR3I2Z3doUUw5Szg?oc=5"
+   "o": "Investing.com México - Finanzas, Bolsa y Forex",
+   "t": "Acciones de Cybersecurity extienden rally tras incidentes en Google y Anthropic - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNk9LM0V6eUFvUWtRSGFueUJ0V29ldU4wY1g0aHZXcFlxRGdGd0hUWENMV1JaV2xmN3poUHVrTGk5dm5mbW5ZVHhtLVFhaWdXR2paQ3VnOUVLbzg0TWhYb3pjaFdremp6cEVOQ3lGcWxFRFFlNjI1WHh3djJ5QWdFZXFmdUhURExRSF9MbmsydkthNTJZUjBVb19FdUtYbEIyN2k0M3hGZ1lNRFYzVTZLR1NCeU5TcGpYVFhCVm0yR29TM0FrS29JUE5TMWN6aDUt?oc=5"
   },
   {
-   "o": "联合早报",
-   "t": "Trump announces tariffs on refined copper, bans Chinese cars until 2042",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmxDVXZLQ01ybFN4T3RtVW9PVnlWeW9tc2gwOEVQMERKUzJBWDBtelVTbjdPYjFSNUxBQzNRWGd2MzZfWUZqWFViYmg2MHN2NHprMTVEV3NWLTJjc2RWVEcyNjYtRE9JNzVzLWx4MTgtbDd0anVkMlpJNzVFa0tBX040TEpsUXVDMmFwT3NRWGxRN0NWM1RDeW9hVXo1c1M0czI1VDdEZF9hS3c?oc=5"
+   "o": "Investing.com Canada",
+   "t": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONUh3MzYyaWdMdmhoY2dqdFUzQTVCMGhhbHZRLWxURjg5RTBQcFFFN2EzdFFvVDFaV3JDWWcxUzg1S3FSNHRyV19WNXppWXlaN2ZLOFdSZjFpVldSeUVlOGdaM3BYNDRoTGp0R0J1OUoyZ3Y0anp6SzhybGZaVkRxamYxS0tBQzFuajZqSFJ3dGl4bS1IVlo3cHdMcURjdHhwN21NeTFJQXRqbUduS0x1Ri1MOGw1WVhaN0JHQXFWNkpQMVFmV0ctbGh3Yw?oc=5"
   },
   {
-   "o": "Infobae",
-   "t": "Pollo y harina de trigo: los productos que podrían subir de precio en 2027 a causa de los aranceles",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2QxMXRReFJrQjBjMzRJaWktcFRleFhnaC1kMFRMX3gxRXp2VmJKbm1Ea2x1TjVadExJOGpfQ3JnVVMxdUdRWE9rU2luMGFjLVJKay1OUlNDZTR6dGJ4QUx6b3FRWHh6YU1hR2EtcjdhOUtsQ0hRTW1wY0VfUGx0YVhwOUlDaVptbFh6SVBvYlVxbGdUQTFnMTZiNXJpN3pBYklSVjJkZ1Z5V0dOc2ZMOEljTndKTVVnT1E4RF8yVFZ3eEZhMEVWVFhOTlpIZjExUHZFRFFlazfSAfMBQVVfeXFMT3dtQ0Q4QThZVmJfSkJmUEwybVlZbFBMWVliVUgyVmVMU0Y2c19aWGdCVDc4ZTNKWGVnU2NTY1JEVTdqSUFyR3hQS3Q1aG9kbUpoLXExYXhVbWxvaThhb3lQcFNfcFM5bS05Tnp1ejNyX2I1NVBpX01TdVVJSjJ6eF9UOHhHNko4VVZxMmp4R1VNTFZNSEtFeHVKTi1RTGJrVjJVZUFla0dWLWs5Q0YyTVFLeC1PZzZKOGViMWQwMmtHQ3ZTSFpDbnlaR2VUTGNXUjFTYVBsN0dvdnFYRUZhTkVuSThyR0U0SjRQdkJINTc3Q1hj?oc=5"
+   "o": "dev.ua",
+   "t": "Google is introducing post-quantum TLS security for devices with Android 12 and later: what developers are advised",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdzlHcGVuMmlLMmgxYXhjMVZENG1ITmpWS0pYdEVueU91VWVUMjd0aENCSTd1Mk5tQW0takk4X1o5emlDOVg3UFZTNGZwLTdsM3A1WW8yRzk2V003NWE3c2V6ZWF5M3VUaDMtMS1WUlBhSTFFZnhfQVBIV01abEgzRHpnMVkxRWtRc2hybXFBSFBBLTVVU0hBVFNRT0k4WUh3TTNBYXVpZDRjU0xHYUg1MDJsaHJ0aEZLMFdUM0RqRFhWaWYz?oc=5"
   },
   {
-   "o": "Breakingthenews.net",
-   "t": "Copper jumps 16% after US imposes tariffs",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWlkM29VUkEtZWVkX2hDRG43WUcyZm5Rb0hxYS1TbDhDYzR6SDJreC1BT1JNMTNrWV9FY1F2R21mRzRXcTVhaEpjY05zUTZ6NlRaQzdTdmxnWEtfRDk5X01WS3lPMGZvZ3k4Qm5aRFFqNHV2RHVhUk56WVo5V0FkbURvajdfNndGVjhKM3ln?oc=5"
+   "o": "Mendoza Post",
+   "t": "Intentaron hackear Anthropic tras el robo de tecnología de Google",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjhtTFNRNHRGNEdfRWNKSkxvRVRadFo2MUZqbi1jUXEzdXB5MzBrNjZNTXJ3V3RrWFo1M2pFdGhvQm5pQ2M5OE5QUnJRc3A3bWl0TmtzV2lpT2toc2tLTmZaRUlrRUNNT2g4cFJCMVRRd0pRVjd5YmdLaXNNTHlyUFpCZm9aa0xXNjV2NC1sVHFyaUVJY2t4czZXNENqZVN2c0HSAaIBQVVfeXFMTVo4bUxTUTR0RjRHX0VjSkpMb0VUWnRaNjFGam4tY1FxM3VweTMwazY2TU1yd1d0a1haNTNqRXRob0JuaUNjOThOUFJyUXNwN21pdE5rc1dpaU9raHNrS05mWkVJa0VDTU9oOHBSQjFUUXdKUVY3eWJnS2lzTUx5clBaQmZvWmtMVzY1djQtbFRxcmlFSWNreHM2VzRDamVTdnNB?oc=5"
   },
   {
-   "o": "Howl.Link",
-   "t": "Copper jumps 16% after US imposes tariffs",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12Q282alBJeHNnYndkaDYtd1h6VFNaY2FQT3hkRFZoZU1peGtHOHNWdnp3eUxyTWxHQUU4?oc=5"
+   "o": "TechJuice",
+   "t": "The FBI Is Reportedly Hunting the Gemini Hacker, and Google Is Dodging the Scariest Question",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04WS00aWtjQWNsUU9KaUoyeGhQeFZHbk5oN2h6SXBQdTJ3TWowdlZzVDROUHlWT1Jta1NiN293b2xDYktObkVuMHZRX1FaS0tod3VfeDEteDJZRjVnVERzbkVmdXRnRWNJb2pIWGZJZ0hZYlRJVTBtQXZmVQ?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbUdNTnlnaXZBSzQtR2RBWFowczMxZHJjb0I1cGJvRGF2TVdZajJyZ3BNRGI3SEJUeFRueTZ0anI5Z19UbXIzdUcxTjNxWXpoU2gtTFd2bGVwdTE3WTBINmV4V3lBRWZFbUdyTVprNjBPTkpIZURYSktPQ3k0ZDlXemVJczZtdkVSdHc4dDBLLThhVXcwYlZ4R3lVZEMzXzRXcFNWZU5DQTRHQQ?oc=5"
+   "o": "BigGo Finance",
+   "t": "Chip Export Bill Becomes Law Without Trump's Signature as Google Discloses Gemini Code Theft",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWajA0LVRVN0w0bERQY0pmZkUxLVlzV204Y25JcmVWM1NGZ2RvN3RtR3gtS2l4LXM5UzRGSkNVRUhYNHFuR3RKeDJDeWo5THJUbWNHVVdSR1FCV0tLSmotQk5OeHVBbHowN1QzaGNHVXRmRWY0MVE?oc=5"
   },
   {
-   "o": "MarketScreener España",
-   "t": "China prorroga hasta 2028 la suspensión de aranceles a productos agrícolas y pesqueros canadienses",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWjBpeDJXaW9Rb2xmSWtSMlpUWkJnSEFiSUdWaUxYSUJ3bG5KdjVkZ0R1N1MwbzNtbnZfMmJIbFF2ZVREbFBoSzJReC1qMUd3VURya2cxVlVxRGNHMGV2dUZFMk9xSFA0RmpYUDRtSGMyY0dYUzlKaXRMZUllVDY3c0ZjVERBVzFfYWlGelBtWS1yYnZiQmtnYWlZLWVJd2dZN1E1dHpndW1XTUhHcnh1RGl6eW9MYnlaNGdHX3U2alhzZ2lLUnBObFFLdFdJMlcyTGo4Z2Z1NmotdXZnSjNZUURWTm9RTTFlSEE?oc=5"
+   "o": "KVIA",
+   "t": "ChatGPT, Google, and Perplexity don't give the same answers. Here's why.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1B3cC0yNmRtQzR6WlhDNUNfUjF1TUNHN21hREZfSkxnTUlPME5rOUd2aE0zYnRuRkRfY1l3WFhJcEVEZGhnRXpaX2ROdTVwNWNPSDZJY2VjRF9NRVpSOWpaZUhTdGJNTGdVYkRVQ2JhNmxMbGRYUU9sbGY0ZkxFZkx5MkZFbDJyaGJMSVdMX2RCVzBVcjJpZy1UVWdfNjBoMS1fcWF5ajBNdw?oc=5"
   },
   {
-   "o": "Bloomberg.com",
-   "t": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZDBESm80ZFRNWFc0N0hhLXI0ck5IeHV0OXBnQzYtSnVDNGQ2UDgyYXRGYm1TRko4M2Y4N3EzNHZmNkkxeVIzblRNUWhmVm10eXpGYXh0OTJGMzlVaHVwV2RlaGJHaUh2SnZJZHlvVHVCcTh4TTZDU05sMGJBTEZraHZDcXZyaWJUZlZoS05NVVRkYl80S3pYUThRRnl1U3ZPZmk2dWViMWczOXhEREpUTDNIVkU0dw?oc=5"
+   "o": "MenaFN",
+   "t": "Anthropic Saw Unsuccessful Hacking Attempts Around Same Time As Google AI Breach",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTdXTkhPd3htRFI3Nk95RUlVWU5HQTNKOHdHWGRTenp3LXZ4SVpfOXhxQ3A2c3ZpbnY2blJ6bUtVdGlmUnlrTU5XSUxwcDl6WjRaRmZUalREZTA3UmtZaTkxM25RREFiMXpsaHV3Skx3T2RsSFpOWVBpN2o0b2k2TTFnejhFN0V6RHpGb1BMVTJRTFhTWmpQYnhJc1RRU2tDdDgzekQxMmprRzBxWVhR?oc=5"
   }
  ],
  "en_espanol": [
-  "EE.UU. impondrá un arancel del 15% al cobre refinado importado",
-  "Trump impone arancel del 15% a las importaciones de cobre refinado desde enero de 2027",
-  "Trump impondrá aranceles de 15% al cobre refinado en 2027 y los duplicará en 2028",
-  "Pollo y harina de trigo: los productos que podrían subir de precio en 2027 a causa de los aranceles",
-  "China prorroga hasta 2028 la suspensión de aranceles a productos agrícolas y pesqueros canadienses"
+  "Las acciones de ciberseguridad amplían su rally tras incidentes en Google y Anthropic",
+  "Acciones de Cybersecurity extienden rally tras incidentes en Google y Anthropic - Investing.com México",
+  "Intentaron hackear Anthropic tras el robo de tecnología de Google"
  ],
  "investing": [
   {
-   "t": "EE.UU. impondrá un arancel del 15% al cobre refinado importado",
-   "link": "https://es.investing.com/news/economy-news/eeuu-impondra-un-arancel-del-15-al-cobre-refinado-importado-3976409"
+   "t": "Las acciones de ciberseguridad amplían su rally tras incidentes en Google y Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUXM0aUE0Q1NSc21pQUJ2R0JzbjZoZUkxaGd5bXRzQ3gwLXBxcVBlZ3pzal82bm9vVkdOclVkT0gxbUFCVWZHVmM3c1BZS3BjUG04Uzc3WkNfM1dIODZnMWd0YWFTQWEtOWN3TUFzZHhmYi1WMmw1UUZjNWhLTlllQ2wxQVNPNDIxM0RwM0tMZTU5bE0wdWtRTzh5Tl9fMl9qUUN5YUtaUkxFUXhWR1kzRFNlcTRrUjNNWGFyRHVndExFSGdMLW9XUnVYMGs2RkYxQ2hZSWJBU04?oc=5"
   }
  ]
 }
