@@ -1,90 +1,89 @@
 {
- "ts": "2026-12-31T13:07:41+01:00",
+ "ts": "2026-12-31T14:43:35+01:00",
  "fichas": [
   "aranceles",
-  "capital",
-  "bmo",
-  "trump"
+  "fcx",
+  "jefferies"
  ],
- "medios": 40,
+ "medios": 33,
  "normal": 0,
  "red": "investing",
- "titular": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
+ "titular": "Jefferies sobre los aranceles del cobre: \"En resumen: comprar FCX\"",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/stock-market-news/bmo-capital-analiza-los-aranceles-de-la-administracion-trump-al-cobre-y-el-alza-de-precios-93CH-3976566",
+ "link": "https://es.investing.com/news/stock-market-news/jefferies-sobre-los-aranceles-del-cobre-en-resumen-comprar-fcx-93CH-3976612",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
-   "link": "https://es.investing.com/news/stock-market-news/bmo-capital-analiza-los-aranceles-de-la-administracion-trump-al-cobre-y-el-alza-de-precios-93CH-3976566"
-  },
-  {
-   "o": "24/7 Wall St.",
-   "t": "Copper Is Next. Here’s What Tariffs Did to Steel and Aluminum Stocks",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTW03d0ZJNTNPV01ZVzUyZnJuRnNtcWJiSTVBVTlYb2czUFcyTU9PNlRnaDZVUWYxNDBNLXRic1hGb21lTWNZdEp0aXBPVDhzQ1Y0Smh5Zm4tVzdfaDJJV2NWd1F3TGlBVGNjdjIwYnJVWEpLU3Zfb3N2RWk2bFUxbTl5LUdmZnhVTjYteDRGZGdoc2xGWU1sSFlBMHM0YnhXcFVqRVNGbTRjU1NleG44?oc=5"
-  },
-  {
-   "o": "Middle East Online",
-   "t": "Oil and copper jump as Trump's Iran warnings and new tariffs jolt markets",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORWt1Unh3T1B6dTNhTjJxcTVMZnlwLXJrZVJxWHJaOWhDNmNiZWJud3l6MlhtcXlrZXhDcVY4Z2FkVVdQeEdhZ2xOS0p4NXMxYWVtMGlaMTYyMFlBdXREN2FiclV3NTFKRi0wdEdtRGJ0S2dVWlRLSEdpdmJ1LWpPRDFzSUJaNWtzNkpuMFk2a3kxdkIzUlJqSzlMSWFidlBIVjFVUTVB?oc=5"
-  },
-  {
-   "o": "Benzinga",
-   "t": "Freeport-McMoran Soars — What Makes It a Potential Winner From Trump’s Tariffs?",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeXRaOXdGZDBxTzYyakVoNnBNRmcxZDdhcWpnS05reldoM0hDN0VhM3RQZEx6cHhYMlNIZWFHM3hSZ2d3Y0hjZ3kyZWhpMm9RbkhrVlV5S3NmUTAwN1JRUjhya0pNdU5kNERGeFc0VWp2MC1nYnc4QmVXZ1c1dW1JLUkwQjNwVFRfczVETC1WWjJjQmM3VFhCZWR4TFB5QmVnSHdIdjROOVlhc0VqR1dDblE5a2lqb3VKRXNMMUtaTE5hVjR1WlJ5U3RRN1B2bFp6?oc=5"
+   "t": "Jefferies sobre los aranceles del cobre: \"En resumen: comprar FCX\"",
+   "link": "https://es.investing.com/news/stock-market-news/jefferies-sobre-los-aranceles-del-cobre-en-resumen-comprar-fcx-93CH-3976612"
   },
   {
    "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Aranceles al cobre de Trump: BMO Capital analiza el alza de precios - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcG5ZdjQ5WGtHSV9nMFB4M1I5RVIxMVRWUHhtZHJSWll4aVpibzRBeC0ySUYwaWIyWVFESElQeTlCVjJjUWVObWJUV0JVUHpkeExlaWFHTU8wVk56ZmlkWGpMZ1otd2xQNEtIVUVQVmUwVXJPaHRxNGh0RXM3SmhLWUpNZkxMTVRoNWlLUGRMbTRWWU1CZE1NWXlEZ3NhemFDSzF0X0hDUjI0eEw1Yi1ULUtOa3hMWlpkX0hUVVhRdnhUOG9DMGc?oc=5"
+   "t": "Jefferies sobre aranceles al cobre: \"Conclusión: compra FCX\" - Investing.com México",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjAtMG9HVTJnUW1qcE1pcmtGOEF6X3MzVzBVVWpZdFlmNmxHSTZDaW9Fa3RVSGkwYk9UOG9ET1pnZGlybUh1VlZDTlk2TEItNUVfVHQ5NXgxeDZBWGd1dmgtQWdqOThMOGJjOWhTQlh4R2tBSmFEWFY3RHJlc21RcTdKWWwzbng1emVkY2IwREh2ZjRrSF93WVRoU3pENTctSF9OY2ZMVTduMjZScFhVZkJ5NE9qbUZW?oc=5"
   },
   {
    "o": "Investing.com",
-   "t": "BMO Capital comments on Trump administration copper tariffs and price surge",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWW5rQldtYVZ4eVdVNWViZWhpWk5KR296WS1mclZBU2lPcXBrS2ZWS3Q1V1hQRVJMVXNfQnpRNFJhdEt4ZWpBLXc2cjMwX29jampWMWpvWVdYWV9aSFRLRVpLa04xb0ltMm9tOFhIa25QWnY5SjU5UzJna0g3QUxHcmNxeXBPR0FEcFNXR2lMSGFrMlBudEx1S0NnMW9rOFY3SzQ1VVo4dnlTZHBPd0Q2YVRxd1M5a1I0emRfRHoxZ1cwQmxOdDd6d0hvZ1oyTmVFMExR?oc=5"
+   "t": "Jefferies on Copper Tariffs: ’Bottom line: buy FCX’",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVFFjdFE0UjJYNGZNZ3dJUXFNRU5jUFY4aHNnc3JqdHhhR0VoVVdzcnFEQW1ZaFhRb2sySXZfZk92RGRCeTFiSGp1Y1R5c2FXMXhENDEzb2RQbnpQV0lpR2dWcVZrVGNYOXFMNE9lWWx5MEVtTTgxaTRrUEdrM1Racm15M0RwM2pxQVJpUXNOVF9Tb25IZGNac21GdG0tNnoxX0lqakVycjg3dmc4UUE?oc=5"
+  },
+  {
+   "o": "Universidad de Chile",
+   "t": "Aumento de aranceles al cobre: Cancillería \"planteará sus preocupaciones\" a Estados Unidos",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYlZ4bURhTU1GYTZha3pWcjJGOE9rano2Ny1fUjlLQXZha1h4QlRNQk9KbmtMTW9EdGRZSUtiRE9fRVFFSVZ0XzlKYTV4QXJodVFEaDR3OGNvcmRoYXJ1TGNPc3ljLVduUk9YcDNCb3R3WVYwdVlTWTA2MkwtNlpLclV5SXk5cXFneEtoZW5aU3RrS3FZUzUzbFFpNTBUelA3S19vS1RGelgzMGtuenJMR1Zhb0pKTTRzYW9Cc01ySk0?oc=5"
   },
   {
    "o": "Investing.com España",
-   "t": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUDAtRXlFQjdBb2dpdEo1OTJuNXgxTjBSQ3ZpRU1ZazN2M3FWZjJsR0hlNkQxLW5TSF9FdjViYVRQMkU1R2lWOV9HXzFWLWRFanEtMUFHWnJMQ2JpT3h4by01Y242M3J6OEVwN3lzMk1hRzhWOXA5Smw2ME5waEpvNDJGcmtZZHJKUXVDaG41S08wcVVhQWVCZjJOTDZ0NU9QSVg3dmlQdHVYNGRMTXRqSFc1c094XzNSTDRRZXh0cGI1WHdXM1BGRXllRV8zMXUyd0FvSE41RXZyNW1td2lOX3dLSlg1UQ?oc=5"
-  },
-  {
-   "o": "Stocktwits",
-   "t": "FCX Stock Tracks Best Session In Over 20 Months After Trump’s Copper Tariff, But This Analyst Warns Of Severe Supply Imbalance",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSktqQVdZdVlqMFBIeC00MVIwXzB1X3pPQkZLQXNqTE9EUDFyVEFMazFxZVdfNlhEX0trekFNeE9GTVFUVk13Y0dKd0FCaWxFYUJmazVQeVVJWDhlVVcxWkxPRGlBa2FqeHoxeWlEZURLWGtvM2EtY3VvLWhtOWpheVNtN1p3V1p4ZGNsdGVDeWFKUkh2aFVzbUVKNXl1ZDFoREl2ai1JMGNWLURPeUJENGNma1hBWFJpdGRvWjlLa1JtWnJZelpnTlJ5MnRkZVRnYWM0SHZvQ2NHdjM4QTBRVHMtZWhtZjBwYkFqUmVnZnA4VlFNVm9BQjVMU0RBSktOaFJWTHNiYnM2Q2NzbWxEemswX1BneGRV?oc=5"
-  },
-  {
-   "o": "Mnews diario digital",
-   "t": "Trump impuso aranceles al cobre refinado: cómo impacta en Los Azules y Vicuña en San Juan",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaGh3V25ZeGlPUGNDb1Z3ZEE2VVZoanR0WC1sX2h1QWJIaVltWlNxX0pZenZ0ZndvekloSFVCTmdzX1ZVeWpUM3VkcV9oNjMwZm1iN3pCc09sQkdBb2RGMndYWnZtTjR3QUVINHlrZ1loZjZLTW02YlhOeUJXVXdaX3JZdzdJX19BcjFSVHdCamJnSVVXSk1yNkNDRExIN2ZXNURUTENoOFpOaGhMOHRNeTNLQ2ZweGJ3aldJbHdINlJSeUtiV2hMelhiS2xzMjY5?oc=5"
-  },
-  {
-   "o": "marketscreener.com",
-   "t": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNai0tZ05rMXRteHNoOGJpOUkwUEEzWlF4NjB2TFJwYzFvc3pMbE5GbW5qSGhHTVEtN1RWVGJtMHRIbWF4NlZKWjBoSHltS25vMkJrTUdZYWZzMUtYdzI1aFZqLTBQVEl3WU5xYnhsN3JBQWE0ZFRzLS1QQkxUeVlmOHhVVEE5Mmw2ZW1INlljeFRJWjhLQmduV3UwNV9pQ216cWVwbW4yTXZiZFhlSElHNFoxRmROcVVjLVUtcUtxRGx2TDJtQVFEZHNSTEVaQQ?oc=5"
+   "t": "Jefferies sobre los aranceles del cobre: \"En resumen: comprar FCX\"",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNW9xbFVoR0lNUC1FeXJnTWZGSER1UkZTd1pSNGJXdFc0dUlKQUhiT09XbjhBdWwzQUdxRHNxLUVpNGhSU1d1SGZiTVVPeEFidjlqWnhqdU41SXJweWsyZHl0Y1ZMQ2ZiclpHdUVrazBpTGFwQ1hmUmxxTWZCSS1JcXdSRHktWWhpZHpVeXA5eUJmQ1BMMnBVR3FkTm5wdUtqSjRHUHA4ZWxsbml1UnRaZ2RDWFpVNDdueGJPYURJMHA?oc=5"
   },
   {
    "o": "MarketScreener España",
-   "t": "El petróleo y el cobre se disparan tras los nuevos aranceles de Trump y las especulaciones sobre Irán",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWnVldTdCNHdJb21VTm9veG5fM1ZpNmNsSWlEYXpIYndNRkZ1MXNpYVU1aWUzNzFVTXZ4OWc5NnNKbkRlUmMyRk5ac3JuZU9oRG9iUV9ZOVFTYXZtWFV2OXRWTE9XN180UllYemZWd2pmTE1UZk1ISFlsUzJyNFBDbmloMVh2dUttZHoyR0g0SkowdFVDZnZtRDlLWGtVazNGbHp3N3VZNFVSZWJfOTNhYkUzaTdGWUVRUzlEZHNPSlljU2VBbHZYZnZGbmlPdXNQMzd3VnVBeWluQ3NwZ0M5ckFFeVpaRmtuNjJj?oc=5"
+   "t": "Acciones de mineras de cobre suben tras anuncio de Trump sobre aranceles",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUGZYSmxQSzNPSGhKeHlFMDNaRzhMQXNiV1ZrZlN1R3pyX0RPQkY2cU03WGxmeEViWDkxUk5ldWtsTml4R25TVVF0Z2ttcWhESk5kUXBrZndFcm1nWk9rcS1CMXNhZ25PdWd5QW9PNU80LTZTMlVOSHpGbi1Vc21KVDRmcnNIc2N4OWVQT0RGZXBsYmQ5ODJxSFA2N1p2a3ExLUhRUEpZVGt6NzR4UGJVVkxaTHdNaVFySC14Vy1VcUpCT1pqNXlF?oc=5"
   },
   {
-   "o": "Euronext Markets: Real-time Stock Market Data | live",
-   "t": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUtZX1RtVDRxNTZMODcyek1LaVh0el9nTGNnTGtadDFyQXNSVEdKa043REhsY2treVIybjJEY3BpRXl6RllneDduSEh2aEdGSExJNHFESG1fQTR3RU95RW1aUVBZYzFqampicllnaThYRVIzSzF4UXdpUUlEU2ZRajRPdUZpTkdmSXo0clFtX2Y5TFNGRU92NFRqcEJKanBKUXQ5WVFpOTJsRm9XQTA5OWZxSzlFT2pSSzZzTlp3?oc=5"
+   "o": "Benzinga",
+   "t": "Southern Copper Gains As US Refined Copper Tariffs Near",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObmZTckdwaUcyMFdKYXMwUGVTalh5LWVYUElqWlZ4dWRoSnp2OFZyX1NKNnRaekJ5MFoyaWZ4T3hZeFB2eXlrTzdSWHlHWlZNWlhhbThoX1l1TEp4eElXVlgxSU53MndkQko5aXJMWlFlQXd1UXpLMDNDNnZSV3dEbGVsVDl1WTBNVlZPRm55dGNuWk1OQmU5WkU0V2RXZkZTTXZDdU92a04zU1B4WTc2NTNMWQ?oc=5"
+  },
+  {
+   "o": "Disruption Banking",
+   "t": "Trump Copper Tariffs Lock In the 2026 Arbitrage Trade That Kept Prices Elevated",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSkpENDVNdmF5WnFsSWM4RjFEMnFLUVp1RUpQeDhZWUtmcDlraExPWUYwWjlTdGZFQmZ6Z3BRTFZtVS1wTnZPWlcwbENNR0lmSVllODd0NWY0c2k1c20yOFh5ZEh4dnRBeXpUeGlIa254elJGb0JlSzU2VUdzVmlnMEV2bmd3QjNJR3dONkRZYW1VWW9fSmpSM0NUU2ZKZ29qQWxuUEJqWG1rQ2F0SnJ4cU5zTV9QSXgwanhBMTVYTDJJblE?oc=5"
+  },
+  {
+   "o": "RealMoney Pro",
+   "t": "Trump’s ‘Surprise’ Copper Tariff: 8 Key Items Shaping the Stock Market Thursday",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVI2ck5QUmxSTEdDYlBEc3Nqby1pd1dTQVZGMVY1WnZPcnV4Rjc5N0dwOUszTG1TNWwzU2ozYmNTTy01TEoxR2lRN1RpVjc5Q0M0SWtlMVZVbDgtdGswUjJaSEZNUy1OSktPWDhKcjdNb0RCQm5zaC1udkgzWHI2S3lWb2pyOGl5ZUJiMFR0UHJ6YzBYbFc1UjZ1UDlxME9rVk82d0hpRlR1ekh6ZkpldUtCMDBHTWxF?oc=5"
+  },
+  {
+   "o": "RealMoney Pro",
+   "t": "Trump’s ‘Surprise’ Copper Tariff: 8 Key Items Shaping the Stock Market Thursday",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTlsWlZCM3RxaWQtVkJWQWNlUW1EaFlYLS1tSEtrd2dydUJQU3QwMGdIUjZsVGNuZmJhQ25WdFpJT1doNmJxZ2J5bExndkhBZGFXS25FdC1naWhENkFCdmJDbVVkamVyMFdhTldpbzRMUEp6YXlMSkMwN0FMa1ZkZDk2TWQzOUFKSVh4aENhMzloV1Bxd1pPSDRheDNTX2hDX2V1MTlGa0lsNTBpM05rZA?oc=5"
+  },
+  {
+   "o": "www.que.es",
+   "t": "Trump firma la prohibición de coches chinos en EEUU hasta 2042 y sube aranceles al cobre",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oNi1vUWllanB3M2h5bWd4c3c4WlBEVjdXOXJXR214R1ppelBjS0ROa0MtRzFOdGdQWWJlZThnemo0MDVTVDVGYmNfTGFqZktvYnlVRXhQS19hUVJNUm9rS04xSlJLMHpacm53VkxSYWp0N2Ni?oc=5"
+  },
+  {
+   "o": "ADN Radio",
+   "t": "Chile critica aranceles de EE. UU. al cobre: “No contribuye a generar condiciones favorables”",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbDUyX1ZHbEJPWVhCTm1VdG9YeFpDQjdyNlFtRVVFM0RLaUp5NHdCX2hET0pTZHBwczlfRGV2ZjdYcWNVcExtM25IYjU3cmhCb0ZIeEQ4X2lUdUd2RUlxX1ppVWZzaVRfVFRQbENteENNZDBMZGNSYVFjRlFkR2Y2SzgxcFRFQnJYaWtqV1FBQ2t5SlFUekZvYzV4MFJYMTlzS0N6c0JVakFOSFBCV0xNWXNMem1xOWh3Xy1WUHIzcXBad9IB1gFBVV95cUxPVW9yaXlITE9KSHJETUVwWG9PRUJNRWlQb1htZWhCaHFyWTR5TWhELVFZemdPX1QtU0s5Qm96ZmpWcVNWLTYwMVNqTDM1SmQtcUVfY25YX3lRTXhUc3JVLTFpY2FSejJNUnpGdHgtYVR0cUVkS0lTcW12S01FajZhRlRCT0otS3IwMmVsUG05VlFxMnBGeFBnRkpzNnQ5YU1iUnFpd1UyUTlKZW0zUnZKSXlwMWVjUUpHUmxlaktfdzNRajI1RktnUTVRQmJxa0xCT3hUSGFR?oc=5"
   }
  ],
  "en_espanol": [
-  "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
-  "Aranceles al cobre de Trump: BMO Capital analiza el alza de precios - Investing.com México",
-  "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
-  "Trump impuso aranceles al cobre refinado: cómo impacta en Los Azules y Vicuña en San Juan",
-  "El petróleo y el cobre se disparan tras los nuevos aranceles de Trump y las especulaciones sobre Irán"
+  "Jefferies sobre los aranceles del cobre: \"En resumen: comprar FCX\"",
+  "Jefferies sobre aranceles al cobre: \"Conclusión: compra FCX\" - Investing.com México",
+  "Aumento de aranceles al cobre: Cancillería \"planteará sus preocupaciones\" a Estados Unidos",
+  "Jefferies sobre los aranceles del cobre: \"En resumen: comprar FCX\"",
+  "Acciones de mineras de cobre suben tras anuncio de Trump sobre aranceles"
  ],
  "investing": [
   {
-   "t": "BMO Capital analiza los aranceles de la Administración Trump al cobre y el alza de precios",
-   "link": "https://es.investing.com/news/stock-market-news/bmo-capital-analiza-los-aranceles-de-la-administracion-trump-al-cobre-y-el-alza-de-precios-93CH-3976566"
+   "t": "Jefferies sobre los aranceles del cobre: \"En resumen: comprar FCX\"",
+   "link": "https://es.investing.com/news/stock-market-news/jefferies-sobre-los-aranceles-del-cobre-en-resumen-comprar-fcx-93CH-3976612"
   }
  ]
 }
