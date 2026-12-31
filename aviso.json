@@ -1,86 +1,77 @@
 {
- "ts": "2026-12-31T10:52:41+01:00",
+ "ts": "2026-12-31T11:19:41+01:00",
  "fichas": [
-  "alphabet",
-  "anthropic"
+  "martin",
+  "amazon",
+  "lewis"
  ],
- "medios": 60,
- "normal": 0,
- "red": "investing",
- "titular": "Las acciones de ciberseguridad amplían su rally tras incidentes en Google y Anthropic",
- "medio": "Investing.com España",
- "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUXM0aUE0Q1NSc21pQUJ2R0JzbjZoZUkxaGd5bXRzQ3gwLXBxcVBlZ3pzal82bm9vVkdOclVkT0gxbUFCVWZHVmM3c1BZS3BjUG04Uzc3WkNfM1dIODZnMWd0YWFTQWEtOWN3TUFzZHhmYi1WMmw1UUZjNWhLTlllQ2wxQVNPNDIxM0RwM0tMZTU5bE0wdWtRTzh5Tl9fMl9qUUN5YUtaUkxFUXhWR1kzRFNlcTRrUjNNWGFyRHVndExFSGdMLW9XUnVYMGs2RkYxQ2hZSWJBU04?oc=5",
+ "medios": 13,
+ "normal": 0.5,
+ "titular": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
+ "medio": "Wales Online",
+ "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGlQN3lvSlpxUVcyY05RVUhRMWh0QmowYmV3OWhVRTNGMXY4LUU1TmZKaEcyOFVVNHI5bXFMUmJnRmhjMUM3T3l4Zy1UMDh6VGZCcFNxZXZUY1BJZS1SRE1pRWFXeWxQRUM2Z1BHWmRvaHlhWmJMWloxOWd6OUNRMVh4VGNMc240WF9hT0cyZw?oc=5",
  "titulares": [
   {
-   "o": "Investing.com España",
-   "t": "Las acciones de ciberseguridad amplían su rally tras incidentes en Google y Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUXM0aUE0Q1NSc21pQUJ2R0JzbjZoZUkxaGd5bXRzQ3gwLXBxcVBlZ3pzal82bm9vVkdOclVkT0gxbUFCVWZHVmM3c1BZS3BjUG04Uzc3WkNfM1dIODZnMWd0YWFTQWEtOWN3TUFzZHhmYi1WMmw1UUZjNWhLTlllQ2wxQVNPNDIxM0RwM0tMZTU5bE0wdWtRTzh5Tl9fMl9qUUN5YUtaUkxFUXhWR1kzRFNlcTRrUjNNWGFyRHVndExFSGdMLW9XUnVYMGs2RkYxQ2hZSWJBU04?oc=5"
+   "o": "Seeking Alpha",
+   "t": "Lockheed Martin's Sikorsky lands $293.2M U.S. Air Force modification for six combat rescue helicopters",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOSXhkMUt3aktTV0ZyNEVYc1poalc1RUZrc0xzcFpKY0VKdFJrVVNTLUU4V2t4NExUOWV2Ri1FdmEzYThsRXZhd2dISXNudnFpWmc5NDBYbkg3N3FheERzc3FZdUdvRmhzWXZRWDZYWFMyNjFQV1VvSVF3TlNlRWhmT0RSMmZ1THBCOUZBM0doWkFQTWZVUG54NGZqS25OLWZhd09nX1AtY0t6QmtRX0M3LU9ud1dUbWttakxTU2NmV2VLLVZaejd1Qy0wWGJIanJIajIwTHdoQ2VtaHJFckR6bjRyTUNMMjREYlhwcUw0azFxSXBvOUMtTlBNRm5TaWdhVjJwc2FzUXk0bE1Hd2NoQUloSW9SalpFWmdva2pKeGgyanBtMHE0?oc=5"
   },
   {
-   "o": "Investing.com South Africa",
-   "t": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOV0t2MmxVcncwZy1Fd3pDaFpSZUhCY1RSU3d5VDZtTlRVVVNlS1d5SUxzTHZ6SlNHRXA3VWZKT3dwakozalNzR01Mb2YxY0lPSzZybXE2bTd1dUxUZVVnU3Q5OEVoRVJDaUNQZHNJVEpZaFVhamFyVlNUaDlxcHBrMGdFYktPc0FHVXkyTUlMRkRicDJMUlJWYTRmb3Nzd2NRT2xwWUM5bEExanR6aWZ4QzFManIwTWNnZi1UZ29Ca0I0MkVUMmRxVGhWdHl3bGVzVTBlM3ptYWhvYTF2bGZydzhHSUhpQW1OZzViRjkwU3VoS09TSEpFWWZqd1dHS3NhM0Z5bThIUnpDVVl6NUlxV2xFbjFKRzMtWjgwT3B0SFhLUzUwamVzNEx6SQ?oc=5"
+   "o": "Wales Online",
+   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGlQN3lvSlpxUVcyY05RVUhRMWh0QmowYmV3OWhVRTNGMXY4LUU1TmZKaEcyOFVVNHI5bXFMUmJnRmhjMUM3T3l4Zy1UMDh6VGZCcFNxZXZUY1BJZS1SRE1pRWFXeWxQRUM2Z1BHWmRvaHlhWmJMWloxOWd6OUNRMVh4VGNMc240WF9hT0cyZw?oc=5"
   },
   {
-   "o": "Taunton Daily Gazette",
-   "t": "Massachusetts AI regulations draw lobbying from Google, Microsoft",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUTZkZHJpU0Z6T2xQclBPQ2hjNE1KVm5Beml6dWJiNUY1YlplRFNCa3JSVE1VM1JKYVJEangzdEt3UzdULXdiVnY0RWVJa3Y1VHUtVWQ0MlhhdUhodzduWGJIajlMOWc0UzNzbkdwZHhjWVZ0a1JnUU03UGd3LTNsaTdLc01oTnRjMU5IcE9zY21kSWZobV9Rbmo4Rk5lZU1mYnNUQ0pYX1BiRmVPRGRUOVBmelJJSUpPaHI1cFhYRWhRbnBrZWFWRjFLUlhHUUZCV2poVWFXeHk3bXJTSmI0cnRIbUc0VnNyTzBydQ?oc=5"
+   "o": "Surrey Live",
+   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFVzXzBMODYtR3k3eXdNVWI3cUliNWxNRklNTVYtQ3p2Ti12c0JuVzlvYm9sb250TFFlVHB4bDdhNWtXYml2ZEI4dldqb1VEdWVxekg2SGlTNnJIaF8yeW56ZllRbnlUMXNaZ2N1T1hzcHh4VkRjX1ZoMVp5Z2NMcERaa1BwTkJHdEhTVQ?oc=5"
   },
   {
-   "o": "The Motley Fool",
-   "t": "AI Was Supposed to Shrink Google Search. Instead, Query Growth Hit a 5-Year High.",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWWZxNlhWNW1CaENMcHBMaHI5TUEzUWE3NUlYV3FqdU5zeWp5b0RwdmJNNHI5c0pmdHRnaVZwOVAwVldkamJrbEZUNm5Zalo1dHpkaUFlcVNqR2ozTk05bFRfWkhtVmlqMGg2eURPU1lLODFWZWdKX2huRlNuLXF2a3NRdnRpRzRCZmhibTlaR3N2YS1RaTNlWk9PQVU2aERfRkdwelVZZVlYTmxjb1JhZFBjQlVpVE1nbkg2b1VR?oc=5"
+   "o": "Cheshire Live",
+   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0JUX2RjTnRSamFMaWNoZE9LRk5Ia0M1Ym54WTlFZ0ZPaE9tTUtuLTIxZDBXSnozdWdaYVFTaFktVExwNmc4SFhtdWRoOExZa1ZqT0lUQm1LR0c1V21ia2tEdm1zRWRyU3JrY2ZRbXRhV1dndXVYdGd1SkNKU2hnb0stLVJaLUN0dkFGd2NlR1F6UQ?oc=5"
   },
   {
-   "o": "Investing.com México - Finanzas, Bolsa y Forex",
-   "t": "Acciones de Cybersecurity extienden rally tras incidentes en Google y Anthropic - Investing.com México",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNk9LM0V6eUFvUWtRSGFueUJ0V29ldU4wY1g0aHZXcFlxRGdGd0hUWENMV1JaV2xmN3poUHVrTGk5dm5mbW5ZVHhtLVFhaWdXR2paQ3VnOUVLbzg0TWhYb3pjaFdremp6cEVOQ3lGcWxFRFFlNjI1WHh3djJ5QWdFZXFmdUhURExRSF9MbmsydkthNTJZUjBVb19FdUtYbEIyN2k0M3hGZ1lNRFYzVTZLR1NCeU5TcGpYVFhCVm0yR29TM0FrS29JUE5TMWN6aDUt?oc=5"
+   "o": "Liverpool Echo",
+   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMEpNdTRpLWwtYmNqOHB2Xzg5OXhyZE82XzA4R1ZQMFJibDVjeDRVRWQtQ1dWbzFzZS1lQ09Cdk1sRS13Wm51ajE2b1IxUmNaNUhCQ3lRYTI2UjktZWlmMGpjSnNHLXVrMzJlX0pjMHhrdVhrS0V3SklsZWtuV3pvMTMwMU1rdXpKY1RzczVYNEMyUdIBlwFBVV95cUxQRnBwMjRYS096MmQzdnhPWDVCYlhFRl9QNEpNRktlNEJHbG5pdWNob2dzVjkzTmZhMzhzcmNnd3BIV1YyNzhIN0JhcXUxZ2xFSUMxQmJrUFMtamd0OElrTGJ6UU5XUGh6ZXE5RzJYU1l6SzhIOXRNWDl4SkowZ1dENVhpeWNLZFctMWVNZjNkWVZyUmlBbDhB?oc=5"
   },
   {
-   "o": "Investing.com Canada",
-   "t": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm By Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONUh3MzYyaWdMdmhoY2dqdFUzQTVCMGhhbHZRLWxURjg5RTBQcFFFN2EzdFFvVDFaV3JDWWcxUzg1S3FSNHRyV19WNXppWXlaN2ZLOFdSZjFpVldSeUVlOGdaM3BYNDRoTGp0R0J1OUoyZ3Y0anp6SzhybGZaVkRxamYxS0tBQzFuajZqSFJ3dGl4bS1IVlo3cHdMcURjdHhwN21NeTFJQXRqbUduS0x1Ri1MOGw1WVhaN0JHQXFWNkpQMVFmV0ctbGh3Yw?oc=5"
+   "o": "Cambridge News",
+   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTHVnZUd0X3hoYlpKLW9JdWRYU25TVUdZWlc5Z3AwbjU3ME9XbEZmUF9qc3ZmWThRdzJYQ2ZOeEdxaUVYWUE1WWZmSU9GOG9nX09yY2xRXzhmYl9IWENhQUtvckg5eUlqTUt2bWtJXzI4eVRROGxtMzNqcldjYjlmLWwyUmZMUnQxVHNHemc0VmRGbjA?oc=5"
   },
   {
-   "o": "dev.ua",
-   "t": "Google is introducing post-quantum TLS security for devices with Android 12 and later: what developers are advised",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdzlHcGVuMmlLMmgxYXhjMVZENG1ITmpWS0pYdEVueU91VWVUMjd0aENCSTd1Mk5tQW0takk4X1o5emlDOVg3UFZTNGZwLTdsM3A1WW8yRzk2V003NWE3c2V6ZWF5M3VUaDMtMS1WUlBhSTFFZnhfQVBIV01abEgzRHpnMVkxRWtRc2hybXFBSFBBLTVVU0hBVFNRT0k4WUh3TTNBYXVpZDRjU0xHYUg1MDJsaHJ0aEZLMFdUM0RqRFhWaWYz?oc=5"
+   "o": "North Wales Live",
+   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRV9rNUNZYk96TjRseXhfUGltazh1d05ReExKOVJ2TnBLdXJwSGl6bzAtUGtCWEVzenRDZUYzNjBGQUtveGNtSWR5M0NZNWZFeFl6eVJtZEMyeVBVU2VZXzNxSHpwZ0I1WFBac20xSnMxaGYxUGotcWJnVURLS1QzWEpfUWpEOVdXS3Q5Tw?oc=5"
   },
   {
-   "o": "Mendoza Post",
-   "t": "Intentaron hackear Anthropic tras el robo de tecnología de Google",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWjhtTFNRNHRGNEdfRWNKSkxvRVRadFo2MUZqbi1jUXEzdXB5MzBrNjZNTXJ3V3RrWFo1M2pFdGhvQm5pQ2M5OE5QUnJRc3A3bWl0TmtzV2lpT2toc2tLTmZaRUlrRUNNT2g4cFJCMVRRd0pRVjd5YmdLaXNNTHlyUFpCZm9aa0xXNjV2NC1sVHFyaUVJY2t4czZXNENqZVN2c0HSAaIBQVVfeXFMTVo4bUxTUTR0RjRHX0VjSkpMb0VUWnRaNjFGam4tY1FxM3VweTMwazY2TU1yd1d0a1haNTNqRXRob0JuaUNjOThOUFJyUXNwN21pdE5rc1dpaU9raHNrS05mWkVJa0VDTU9oOHBSQjFUUXdKUVY3eWJnS2lzTUx5clBaQmZvWmtMVzY1djQtbFRxcmlFSWNreHM2VzRDamVTdnNB?oc=5"
+   "o": "My London",
+   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1pqaGt5Z013aWpleUFJYko1eGktdFRfS25GVDZ3bVRleGlnMFBDb1FHalJDMG9md29YSHljbDdhMnZub2tlTmVsWVVwVzZvbElDMU53Sjc3RGZiRlFodkFLaVpKVHVRZFY0TlRmVGdTbldsWWdoREtfRlNhNzZ5dFRjT0pMVnk5bnc?oc=5"
   },
   {
-   "o": "TechJuice",
-   "t": "The FBI Is Reportedly Hunting the Gemini Hacker, and Google Is Dodging the Scariest Question",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04WS00aWtjQWNsUU9KaUoyeGhQeFZHbk5oN2h6SXBQdTJ3TWowdlZzVDROUHlWT1Jta1NiN293b2xDYktObkVuMHZRX1FaS0tod3VfeDEteDJZRjVnVERzbkVmdXRnRWNJb2pIWGZJZ0hZYlRJVTBtQXZmVQ?oc=5"
+   "o": "Lancs Live",
+   "t": "Martin Lewis shares how to buy returned Amazon gifts for 50% off original price",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVldZTUt0NXNUdU52T0h0dmx1eTlZMWVKZndIUTRYNkp1N0puS0NkdmtITGtmMTlIcE1hZUQ4U2d1THBzWmxIa1pNVzdCOUFGM3plVTN6ZUUyVnFsRElDbVQzNjBDdzBpR25mZGNCZTNHVy1jc3JfemxCd293X3diLVV5cmxWdw?oc=5"
   },
   {
-   "o": "BigGo Finance",
-   "t": "Chip Export Bill Becomes Law Without Trump's Signature as Google Discloses Gemini Code Theft",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWajA0LVRVN0w0bERQY0pmZkUxLVlzV204Y25JcmVWM1NGZ2RvN3RtR3gtS2l4LXM5UzRGSkNVRUhYNHFuR3RKeDJDeWo5THJUbWNHVVdSR1FCV0tLSmotQk5OeHVBbHowN1QzaGNHVXRmRWY0MVE?oc=5"
+   "o": "Yahoo Finance Singapore",
+   "t": "Lockheed Martin (LMT) Stock Could Be A Bargain After Its 102% Run",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTFIRjlFVGRMTFQ1OUdRbUpucVNvbUNkZW5wazBvYXBmd0hsS2laaGE0Q1pWbFRtT215Q2NuY2Z5QkJZdzU1TGJ2MXJKQjBxeVhMRE0zM294RkN6eDYtSGViTkUycDRFRDFfLXE1bEtQSXhMMXpnWmRkWUZjWDVzNXZtWk0weXM?oc=5"
   },
   {
-   "o": "KVIA",
-   "t": "ChatGPT, Google, and Perplexity don't give the same answers. Here's why.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1B3cC0yNmRtQzR6WlhDNUNfUjF1TUNHN21hREZfSkxnTUlPME5rOUd2aE0zYnRuRkRfY1l3WFhJcEVEZGhnRXpaX2ROdTVwNWNPSDZJY2VjRF9NRVpSOWpaZUhTdGJNTGdVYkRVQ2JhNmxMbGRYUU9sbGY0ZkxFZkx5MkZFbDJyaGJMSVdMX2RCVzBVcjJpZy1UVWdfNjBoMS1fcWF5ajBNdw?oc=5"
+   "o": "Essex Live",
+   "t": "How to buy unwanted Amazon Christmas gifts for up to 50% off using Martin Lewis tip",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPejF2bXNKNlhuVkNvaUl2Q1BWbzBZaVpXdXJWWnJsYVNUS24tNmt6Y1gta3dPcW13V1FxN0U3ZVBXUlZ5QkxFczhUM3Y4eERWMkZRZHprLUcxMlV3UlU5Sk8xWDJzYmJMcmU2VElTdHdTM1htMFB3YjkxVzdJV0toclhnSlhLd1JpdzFMeDlOQ2hmVzA?oc=5"
   },
   {
-   "o": "MenaFN",
-   "t": "Anthropic Saw Unsuccessful Hacking Attempts Around Same Time As Google AI Breach",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTdXTkhPd3htRFI3Nk95RUlVWU5HQTNKOHdHWGRTenp3LXZ4SVpfOXhxQ3A2c3ZpbnY2blJ6bUtVdGlmUnlrTU5XSUxwcDl6WjRaRmZUalREZTA3UmtZaTkxM25RREFiMXpsaHV3Skx3T2RsSFpOWVBpN2o0b2k2TTFnejhFN0V6RHpGb1BMVTJRTFhTWmpQYnhJc1RRU2tDdDgzekQxMmprRzBxWVhR?oc=5"
+   "o": "Devon Live",
+   "t": "How to buy unwanted Amazon Christmas gifts for up to 50% off using Martin Lewis tip",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYUlzREVMWmxTUFk4a0I2M0xaRWlpY0hKSFlmN2lyVm5rWFloempqdHNFZ1RCM203czd1XzJCRDRxVzZLdnozYUJocjRSWEs5WDVPMTdXRnpkY3JaZ2R4ZEFmamFJbWFXcFBvZlNsYjc5SXA4dDdmek1MU1JNVEM5ZFViSi1MTVRMazZmUk5Jb2tyZ9IBlwFBVV95cUxQUHdFdERBRjJjU2N3Z09wZmhac0FEUkFrVVVJY1RQNHZTc1Q4UG90cE9YUXhLa1V1NEtCRlBBLWtNWWpRbXpMMjE0QmxCcl9qOWRvMGdETXN6QU5HR1RsaXBhOEZEUVZ1RmdDcWFxLWVhWjNHV29uSlJ2SkRNSS1SWDgydXJsaXVxTnhjT0NPLUk2V1puR240?oc=5"
   }
  ],
- "en_espanol": [
-  "Las acciones de ciberseguridad amplían su rally tras incidentes en Google y Anthropic",
-  "Acciones de Cybersecurity extienden rally tras incidentes en Google y Anthropic - Investing.com México",
-  "Intentaron hackear Anthropic tras el robo de tecnología de Google"
- ],
- "investing": [
-  {
-   "t": "Las acciones de ciberseguridad amplían su rally tras incidentes en Google y Anthropic",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUXM0aUE0Q1NSc21pQUJ2R0JzbjZoZUkxaGd5bXRzQ3gwLXBxcVBlZ3pzal82bm9vVkdOclVkT0gxbUFCVWZHVmM3c1BZS3BjUG04Uzc3WkNfM1dIODZnMWd0YWFTQWEtOWN3TUFzZHhmYi1WMmw1UUZjNWhLTlllQ2wxQVNPNDIxM0RwM0tMZTU5bE0wdWtRTzh5Tl9fMl9qUUN5YUtaUkxFUXhWR1kzRFNlcTRrUjNNWGFyRHVndExFSGdMLW9XUnVYMGs2RkYxQ2hZSWJBU04?oc=5"
-  }
- ]
+ "en_espanol": [],
+ "investing": []
 }
