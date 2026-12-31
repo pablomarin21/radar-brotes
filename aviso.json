@@ -1,84 +1,87 @@
 {
- "ts": "2026-12-31T00:25:58+01:00",
+ "ts": "2026-12-31T05:16:26+01:00",
  "fichas": [
-  "dow",
-  "wallstreet",
-  "fed",
-  "jones"
+  "aranceles"
  ],
- "medios": 16,
- "normal": 4.0,
- "titular": "Dow Jones pierde 494 puntos y cae debajo de 50,000; S&P 500 (-0.84%) y Nasdaq (-0.83%) retroceden tras las minutas de la Fed",
- "medio": "El Tiempo Latino",
- "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON2VZRzVXbDZkeGNPZGlHZmdJMXJ5MjVzLXJsSkh6Rm5ZQ0ZNRG1nenB3NEZKem1QbG1aVFpuS1U3aFFMMGprdmpGSDRuek9TdFU1VjRJMS1MX2d0Um5XU0RoZ1lBZlBIUGNRT1V3NFFDcDdMZHlZX3N5SF9kM1RLeTIyUkVoS01keDBYNnlkMU1nMGlPQ3VPS0h6dmJlcURVMFpCZ29oTGhyMXVvX2Fza2YyWGZ5U0hzQ3dkdWFaMTNfcnA0dlBfNjAybE5iYXBCNnd5VlRodUJ1eWIxWWNSVER1S20yVUJYNVQ1RWhBNUZPTFNsQmc?oc=5",
+ "medios": 15,
+ "normal": 0,
+ "red": "investing",
+ "titular": "EE.UU. impondrá un arancel del 15% al cobre refinado importado",
+ "medio": "Investing.com España",
+ "link": "https://es.investing.com/news/economy-news/eeuu-impondra-un-arancel-del-15-al-cobre-refinado-importado-3976409",
  "titulares": [
   {
-   "o": "Yahoo Finanzas",
-   "t": "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTR3SWgzMDJYZlJQQXB4YTJBWXFjWXg4RUtCVGRaeXlrWDVTSWdJc05qWG5yMnJPMU9PR3RadzI2bXgySFFSbE85eWUyOFVpdkJkZEN5aF9zT0tDLXNYOVUwb1RvN3VUcmNrQVlzUmdXWXhqTVVPcGR1T1gxMjFiQzVNUWwtc3NzZHc?oc=5"
+   "o": "Investing.com España",
+   "t": "EE.UU. impondrá un arancel del 15% al cobre refinado importado",
+   "link": "https://es.investing.com/news/economy-news/eeuu-impondra-un-arancel-del-15-al-cobre-refinado-importado-3976409"
   },
   {
-   "o": "Comercio TV",
-   "t": "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZThNWW14ak1rLTlheWF4Y1NLbXdCcFQxWHF2V2NUb1BVLUFLXzVFRzhRbW12RGdYa1k0ZUJ5eHV5Nl9rb1AtWDA2OGt5dUpTSk1tcV9ITV9kU0JwdDBIbFJFb1ZfN2dtbXhSaEVFcGloNW5MUWFITFczeDV1S2Rtbk93?oc=5"
+   "o": "Finimize",
+   "t": "Australian Dollar Rises As US Copper Tariffs Lift Metals Prices",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZWI0V29Pb0tRSjdwTGMtZm56a25QeDlYRDJCUDQ2Yk5jTG90Uk5zWGxlc3pWYXg0c2ZOM2FJMnc0SzY3WXVSLVJCMUV1dEhtdGtlU2wzMVJWbk8tczRGb1BsWlJsS25KY056b0pGcVV3RUxGQWI3QVFwREc3QVBvNUY0RmV2ZDBwdGZvdGhzb3dWRDU2czB3?oc=5"
   },
   {
-   "o": "MLQ.ai",
-   "t": "S&P 500 falls 0.8% as Dow slips below 50,000 and cyber stocks rally",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDZXRTJ6MXZzY253ME5YcEpfd0lFXzZMRUthSGRNTG1QQU15NXZmQWdyaXBKd2hfYkZHMnNpTm04c2JCZkNxc3RKVGZwcmI3SllkM3N2LUEwODJXdFdlRWI1aXZ3LU53UmpjY3owUGpGS3ZHYUxZNGlDcEp3Q0NtMU1EbEkzc0IwQ3drTg?oc=5"
+   "o": "LatinUS",
+   "t": "Trump impone arancel del 15% a las importaciones de cobre refinado desde enero de 2027",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNajhQWFNPNE9id09vQ2g1YTEtcXd2NFFlZnljUDFhRkJLUkRyaV94dXg1S2NMbEdjMGdURVVBQk1mVjE2Zlh0TUw4V1ByNXdUcHdBdWFqcGdyLS1yS1UtZjBack5iRC1nLTRYRC1MSGtxR0lYdktKYUxOOVFsUHpUWDExMUs3YTlDdWpGM0NLS1FpMHZWREVYZjJKVFJ3ekhQSktFc2s1S1lWdW94bzVMczB2V2RscjlWTUlXak9tcnkwZl9LNzFTQTFPTFZrZUo4cXc?oc=5"
   },
   {
-   "o": "El Tiempo Latino",
-   "t": "Dow Jones pierde 494 puntos y cae debajo de 50,000; S&P 500 (-0.84%) y Nasdaq (-0.83%) retroceden tras las minutas de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxON2VZRzVXbDZkeGNPZGlHZmdJMXJ5MjVzLXJsSkh6Rm5ZQ0ZNRG1nenB3NEZKem1QbG1aVFpuS1U3aFFMMGprdmpGSDRuek9TdFU1VjRJMS1MX2d0Um5XU0RoZ1lBZlBIUGNRT1V3NFFDcDdMZHlZX3N5SF9kM1RLeTIyUkVoS01keDBYNnlkMU1nMGlPQ3VPS0h6dmJlcURVMFpCZ29oTGhyMXVvX2Fza2YyWGZ5U0hzQ3dkdWFaMTNfcnA0dlBfNjAybE5iYXBCNnd5VlRodUJ1eWIxWWNSVER1S20yVUJYNVQ1RWhBNUZPTFNsQmc?oc=5"
+   "o": "El Financiero",
+   "t": "Trump impondrá aranceles de 15% al cobre refinado en 2027 y los duplicará en 2028",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3ZsSmw0QTlCZnJBdWlsNHR6eHd0NnlRM0dKN0VhVG1SUFV4WWZRQlF2M1RsazBBbXpYeHVkWVFXS2U3ZXFUam1qN0pWaWxLNjhOZlVWSVF5SDFuNTQ4QXFyeEh6T2xvNkhwaDFEeXRsUC1FeHhzaEFBbHJQWC1ia3JIT0ZfREgzaENhdFhLaDR5cldCSnpWNzRRSUNKb1pfNEVtSElTU2o2MWxxYmowWUNYMnR4ME92bFNRa1lMc1JwNUNobkhTT01n?oc=5"
   },
   {
-   "o": "Business Insider España",
-   "t": "Dow Jones pierde casi 500 puntos tras las actas de la Fed y Wall Street encadena tres jornadas de caídas",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc044N1F0SGx4cF8xTGRvN1N5Zl9TeGdxSUpWcFl2Y1NoZEs1SVRUQ2QxVWw3QW9FT0MxcHBKdXBPLVJKLXFMRjMxdVR5RllTOG5fbzdIWWxaUF9icS10U1dlMDd3OFI3QVJhN0l5Y2JHT0NUYXpmall4LUN2WjVRRXJXM21mbUtmQUVSLXl1YVNqTFhZWHBaSkRjbDkyMHB1VzUwbkp6S1NVal9mYUF4a09YNDc1UUdZNnJMRzVMb2stcktibTJ2d2s4NERfUjFsSTJMdmQwcTdlLTdRbEFxLWNmOGlqS1BRN3Z3X29VUQ?oc=5"
+   "o": "联合早报",
+   "t": "China expands exemptions from additional tariffs on Canadian agricultural products",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNFpLUTVRd3R5V1dfckh3VmtMOFJTZlpTUnh4Tk8yZGhCSUUzRkZfeUstaEdlNENYdUFiTnFMU3UtOUFCOU5NaEhBSmZqLVkwNDVlOXNOOFN1QWw0b0U5WDl3TGUtR0tlV0tsYloxN1lFOWVLNDk2VzlDNDQ5ZVJMS1J6VWNja3hfWWtTMGZQOWNpR3YyLU5Vc1RWOUFkUVFFWHhXcU5Ua3RYR3I2Z3doUUw5Szg?oc=5"
   },
   {
-   "o": "Borsatek",
-   "t": "Dow Jones ve New York borsası günü düşüşle kapattı",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lelJ0Mjl2eUtpYWVtdkpLZ1ZQRVA0WjYxeFh2SlZxVkxiYmx0eW9DUXdCaGpMRFkxbkp2TzZwVWRkYVI0cWlrWnRIaS10b3NwdGtQUEdERGkxUFVmNmZZSGxiZ20xVG5nV3lUM2x3?oc=5"
+   "o": "联合早报",
+   "t": "Trump announces tariffs on refined copper, bans Chinese cars until 2042",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdmxDVXZLQ01ybFN4T3RtVW9PVnlWeW9tc2gwOEVQMERKUzJBWDBtelVTbjdPYjFSNUxBQzNRWGd2MzZfWUZqWFViYmg2MHN2NHprMTVEV3NWLTJjc2RWVEcyNjYtRE9JNzVzLWx4MTgtbDd0anVkMlpJNzVFa0tBX040TEpsUXVDMmFwT3NRWGxRN0NWM1RDeW9hVXo1c1M0czI1VDdEZF9hS3c?oc=5"
   },
   {
-   "o": "Seoul Economic Daily",
-   "t": "Dow Falls Below 50,000 as Fed Weighs 'Big Step' Rate Hike",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWlDRHBOV29XMmE3SjQ0NkRPYjBNYnQ2MTlsQ1NHRVBYMzJqd0gzQkhhRDNDQ3E5UmxJaDRrSzdtWFNOajJHQkQtaWNSMnJwaXRtOU8tamdnWnpEd1FwSVA1OEwtSWFyWVZGQ2ozaVJzcjlqTmZJLThwVm9Bb3pjaVJ1U0FtaVRJS1pCSjdRNjBxa05SWGxjdlN3?oc=5"
+   "o": "Infobae",
+   "t": "Pollo y harina de trigo: los productos que podrían subir de precio en 2027 a causa de los aranceles",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2QxMXRReFJrQjBjMzRJaWktcFRleFhnaC1kMFRMX3gxRXp2VmJKbm1Ea2x1TjVadExJOGpfQ3JnVVMxdUdRWE9rU2luMGFjLVJKay1OUlNDZTR6dGJ4QUx6b3FRWHh6YU1hR2EtcjdhOUtsQ0hRTW1wY0VfUGx0YVhwOUlDaVptbFh6SVBvYlVxbGdUQTFnMTZiNXJpN3pBYklSVjJkZ1Z5V0dOc2ZMOEljTndKTVVnT1E4RF8yVFZ3eEZhMEVWVFhOTlpIZjExUHZFRFFlazfSAfMBQVVfeXFMT3dtQ0Q4QThZVmJfSkJmUEwybVlZbFBMWVliVUgyVmVMU0Y2c19aWGdCVDc4ZTNKWGVnU2NTY1JEVTdqSUFyR3hQS3Q1aG9kbUpoLXExYXhVbWxvaThhb3lQcFNfcFM5bS05Tnp1ejNyX2I1NVBpX01TdVVJSjJ6eF9UOHhHNko4VVZxMmp4R1VNTFZNSEtFeHVKTi1RTGJrVjJVZUFla0dWLWs5Q0YyTVFLeC1PZzZKOGViMWQwMmtHQ3ZTSFpDbnlaR2VUTGNXUjFTYVBsN0dvdnFYRUZhTkVuSThyR0U0SjRQdkJINTc3Q1hj?oc=5"
   },
   {
-   "o": "finance.biggo.com",
-   "t": "New York Stocks Fall for Third Straight Day, Dow Plunges 493 Points… Nvidia Drops 2.5% as AI Chip Competition Fears Spread",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbDJ0cFYwOVBIWHdfTGJGNFhMRHcyZlp2VEh2eFM4T1ZYLVRzZVVHbnJ6LVZhUE5oUzB1UHBoaVJ5cHotcUg4QzhlMG5sS0NHeUxTTTR4WGNvNTVDb1JsV2VDZkJGaEpkWmxzVTNndnhkUUV6U3c?oc=5"
+   "o": "Breakingthenews.net",
+   "t": "Copper jumps 16% after US imposes tariffs",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTWlkM29VUkEtZWVkX2hDRG43WUcyZm5Rb0hxYS1TbDhDYzR6SDJreC1BT1JNMTNrWV9FY1F2R21mRzRXcTVhaEpjY05zUTZ6NlRaQzdTdmxnWEtfRDk5X01WS3lPMGZvZ3k4Qm5aRFFqNHV2RHVhUk56WVo5V0FkbURvajdfNndGVjhKM3ln?oc=5"
   },
   {
-   "o": "Investor's Business Daily",
-   "t": "Dow Jones Futures: Market Rally At Critical Stage; SpaceX Falls On Anthropic Report, Palantir Breaks Out",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTBWYXNNV1dPak03QzlWR25xc0hvMTE2OHNfVDFjR0RxMDhyWFk1ZGJXLUt4SzFnbzhVQ0tRWm5Gd3ByU281eTJKczdOcUI3cWFUNnNxUV9HMFNGSGdlRGhGT1pyVkpvS1Y5dGgtUmJTT0JST2RMU2xwemFOTDZlT2U2UjJSRXBmNXJxaTJ0Tjg4VW9Gcl9WbnVtSHA1VHdmZ2djeG1qMURKc0tMczdib0xlS1JHczRlN29iWDhPVzd5THEyeEU3bEhn?oc=5"
+   "o": "Howl.Link",
+   "t": "Copper jumps 16% after US imposes tariffs",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE12Q282alBJeHNnYndkaDYtd1h6VFNaY2FQT3hkRFZoZU1peGtHOHNWdnp3eUxyTWxHQUU4?oc=5"
   },
   {
-   "o": "FXEmpire",
-   "t": "Dow Jones y S&P 500: Se intensifican las ventas de tecnológicas antes de las actas de la Fed",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUzVJQUhtUzRETHRLMDFwZ093VTE0V1VXMGxLN2lLZnpYSHVPUW9DNkxpaTFzY1RXYkVqZlJRVm9va1ZYQktwbklOWjNTb0xmdGdqZ3dHdWZPT1hnbXhXenVYV2k2UFBfVkNoQjJTRkdCb3VVOG1IcmxJZU5HclJONFMzeXdNb3lCdjlhekZCUE5HNkFUX1hETmN4bHRvcDdkVWNlaWpPbXlvQ2l2ZDhDcTZvUkdMR2xTc3ZRd3BPNjhxbjVDcHRQeWNyOUFvMHNZXzQ4aThn?oc=5"
+   "o": "Yahoo Finance",
+   "t": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbUdNTnlnaXZBSzQtR2RBWFowczMxZHJjb0I1cGJvRGF2TVdZajJyZ3BNRGI3SEJUeFRueTZ0anI5Z19UbXIzdUcxTjNxWXpoU2gtTFd2bGVwdTE3WTBINmV4V3lBRWZFbUdyTVprNjBPTkpIZURYSktPQ3k0ZDlXemVJczZtdkVSdHc4dDBLLThhVXcwYlZ4R3lVZEMzXzRXcFNWZU5DQTRHQQ?oc=5"
   },
   {
-   "o": "cwibc.co.id",
-   "t": "Dow Falls Nearly 500 Points as Fed Signals 2027 Rate Hikes",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ucEJ0elVoSktTQ09adnJ4VXBMa244aVRRSTJtVWwxcXgzb3M2NVNmWVprMHczTHY5X0RQdWlOY1pBdFhydFVTQ0pERlJmTldpNzZRY0pRdE0zU1k?oc=5"
+   "o": "MarketScreener España",
+   "t": "China prorroga hasta 2028 la suspensión de aranceles a productos agrícolas y pesqueros canadienses",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWjBpeDJXaW9Rb2xmSWtSMlpUWkJnSEFiSUdWaUxYSUJ3bG5KdjVkZ0R1N1MwbzNtbnZfMmJIbFF2ZVREbFBoSzJReC1qMUd3VURya2cxVlVxRGNHMGV2dUZFMk9xSFA0RmpYUDRtSGMyY0dYUzlKaXRMZUllVDY3c0ZjVERBVzFfYWlGelBtWS1yYnZiQmtnYWlZLWVJd2dZN1E1dHpndW1XTUhHcnh1RGl6eW9MYnlaNGdHX3U2alhzZ2lLUnBObFFLdFdJMlcyTGo4Z2Z1NmotdXZnSjNZUURWTm9RTTFlSEE?oc=5"
   },
   {
-   "o": "FXEmpire",
-   "t": "Dow Jones and S&P 500: Tech Selling Deepens Ahead of Fed Minutes",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0s2Q1ZHMmFRVmNaZGdEMld4QnhMUElSZ0pDT0xSZ1lhMlZlTzFRbFVpOE5vN2VuSm5PbWFabmE1dnU4dGxMb1N3andZNTJWZU1ycnd1WkM0SVBCOVNPMjBQd0p6azRQRTFXZ0xycC0zNkNHX2haOHBXZGFBUGladXdKSVNtbF9HaGZ1bWhpakJvMXhrLWdqQUoxdUREbTIyZlNabDUtRklvd2xRWW1EY2QxQQ?oc=5"
+   "o": "Bloomberg.com",
+   "t": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZDBESm80ZFRNWFc0N0hhLXI0ck5IeHV0OXBnQzYtSnVDNGQ2UDgyYXRGYm1TRko4M2Y4N3EzNHZmNkkxeVIzblRNUWhmVm10eXpGYXh0OTJGMzlVaHVwV2RlaGJHaUh2SnZJZHlvVHVCcTh4TTZDU05sMGJBTEZraHZDcXZyaWJUZlZoS05NVVRkYl80S3pYUThRRnl1U3ZPZmk2dWViMWczOXhEREpUTDNIVkU0dw?oc=5"
   }
  ],
  "en_espanol": [
-  "Dow Jones pierde 494 puntos y cae debajo de 50,000; S&P 500 (-0.84%) y Nasdaq (-0.83%) retroceden tras las minutas de la Fed",
-  "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%",
-  "Dow Jones pierde casi 500 puntos tras las actas de la Fed y Wall Street encadena tres jornadas de caídas",
-  "Dow Jones y S&P 500: Se intensifican las ventas de tecnológicas antes de las actas de la Fed",
-  "Wall Street cae por tercer día tras las minutas de la Fed: el Dow pierde 494 puntos y Nvidia baja 2.5%"
+  "EE.UU. impondrá un arancel del 15% al cobre refinado importado",
+  "Trump impone arancel del 15% a las importaciones de cobre refinado desde enero de 2027",
+  "Trump impondrá aranceles de 15% al cobre refinado en 2027 y los duplicará en 2028",
+  "Pollo y harina de trigo: los productos que podrían subir de precio en 2027 a causa de los aranceles",
+  "China prorroga hasta 2028 la suspensión de aranceles a productos agrícolas y pesqueros canadienses"
  ],
- "investing": []
+ "investing": [
+  {
+   "t": "EE.UU. impondrá un arancel del 15% al cobre refinado importado",
+   "link": "https://es.investing.com/news/economy-news/eeuu-impondra-un-arancel-del-15-al-cobre-refinado-importado-3976409"
+  }
+ ]
 }
