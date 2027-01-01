@@ -1,87 +1,70 @@
 {
- "ts": "2026-12-31T15:31:56+01:00",
+ "ts": "2027-01-01T08:17:33+01:00",
  "fichas": [
-  "bonos",
-  "rendimiento"
+  "petroleo",
+  "iran"
  ],
- "medios": 10,
+ "medios": 9,
  "normal": 0,
  "red": "investing",
- "titular": "Rendimiento del bono de EE.UU. a 10 años apunta a cerrar el año por encima del 5% por primera vez desde 2001",
+ "titular": "Los precios del petróleo suben más de un 6% ante amenazas hutíes y riesgo de ataque a Irán",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/forex-news/rendimiento-del-bono-de-eeuu-a-10-anos-apunta-a-cerrar-el-ano-por-encima-del-5-por-primera-vez-desde-2001-3976618",
+ "link": "https://es.investing.com/news/commodities-news/el-petroleo-cotiza-mixto-mientras-el-aumento-de-reservas-en-eeuu-compensa-nuevos-ataques-en-ormuz-3976391",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Rendimiento del bono de EE.UU. a 10 años apunta a cerrar el año por encima del 5% por primera vez desde 2001",
-   "link": "https://es.investing.com/news/forex-news/rendimiento-del-bono-de-eeuu-a-10-anos-apunta-a-cerrar-el-ano-por-encima-del-5-por-primera-vez-desde-2001-3976618"
+   "t": "Los precios del petróleo suben más de un 6% ante amenazas hutíes y riesgo de ataque a Irán",
+   "link": "https://es.investing.com/news/commodities-news/el-petroleo-cotiza-mixto-mientras-el-aumento-de-reservas-en-eeuu-compensa-nuevos-ataques-en-ormuz-3976391"
   },
   {
-   "o": "TradingView",
-   "t": "BlackRock Smaller Companies Trust (BRSCL) Buys 125,000 Shares for Treasury",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbDRyektHMlRjb05tU1E3R2hLNF9wM29rUW81eDZRYjNlSG55LUxHSHI2MGxKalR0Q05iTFN4RWg4UUNSVzB3UDIySXI0M3BnTnFSSVZOeEhuLXdzdnJzYVpONFkxcU9KNVRKYVJralpQTVpDRkhpNUJ3M1dsOTdOcmE2aUZKaFVfMDZFY3lNTkpoZEhCNmRFS0RyV3QwZzg4OVNodURoU1M3ak9Sb0NSZzExcVI5TlJ4bTRHeEFDQkxGR0pJLTc4QXJwbG9FTnM?oc=5"
+   "o": "YourStory.com",
+   "t": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObFljTERhUVJGNGswV1NoUXRxbGNiNFVsVkFMX3Z0MWtPUVRMTGh5bWp5cWlNSGZVZnRMZDk2cUo0WEdaNGVIZjgzME1jeV9aOHZIa0taQTFMNVRCM1ZtWXdLX0g4cERRdUVtdUJOclViTUFNeVJkMWRhc1NsdGpmZnFvWXpxZHFqUUJyekpRbE1YQU1PN2lmMm5kcw?oc=5"
   },
   {
-   "o": "TradingView",
-   "t": "Fidelity Asian Values Plc Repurchases 9,945 Shares for Treasury",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGJKWFFYTDFsU01yUkZ2SnBKVFhyQlg2ZEhrZVZzZ3IwRENwOVhac280RFo2WUVjdzBnbld1Yk41Z0hma1VuQV8wUlJfeWRDZmhBT2k2Q1YyVjZ6WEoxd0pyejVnbWc0bktfazhhNzN6Y1lPSVZnNkx0Y3p5STRuMTAtV25DcTNQcUw1b3RQMG9NVXNidXNUTmwxcEZhaV9TckRzbGp3WkFEWXZ2WWYxVWVKdE91QlpKSS10SHVTWEVxWG8?oc=5"
+   "o": "JournalArta",
+   "t": "U.S. Stocks Fall as Iran Strike Concerns Lift Oil Nearly 6%",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFFrQkdxeml4NEVkV1VuY2J2MW5UOUVJX18zQjVac2d2ZDVMeE95aXI0TG5QajJGSzRfc0tKX3VaQ1VvaXRyN1VtRmZoU1BHelYycHM2a1lYU3VtZFZwMklIV1BNN2J4YVdwazI3akhacGxtMV9saXNjYU1Fd09fR0NPdnQ4SlM0T2VpMHRuV21TX0V0RjgxUHNTeXAyb2dLZ1ZiWW5SOHQ?oc=5"
   },
   {
-   "o": "Yahoo! Finance Canada",
-   "t": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6VWdRcDJTOGs5R3FTTFBfMHJPZjl3M1ZyUG5kbWhuN0gtVTlLMEFJSmpPS29KdmNPMDNIOGpKZjhxUGR3VndfNWEwVjhDeTFTclRjNy1tTHVQSW9IakZ1LVFSZm8wS2xlZ0dKc1dCZ2t2MUgzeGNDYTA5OEY?oc=5"
+   "o": "The Economic Times",
+   "t": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Pressure Valuations",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNGZYT1NGYWxVeGVydjNjTkFiYndQYXRHOHNwa1hMUm1nb3RodEhSQl9aSGRQLVhUWF9GMVZaSmtZVWljY3JyS1dVZ282emhySnlkSjNDbFJkcFlob0paMVotOGxIWUtON3BnRDFyOV9nb1d3X2tnYTF6M1c1Q21ZOGUwdmhiMjc4S3ZPUHE1WUJPZw?oc=5"
+   "o": "The Officer",
+   "t": "Precio del Brent hoy, 1 de enero: se mantiene en 90,26 dólares",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQll6OW0zd0V6TmprU3E4QTZMWmlFNEUwTjVJcDU1dlpuQ1ZwTEwwcUJUVEZTcGsxOFJESmE5b2JQdFpuNWpvRldXMmx4SXg1ZlB6cHVlYUs3M2Q0NlhFQUxBbTQ2QjZDV1VfMTJJOWRlQkNONjBvVUU1NFBjZG92YlJoYVRRVTlERXc?oc=5"
   },
   {
-   "o": "Yahoo Finance",
-   "t": "Canadian Stock Market Today: TSX Futures Dip On Rising Yields And Copper Tariff Shock",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTNDbmJhdEtvRXdtWnBvcGVwSnVDNnBiSlRUdXlWNWV2OG80VWxyMWZjTVJoZ0s5dmRDT2F6TWZsRFVaZExLUXZhTk1BTVdkSk5XVkMyTktqbGJXMV9xd2lBRnd5OTFRa0lrUEpTWjM2RWswdGhUcW9EWW4xVXJDUjJCTEZDRjZjUE9qekZyRkJQQW5ha3hEMXp4RlM?oc=5"
+   "o": "Moneycontrol.com",
+   "t": "Crude sensitive shares fall as oil surges 7%; HPCL, IndiGo, others decline up to 2%",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSzlySS00aVRDVzZQdVdpWWhsOWQ2TnpBdmZOVnUtR0lSVGg1dzlZSzQxVlA1RXNDYWtKcVd0SmdiZkFVbnFMZTJfY2xfcUtfdVVsNWFwc2JYWlpSUmhpQWw0UlU2SXBZSVJSeWxiaWlETTRBWjN3OEZKU3Q5M2ZFakRtX1Z0LWJyQXF4ZEx2WkJZbElja1VLVEh1MVc1bmxyS2ZzRDQzdTlheHJ2U0w4ZXhNUE1DZzVSSGlnc1ppcFRURzh1ZjFtT25Rc25sV05NTFJwTkNlRC1YNkXSAeABQVVfeXFMT0VaOWloMVRETENqc1VyQm4ybUwwVzhTNURJYVRIaTNyd25fVTJtQ1B0Y1F0RWFadHB0WGZBb0UtTlRrSG1BbXp2M3V2TDlTb2xpcDVUMXEwRHpObUpKUXI5cmlsckd5WEpVc29Uc08yTVRzU0hFQ0x6WGxDYkMzaEtqMnlXUDZIanpFVHJPUjlXYkJxdVFSTUhIaTUzYjgwWGN2RTRodHVocU5UQzBWekdXelNJQjdPUU9mZk9nNGg4Y0p4bVhFalJIdkdhcHVpb2Q2S1l1UTB3YmZyMWlwd1E?oc=5"
   },
   {
-   "o": "El Español",
-   "t": "El Ibex cierra 2026 en los 19.502, un 12,8% anual más pese a las turbulencias geopolíticas, el petróleo y la crisis de bonos",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ0E3WEJCbXlxOWpzZjM1ZlpFdUJLN29odVZWLW5CdzhIS05HbUdnUWtzZDY4NDgtdUxJX3FENkNwNlhIdklPVi1CUDRCdjFicVMzYTJqQ0QxV1lfenFRZFg1VDN1a25uM2s5SUczcGNHSmc2Z0trUlpHQWxhVXRUOE9sTWNWMXhDTG14dkt3VXZCZDZDZ2RhdUV5SHFSNE9wQ1pYNEFJSFJUekFvR2JvREJGbHYzbEF2QmdVanNnLWJvR0pGdjVxMW5pNjYxUEN5a0dQNUp2Q0IxQVRZ?oc=5"
+   "o": "DD India",
+   "t": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkhJUXBzMVhqanBJN0xWREkzUGV4UWxXeUFLVkNSTUZDN04zdjVjN3FzQVRtaXBGWUJUMjhveVlpQW5WWHJzbXU2clY3TjVNMzI4Z1RSZkp4QzBYdjhnc0ZYM1JMaGU0R3lNcEVFTTBLNUs3ZFg3eFFHTlFiNzlkVFNZWjlGMkF1NUdYZEV3MXc0SFlZNFFPTzFNTUowRnJDOXMtN0x1eHdjUi16WW9JVUVzQWZlV3Q2aUI5S2NvSG1vTGhEQmc?oc=5"
   },
   {
-   "o": "El Español",
-   "t": "El Ibex cierra 2026 en los 19.502, un 12,8% anual más pese a las turbulencias geopolíticas, el petróleo y la crisis de bonos",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ0E3WEJCbXlxOWpzZjM1ZlpFdUJLN29odVZWLW5CdzhIS05HbUdnUWtzZDY4NDgtdUxJX3FENkNwNlhIdklPVi1CUDRCdjFicVMzYTJqQ0QxV1lfenFRZFg1VDN1a25uM2s5SUczcGNHSmc2Z0trUlpHQWxhVXRUOE9sTWNWMXhDTG14dkt3VXZCZDZDZ2RhdUV5SHFSNE9wQ1pYNEFJSFJUekFvR2JvREJGbHYzbEF2QmdVanNnLWJvR0pGdjVxMW5pNjYxUEN5a0dQNUp2Q0IxQVRZ0gHiAUFVX3lxTE13LVl3M1d6WGxmd016OTgzUm1tU2pEQW1mb0lSUnctbFBDWHNmb1pqdWVKRlpBSkMyeEkwS2RqZkpuVWhMLWJWVzltQkJuOHdFUUV1QXpoakN6amFlRFc4SjlHbjFLU2MxazltUXBvNGd0U1ByQl90a1dBRml4SUZ3Tk9mU0docThHMFVEWXU0SVA2T1NkcnJhOTVwcXhWVjRPSW9LSHRWZHlLTGZKazliQmpOaEZha1lPSHlsU3FBb2dXUW1PUTVvZFZHdFFPaUJqaHZNYTRGZDA1SFRxVW5qZlE?oc=5"
+   "o": "Rediff.com",
+   "t": "Stock Markets Today: Sensex, Nifty drop in early trade on oil price surge",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRThIbkFLLUVvTWVNenpLYU8ybFVoZGNuM3ZDTjFWWHJlZWNhQVdhSVB6ZmZUU2FGTzFfQmRRbmI3VGxaZlU3TVg1ZmJuWWpnYm15Sm9HS2Rld0QzTDJqVE9OVEdQVllwNDY5cE9YWW9UNHZwTUpzLUNWRXVqWktvZFZ2WDIzS2JJWkFDSGFkNTd5VVBRT2trcXR6eHp0SUk3M3dRS1RfbC1DXzNqLTY3UFpR0gG0AUFVX3lxTE44cDZoRVRxYUxJbUV3blJhMmtLbmRUWVVjQ3VjSTc4X0xxVWJFSFRCdDBZNWFIX0xYazFScVQ4bl9Pd3ZsMHBjaXEtZUFKVUNLWThObmE2Mm83WGtCSzVtaktBaXhXeHpGZ003azlrQU1mX2loNi1vT3VsSFE3YjN1cjZqaWNsSDRIQ2dkd3lQT1BMbGtBZTFTdUpmN29KaUVLRmtkVDR4MWJJeVlJcGVqVXNWMA?oc=5"
   },
   {
-   "o": "Investor's Business Daily",
-   "t": "Dow Jones Futures Fall As Oil Prices, Yields Jump On Risk Of Fresh Iran Attacks",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc3FYaWtuQ0FJaDJqQ19IMWpPRGE2d0QyeUhodzRST2x2QW1PMGFRQUNJX2RJZWNJVG44ZmhCbF9oRi1hSDFDUG93aU1ZVVl1T1lLTVFZWlpyZEt6MVlkMEtRbjk5MExMVTZROF9YbHRoRU5EajI5Z0FkYmMyU000eUpHcXF4WGY3UUQ1OExrN2FRNWdmWjBEeVh4b2V5ejJxWmxNemJlY1g1MjByS0JQbmZENFFQMHp4NzhEXzNHRQ?oc=5"
-  },
-  {
-   "o": "es.qz.com",
-   "t": "Nissan considera venta de acciones para pagar bonos mientras los bancos se muestran cautelosos.",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JamxHQ3pxYTV5MGpRRElzQW9UT2k1cWotS1F4VzQzOXUxTnFWYU1XVy1TbnNNY0FGUjBHVk02SV9MTlNfQW5LdHYtOWpDemtNQ0FUTkFCTGVFNGE4QkNhLVJGTVE3YktJTExuZ0lBdEhOaVE?oc=5"
-  },
-  {
-   "o": "MarketWatch",
-   "t": "What you need to know about stock and bond trading on New Year’s Eve",
-   "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f5242350-c3d4-4023-831f-d84c4379d567&mod=mw_rss_bulletins"
-  },
-  {
-   "o": "Barron's",
-   "t": "Stock Market Oil Prices Treasury Yields | December 31 Barron’s Daily",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWHpSOGpVeThqSVRMTWpCd29VNHo4Y2pyYkw4MFR6djFCbElaUDdhaFpTclYzLVprX2hYX2RkNmsxWFZKbE9GaUl4SVZlSHlsa2F5NFRIdmxxLTBsQjVzWW1DZVg1M0ZUMS1TMGJNQ1RXd3Z6cWdldkJRQWdNM2ZFTw?oc=5"
+   "o": "Bloomberg",
+   "t": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises"
   }
  ],
  "en_espanol": [
-  "Rendimiento del bono de EE.UU. a 10 años apunta a cerrar el año por encima del 5% por primera vez desde 2001",
-  "El Ibex cierra 2026 en los 19.502, un 12,8% anual más pese a las turbulencias geopolíticas, el petróleo y la crisis de bonos",
-  "El Ibex cierra 2026 en los 19.502, un 12,8% anual más pese a las turbulencias geopolíticas, el petróleo y la crisis de bonos",
-  "Nissan considera venta de acciones para pagar bonos mientras los bancos se muestran cautelosos."
+  "Los precios del petróleo suben más de un 6% ante amenazas hutíes y riesgo de ataque a Irán",
+  "Precio del Brent hoy, 1 de enero: se mantiene en 90,26 dólares"
  ],
  "investing": [
   {
-   "t": "Rendimiento del bono de EE.UU. a 10 años apunta a cerrar el año por encima del 5% por primera vez desde 2001",
-   "link": "https://es.investing.com/news/forex-news/rendimiento-del-bono-de-eeuu-a-10-anos-apunta-a-cerrar-el-ano-por-encima-del-5-por-primera-vez-desde-2001-3976618"
+   "t": "Los precios del petróleo suben más de un 6% ante amenazas hutíes y riesgo de ataque a Irán",
+   "link": "https://es.investing.com/news/commodities-news/el-petroleo-cotiza-mixto-mientras-el-aumento-de-reservas-en-eeuu-compensa-nuevos-ataques-en-ormuz-3976391"
   }
  ]
 }
