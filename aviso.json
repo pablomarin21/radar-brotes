@@ -1,70 +1,90 @@
 {
- "ts": "2027-01-01T08:17:33+01:00",
+ "ts": "2027-01-01T16:29:46+01:00",
  "fichas": [
-  "petroleo",
-  "iran"
+  "aranceles",
+  "iran",
+  "fed",
+  "halcones"
  ],
- "medios": 9,
+ "medios": 32,
  "normal": 0,
  "red": "investing",
- "titular": "Los precios del petróleo suben más de un 6% ante amenazas hutíes y riesgo de ataque a Irán",
+ "titular": "Halcones de la Fed, tensiones con Irán y aranceles al cobre: qué mueve los mercados",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/commodities-news/el-petroleo-cotiza-mixto-mientras-el-aumento-de-reservas-en-eeuu-compensa-nuevos-ataques-en-ormuz-3976391",
+ "link": "https://es.investing.com/news/economy-news/halcones-de-la-fed-tensiones-con-iran-y-aranceles-al-cobre-que-mueve-los-mercados-3976486",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Los precios del petróleo suben más de un 6% ante amenazas hutíes y riesgo de ataque a Irán",
-   "link": "https://es.investing.com/news/commodities-news/el-petroleo-cotiza-mixto-mientras-el-aumento-de-reservas-en-eeuu-compensa-nuevos-ataques-en-ormuz-3976391"
+   "t": "Halcones de la Fed, tensiones con Irán y aranceles al cobre: qué mueve los mercados",
+   "link": "https://es.investing.com/news/economy-news/halcones-de-la-fed-tensiones-con-iran-y-aranceles-al-cobre-que-mueve-los-mercados-3976486"
   },
   {
-   "o": "YourStory.com",
-   "t": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObFljTERhUVJGNGswV1NoUXRxbGNiNFVsVkFMX3Z0MWtPUVRMTGh5bWp5cWlNSGZVZnRMZDk2cUo0WEdaNGVIZjgzME1jeV9aOHZIa0taQTFMNVRCM1ZtWXdLX0g4cERRdUVtdUJOclViTUFNeVJkMWRhc1NsdGpmZnFvWXpxZHFqUUJyekpRbE1YQU1PN2lmMm5kcw?oc=5"
+   "o": "KPAX News",
+   "t": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb0NKbi03RFdnVnRJSHFKVWRGV21DaXg0VWItM196TVRqSHpKZlFLWFhaYU11YUh4bGp0dDVsbmJObTZBemM2cVBkOVg1RmtwT05SbTRNZWNTSXBLeFl2VVkxZ0JUdHp2elZSWXRGXzM3YVg5dlZ4NldZb2hEMzlWMGlfTzNlQS1rRXhrMGFxbV9kS2dzYmtSREVxQ2xoU2ROUUtnZVM0cHRmbzA?oc=5"
   },
   {
-   "o": "JournalArta",
-   "t": "U.S. Stocks Fall as Iran Strike Concerns Lift Oil Nearly 6%",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFFrQkdxeml4NEVkV1VuY2J2MW5UOUVJX18zQjVac2d2ZDVMeE95aXI0TG5QajJGSzRfc0tKX3VaQ1VvaXRyN1VtRmZoU1BHelYycHM2a1lYU3VtZFZwMklIV1BNN2J4YVdwazI3akhacGxtMV9saXNjYU1Fd09fR0NPdnQ4SlM0T2VpMHRuV21TX0V0RjgxUHNTeXAyb2dLZ1ZiWW5SOHQ?oc=5"
+   "o": "Modern Ghana",
+   "t": "Trump escalates trade war with Canada over vehicle tariffs",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zcDhFamdsNWdsSV9aVWRlVHRrNkVaa1Vhal9uMm10UEl2emV1SGFQN1dBRnppaGdaNkZRRHlCYW9GdEVuVWgweFdVMm1SRTZNNHRHVi14Q1hBTkRXSnFKOW5JX2EwZ9IBXEFVX3lxTE5nMEoxbDNQR0VKVkc1TFhtUVBiZk0weDd5bVJWQnIwME04N2U5NjNCckt5LVplN2tvOHRnY094QzhDcnZFNkJ2elJWLUoxT0s0X0FxNjJhY1dYNUNp?oc=5"
   },
   {
-   "o": "The Economic Times",
-   "t": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5"
+   "o": "The Washington Post",
+   "t": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR3NpODQwbGtoVFdFYjB6Q2xNM2NNc3BtekpsNHh1YnAzZ29nNGhuMHhyZl95aFR0OVNnaEhtRG5yc3ZUN0k1cldLXzFkdkNPQU5VM3lySG5NeFlnRXI2MEFpaXZNakVkc241VS1fVTIxbWNLXzMzWDNKTk9wVE1Hc2JucmY0SjQ4Qjg3ZU51ZFZVb0xZTWUtejNQY2c2X3NiUWVVUll4cGMxTXBhMlh2bjFkSWVNd3Radm9zRTBOaXhqTTg?oc=5"
   },
   {
-   "o": "The Officer",
-   "t": "Precio del Brent hoy, 1 de enero: se mantiene en 90,26 dólares",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQll6OW0zd0V6TmprU3E4QTZMWmlFNEUwTjVJcDU1dlpuQ1ZwTEwwcUJUVEZTcGsxOFJESmE5b2JQdFpuNWpvRldXMmx4SXg1ZlB6cHVlYUs3M2Q0NlhFQUxBbTQ2QjZDV1VfMTJJOWRlQkNONjBvVUU1NFBjZG92YlJoYVRRVTlERXc?oc=5"
+   "o": "El Mostrador",
+   "t": "Aranceles al cobre refinado: tiro de gracia a la Política Exterior de Kast",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDhNU2dqdHpEb3FQblhKUF9QUF9wZ2k0QXdWT2FwUnJ2aENCTXhzbVRlSm5LUGpRbEpLNXlLVERNVFJrek5JUVhWdUNXbU5QQTJpODVFUXZtczlDMjhQOG1EZVZJRU81VkJJQjZwcmhjUmtUSzRlcWt3b2xnWXliaVdfY3FhWnh5LTFFY1Z4cGNRMDJLRm5WNlZfRGVnbnpjbEtDLWZSU0hMSklENElRcGtCbGFTczFqeHhpMkYtNGhnODRwUmJybmNPOEpfWDd0S2ptNQ?oc=5"
   },
   {
-   "o": "Moneycontrol.com",
-   "t": "Crude sensitive shares fall as oil surges 7%; HPCL, IndiGo, others decline up to 2%",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSzlySS00aVRDVzZQdVdpWWhsOWQ2TnpBdmZOVnUtR0lSVGg1dzlZSzQxVlA1RXNDYWtKcVd0SmdiZkFVbnFMZTJfY2xfcUtfdVVsNWFwc2JYWlpSUmhpQWw0UlU2SXBZSVJSeWxiaWlETTRBWjN3OEZKU3Q5M2ZFakRtX1Z0LWJyQXF4ZEx2WkJZbElja1VLVEh1MVc1bmxyS2ZzRDQzdTlheHJ2U0w4ZXhNUE1DZzVSSGlnc1ppcFRURzh1ZjFtT25Rc25sV05NTFJwTkNlRC1YNkXSAeABQVVfeXFMT0VaOWloMVRETENqc1VyQm4ybUwwVzhTNURJYVRIaTNyd25fVTJtQ1B0Y1F0RWFadHB0WGZBb0UtTlRrSG1BbXp2M3V2TDlTb2xpcDVUMXEwRHpObUpKUXI5cmlsckd5WEpVc29Uc08yTVRzU0hFQ0x6WGxDYkMzaEtqMnlXUDZIanpFVHJPUjlXYkJxdVFSTUhIaTUzYjgwWGN2RTRodHVocU5UQzBWekdXelNJQjdPUU9mZk9nNGg4Y0p4bVhFalJIdkdhcHVpb2Q2S1l1UTB3YmZyMWlwd1E?oc=5"
+   "o": "IDNFinancials",
+   "t": "Trump impone aranceles a las importaciones de cobre y los precios globales se fortalecen",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVRhbW9XWkZkb2dHU1hsaE0zQU5IZFhBVUJPa1FBLUU1T0s1R2pQellYNVVRUjhLSXlXYk9uZEZFTGtJeVdRbnlja21jT0Rwc3FJNnBHekZzMWhUalh1ZTBkdUx3am84T3ZTbUZGbDdsLVNxQkxfLThhLWhFZUp0T2VscXJsZXFvSElsNG9qTm1KUldXcWV1T0hjSHJYYXg3cUxuY2E3cEY2QjFxWkJzTUhBR3FWbDdPV0oxNXQyMUtWRF9pNnVxZmYtei0?oc=5"
   },
   {
-   "o": "DD India",
-   "t": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMkhJUXBzMVhqanBJN0xWREkzUGV4UWxXeUFLVkNSTUZDN04zdjVjN3FzQVRtaXBGWUJUMjhveVlpQW5WWHJzbXU2clY3TjVNMzI4Z1RSZkp4QzBYdjhnc0ZYM1JMaGU0R3lNcEVFTTBLNUs3ZFg3eFFHTlFiNzlkVFNZWjlGMkF1NUdYZEV3MXc0SFlZNFFPTzFNTUowRnJDOXMtN0x1eHdjUi16WW9JVUVzQWZlV3Q2aUI5S2NvSG1vTGhEQmc?oc=5"
+   "o": "Reforma",
+   "t": "Eleva Trump a 35% desde 25% aranceles a autos de Canadá",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNG5jcDE1UEpHTURkVERvTkJTMTk3MzhzYlJzSFdydHBXbDh3UVdSOGJJZ0J6MVFLOUh2QUQtcXliQ2hZMXFMMlA0cVAwZzlRb1RienFrZjUyNllISDFFelVIVFJEbl9QUXlSOGVvaGpSS0lTVnNPTVhoVWVnVWFmdkNHZXJxb0RzTWNlVjRxbkY?oc=5"
   },
   {
-   "o": "Rediff.com",
-   "t": "Stock Markets Today: Sensex, Nifty drop in early trade on oil price surge",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRThIbkFLLUVvTWVNenpLYU8ybFVoZGNuM3ZDTjFWWHJlZWNhQVdhSVB6ZmZUU2FGTzFfQmRRbmI3VGxaZlU3TVg1ZmJuWWpnYm15Sm9HS2Rld0QzTDJqVE9OVEdQVllwNDY5cE9YWW9UNHZwTUpzLUNWRXVqWktvZFZ2WDIzS2JJWkFDSGFkNTd5VVBRT2trcXR6eHp0SUk3M3dRS1RfbC1DXzNqLTY3UFpR0gG0AUFVX3lxTE44cDZoRVRxYUxJbUV3blJhMmtLbmRUWVVjQ3VjSTc4X0xxVWJFSFRCdDBZNWFIX0xYazFScVQ4bl9Pd3ZsMHBjaXEtZUFKVUNLWThObmE2Mm83WGtCSzVtaktBaXhXeHpGZ003azlrQU1mX2loNi1vT3VsSFE3YjN1cjZqaWNsSDRIQ2dkd3lQT1BMbGtBZTFTdUpmN29KaUVLRmtkVDR4MWJJeVlJcGVqVXNWMA?oc=5"
+   "o": "ABC30 Fresno",
+   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNanl0bE9HTmY2NGRVOF95ai1YTFc1SXAyWV96dWhYZmNRVl95Y0lNZDN5Sjg1Q2hadUtfMzFHS0VtZDFWNE42Ul9YU2h6LV9mWXZFUC1pTTVRa2N1YW5pOVR6S2tzOXQ4YmNoR0hqNkItWWZkOThLSGJEUVhLUHlOR3ZRTU0wNzR0MVVsUjcyVjJzTDQ?oc=5"
   },
   {
-   "o": "Bloomberg",
-   "t": "Oil Ends Year With Another Jolt as Market Braces For Oversupply",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises"
+   "o": "La Propuesta Digital",
+   "t": "Trump sube aranceles a autos de Canadá de 25% a 35%, en nueva medida proteccionista",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNakRxRUNYcXF6QURoR00xRlo5eFZSRGQ2VmtQNWItSGhPNmptWHBrSGs4TmdzYVBreU5pbTlTMkRlajhWMGxTdThlR2R1dHczdkxRelZzS2NrTmpzbXhYZVJsMDI4VzFsMlhRYWxlcHhvY3ZlSEZlYldGc1BjU3I2SktHc1VrUzNiMHVHUEo1Yk1SMV9yeHVNbTNEMW9iRjRmRHBuV3Q3U0JyQzdQR1g5aw?oc=5"
+  },
+  {
+   "o": "صحيفة مال",
+   "t": "US Reignites Trade War with Canada by Raising Tariffs on Canadian Vehicles",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOGhiZWd1dzNUMkR0eFV3YTV1LUx5UEhvbHZjSWdDTEEtMnRTVDlUWlJfemxHN1pJcksyenlOblcwY0ZtRzVHOWI0cDZtY0NoaGtvSE41dzJta0d2Ql9lQWw4b1o5RGVGQWhuQk5uYmlBOW44UVZpSmlPbEhpZnpJeEpEbG9hcGpYSlAwQ1E5Uk54Wjhpbmc?oc=5"
+  },
+  {
+   "o": "GX94 Radio",
+   "t": "Tariffs, the Snowbirds and infrastructure dominated Saskatchewan’s federal year",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMW8zeDBld0dFekJwbFhsb2V6M1F1X1ZVX0FaazFoUDlEbVBfQnpKaVJQM281OXFrTXJPZmZaUTRpdFVTNUJKVlJJYXRtZFhYbTRLd01fREI0Ujh2VWhfdE1tVjlyMDNkeGZIOTlncUk4YzFQNV9DNV85QjFKVjVDdzJIS2Y5SWNjem9NVWRZdEc0S29ab1NzRnFzbDc2Wk1LUFJkZVFVSkZfSE1fYTZ5UmNVSkxEdw?oc=5"
+  },
+  {
+   "o": "PBS",
+   "t": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmNfbnd3eG1TMmhwSzdTd0NCZWRENjUtYmxHaVBySmoxckF6bFhXa0dublZNcWRXNXlsZmxMQUpGUXVFaWRRMzdYT053eFRxLU9hX2RFbGZHSHFoMUttZ1FDXzZCT0JoVnAzTGRteU5iOHpmNVEyWWtjUkI3NUJPblhuOEsyYTJ4QnFxWmRJcEVLXzRhM0xlQWxxUXNRU0xwUjZUaVpoN2dDYk9MemFB?oc=5"
   }
  ],
  "en_espanol": [
-  "Los precios del petróleo suben más de un 6% ante amenazas hutíes y riesgo de ataque a Irán",
-  "Precio del Brent hoy, 1 de enero: se mantiene en 90,26 dólares"
+  "Halcones de la Fed, tensiones con Irán y aranceles al cobre: qué mueve los mercados",
+  "Aranceles al cobre refinado: tiro de gracia a la Política Exterior de Kast",
+  "Trump impone aranceles a las importaciones de cobre y los precios globales se fortalecen",
+  "Eleva Trump a 35% desde 25% aranceles a autos de Canadá",
+  "Trump sube aranceles a autos de Canadá de 25% a 35%, en nueva medida proteccionista"
  ],
  "investing": [
   {
-   "t": "Los precios del petróleo suben más de un 6% ante amenazas hutíes y riesgo de ataque a Irán",
-   "link": "https://es.investing.com/news/commodities-news/el-petroleo-cotiza-mixto-mientras-el-aumento-de-reservas-en-eeuu-compensa-nuevos-ataques-en-ormuz-3976391"
+   "t": "Halcones de la Fed, tensiones con Irán y aranceles al cobre: qué mueve los mercados",
+   "link": "https://es.investing.com/news/economy-news/halcones-de-la-fed-tensiones-con-iran-y-aranceles-al-cobre-que-mueve-los-mercados-3976486"
   }
  ]
 }
