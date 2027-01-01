@@ -1,90 +1,54 @@
 {
- "ts": "2027-01-01T16:29:46+01:00",
+ "ts": "2027-01-01T23:45:18+01:00",
  "fichas": [
-  "aranceles",
-  "iran",
   "fed",
-  "halcones"
+  "tesoro"
  ],
- "medios": 32,
+ "medios": 6,
  "normal": 0,
  "red": "investing",
- "titular": "Halcones de la Fed, tensiones con Irán y aranceles al cobre: qué mueve los mercados",
+ "titular": "Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/economy-news/halcones-de-la-fed-tensiones-con-iran-y-aranceles-al-cobre-que-mueve-los-mercados-3976486",
+ "link": "https://es.investing.com/news/forex-news/los-rendimientos-del-euro-rondan-maximos-de-un-mes-al-cierre-de-2026-3975879",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Halcones de la Fed, tensiones con Irán y aranceles al cobre: qué mueve los mercados",
-   "link": "https://es.investing.com/news/economy-news/halcones-de-la-fed-tensiones-con-iran-y-aranceles-al-cobre-que-mueve-los-mercados-3976486"
+   "t": "Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed",
+   "link": "https://es.investing.com/news/forex-news/los-rendimientos-del-euro-rondan-maximos-de-un-mes-al-cierre-de-2026-3975879"
   },
   {
-   "o": "KPAX News",
-   "t": "Trump hits Canada with 35% auto tariffs. Americans are set to pay the price",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb0NKbi03RFdnVnRJSHFKVWRGV21DaXg0VWItM196TVRqSHpKZlFLWFhaYU11YUh4bGp0dDVsbmJObTZBemM2cVBkOVg1RmtwT05SbTRNZWNTSXBLeFl2VVkxZ0JUdHp2elZSWXRGXzM3YVg5dlZ4NldZb2hEMzlWMGlfTzNlQS1rRXhrMGFxbV9kS2dzYmtSREVxQ2xoU2ROUUtnZVM0cHRmbzA?oc=5"
+   "o": "TOKENPOST",
+   "t": "Bitcoin Investors Face January Jobs Data and Fed Meeting",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUMzTnB6ZEEzNnRIWmJ2UkljYjZTanVYRVRNT0FFaHRycjl4SlhiZmQ0QU0tbUNDMmhoZ2hSWHVBelFSdVo5OVVuNWdHeDBkdE5sUXhNb2RRQQ?oc=5"
   },
   {
-   "o": "Modern Ghana",
-   "t": "Trump escalates trade war with Canada over vehicle tariffs",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zcDhFamdsNWdsSV9aVWRlVHRrNkVaa1Vhal9uMm10UEl2emV1SGFQN1dBRnppaGdaNkZRRHlCYW9GdEVuVWgweFdVMm1SRTZNNHRHVi14Q1hBTkRXSnFKOW5JX2EwZ9IBXEFVX3lxTE5nMEoxbDNQR0VKVkc1TFhtUVBiZk0weDd5bVJWQnIwME04N2U5NjNCckt5LVplN2tvOHRnY094QzhDcnZFNkJ2elJWLUoxT0s0X0FxNjJhY1dYNUNp?oc=5"
+   "o": "TheStreet",
+   "t": "Federal Reserve data shows the net worth that makes you richer than 80% of Americans but it’s still not ‘wealthy’",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN3BfRlNtRFMwUUhlLVlnUHRVSmRMX0R0Rkl4dW5sT1NtSUJac0lNMUN3N1gxMVozeVBMOFU3bGl0Y3dUczJzZ1JSc25qbWw5Q1EwV1Q2SFE3YWtPVEZ1akd0Y1NCMlJYN0VMNGR1Nk11V180Q29OZ0lhdXpqbDlveHFSQ2hDUzN2Mm96MlRZNXRmTmVTdzVvZDcyQ2x4NEZFTjl0NUdjNVRjMnRkaFZtS1hLcjFhZ0ZxOWR1TFVUcGJCNUt4TENlNWdfYUJCdlZ3V2tQUDlB?oc=5"
   },
   {
-   "o": "The Washington Post",
-   "t": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR3NpODQwbGtoVFdFYjB6Q2xNM2NNc3BtekpsNHh1YnAzZ29nNGhuMHhyZl95aFR0OVNnaEhtRG5yc3ZUN0k1cldLXzFkdkNPQU5VM3lySG5NeFlnRXI2MEFpaXZNakVkc241VS1fVTIxbWNLXzMzWDNKTk9wVE1Hc2JucmY0SjQ4Qjg3ZU51ZFZVb0xZTWUtejNQY2c2X3NiUWVVUll4cGMxTXBhMlh2bjFkSWVNd3Radm9zRTBOaXhqTTg?oc=5"
+   "o": "WSJ",
+   "t": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQm9sSVV5N2pYcVY3ZFNqWUc5STFNamRzQzhmU1Bfdl9Db0RmYXRTb01NZ1V6UmZIcUMxeUczQlMwV1B5ZVJFUlpqNUIyekl6dWNyYU5YcHU4cXZFU1RIX2NsOUNLTndNZDg1YjM3aG1aRFA5V2xHN3JPRXd3Zy1VamxBaENmRl9CZTRQbFhKX3BaN3hud1RiQmgxNTdiampLcVQyU2NVcld6UFRiNl9N?oc=5"
   },
   {
-   "o": "El Mostrador",
-   "t": "Aranceles al cobre refinado: tiro de gracia a la Política Exterior de Kast",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeDhNU2dqdHpEb3FQblhKUF9QUF9wZ2k0QXdWT2FwUnJ2aENCTXhzbVRlSm5LUGpRbEpLNXlLVERNVFJrek5JUVhWdUNXbU5QQTJpODVFUXZtczlDMjhQOG1EZVZJRU81VkJJQjZwcmhjUmtUSzRlcWt3b2xnWXliaVdfY3FhWnh5LTFFY1Z4cGNRMDJLRm5WNlZfRGVnbnpjbEtDLWZSU0hMSklENElRcGtCbGFTczFqeHhpMkYtNGhnODRwUmJybmNPOEpfWDd0S2ptNQ?oc=5"
+   "o": "rswebsols",
+   "t": "Global Markets Rise on Fed Minutes, AI Concerns, US-Cuba Talks",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2QxZ0dWZGRlSnVvQ1NROWtpRXRJb20za1B4V3BPRzBhWmJqTlZQUU91bWtjbU81b3JxdUxHSjhwZDBxR0l0Vkg4NjFlRS1KOTZfWmJvcXJOTnUwaWE0c1RIWi1wdmNHWXpqcG1SZ1FmUHFXYk5VcUwwSVNlSVZJRVhQZ3VEdERmcTRmd09zbktmcHVwSmNfb204VEdqS25SdkUzcUtBQnJVMHpGR3ZUV0dxN1ZjT1RYaE5xUGRDWGxVNnpMd1cxNnZtLTQxZHI1MWZn?oc=5"
   },
   {
-   "o": "IDNFinancials",
-   "t": "Trump impone aranceles a las importaciones de cobre y los precios globales se fortalecen",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVRhbW9XWkZkb2dHU1hsaE0zQU5IZFhBVUJPa1FBLUU1T0s1R2pQellYNVVRUjhLSXlXYk9uZEZFTGtJeVdRbnlja21jT0Rwc3FJNnBHekZzMWhUalh1ZTBkdUx3am84T3ZTbUZGbDdsLVNxQkxfLThhLWhFZUp0T2VscXJsZXFvSElsNG9qTm1KUldXcWV1T0hjSHJYYXg3cUxuY2E3cEY2QjFxWkJzTUhBR3FWbDdPV0oxNXQyMUtWRF9pNnVxZmYtei0?oc=5"
-  },
-  {
-   "o": "Reforma",
-   "t": "Eleva Trump a 35% desde 25% aranceles a autos de Canadá",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNG5jcDE1UEpHTURkVERvTkJTMTk3MzhzYlJzSFdydHBXbDh3UVdSOGJJZ0J6MVFLOUh2QUQtcXliQ2hZMXFMMlA0cVAwZzlRb1RienFrZjUyNllISDFFelVIVFJEbl9QUXlSOGVvaGpSS0lTVnNPTVhoVWVnVWFmdkNHZXJxb0RzTWNlVjRxbkY?oc=5"
-  },
-  {
-   "o": "ABC30 Fresno",
-   "t": "Trump raises tariffs on Canadian cars and auto parts to 35%",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNanl0bE9HTmY2NGRVOF95ai1YTFc1SXAyWV96dWhYZmNRVl95Y0lNZDN5Sjg1Q2hadUtfMzFHS0VtZDFWNE42Ul9YU2h6LV9mWXZFUC1pTTVRa2N1YW5pOVR6S2tzOXQ4YmNoR0hqNkItWWZkOThLSGJEUVhLUHlOR3ZRTU0wNzR0MVVsUjcyVjJzTDQ?oc=5"
-  },
-  {
-   "o": "La Propuesta Digital",
-   "t": "Trump sube aranceles a autos de Canadá de 25% a 35%, en nueva medida proteccionista",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNakRxRUNYcXF6QURoR00xRlo5eFZSRGQ2VmtQNWItSGhPNmptWHBrSGs4TmdzYVBreU5pbTlTMkRlajhWMGxTdThlR2R1dHczdkxRelZzS2NrTmpzbXhYZVJsMDI4VzFsMlhRYWxlcHhvY3ZlSEZlYldGc1BjU3I2SktHc1VrUzNiMHVHUEo1Yk1SMV9yeHVNbTNEMW9iRjRmRHBuV3Q3U0JyQzdQR1g5aw?oc=5"
-  },
-  {
-   "o": "صحيفة مال",
-   "t": "US Reignites Trade War with Canada by Raising Tariffs on Canadian Vehicles",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOGhiZWd1dzNUMkR0eFV3YTV1LUx5UEhvbHZjSWdDTEEtMnRTVDlUWlJfemxHN1pJcksyenlOblcwY0ZtRzVHOWI0cDZtY0NoaGtvSE41dzJta0d2Ql9lQWw4b1o5RGVGQWhuQk5uYmlBOW44UVZpSmlPbEhpZnpJeEpEbG9hcGpYSlAwQ1E5Uk54Wjhpbmc?oc=5"
-  },
-  {
-   "o": "GX94 Radio",
-   "t": "Tariffs, the Snowbirds and infrastructure dominated Saskatchewan’s federal year",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMW8zeDBld0dFekJwbFhsb2V6M1F1X1ZVX0FaazFoUDlEbVBfQnpKaVJQM281OXFrTXJPZmZaUTRpdFVTNUJKVlJJYXRtZFhYbTRLd01fREI0Ujh2VWhfdE1tVjlyMDNkeGZIOTlncUk4YzFQNV9DNV85QjFKVjVDdzJIS2Y5SWNjem9NVWRZdEc0S29ab1NzRnFzbDc2Wk1LUFJkZVFVSkZfSE1fYTZ5UmNVSkxEdw?oc=5"
-  },
-  {
-   "o": "PBS",
-   "t": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmNfbnd3eG1TMmhwSzdTd0NCZWRENjUtYmxHaVBySmoxckF6bFhXa0dublZNcWRXNXlsZmxMQUpGUXVFaWRRMzdYT053eFRxLU9hX2RFbGZHSHFoMUttZ1FDXzZCT0JoVnAzTGRteU5iOHpmNVEyWWtjUkI3NUJPblhuOEsyYTJ4QnFxWmRJcEVLXzRhM0xlQWxxUXNRU0xwUjZUaVpoN2dDYk9MemFB?oc=5"
+   "o": "Newsweek",
+   "t": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUxRUTFrOVI3X2tGSXo5ZEh0cTRQLW04N2x5b0JwdERqamRONENtT1JzM0l5QW94aldjUVBieDhYUzJCaDY2ZUpMRENwM3B5OFpHYmxBQlVJMDNTRVZNYm1zYVR3SVQwd1IwcnB2ZXIyMmZTdDVrUUJnTkdmSWx2MWIwc1lLVUUxc21hUE5sQVVKN1pJaGtr?oc=5"
   }
  ],
  "en_espanol": [
-  "Halcones de la Fed, tensiones con Irán y aranceles al cobre: qué mueve los mercados",
-  "Aranceles al cobre refinado: tiro de gracia a la Política Exterior de Kast",
-  "Trump impone aranceles a las importaciones de cobre y los precios globales se fortalecen",
-  "Eleva Trump a 35% desde 25% aranceles a autos de Canadá",
-  "Trump sube aranceles a autos de Canadá de 25% a 35%, en nueva medida proteccionista"
+  "Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed"
  ],
  "investing": [
   {
-   "t": "Halcones de la Fed, tensiones con Irán y aranceles al cobre: qué mueve los mercados",
-   "link": "https://es.investing.com/news/economy-news/halcones-de-la-fed-tensiones-con-iran-y-aranceles-al-cobre-que-mueve-los-mercados-3976486"
+   "t": "Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed",
+   "link": "https://es.investing.com/news/forex-news/los-rendimientos-del-euro-rondan-maximos-de-un-mes-al-cierre-de-2026-3975879"
   }
  ]
 }
