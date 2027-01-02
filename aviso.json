@@ -1,54 +1,70 @@
 {
- "ts": "2027-01-01T23:45:18+01:00",
+ "ts": "2027-01-02T02:42:22+01:00",
  "fichas": [
-  "fed",
-  "tesoro"
+  "bitcoin"
  ],
- "medios": 6,
+ "medios": 8,
  "normal": 0,
  "red": "investing",
- "titular": "Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed",
+ "titular": "Bitcoin se recupera y sube más de un 3%, rompiendo una racha bajista de cuatro días",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/forex-news/los-rendimientos-del-euro-rondan-maximos-de-un-mes-al-cierre-de-2026-3975879",
+ "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-mientras-los-rendimientos-del-tesoro-superan-el-5-y-regresan-las-salidas-de-los-etf-3975805",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed",
-   "link": "https://es.investing.com/news/forex-news/los-rendimientos-del-euro-rondan-maximos-de-un-mes-al-cierre-de-2026-3975879"
+   "t": "Bitcoin se recupera y sube más de un 3%, rompiendo una racha bajista de cuatro días",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-mientras-los-rendimientos-del-tesoro-superan-el-5-y-regresan-las-salidas-de-los-etf-3975805"
   },
   {
-   "o": "TOKENPOST",
-   "t": "Bitcoin Investors Face January Jobs Data and Fed Meeting",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJOUMzTnB6ZEEzNnRIWmJ2UkljYjZTanVYRVRNT0FFaHRycjl4SlhiZmQ0QU0tbUNDMmhoZ2hSWHVBelFSdVo5OVVuNWdHeDBkdE5sUXhNb2RRQQ?oc=5"
+   "o": "Aktualita.co",
+   "t": "BTC/USD Today: Bitcoin Trades Near $47,000 as Long Liquidations Mount",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BOWMyaUNTbmVBS29nWXdhTWNDMnBvbGdSN2FGUW1wNWZXLVBXcGlManRjOXl6Ni0tVU1zQnk0UHI3cm5EV0RVN0F5dzdKa2EzTGkwRWlzazNfRWdTdVRrRHhxV04xbUtqMjVr?oc=5"
   },
   {
-   "o": "TheStreet",
-   "t": "Federal Reserve data shows the net worth that makes you richer than 80% of Americans but it’s still not ‘wealthy’",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN3BfRlNtRFMwUUhlLVlnUHRVSmRMX0R0Rkl4dW5sT1NtSUJac0lNMUN3N1gxMVozeVBMOFU3bGl0Y3dUczJzZ1JSc25qbWw5Q1EwV1Q2SFE3YWtPVEZ1akd0Y1NCMlJYN0VMNGR1Nk11V180Q29OZ0lhdXpqbDlveHFSQ2hDUzN2Mm96MlRZNXRmTmVTdzVvZDcyQ2x4NEZFTjl0NUdjNVRjMnRkaFZtS1hLcjFhZ0ZxOWR1TFVUcGJCNUt4TENlNWdfYUJCdlZ3V2tQUDlB?oc=5"
+   "o": "cwibc.co.id",
+   "t": "Bitcoin Slides as US and Israel Strike Iran",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Za3AyRDg1QnBHajdzU3o2MVJ3Z2lOTUM4cW9yVG5FVGlneTdTV2VoaVA5UEpSX0ZnLVJOenJtTHZEcklZRVFQbzNvZm10cE45M1MwTUxxcVJuTFBvSFBj?oc=5"
   },
   {
-   "o": "WSJ",
-   "t": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQm9sSVV5N2pYcVY3ZFNqWUc5STFNamRzQzhmU1Bfdl9Db0RmYXRTb01NZ1V6UmZIcUMxeUczQlMwV1B5ZVJFUlpqNUIyekl6dWNyYU5YcHU4cXZFU1RIX2NsOUNLTndNZDg1YjM3aG1aRFA5V2xHN3JPRXd3Zy1VamxBaENmRl9CZTRQbFhKX3BaN3hud1RiQmgxNTdiampLcVQyU2NVcld6UFRiNl9N?oc=5"
+   "o": "Limapagi",
+   "t": "Bitcoin Falls Below 50000 Dollars as Crypto Markets Weaken",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YNzUwZ0V1YnowVDN4Nlhpdm1HUU5yUHlISDFqVVk0dFp4UFVXYXRWRi1LaExCd19SalQ5al9YdjhEX2pPQUtOOEFIdzN2Q1UxSHRoOWI0RFNxbVZubWRxaEFqUVlldzQ?oc=5"
   },
   {
-   "o": "rswebsols",
-   "t": "Global Markets Rise on Fed Minutes, AI Concerns, US-Cuba Talks",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOS2QxZ0dWZGRlSnVvQ1NROWtpRXRJb20za1B4V3BPRzBhWmJqTlZQUU91bWtjbU81b3JxdUxHSjhwZDBxR0l0Vkg4NjFlRS1KOTZfWmJvcXJOTnUwaWE0c1RIWi1wdmNHWXpqcG1SZ1FmUHFXYk5VcUwwSVNlSVZJRVhQZ3VEdERmcTRmd09zbktmcHVwSmNfb204VEdqS25SdkUzcUtBQnJVMHpGR3ZUV0dxN1ZjT1RYaE5xUGRDWGxVNnpMd1cxNnZtLTQxZHI1MWZn?oc=5"
+   "o": "Investing.com España",
+   "t": "Bitcoin se mantiene por debajo de los 49.000 dólares por la débil demanda",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-49000-dolares-mientras-las-acciones-asiaticas-rebotan-3975226"
   },
   {
-   "o": "Newsweek",
-   "t": "The Fed Is Preparing To Shatter Trump’s Interest Rate Dream",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOUxRUTFrOVI3X2tGSXo5ZEh0cTRQLW04N2x5b0JwdERqamRONENtT1JzM0l5QW94aldjUVBieDhYUzJCaDY2ZUpMRENwM3B5OFpHYmxBQlVJMDNTRVZNYm1zYVR3SVQwd1IwcnB2ZXIyMmZTdDVrUUJnTkdmSWx2MWIwc1lLVUUxc21hUE5sQVVKN1pJaGtr?oc=5"
+   "o": "El Diario Ecuador",
+   "t": "¡EE.UU. se queda con 475 millones en cripto de Irán y los entrega a familias de soldados!",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbzh0b0dNaGp6bTU2M0NmcE1rYWlTQ191NEQ4YnRBcTh1T210cGREbjNldHBqM0wzLTJWdlRySHl5ZzlFNkZKSDE1dFBOOTFZcVpxb3JEMXk4LWxBbUxlejQ4WFBDOHprVFVZZF9tdVBoZkc3Z2Z0QXNSZEZOUnVOSU5uLWU2c282Y2R2UENNcENDNXpGaUYxRzBPVkpVU3JvVTM4MUNGOXFGZkJqalpWcng3a01ONG9KOWpnX09vUHFMSFk?oc=5"
+  },
+  {
+   "o": "Briefs Finance",
+   "t": "Bitcoin recovery hinges on Fed and realized-price",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2ItbW9sOWlRWHA5QWhJSFhDQzZWc3BqNXE3Vm9taGpJcWRhVjdOdGx0eDU1RGhzWTdqTHR4Uk5PZENoU1FPNThkSHJUbDhzZGpuV01aWjMwOXB3OXdhNzkycUUzd2JNY3BHTW1FR0stRGJlbXBGVEN0ZGUxYTlaSGo3eWhvbkdZOG5uamZYckt0QQ?oc=5"
+  },
+  {
+   "o": "Startup Fortune",
+   "t": "Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlJTemlZVm9oWW0wSjdpdlNGYnROdVk5S1Fqck1WRmpHOWNDWFdjOFFWdC1RalFGRGRfQ0Z5VS1uWElhX2xrX0VjazRwbWY5amc5cU96YVZfc0REbi1fQzlIRDdvemh2Z0RNSHRjVk9xRHlhanNrRlloRmNsMFIteV9BcHZPalpOaUtXTDV3UllxVmUxN0JIOWZHb0V4UQ?oc=5"
+  },
+  {
+   "o": "KuCoin",
+   "t": "Decrypt: 2027 Crypto Recovery Hinges on Fed Policy and Quantum Risk",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDM0V1BTbm9XU0FWcnFmdndPWjZFLWNqODhUQmtqYjBPZ0N1cHZXUnIxT05ZQmlQV1RkT0FKNm9rWHp1S0dBRktrNm1XUlFjNTY0ck9mdklNU3NGVURPN1VZNWt1N2U4eU43SW1za2F3ZDAxdEtlLUhjRkhNc0NoaXR0NlcxZS1Xc1o0Z1M4QzM1NU5ZQk5pZnNkQ19xQWk3YkE?oc=5"
   }
  ],
  "en_espanol": [
-  "Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed"
+  "Bitcoin se recupera y sube más de un 3%, rompiendo una racha bajista de cuatro días",
+  "Bitcoin se mantiene por debajo de los 49.000 dólares por la débil demanda",
+  "¡EE.UU. se queda con 475 millones en cripto de Irán y los entrega a familias de soldados!"
  ],
  "investing": [
   {
-   "t": "Los rendimientos del Tesoro suben por segundo día ante las actas de la Fed",
-   "link": "https://es.investing.com/news/forex-news/los-rendimientos-del-euro-rondan-maximos-de-un-mes-al-cierre-de-2026-3975879"
+   "t": "Bitcoin se recupera y sube más de un 3%, rompiendo una racha bajista de cuatro días",
+   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-mientras-los-rendimientos-del-tesoro-superan-el-5-y-regresan-las-salidas-de-los-etf-3975805"
   }
  ]
 }
