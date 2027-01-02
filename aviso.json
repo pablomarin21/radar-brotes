@@ -1,70 +1,80 @@
 {
- "ts": "2027-01-02T02:42:22+01:00",
+ "ts": "2027-01-02T04:39:18+01:00",
  "fichas": [
-  "bitcoin"
+  "nvidia"
  ],
- "medios": 8,
+ "medios": 9,
  "normal": 0,
  "red": "investing",
- "titular": "Bitcoin se recupera y sube más de un 3%, rompiendo una racha bajista de cuatro días",
+ "titular": "Nvidia cierra 2026 con una caída del 28% y pierde 1,3 billones en valor",
  "medio": "Investing.com España",
- "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-mientras-los-rendimientos-del-tesoro-superan-el-5-y-regresan-las-salidas-de-los-etf-3975805",
+ "link": "https://es.investing.com/news/stock-market-news/nvidia-cierra-2026-con-una-caida-del-28-y-pierde-13-billones-en-valor-3976785",
  "titulares": [
   {
    "o": "Investing.com España",
-   "t": "Bitcoin se recupera y sube más de un 3%, rompiendo una racha bajista de cuatro días",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-mientras-los-rendimientos-del-tesoro-superan-el-5-y-regresan-las-salidas-de-los-etf-3975805"
+   "t": "Nvidia cierra 2026 con una caída del 28% y pierde 1,3 billones en valor",
+   "link": "https://es.investing.com/news/stock-market-news/nvidia-cierra-2026-con-una-caida-del-28-y-pierde-13-billones-en-valor-3976785"
   },
   {
-   "o": "Aktualita.co",
-   "t": "BTC/USD Today: Bitcoin Trades Near $47,000 as Long Liquidations Mount",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BOWMyaUNTbmVBS29nWXdhTWNDMnBvbGdSN2FGUW1wNWZXLVBXcGlManRjOXl6Ni0tVU1zQnk0UHI3cm5EV0RVN0F5dzdKa2EzTGkwRWlzazNfRWdTdVRrRHhxV04xbUtqMjVr?oc=5"
+   "o": "Nasdaq",
+   "t": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUnV0N0JzZ3R2eVQzanFPdk5BZzJZWE1BV3JnS3YzbF85bDNBbkhUOHlMbXJuZXNMVDZxVEp3U0ZTUGY5Z25fd3htWDBmVHR3bFBFMFpUcjZNcC1lLW9ETHlBVWxIU05DSGt1c0NiVEFQUktha0JFeE11Ti1iQjlsUE45VTZBbDdYOXpRamNzTGJYTjkwUkFuejhuUERsQXBCUl8zb3F6VlhBYTgyblotVThXMlR1YXd0SjVDQ3hTNA?oc=5"
   },
   {
-   "o": "cwibc.co.id",
-   "t": "Bitcoin Slides as US and Israel Strike Iran",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Za3AyRDg1QnBHajdzU3o2MVJ3Z2lOTUM4cW9yVG5FVGlneTdTV2VoaVA5UEpSX0ZnLVJOenJtTHZEcklZRVFQbzNvZm10cE45M1MwTUxxcVJuTFBvSFBj?oc=5"
+   "o": "Pluang",
+   "t": "Keithen Drury says Nvidia could rebound in 2027 after its 28% decline in 2026.",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2SnpXcEVTNENkTkstUFdZbjRwa29PMzNLbkRETU0xa3o4WHN6QnpETXdhOEhYWGFjNWNQN0ZqaTdRZ0RIdTQzQUs2Q2pVUFpMZnpVejRtaEdJU2Q1SWpELVdLYWotM1ZCbXotX2hLbjQ2dWJRSDRn?oc=5"
   },
   {
-   "o": "Limapagi",
-   "t": "Bitcoin Falls Below 50000 Dollars as Crypto Markets Weaken",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YNzUwZ0V1YnowVDN4Nlhpdm1HUU5yUHlISDFqVVk0dFp4UFVXYXRWRi1LaExCd19SalQ5al9YdjhEX2pPQUtOOEFIdzN2Q1UxSHRoOWI0RFNxbVZubWRxaEFqUVlldzQ?oc=5"
+   "o": "The Motley Fool",
+   "t": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2RtbEVPLXV0VnRRbVdoVXZ6T0JTTGxLVTNKQW5hMlRNQ0tXVHZmUDdrV0F5cDB1ZVdzZk5tYngydVFwTllUUmZ6eXBHN1JXYnBPX0FlMGNJRVpUbEttMlRVb19NZ1dvTDlYR1BCWDZBYWNMa1dmLUF5S3hXNTBOSm81TGx5X1VTanlWT0h1M3FKdjFIRk03Zl9RRWJQWHRXUDAyQVFlaFk1NEVUMk9kekdEcTB2V3VtcVJQUkVPM1BscUtO?oc=5"
   },
   {
-   "o": "Investing.com España",
-   "t": "Bitcoin se mantiene por debajo de los 49.000 dólares por la débil demanda",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-supera-los-49000-dolares-mientras-las-acciones-asiaticas-rebotan-3975226"
+   "o": "GameGPU",
+   "t": "PC users can grab Payday 3 with NVIDIA DLSS 4.5 support for $0.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNXpfS2pqcDlMV3dSbER0eksyRHZSNUUtRkZlX0FTRlhpVTV2Z25aeW1PamtXR3RXRW15LWVRNktFYjZUcGlLekIzTGx5b21fUjUwOXBvQjVDVUpmMERqMFd2eHpDeTh4RGp1TEw4cFFIMVY3Ymt2NUFkZ1ZOV1I2Z0ZfOWpldEpIV0ZpMFd6dWRMZVp1ajh4RERBQVkxWHZSLWtxR2xlbTVqd2VPbVFYeGJlbi1VWXM?oc=5"
   },
   {
-   "o": "El Diario Ecuador",
-   "t": "¡EE.UU. se queda con 475 millones en cripto de Irán y los entrega a familias de soldados!",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbzh0b0dNaGp6bTU2M0NmcE1rYWlTQ191NEQ4YnRBcTh1T210cGREbjNldHBqM0wzLTJWdlRySHl5ZzlFNkZKSDE1dFBOOTFZcVpxb3JEMXk4LWxBbUxlejQ4WFBDOHprVFVZZF9tdVBoZkc3Z2Z0QXNSZEZOUnVOSU5uLWU2c282Y2R2UENNcENDNXpGaUYxRzBPVkpVU3JvVTM4MUNGOXFGZkJqalpWcng3a01ONG9KOWpnX09vUHFMSFk?oc=5"
+   "o": "GameGPU",
+   "t": "Los usuarios de PC pueden obtener Payday 3 de forma permanente con soporte para NVIDIA DLSS 4.5 por $0.",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEI3S181NE05aFRwWGRyR3FNcHdsZTViVHVQSWRVc3ZiYVpXUWpiaHU3VjFjMXNsUEVKNE1TLUdKQjVUX2stMXI2UHF4UkFhNWpHX2c3NFJfTVFkSUxUUm84MkRmbFVOR2o4NUh2YXZFN2VYbTVqVEpsa25FQmVNNTA4ZUJRVV9NbjhxeWtHUG43QllwRXZJNDgxWEtDbUdxNlFfM3VSei1GMDR4VV9IY1Y4WlRDaTA?oc=5"
   },
   {
-   "o": "Briefs Finance",
-   "t": "Bitcoin recovery hinges on Fed and realized-price",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS2ItbW9sOWlRWHA5QWhJSFhDQzZWc3BqNXE3Vm9taGpJcWRhVjdOdGx0eDU1RGhzWTdqTHR4Uk5PZENoU1FPNThkSHJUbDhzZGpuV01aWjMwOXB3OXdhNzkycUUzd2JNY3BHTW1FR0stRGJlbXBGVEN0ZGUxYTlaSGo3eWhvbkdZOG5uamZYckt0QQ?oc=5"
+   "o": "gadget.qoo10.co.id",
+   "t": "5 Investing Lessons From Nvidia, Tesla, Anthropic and Crypto for 2027",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd0c1MEZ1Skd1YUxrVXZjUFYyVVE1c3hBVl96cjZwNDFGczdzTXlnZ05sUm5tRDVsTkNFSXRDZlBaRlJhNW01QTJSc1hQV19NOUtTZDY4N1FSdnNPcE80OTBkcmJxTkhENl9ZY0VWUXMtVEpqZmJlNTB3R3otUHVPUVNyanNONHZDdlgzQl96QWVEczdROHMtS1ln?oc=5"
   },
   {
-   "o": "Startup Fortune",
-   "t": "Bitcoin ETFs Lost $7.3 Billion in 2026, Their First Year of Net Outflows",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlJTemlZVm9oWW0wSjdpdlNGYnROdVk5S1Fqck1WRmpHOWNDWFdjOFFWdC1RalFGRGRfQ0Z5VS1uWElhX2xrX0VjazRwbWY5amc5cU96YVZfc0REbi1fQzlIRDdvemh2Z0RNSHRjVk9xRHlhanNrRlloRmNsMFIteV9BcHZPalpOaUtXTDV3UllxVmUxN0JIOWZHb0V4UQ?oc=5"
+   "o": "Vietnam.vn",
+   "t": "Nvidia almost had a name similar to toilet paper, and little-known facts about Jensen Huang.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcEZyTUd3ZWlacG54SjZuX25SSm93a0pnanJ1djVLQ1A5cmVYSFg3ZHltYWJxRlpkNENQQ2c4NUt5OVg4QjFlZzRvNmdKendoVHhIbnRWSHRPaExEUm1iMEtZYm1QdW85Wnp2S295Ri0xU05DWG9ncjhVUmlwaG56YlMzZExpZDNzQll6TDlJSW5tUXh3UGFKaGxQWFNuUmNtYlRRTng1UXg?oc=5"
   },
   {
-   "o": "KuCoin",
-   "t": "Decrypt: 2027 Crypto Recovery Hinges on Fed Policy and Quantum Risk",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUDM0V1BTbm9XU0FWcnFmdndPWjZFLWNqODhUQmtqYjBPZ0N1cHZXUnIxT05ZQmlQV1RkT0FKNm9rWHp1S0dBRktrNm1XUlFjNTY0ck9mdklNU3NGVURPN1VZNWt1N2U4eU43SW1za2F3ZDAxdEtlLUhjRkhNc0NoaXR0NlcxZS1Xc1o0Z1M4QzM1NU5ZQk5pZnNkQ19xQWk3YkE?oc=5"
+   "o": "Vietnam.vn",
+   "t": "Nvidia estuvo a punto de tener un nombre similar al del papel higiénico, y también se conocen algunos datos poco conocidos sobre Jensen Huang.",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRU9hNTlMQUxMY3pHU3FuaVYtM1VoZ1kxeXZNQ2s2YW54VTI4R0hIcTVEa284b3c5Q25PVzdwMGVNY2RMNFlYNFZhT1Zvb0l4ZDF0SGZnTXpOT0tsXzBFNXB1TkxRQzhUMDhRUUVreDhVNUl1eTkxOHhSbHhwV1YtM2htbFdscFVrU1FXaHloWXp4LU55RmRhMERDNFllWXRrQ0VjQXRWZGg?oc=5"
+  },
+  {
+   "o": "Moomoo",
+   "t": "$NVIDIA (NVDA.US)$ will 2027 gets worse?",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdmxQd1hob2Z3SUpGNEh0OG1fcXljLTFSZjl4ZV83eXZ5VWozZk42X2tTcGYxNHVqaEtwd0Q0ckRvM3pyRUppRHdTZFR2RTh1Q0lQdS04VFNMSGgzaEJTRXVMWmpCMTQ4cmZCaF92YklJZmo2d3RjckNOWm9pLU5tZFJPUzFXUUZZUWZtUGhmYzZFR0k?oc=5"
+  },
+  {
+   "o": "The Officer",
+   "t": "Acciones de Nvidia hoy: ceden un 0,00% hasta 134,85 dólares",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObDY2cURPdDZTZi1aeWlnV0cwVEtEMGVRNmRzcmJCU2kzZHRrTklwZnAtbUN1NlVxUEpJSWVmM3Z0NmljbXNwNUtxTnk1aGpwcmxqQVNBM2tOTU9ydEM1aHkxXzdJdF9kdTJYV3RUUE05MDdhZXdRd3JaSTJEWkNzOXNUR2k?oc=5"
   }
  ],
  "en_espanol": [
-  "Bitcoin se recupera y sube más de un 3%, rompiendo una racha bajista de cuatro días",
-  "Bitcoin se mantiene por debajo de los 49.000 dólares por la débil demanda",
-  "¡EE.UU. se queda con 475 millones en cripto de Irán y los entrega a familias de soldados!"
+  "Nvidia cierra 2026 con una caída del 28% y pierde 1,3 billones en valor",
+  "Nvidia estuvo a punto de tener un nombre similar al del papel higiénico, y también se conocen algunos datos poco conocidos sobre Jensen Huang.",
+  "Acciones de Nvidia hoy: ceden un 0,00% hasta 134,85 dólares"
  ],
  "investing": [
   {
-   "t": "Bitcoin se recupera y sube más de un 3%, rompiendo una racha bajista de cuatro días",
-   "link": "https://es.investing.com/news/cryptocurrency-news/bitcoin-cae-mientras-los-rendimientos-del-tesoro-superan-el-5-y-regresan-las-salidas-de-los-etf-3975805"
+   "t": "Nvidia cierra 2026 con una caída del 28% y pierde 1,3 billones en valor",
+   "link": "https://es.investing.com/news/stock-market-news/nvidia-cierra-2026-con-una-caida-del-28-y-pierde-13-billones-en-valor-3976785"
   }
  ]
 }
